@@ -1,0 +1,40 @@
+{
+  "name": "orchestrate",
+  "repo": "DoctorMozg/claude-pipelines",
+  "path": "plugins/mz-orchestrate/skills/orchestrate/SKILL.md",
+  "github_branch": "master",
+  "category": "development",
+  "source": "github.com/DoctorMozg/claude-pipelines",
+  "dir_name": "orchestrate-doctormozg-claude-pipelines",
+  "downloaded_at": "2026-11-29T11:44:47.908336Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for development: dev, code, build, compile, debug",
+    "score": 5,
+    "runner_up": "productivity",
+    "runner_up_score": 3,
+    "signals": [
+      "dev",
+      "code",
+      "build",
+      "compile",
+      "debug"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "DoctorMozg",
+  "source_url": "https://github.com/DoctorMozg/claude-pipelines/blob/master/plugins/mz-orchestrate/skills/orchestrate/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/DoctorMozg/claude-pipelines/blob/master/plugins/mz-orchestrate/skills/orchestrate/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Runs an approved plan as parallel units on workers in their own worktrees. Use when the user says \"orchestrate this plan\" or \"split this across agents\", or hands over a plan.md or design doc to execute. Not for making the plan (use orchestrate-plan)."
+}

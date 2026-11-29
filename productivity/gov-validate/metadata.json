@@ -1,0 +1,38 @@
+{
+  "name": "gov-validate",
+  "repo": "DoctorMozg/claude-pipelines",
+  "path": "plugins/mz-gov/skills/gov-validate/SKILL.md",
+  "github_branch": "master",
+  "category": "productivity",
+  "source": "github.com/DoctorMozg/claude-pipelines",
+  "dir_name": "gov-validate",
+  "downloaded_at": "2026-11-29T11:44:47.392201Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "productivity",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for productivity: task, planning, memory",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "task",
+      "planning",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "DoctorMozg",
+  "source_url": "https://github.com/DoctorMozg/claude-pipelines/blob/master/plugins/mz-gov/skills/gov-validate/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/DoctorMozg/claude-pipelines/blob/master/plugins/mz-gov/skills/gov-validate/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Checks all decision records together for conflicts, broken links, stale design docs, unrecorded choices and open threads. Use when the user says \"validate our ADRs\" or \"do our ADRs contradict each other\". Not for one record (use gov-review)."
+}

@@ -1,0 +1,38 @@
+{
+  "name": "join-agent-relay",
+  "repo": "AgentWorkforce/skills",
+  "path": "skills/join-agent-relay/SKILL.md",
+  "github_branch": "main",
+  "category": "communication",
+  "source": "github.com/AgentWorkforce/skills",
+  "dir_name": "join-agent-relay",
+  "downloaded_at": "2026-11-29T11:09:25.506265Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "communication",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for communication: messaging, email, chat",
+    "score": 3,
+    "runner_up": "productivity",
+    "runner_up_score": 2,
+    "signals": [
+      "messaging",
+      "email",
+      "chat"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "AgentWorkforce",
+  "source_url": "https://github.com/AgentWorkforce/skills/blob/main/skills/join-agent-relay/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/AgentWorkforce/skills/blob/main/skills/join-agent-relay/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Connect an existing Replicas workspace, UI mothership, or ship to Agent Relay using its scoped native MCP, and verify messaging. Use for Replicas self-onboarding; desktop session handoff uses setting-up-agent-relay-sessions."
+}

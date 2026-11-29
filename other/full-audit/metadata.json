@@ -1,0 +1,38 @@
+{
+  "name": "full-audit",
+  "repo": "G-Core/product-documentation",
+  "path": ".claude/skills/full-audit/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/G-Core/product-documentation",
+  "dir_name": "full-audit",
+  "downloaded_at": "2026-11-29T11:58:10.896224Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: documents=2, quality=2",
+    "score": 2,
+    "runner_up": "quality",
+    "runner_up_score": 2,
+    "signals": [
+      "doc",
+      "documentation"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "G-Core",
+  "source_url": "https://github.com/G-Core/product-documentation/blob/main/.claude/skills/full-audit/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/G-Core/product-documentation/blob/main/.claude/skills/full-audit/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Audits an existing article step by step against the live portal with Playwright, records every discrepancy (UI labels, navigation, step order, missing steps, screenshots, deprecated options), then fixes the article, creates the Jira ticket and branch, and runs the style, MDX, and LLM reviews. Use when the user asks to audit, verify, regression-test, or update an article against the real portal, when the UI changed, or when a Jira ticket asks to update a specific article. Not for new articles (use write-from-scratch), small edits without portal verification (use update-page), or API tabs (use api-audit).",
+  "content_fingerprint": "5d3b93aefa44b3196cce4d980af26a7d74e970d76bbcee718ebafd576ef704df"
+}

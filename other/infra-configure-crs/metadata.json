@@ -1,0 +1,37 @@
+{
+  "name": "infra-configure-crs",
+  "repo": "GoogleCloudPlatform/k8s-bridge",
+  "path": "skills/infra-configure-crs/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/GoogleCloudPlatform/k8s-bridge",
+  "dir_name": "infra-configure-crs",
+  "downloaded_at": "2026-11-29T12:03:03.345382Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: context-management=2, devops=2",
+    "score": 2,
+    "runner_up": "devops",
+    "runner_up_score": 2,
+    "signals": [
+      "context",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "GoogleCloudPlatform",
+  "source_url": "https://github.com/GoogleCloudPlatform/k8s-bridge/blob/main/skills/infra-configure-crs/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/GoogleCloudPlatform/k8s-bridge/blob/main/skills/infra-configure-crs/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Configures, applies, and removes all workload-mixing Custom Resources (CRs) and Slurm partitions for CPU, GPU, priority, and GKE CCC workloads: Kueue CRs (ResourceFlavor, ClusterQueue, LocalQueue, WorkloadPriorityClass), GKE ComputeClass CRs, Slinky slurm Helm release (slurm-values.yaml and Lua plugins), WorkloadMixing CRs, non-root user verification, and job submission checks. Use when deploying, updating, or removing Slurm partitions, Kueue queues, priority classes, or typed/untyped GPU mappedResources. Don't use for creating cloud clusters or node pools (use infra-provision-cluster), installing and tearing down the base operators (use infra-deploy-stack), or diagnosing stuck workloads and cleaning up wedged state (use ops-diagnose-workload or ops-cleanup-state)."
+}

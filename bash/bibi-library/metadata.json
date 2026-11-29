@@ -1,0 +1,38 @@
+{
+  "name": "bibi-library",
+  "repo": "JimmyLv/bibigpt-skill",
+  "path": "skills/bibi-library/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/JimmyLv/bibigpt-skill",
+  "dir_name": "bibi-library",
+  "downloaded_at": "2026-11-29T12:21:21.053731Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, script, cli",
+    "score": 3,
+    "runner_up": "ai-llm",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "JimmyLv",
+  "source_url": "https://github.com/JimmyLv/bibigpt-skill/blob/main/skills/bibi-library/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/JimmyLv/bibigpt-skill/blob/main/skills/bibi-library/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Browse, search, and manage a BibiGPT saved library: already-summarized videos, personal notes, and collections. Use when the user asks what they already saved, to search past summaries, edit a note, or organize videos into a collection. Do not use to summarize a new URL (that is the `bibi` skill), follow channels / pull a subscription feed (`bibi-feed`), or analyze frames / generate a mind map (`bibi-vision`). Triggers: \"what have I summarized\", \"search my library\", \"my saved videos\", \"my notes\", \"create a collection\", \"add to collection\", \"\u6211\u4e4b\u524d\u603b\u7ed3\u8fc7\u7684\", \"\u8d44\u6599\u5e93\", \"\u641c\u6211\u7684\u7b14\u8bb0\", \"\u5408\u96c6\", \"\u5217\u51fa\u6700\u8fd1\u7684\u603b\u7ed3\", \"\u6574\u7406\u5408\u96c6\", \"move folder to root\", \"\u628a\u6587\u4ef6\u5939\u79fb\u5230\u6839\u76ee\u5f55\", \"my highlights\", \"\u5212\u7ebf\", \"\u9ad8\u5149\". Same `bibi` CLI binary and same BibiGPT account as the other skills."
+}

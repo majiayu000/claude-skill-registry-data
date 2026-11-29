@@ -1,0 +1,37 @@
+{
+  "name": "cansub-reverse-engineering",
+  "repo": "CSS-Electronics/can-bus-reverse-engineering-skills",
+  "path": ".claude/skills/cansub-reverse-engineering/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/CSS-Electronics/can-bus-reverse-engineering-skills",
+  "dir_name": "cansub-reverse-engineering",
+  "downloaded_at": "2026-11-29T11:29:52.665587Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: data=2, workflow=2",
+    "score": 2,
+    "runner_up": "workflow",
+    "runner_up_score": 2,
+    "signals": [
+      "data",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "CSS-Electronics",
+  "source_url": "https://github.com/CSS-Electronics/can-bus-reverse-engineering-skills/blob/master/.claude/skills/cansub-reverse-engineering/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/CSS-Electronics/can-bus-reverse-engineering-skills/blob/master/.claude/skills/cansub-reverse-engineering/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Reverse engineer / decode CAN bus signals: find which CAN ID, byte and bit encode a real-world quantity (vehicle speed, engine RPM, state-of-charge, coolant temp, throttle, door lock, ...) and derive its start-bit, length, endianness, scale and offset into a DBC. A deterministic chain of Python scripts (survey -> correlate -> bitsearch -> build_dbc -> verify) replaces \"a human watches the screen to spot correlations\". Works three ways: (1) OFFLINE - decode a signal from an EXISTING recorded log the user already has (a CAN + OBD2 log, an MF4/CANedge log, or a webCAN CSV) using a separately decodable reference such as an OBD2 PID (engine RPM, vehicle speed, coolant temp) or a CSS Electronics GPS source (CANmod.gps, or a CANedge's internal GPS/IMU on CAN9 - bundled DBCs, e.g. GPS speed as a reference for proprietary vehicle speed) - NO hardware needed; (2) LIVE - capture from a CSS Electronics CANsub interface with a human-supplied reference; or (3) VISION - the user has a CAN log plus a VIDEO of a display (dashboard / gauge app / instrument) showing the true value, and a local open-source OCR script digitizes the on-screen number into the reference. Trigger this skill whenever the user wants to reverse engineer, decode, identify or \"find the CAN ID/bits for\" an unknown signal, or build a DBC from a log - INCLUDING phrasings like \"reverse engineer Vehicle Speed from my CAN/OBD2 log file <name>.csv\", \"which CAN message carries RPM in this log\", or \"decode <signal> from my CAN log using this dashboard video as the reference\". Targets plain, non-multiplexed CAN signals. Ad-hoc input logs the user refers to by filename usually sit in the working-directory root (or under TEMP/) \u2014 glob for the named file there before asking where it is."
+}

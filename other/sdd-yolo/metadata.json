@@ -1,0 +1,38 @@
+{
+  "name": "sdd-yolo",
+  "repo": "CarlosCaPe/octorato",
+  "path": "skills/sdd-yolo/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/CarlosCaPe/octorato",
+  "dir_name": "sdd-yolo",
+  "downloaded_at": "2026-11-29T11:30:53.100706Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: quality=3, workflow=3",
+    "score": 3,
+    "runner_up": "workflow",
+    "runner_up_score": 3,
+    "signals": [
+      "lint",
+      "review",
+      "validate"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "CarlosCaPe",
+  "source_url": "https://github.com/CarlosCaPe/octorato/blob/master/skills/sdd-yolo/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/CarlosCaPe/octorato/blob/master/skills/sdd-yolo/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "SDD fast path. Runs the full pipeline (spec, plan, analyze, implement and converge until done, review, archive) with a single confirmation gate before implementation begins. Stops automatically if analyze says FIX-FIRST, converge cannot close, or review finds Critical or Major issues. Use when you want to ship a well-understood feature with minimal interruptions."
+}

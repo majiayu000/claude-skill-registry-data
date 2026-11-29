@@ -1,0 +1,37 @@
+{
+  "name": "arm-synthetics",
+  "repo": "CarlosCaPe/octorato",
+  "path": "skills/arm-synthetics/SKILL.md",
+  "github_branch": "master",
+  "category": "api",
+  "source": "github.com/CarlosCaPe/octorato",
+  "dir_name": "arm-synthetics",
+  "downloaded_at": "2026-11-29T11:31:02.341198Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "api",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for api: api, endpoint",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "api",
+      "endpoint"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "CarlosCaPe",
+  "source_url": "https://github.com/CarlosCaPe/octorato/blob/master/skills/arm-synthetics/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/CarlosCaPe/octorato/blob/master/skills/arm-synthetics/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Per-arm health check templates. Each arm defines a synthetics.yaml with endpoints to probe + expected responses + cron schedule. The skill ships the template + GH Action runner. Failures open issues IN THE ARM REPO (not the brain) to preserve octopus arm isolation. Use when onboarding a new arm or when an arm's health monitoring needs a scheduled probe."
+}

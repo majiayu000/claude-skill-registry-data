@@ -1,0 +1,39 @@
+{
+  "name": "build",
+  "repo": "CaiqueRechi/claude-crow",
+  "path": "locked-skills/build/SKILL.md",
+  "github_branch": "main",
+  "category": "devops",
+  "source": "github.com/CaiqueRechi/claude-crow",
+  "dir_name": "build-caiquerechi-claude-crow",
+  "downloaded_at": "2026-11-29T11:30:14.352213Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "devops",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for devops: ci, docker, deploy",
+    "score": 3,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "ci",
+      "docker",
+      "deploy"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "CaiqueRechi",
+  "source_url": "https://github.com/CaiqueRechi/claude-crow/blob/main/locked-skills/build/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/CaiqueRechi/claude-crow/blob/main/locked-skills/build/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Builds a local environment where he can open and test the project — Docker Compose on his machine only, with the database and services the architecture needs, test data and test accounts, ports bound to localhost, and a URL that was checked before it is handed over. Creates only the environment files that are missing, never deploys and never touches anything outside the project. Runs only when he calls /crow:build, /crow:build up, /crow:build down or /crow:build status.",
+  "content_fingerprint": "262a9e0300e38a8eeea7af84e5612faeda5823bf2de725a9fe5d007afdb95929"
+}

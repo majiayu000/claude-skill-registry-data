@@ -1,0 +1,39 @@
+{
+  "name": "analyst",
+  "repo": "CaiqueRechi/claude-crow",
+  "path": "locked-skills/analyst/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/CaiqueRechi/claude-crow",
+  "dir_name": "analyst",
+  "downloaded_at": "2026-11-29T11:30:14.123837Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: docs, word, documentation",
+    "score": 3,
+    "runner_up": "business",
+    "runner_up_score": 2,
+    "signals": [
+      "docs",
+      "word",
+      "documentation"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "CaiqueRechi",
+  "source_url": "https://github.com/CaiqueRechi/claude-crow/blob/main/locked-skills/analyst/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/CaiqueRechi/claude-crow/blob/main/locked-skills/analyst/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Requirements analyst. Interviews the user one question at a time — problem, stakeholders, business model, business rules, functional flows, data, integrations, technologies, architecture, engineering, non-functional needs, bottlenecks, constraints, scope, operations and acceptance — until every item of a coverage checklist is answered, ruled out or deferred with an owner, then writes the complete solution document (requirements, business rules, domain and data model, architecture, flows, risks, open decisions) to docs/requirements/ in the current project. Runs only when he calls /crow:analyst.",
+  "content_fingerprint": "d94f06d8d980343fde2966d5a08eed48ee9c6830fc09986dc4bb1cb743523c1b"
+}

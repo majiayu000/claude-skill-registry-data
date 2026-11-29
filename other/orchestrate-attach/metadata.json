@@ -1,0 +1,37 @@
+{
+  "name": "orchestrate-attach",
+  "repo": "DoctorMozg/claude-pipelines",
+  "path": "plugins/mz-orchestrate/skills/orchestrate-attach/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/DoctorMozg/claude-pipelines",
+  "dir_name": "orchestrate-attach",
+  "downloaded_at": "2026-11-29T11:44:48.617740Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, communication=2",
+    "score": 2,
+    "runner_up": "communication",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "DoctorMozg",
+  "source_url": "https://github.com/DoctorMozg/claude-pipelines/blob/master/plugins/mz-orchestrate/skills/orchestrate-attach/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/DoctorMozg/claude-pipelines/blob/master/plugins/mz-orchestrate/skills/orchestrate-attach/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Attaches other running Claude sessions as orchestration workers, each with a purpose limiting its units. Use when the user says \"attach agents\" or \"use my other session for the UI\", or an ORCH-HELLO arrives. Not for removal (use orchestrate-detach)."
+}

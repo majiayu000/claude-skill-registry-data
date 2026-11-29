@@ -1,0 +1,37 @@
+{
+  "name": "fb-page-dual-id",
+  "repo": "CarlosCaPe/octorato",
+  "path": "skills/fb-page-dual-id/SKILL.md",
+  "github_branch": "master",
+  "category": "api",
+  "source": "github.com/CarlosCaPe/octorato",
+  "dir_name": "fb-page-dual-id",
+  "downloaded_at": "2026-11-29T11:31:05.042464Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "api",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for api: api, endpoint",
+    "score": 2,
+    "runner_up": "analysis",
+    "runner_up_score": 1,
+    "signals": [
+      "api",
+      "endpoint"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "CarlosCaPe",
+  "source_url": "https://github.com/CarlosCaPe/octorato/blob/master/skills/fb-page-dual-id/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/CarlosCaPe/octorato/blob/master/skills/fb-page-dual-id/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "A Facebook Page has TWO different identifiers: the URL ID seen in `profile.php?id=N` (and in the page's vanity URL) and the Graph API ID returned by `me/accounts` / used in API calls. They are NOT interchangeable. Worse, the New Pages Experience reuses the `profile.php?id=N` URL shape for Pages too, so the URL no longer tells you whether a target is a Page or a personal Profile. Store and match on the Graph API ID."
+}

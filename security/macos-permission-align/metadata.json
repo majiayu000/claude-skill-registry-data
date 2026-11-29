@@ -1,0 +1,38 @@
+{
+  "name": "macos-permission-align",
+  "repo": "FuDesign2008/open-skills",
+  "path": "skills/macos-permission-align/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/FuDesign2008/open-skills",
+  "dir_name": "macos-permission-align",
+  "downloaded_at": "2026-11-29T11:57:37.277230Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: security, auth, audit",
+    "score": 3,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "security",
+      "auth",
+      "audit"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "FuDesign2008",
+  "source_url": "https://github.com/FuDesign2008/open-skills/blob/main/skills/macos-permission-align/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/FuDesign2008/open-skills/blob/main/skills/macos-permission-align/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Align macOS Privacy & Security (TCC) grants from a reference app to a target app: build a reference baseline from Unified Logging new-entry lines, register the target and any nested helper bundles, grant per System Settings panel where the OS allows pre-grant, verify with triple fresh evidence, and document rollback. Use when one app should match another's Accessibility, Screen Recording, Full Disk Access, Input Monitoring, or related grants, or when toggles look on but behavior still fails. Triggers \u2014 \u300c\u6743\u9650\u5bf9\u9f50\u300d\u300c\u548c\u67d0\u4e2a\u5e94\u7528\u4e00\u6837\u7684\u6743\u9650\u300d\u300c\u7ed9\u5e94\u7528\u6388\u6743\u300d\u300cTCC \u6743\u9650\u300d\u300c\u8f85\u52a9\u529f\u80fd\u6ca1\u751f\u6548\u300d\u300c\u5c4f\u5e55\u5f55\u5236\u6ca1\u751f\u6548\u300d\u300c\u5b8c\u5168\u78c1\u76d8\u8bbf\u95ee\u300d\u300c\u5e94\u7528\u4e0d\u5728\u6743\u9650\u5217\u8868\u300d / macOS permission align, TCC audit, grant accessibility, screen recording permission. Do NOT use on Windows or Linux, for direct TCC.db read/write, with SIP disabled, for Astrill/VPN control, or to report granted without fresh log, app, or probe evidence."
+}

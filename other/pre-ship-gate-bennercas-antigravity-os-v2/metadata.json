@@ -1,0 +1,39 @@
+{
+  "name": "pre-ship-gate",
+  "repo": "BennerCas/antigravity-os-v2",
+  "path": "skills/pre-ship-gate/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/BennerCas/antigravity-os-v2",
+  "dir_name": "pre-ship-gate-bennercas-antigravity-os-v2",
+  "downloaded_at": "2026-11-29T11:25:01.007224Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: data=3, development=3",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 3,
+    "signals": [
+      "data",
+      "database",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:list"
+    }
+  },
+  "author": "BennerCas",
+  "source_url": "https://github.com/BennerCas/antigravity-os-v2/blob/main/skills/pre-ship-gate/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/BennerCas/antigravity-os-v2/blob/main/skills/pre-ship-gate/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "A ship gate that runs before any production deploy: checks the silent failure modes that make a deploy 'succeed' while prod stays broken, then verifies the live revision instead of trusting deploy output."
+}

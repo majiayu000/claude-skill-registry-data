@@ -1,0 +1,38 @@
+{
+  "name": "dev-api-and-codegen",
+  "repo": "GoogleCloudPlatform/k8s-bridge",
+  "path": "skills/dev-api-and-codegen/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/GoogleCloudPlatform/k8s-bridge",
+  "dir_name": "dev-api-and-codegen",
+  "downloaded_at": "2026-11-29T12:03:03.489180Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: dev, code, build",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "dev",
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "GoogleCloudPlatform",
+  "source_url": "https://github.com/GoogleCloudPlatform/k8s-bridge/blob/main/skills/dev-api-and-codegen/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/GoogleCloudPlatform/k8s-bridge/blob/main/skills/dev-api-and-codegen/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Adds or modifies Kubernetes Custom Resource Definition (CRD) Go types in api/, Kubebuilder validation markers, RBAC annotations, Kustomize bases, and Helm chart templates, values, and CRD schemas; regenerates manifests, ClusterRoles, and DeepCopy methods via make manifests and make generate; and audits pre-PR repository parity across config/, helm/, VERSION, and docs/examples/ YAMLs. Use when changing WorkloadMixing API struct fields, updating CRD validation or RBAC permissions, editing Helm/Kustomize packaging templates, or verifying zero codegen and manifest drift before a pull request. Don't use for implementing Go controller reconciliation logic (use dev-controller-and-translator), Slurm Lua scripts (use dev-slurm-lua), or running unit/E2E test suites (use test-unit-and-lint or test-e2e-cluster)."
+}

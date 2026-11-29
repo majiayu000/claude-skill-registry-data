@@ -1,0 +1,40 @@
+{
+  "name": "jira-context",
+  "repo": "G-Core/product-documentation",
+  "path": ".claude/skills/jira-context/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/G-Core/product-documentation",
+  "dir_name": "jira-context",
+  "downloaded_at": "2026-11-29T11:58:11.213966Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for documents: doc, docs, markdown, documentation",
+    "score": 4,
+    "runner_up": "forensics",
+    "runner_up_score": 2,
+    "signals": [
+      "doc",
+      "docs",
+      "markdown",
+      "documentation"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "G-Core",
+  "source_url": "https://github.com/G-Core/product-documentation/blob/main/.claude/skills/jira-context/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/G-Core/product-documentation/blob/main/.claude/skills/jira-context/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Analyzes a Jira ticket and produces a documentation brief: fetches the ticket and linked dev or Confluence pages, classifies whether the change is customer-facing (PUBLIC_PRODUCT_DOC, PUBLIC_TROUBLESHOOTING, BUG_FIX, INTERNAL_DOC, NOT_DOCUMENTABLE, INCIDENT_POSTMORTEM), finds the affected article, scores update complexity, and recommends the next skill. Use when the user gives a Jira ticket ID or URL (especially DOC-####) and asks what work it needs, whether it is documentable, or to triage it. Use before writing or editing any article. It only produces a brief and does not write or update docs.",
+  "content_fingerprint": "a554fe5d08123b8046d19c128bc861eb9e5d567bfd7b4e4a0a079c1b3e147f1c"
+}

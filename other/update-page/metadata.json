@@ -1,0 +1,39 @@
+{
+  "name": "update-page",
+  "repo": "G-Core/product-documentation",
+  "path": ".claude/skills/update-page/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/G-Core/product-documentation",
+  "dir_name": "update-page",
+  "downloaded_at": "2026-11-29T11:58:11.053315Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: api=3, development=3",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 3,
+    "signals": [
+      "api",
+      "sdk",
+      "openapi"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "G-Core",
+  "source_url": "https://github.com/G-Core/product-documentation/blob/main/.claude/skills/update-page/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/G-Core/product-documentation/blob/main/.claude/skills/update-page/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Updates an existing article (.mdx) to match product, feature, or portal UI changes the user describes. Use when the user reports that something changed and the docs are outdated, for example \"the button was renamed\", \"a new field was added\", \"this limit changed to X\", \"the setup flow has a new step\", or \"this article is out of date\". Finds the affected articles, edits the relevant sections, optionally captures fresh screenshots with Playwright, and validates MDX, frontmatter, style, and links. Not for new articles (use write-from-scratch) or full portal audits (use full-audit).",
+  "content_fingerprint": "4f1af11605e08ab19745c37965a37e76f19abcf556ba540d69dc8c40bf8a6719"
+}

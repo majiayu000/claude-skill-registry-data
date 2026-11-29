@@ -1,0 +1,38 @@
+{
+  "name": "floci-local-aws",
+  "repo": "CarlosCaPe/octorato",
+  "path": "skills/floci-local-aws/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/CarlosCaPe/octorato",
+  "dir_name": "floci-local-aws",
+  "downloaded_at": "2026-11-29T11:31:04.133983Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: api=3, development=3",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 3,
+    "signals": [
+      "api",
+      "sdk",
+      "endpoint"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "CarlosCaPe",
+  "source_url": "https://github.com/CarlosCaPe/octorato/blob/master/skills/floci-local-aws/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/CarlosCaPe/octorato/blob/master/skills/floci-local-aws/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Run AWS services locally \u2014 S3, DynamoDB, SQS, Lambda, ECS, ECR, OpenSearch, MSK/Kafka, Athena and ~45 more \u2014 using Floci, an MIT-licensed AWS emulator built with Quarkus Native. Use when the task involves local AWS development, integration testing, or CI without hitting real AWS, or when migrating off LocalStack Community Edition (sunset March 2026, now requires auth token). 24ms cold start, 13 MiB RAM at idle."
+}

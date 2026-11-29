@@ -1,0 +1,36 @@
+{
+  "name": "save-transcript",
+  "repo": "CarlosCaPe/octorato",
+  "path": "skills/save-transcript/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/CarlosCaPe/octorato",
+  "dir_name": "save-transcript",
+  "downloaded_at": "2026-11-29T11:31:04.500338Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "top category context-management scored 1, below minimum score 2",
+    "score": 1,
+    "runner_up": "design",
+    "runner_up_score": 1,
+    "signals": [
+      "context"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "CarlosCaPe",
+  "source_url": "https://github.com/CarlosCaPe/octorato/blob/master/skills/save-transcript/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/CarlosCaPe/octorato/blob/master/skills/save-transcript/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Recovers the COMPLETE transcript of a meeting recording (Microsoft Stream, SharePoint) from its URL, and delivers a clean .txt with provenance, ready to share. Triggers on 'save-transcript', 'baja el transcript', 'saca el transcript de esta junta', 'transcript de <URL>'. For raw audio with no rendered transcript use transcribe."
+}

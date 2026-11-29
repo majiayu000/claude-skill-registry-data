@@ -1,0 +1,39 @@
+{
+  "name": "generate-test-steps",
+  "repo": "CaiqueRechi/claude-crow",
+  "path": "locked-skills/generate-test-steps/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/CaiqueRechi/claude-crow",
+  "dir_name": "generate-test-steps",
+  "downloaded_at": "2026-11-29T11:30:15.382106Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: pdf, word, documentation",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "pdf",
+      "word",
+      "documentation"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "CaiqueRechi",
+  "source_url": "https://github.com/CaiqueRechi/claude-crow/blob/main/locked-skills/generate-test-steps/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/CaiqueRechi/claude-crow/blob/main/locked-skills/generate-test-steps/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Writes a test catalog for an operation of a local application — for each test, marked screenshots, the user needed, the actions, the value and expected response of every field, and the final result, plus field-validation and permission tests — from the operation's mapped flow, mapping it first through generate-flows when it does not exist and creating the test users through create-test-users. Replays known flows without calling the model at each step, keeps the catalog encrypted in ~/.claude/crow/catalogs/, and turns it into PDF with the installed browser when asked. Runs only when he calls /crow:generate-test-steps.",
+  "content_fingerprint": "96050f0d070492a67f431a2688020811d27024d075937148f4ac0fb3ff3b3dee"
+}

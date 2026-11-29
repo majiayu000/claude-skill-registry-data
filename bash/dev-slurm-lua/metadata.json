@@ -1,0 +1,38 @@
+{
+  "name": "dev-slurm-lua",
+  "repo": "GoogleCloudPlatform/k8s-bridge",
+  "path": "skills/dev-slurm-lua/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/GoogleCloudPlatform/k8s-bridge",
+  "dir_name": "dev-slurm-lua",
+  "downloaded_at": "2026-11-29T12:03:02.875814Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, script, cli",
+    "score": 3,
+    "runner_up": "devops",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "GoogleCloudPlatform",
+  "source_url": "https://github.com/GoogleCloudPlatform/k8s-bridge/blob/main/skills/dev-slurm-lua/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/GoogleCloudPlatform/k8s-bridge/blob/main/skills/dev-slurm-lua/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Implements, modifies, and tests the Slurm Lua plugins (hack/job_submit.lua and hack/cli_filter.lua) that validate CLI options, place jobs on bridged partitions into auto-hold, and protect k8s-bridge job constraints. Use when adding allowed Slurm CLI flags, changing job submission or modification interception rules in Lua, or testing plugin behavior with non-root users. Don't use for Go controller or JobSet translator changes (use dev-controller-and-translator) or cluster partition mapping configuration (use infra-configure-crs)."
+}

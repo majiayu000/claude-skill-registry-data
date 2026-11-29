@@ -1,0 +1,37 @@
+{
+  "name": "orchestrate-detach",
+  "repo": "DoctorMozg/claude-pipelines",
+  "path": "plugins/mz-orchestrate/skills/orchestrate-detach/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/DoctorMozg/claude-pipelines",
+  "dir_name": "orchestrate-detach",
+  "downloaded_at": "2026-11-29T11:44:48.388988Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, orchestration=2",
+    "score": 2,
+    "runner_up": "orchestration",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "DoctorMozg",
+  "source_url": "https://github.com/DoctorMozg/claude-pipelines/blob/master/plugins/mz-orchestrate/skills/orchestrate-detach/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/DoctorMozg/claude-pipelines/blob/master/plugins/mz-orchestrate/skills/orchestrate-detach/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Detaches worker sessions from this orchestrator so they stop taking units. Use when the user says \"detach an agent\" or \"release a session\". Not for changing a purpose (use orchestrate-attach)."
+}

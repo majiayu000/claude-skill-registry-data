@@ -1,0 +1,39 @@
+{
+  "name": "cookbook",
+  "repo": "G-Core/product-documentation",
+  "path": ".claude/skills/cookbook/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/G-Core/product-documentation",
+  "dir_name": "cookbook",
+  "downloaded_at": "2026-11-29T11:58:10.409931Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: devops=3, testing=3",
+    "score": 3,
+    "runner_up": "testing",
+    "runner_up_score": 3,
+    "signals": [
+      "devops",
+      "kubernetes",
+      "deploy"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "G-Core",
+  "source_url": "https://github.com/G-Core/product-documentation/blob/main/.claude/skills/cookbook/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/G-Core/product-documentation/blob/main/.claude/skills/cookbook/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Compiles an end-to-end cookbook article that combines steps from several Gcore products into one scenario guide with explicit cross-product handoffs and an expected outcome. Use when the user asks for a cookbook, use-case guide, or integration walkthrough that spans more than one product, for example \"set up live streaming with CDN and DDoS protection\" or \"deploy Kubernetes with load balancing and object storage\". Finds the source articles, determines the setup sequence, optionally verifies the flow in the portal, and writes the article. Not for a single product feature (use update-page or write-from-scratch).",
+  "content_fingerprint": "5157cb4d46dda915568c57b3ab5cfecc2714945504cf52c143805d154692acce"
+}

@@ -1,0 +1,39 @@
+{
+  "name": "infra-deploy-stack",
+  "repo": "GoogleCloudPlatform/k8s-bridge",
+  "path": "skills/infra-deploy-stack/SKILL.md",
+  "github_branch": "main",
+  "category": "devops",
+  "source": "github.com/GoogleCloudPlatform/k8s-bridge",
+  "dir_name": "infra-deploy-stack",
+  "downloaded_at": "2026-11-29T12:03:03.201980Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "devops",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for devops: docker, kubernetes, deploy, infra",
+    "score": 4,
+    "runner_up": "context-management",
+    "runner_up_score": 1,
+    "signals": [
+      "docker",
+      "kubernetes",
+      "deploy",
+      "infra"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "GoogleCloudPlatform",
+  "source_url": "https://github.com/GoogleCloudPlatform/k8s-bridge/blob/main/skills/infra-deploy-stack/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/GoogleCloudPlatform/k8s-bridge/blob/main/skills/infra-deploy-stack/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Installs, upgrades, and tears down the base Kubernetes operators and Helm charts (cert-manager, Slinky slurm-operator CRDs and operator, JobSet before Kueue, Kueue, and the k8s-bridge controller chart from OCI or local ./helm / Kustomize). Use when installing, upgrading, or uninstalling the base operator stack in a cluster. Don't use for creating cloud clusters or node pools (use infra-provision-cluster) or configuring and applying Kueue, ComputeClass, Slinky Slurm partition, and WorkloadMixing CRs (use infra-configure-crs)."
+}

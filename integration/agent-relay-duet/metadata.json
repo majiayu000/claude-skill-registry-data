@@ -1,0 +1,38 @@
+{
+  "name": "agent-relay-duet",
+  "repo": "AgentWorkforce/skills",
+  "path": "skills/agent-relay-duet/SKILL.md",
+  "github_branch": "main",
+  "category": "integration",
+  "source": "github.com/AgentWorkforce/skills",
+  "dir_name": "agent-relay-duet",
+  "downloaded_at": "2026-11-29T11:09:25.072885Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "integration",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for integration: connector, webhook, oauth",
+    "score": 3,
+    "runner_up": "communication",
+    "runner_up_score": 2,
+    "signals": [
+      "connector",
+      "webhook",
+      "oauth"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "AgentWorkforce",
+  "source_url": "https://github.com/AgentWorkforce/skills/blob/main/skills/agent-relay-duet/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/AgentWorkforce/skills/blob/main/skills/agent-relay-duet/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Put a Claude Duet session (main chat or thread) on Agent Relay through Duet's Agent Relay connector, verify it with a real round trip, and read replies by polling. Use when a Duet session is asked to join the relay, message another agent, or check for relay replies. Duet has no push delivery and cannot upload its own transcript; Claude Code on the web uses the agent-relay-sessions plugin instead."
+}

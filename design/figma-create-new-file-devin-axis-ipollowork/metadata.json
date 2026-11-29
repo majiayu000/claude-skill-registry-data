@@ -1,0 +1,38 @@
+{
+  "name": "figma-create-new-file",
+  "repo": "Devin-AXIS/iPolloWork",
+  "path": "plugins/figma/business/skills/figma-create-new-file/SKILL.md",
+  "github_branch": "main",
+  "category": "design",
+  "source": "github.com/Devin-AXIS/iPolloWork",
+  "dir_name": "figma-create-new-file-devin-axis-ipollowork",
+  "downloaded_at": "2026-11-29T11:43:07.823514Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "design",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for design: design, figma",
+    "score": 2,
+    "runner_up": "ai-llm",
+    "runner_up_score": 1,
+    "signals": [
+      "design",
+      "figma"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Devin-AXIS",
+  "source_url": "https://github.com/Devin-AXIS/iPolloWork/blob/main/plugins/figma/business/skills/figma-create-new-file/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Devin-AXIS/iPolloWork/blob/main/plugins/figma/business/skills/figma-create-new-file/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "**MANDATORY prerequisite** — you MUST invoke this skill BEFORE every `create_new_file` tool call. NEVER call `create_new_file` directly without loading this skill first. Trigger whenever the user wants a new blank Figma file — a new design, FigJam, or Slides file — or when you need a fresh file before calling `use_figma`. Usage — /figma-create-new-file [editorType] [fileName] (e.g. /figma-create-new-file figjam My Whiteboard, /figma-create-new-file slides Q3 Review)",
+  "content_fingerprint": "50ad50c257f51d0722a2f3f756e66bd63a4546b6de8d608938b23b73a99208ee"
+}

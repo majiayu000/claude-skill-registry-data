@@ -1,0 +1,38 @@
+{
+  "name": "visio-layout",
+  "repo": "Babitdor/SysMLv2-CodeGeneration_AgenticWorkflow",
+  "path": "agents/skills/visio-layout/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/Babitdor/SysMLv2-CodeGeneration_AgenticWorkflow",
+  "dir_name": "visio-layout",
+  "downloaded_at": "2026-11-29T11:22:31.239105Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: productivity=2, workflow=2",
+    "score": 2,
+    "runner_up": "workflow",
+    "runner_up_score": 2,
+    "signals": [
+      "automation",
+      "workflow"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Babitdor",
+  "source_url": "https://github.com/Babitdor/SysMLv2-CodeGeneration_AgenticWorkflow/blob/main/agents/skills/visio-layout/SKILL.md",
+  "license": "proprietary",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Babitdor/SysMLv2-CodeGeneration_AgenticWorkflow/blob/main/agents/skills/visio-layout/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Convert a warehouse layout_v1.json (from @Optimization) into a styled Microsoft Visio diagram (.vsdx + PNG). Covers block placement, material flow, and zone boundaries on a single landscape page. Use when the user wants a Visio rendering of the warehouse layout — Windows-only, requires Microsoft Visio + pywin32.",
+  "content_fingerprint": "13333c745f4a31e024d6de675190e5ad4863ec212e306874def737d304d15cc4"
+}

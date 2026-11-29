@@ -1,0 +1,39 @@
+{
+  "name": "test-unit-and-lint",
+  "repo": "GoogleCloudPlatform/k8s-bridge",
+  "path": "skills/test-unit-and-lint/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/GoogleCloudPlatform/k8s-bridge",
+  "dir_name": "test-unit-and-lint",
+  "downloaded_at": "2026-11-29T12:03:04.246424Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: dev, code, build, debug",
+    "score": 4,
+    "runner_up": "testing",
+    "runner_up_score": 3,
+    "signals": [
+      "dev",
+      "code",
+      "build",
+      "debug"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "GoogleCloudPlatform",
+  "source_url": "https://github.com/GoogleCloudPlatform/k8s-bridge/blob/main/skills/test-unit-and-lint/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/GoogleCloudPlatform/k8s-bridge/blob/main/skills/test-unit-and-lint/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Writes and runs table-driven Go unit tests, envtest controller integration tests, Slurm REST client mocks, and static analysis linters via make test, make fmt, make vet, and make lint. Use when adding or debugging package-level tests, mocking Slurm REST API responses, or fixing lint and formatting failures. Don't use for running full-cluster end-to-end Ginkgo tests on Kind or cloud GPU clusters (use test-e2e-cluster)."
+}

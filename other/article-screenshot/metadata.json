@@ -1,0 +1,38 @@
+{
+  "name": "article-screenshot",
+  "repo": "G-Core/product-documentation",
+  "path": ".claude/skills/article-screenshot/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/G-Core/product-documentation",
+  "dir_name": "article-screenshot",
+  "downloaded_at": "2026-11-29T11:58:12.032944Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: documents=2, writing=2",
+    "score": 2,
+    "runner_up": "writing",
+    "runner_up_score": 2,
+    "signals": [
+      "docs",
+      "documentation"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "G-Core",
+  "source_url": "https://github.com/G-Core/product-documentation/blob/main/.claude/skills/article-screenshot/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/G-Core/product-documentation/blob/main/.claude/skills/article-screenshot/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Captures one Customer Portal screenshot for a documentation step and crops it to the area the step describes, then checks the result. Use when a skill or the user needs a new or replacement article screenshot, for example while auditing an article, updating a renamed UI, or writing a new article. Chooses the area by context (a control, a form, a dialog, a table with its toolbar, a sidebar or side panel) instead of the narrowest element, never changes the viewport or zoom, and keeps the full screenshot when a crop cannot be verified. Does not edit article text.",
+  "content_fingerprint": "e06bbb69c7391d356336aab9421ac3a9d8f84bd7e662571202816b798c8b5a4d"
+}

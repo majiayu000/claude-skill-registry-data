@@ -1,0 +1,40 @@
+{
+  "name": "api-retest",
+  "repo": "G-Core/product-documentation",
+  "path": ".claude/skills/api-retest/SKILL.md",
+  "github_branch": "main",
+  "category": "api",
+  "source": "github.com/G-Core/product-documentation",
+  "dir_name": "api-retest",
+  "downloaded_at": "2026-11-29T11:58:10.752800Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "api",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for api: api, sdk, endpoint, openapi",
+    "score": 4,
+    "runner_up": "development",
+    "runner_up_score": 3,
+    "signals": [
+      "api",
+      "sdk",
+      "endpoint",
+      "openapi"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "G-Core",
+  "source_url": "https://github.com/G-Core/product-documentation/blob/main/.claude/skills/api-retest/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/G-Core/product-documentation/blob/main/.claude/skills/api-retest/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Checks whether API documentation is still accurate after a backend change described in a Jira ticket (migration, refactoring, version bump, handler changes). Use when the user gives such a ticket and asks whether the docs need updates, or asks to re-test API articles after a backend change. Finds the affected articles, runs the curl, Python, and Go examples live on preprod, and only then edits the articles to match that run. Not for adding or auditing an API tab (use api-use-case or api-audit).",
+  "content_fingerprint": "33133648260f1d211f2f15a57ecf52d83ab716ebf62986830d52a45cdbd41e2f"
+}

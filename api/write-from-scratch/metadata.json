@@ -1,0 +1,40 @@
+{
+  "name": "write-from-scratch",
+  "repo": "G-Core/product-documentation",
+  "path": ".claude/skills/write-from-scratch/SKILL.md",
+  "github_branch": "main",
+  "category": "api",
+  "source": "github.com/G-Core/product-documentation",
+  "dir_name": "write-from-scratch",
+  "downloaded_at": "2026-11-29T11:58:12.343348Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "api",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for api: api, sdk, endpoint, openapi",
+    "score": 4,
+    "runner_up": "documents",
+    "runner_up_score": 3,
+    "signals": [
+      "api",
+      "sdk",
+      "endpoint",
+      "openapi"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "G-Core",
+  "source_url": "https://github.com/G-Core/product-documentation/blob/main/.claude/skills/write-from-scratch/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/G-Core/product-documentation/blob/main/.claude/skills/write-from-scratch/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Writes a brand-new article (.mdx) from a Jira ticket or brief, a Confluence page, or a free-text description, following the project's content types, style guide, and MDX rules. Use when the page does not exist yet, for example \"write a new doc\", \"create a doc for this feature\", \"turn this Confluence page into an article\", or \"write up a guide for X\". Picks the article type and structure, finds the file path and a reference article, drafts the content, marks unverified facts as TODO, verifies agent-added claims, and adds the article to docs.json. Not for editing, updating, or auditing existing articles. Not for a product overview, an API reference overview, or a developer landing page; those use technical-landing-pages.",
+  "content_fingerprint": "73bab25f24570d729876095559085eed372fb97d916b3cc8bfb22da906627a3d"
+}

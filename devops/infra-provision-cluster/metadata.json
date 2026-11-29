@@ -1,0 +1,38 @@
+{
+  "name": "infra-provision-cluster",
+  "repo": "GoogleCloudPlatform/k8s-bridge",
+  "path": "skills/infra-provision-cluster/SKILL.md",
+  "github_branch": "main",
+  "category": "devops",
+  "source": "github.com/GoogleCloudPlatform/k8s-bridge",
+  "dir_name": "infra-provision-cluster",
+  "downloaded_at": "2026-11-29T12:03:03.809739Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "devops",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for devops: kubernetes, deploy, infra",
+    "score": 3,
+    "runner_up": "testing",
+    "runner_up_score": 2,
+    "signals": [
+      "kubernetes",
+      "deploy",
+      "infra"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "GoogleCloudPlatform",
+  "source_url": "https://github.com/GoogleCloudPlatform/k8s-bridge/blob/main/skills/infra-provision-cluster/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/GoogleCloudPlatform/k8s-bridge/blob/main/skills/infra-provision-cluster/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Creates, resizes, updates, or deletes cloud Kubernetes clusters and CPU or GPU node pools on GKE (standard CPU node pools, Node Auto-Provisioning for Custom Compute Classes, DWS Flex-start GPU node pools, or labeling pre-provisioned GPU nodes). Use when creating, resizing, updating, or deleting cloud clusters and node pools for workload mixing. Don't use for installing Helm charts and operators inside the cluster (use infra-deploy-stack) or configuring and applying Kueue, ComputeClass, Slurm partition, and WorkloadMixing CRs (use infra-configure-crs)."
+}

@@ -1,0 +1,38 @@
+{
+  "name": "context",
+  "repo": "CaiqueRechi/claude-crow",
+  "path": "locked-skills/context/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/CaiqueRechi/claude-crow",
+  "dir_name": "context-caiquerechi-claude-crow",
+  "downloaded_at": "2026-11-29T11:30:14.526721Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, documents=2",
+    "score": 2,
+    "runner_up": "documents",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "CaiqueRechi",
+  "source_url": "https://github.com/CaiqueRechi/claude-crow/blob/main/locked-skills/context/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/CaiqueRechi/claude-crow/blob/main/locked-skills/context/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Prepares a project so work survives the end of a session — another model, another harness (Codex, Cursor, Gemini, Copilot) or a new chat continues exactly where the last one stopped, and agents can leave each other messages. Creates only the missing files among CLAUDE.md, AGENTS.md, GEMINI.md, CONTEXT.md, ARCHITECTURE.md, TASKS.md and .context/, keeps all of them out of git, and saves or resumes the state on demand. Runs only when he calls /crow:context, /crow:context save, /crow:context resume or /crow:context message.",
+  "content_fingerprint": "7c74ad57a570a90202584e47626b8f2e46c5ad49b8927ab2ba23dd2eb40f1824"
+}
