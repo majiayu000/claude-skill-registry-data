@@ -1,0 +1,38 @@
+{
+  "name": "migration",
+  "repo": "dryforge-ai/dryforge-plugin",
+  "path": "antigravity/skills/migration/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/dryforge-ai/dryforge-plugin",
+  "dir_name": "migration-dryforge-ai-dryforge-plugin-4",
+  "downloaded_at": "2026-11-29T06:16:31.687758Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=3, documents=3",
+    "score": 3,
+    "runner_up": "documents",
+    "runner_up_score": 3,
+    "signals": [
+      "code",
+      "framework",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "dryforge-ai",
+  "source_url": "https://github.com/dryforge-ai/dryforge-plugin/blob/main/antigravity/skills/migration/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/dryforge-ai/dryforge-plugin/blob/main/antigravity/skills/migration/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Bring an existing codebase into Dryforge, once. Reads the code, asks what code cannot show \u2014 business rules, security policy, what is intentional \u2014 and writes the project docs at the entry points agents already read. Use when the user invokes the `migration` skill on an existing project. Requires git."
+}
