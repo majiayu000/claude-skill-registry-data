@@ -1,0 +1,37 @@
+{
+  "name": "multi-tenant-template-injector",
+  "repo": "Rih0z/Job-Automate",
+  "path": ".claude/skills/multi-tenant-template-injector/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/Rih0z/Job-Automate",
+  "dir_name": "multi-tenant-template-injector",
+  "downloaded_at": "2026-11-30T07:23:36.638804Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "top category ai-ml scored 1, below minimum score 2",
+    "score": 1,
+    "runner_up": "documents",
+    "runner_up_score": 1,
+    "signals": [
+      "model"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Rih0z",
+  "source_url": "https://github.com/Rih0z/Job-Automate/blob/main/.claude/skills/multi-tenant-template-injector/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Rih0z/Job-Automate/blob/main/.claude/skills/multi-tenant-template-injector/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "複数クライアント/組織向けに同じ成果物テンプレート(提案書・記事・資料)を使い回す時、クライアント固有の確定文面(免責事項・フッター・関連リンク等)をテンプレート本体にハードコードせず、クライアント別の設定ファイルから解決して注入する構造を設計・実装する。Use when the user asks to '複数クライアント向けのテンプレートを作りたい', 'クライアント固有の文言を注入したい', 'multi-tenant template', 'テンプレートの組織/クライアント分離'. 使わない場面: 単一クライアント向けの成果物作成、文面そのものの執筆・校正、成果物の品質レビュー(review-gate 等の review 系 skill を使う)。このskillは手動起動(/multi-tenant-template-injector)が前提で、自動では発火しない。",
+  "content_fingerprint": "f8dfa1fc58bc0cc3016983258f71ef9e256e2b2af0c8a709a0d3326714fbc537"
+}

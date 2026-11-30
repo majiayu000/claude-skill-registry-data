@@ -1,0 +1,38 @@
+{
+  "name": "building-a-dashboard",
+  "repo": "PostHog/skills",
+  "path": "skills/omnibus/building-a-dashboard/SKILL.md",
+  "github_branch": "main",
+  "category": "data",
+  "source": "github.com/PostHog/skills",
+  "dir_name": "building-a-dashboard",
+  "downloaded_at": "2026-11-30T07:17:36.416930Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "data",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for data: data, analytics, sql",
+    "score": 3,
+    "runner_up": "product",
+    "runner_up_score": 2,
+    "signals": [
+      "data",
+      "analytics",
+      "sql"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "PostHog",
+  "source_url": "https://github.com/PostHog/skills/blob/main/skills/omnibus/building-a-dashboard/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/PostHog/skills/blob/main/skills/omnibus/building-a-dashboard/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Build a new dashboard, or update an existing one, from a set of insights \u2014 the same job the in-app assistant does with its upsert-dashboard tool, but over MCP. Use when a user asks to create a dashboard, put several metrics/charts together on one page, assemble a dashboard for a topic (product analytics, retention, revenue, activation, etc.), or add/remove/replace insights on a dashboard they already have. Covers deciding create vs update, reusing existing insights vs creating new ones, and using PostHog's vetted dashboard templates as reference for what a strong dashboard on a topic looks like."
+}

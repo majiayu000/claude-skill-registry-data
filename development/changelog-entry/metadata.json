@@ -1,0 +1,39 @@
+{
+  "name": "changelog-entry",
+  "repo": "aidenlx/zotlit",
+  "path": ".agents/skills/changelog-entry/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/aidenlx/zotlit",
+  "dir_name": "changelog-entry",
+  "downloaded_at": "2026-11-30T08:16:24.299218Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: dev, code, build, refactor",
+    "score": 4,
+    "runner_up": "writing",
+    "runner_up_score": 3,
+    "signals": [
+      "dev",
+      "code",
+      "build",
+      "refactor"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "aidenlx",
+  "source_url": "https://github.com/aidenlx/zotlit/blob/main/.agents/skills/changelog-entry/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/aidenlx/zotlit/blob/main/.agents/skills/changelog-entry/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Write a user-facing changelog entry under apps/docs/content/changelog/. Use when the user asks to \"write the changelog\", \"draft changelog for v...\", \"add changelog entry\", \"document this release\", or after a batch of obsidian/zotero fixes has landed and they want end-user release notes. Derives content from git history, filtering to user-observable changes only."
+}

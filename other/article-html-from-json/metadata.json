@@ -1,0 +1,38 @@
+{
+  "name": "article-html-from-json",
+  "repo": "Rih0z/Job-Automate",
+  "path": ".claude/skills/article-html-from-json/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/Rih0z/Job-Automate",
+  "dir_name": "article-html-from-json",
+  "downloaded_at": "2026-11-30T07:23:33.722018Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, documents=2",
+    "score": 2,
+    "runner_up": "documents",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Rih0z",
+  "source_url": "https://github.com/Rih0z/Job-Automate/blob/main/.claude/skills/article-html-from-json/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Rih0z/Job-Automate/blob/main/.claude/skills/article-html-from-json/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "記事の HTML を、構造化した article.json を正本にして決定的に生成する。HTML は直接直さず、修正の依頼は指摘台帳（fix-ledger.json）に原文で記録して JSON に反映し、全件を反映してから再生成する。変換器・JSON の形・台帳の書式・試験を同梱（Python 標準ライブラリのみ）。Use when the user asks 'HTML を JSON から作って', '記事の HTML を JSON で管理したい', '修正指示を台帳に記録して反映して', 'HTML を直接直さずに直して', '指摘を全部反映してから HTML を作り直して', '記事 HTML の正本を JSON にして'. 使わない場面: スライドの作成（slide-composition-planner など）、ブログ記事の採点（review-blog）、HTML 以外の文書形式への変換、複数ページの docs（入口の index・タブ・用語の確認の記録。docs-portal-html を使う）。",
+  "content_fingerprint": "50dacdbd8903e07110dc13e4ca7c6430803cb9e3c8e9e262794857da2fe3b05a"
+}

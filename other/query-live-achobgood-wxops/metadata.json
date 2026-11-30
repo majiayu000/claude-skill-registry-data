@@ -1,0 +1,36 @@
+{
+  "name": "query-live",
+  "repo": "achobgood/wxops",
+  "path": "src/wxcli/_playbook/.claude/skills/query-live/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/achobgood/wxops",
+  "dir_name": "query-live-achobgood-wxops",
+  "downloaded_at": "2026-11-30T08:08:47.126019Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "top category agent scored 1, below minimum score 2",
+    "score": 1,
+    "runner_up": "analysis",
+    "runner_up_score": 1,
+    "signals": [
+      "agent"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "achobgood",
+  "source_url": "https://github.com/achobgood/wxops/blob/main/src/wxcli/_playbook/.claude/skills/query-live/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/achobgood/wxops/blob/main/src/wxcli/_playbook/.claude/skills/query-live/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Answer natural-language questions about a Webex Calling environment using live API data.\nRead-only queries against people, call features, routing, numbers, call history, and call flow tracing.\nUse when the user asks \"who\", \"what\", \"which\", \"how many\", \"does\", \"is\", \"show me\", or \"check\" questions\nabout their current Webex Calling configuration. Invoked by the wxops agent on query intent,\nor directly via /query-live.\nNOT for: making changes (a config skill), historical CDR analysis (reporting), or Contact Center\nqueries (reporting-cc)."
+}

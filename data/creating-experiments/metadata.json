@@ -1,0 +1,37 @@
+{
+  "name": "creating-experiments",
+  "repo": "PostHog/skills",
+  "path": "skills/omnibus/creating-experiments/SKILL.md",
+  "github_branch": "main",
+  "category": "data",
+  "source": "github.com/PostHog/skills",
+  "dir_name": "creating-experiments",
+  "downloaded_at": "2026-11-30T07:17:36.091798Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "data",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for data: data, analytics",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "data",
+      "analytics"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "PostHog",
+  "source_url": "https://github.com/PostHog/skills/blob/main/skills/omnibus/creating-experiments/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/PostHog/skills/blob/main/skills/omnibus/creating-experiments/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Guides agents through experiment creation: reading the project's setup with experiment-setup-context, defining the hypothesis, configuring rollout and bucketing, setting up analytics and running time, and reporting which choices are guesses. Delegates rollout decisions to configuring-experiment-rollout and metric setup to configuring-experiment-analytics.\nTRIGGER when: user asks to create a new experiment or A/B test, OR when you are about to call experiment-create.\nDO NOT TRIGGER when: user is updating an existing experiment, managing lifecycle, or only browsing experiments."
+}

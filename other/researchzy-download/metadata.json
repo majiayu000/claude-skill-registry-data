@@ -1,0 +1,37 @@
+{
+  "name": "researchzy-download",
+  "repo": "Researchzy/Researchzy-academic-skills",
+  "path": "plugins/researchzy-reading/skills/researchzy-download/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/Researchzy/Researchzy-academic-skills",
+  "dir_name": "researchzy-download",
+  "downloaded_at": "2026-11-30T07:22:57.001235Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, writing=2",
+    "score": 2,
+    "runner_up": "writing",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Researchzy",
+  "source_url": "https://github.com/Researchzy/Researchzy-academic-skills/blob/main/plugins/researchzy-reading/skills/researchzy-download/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Researchzy/Researchzy-academic-skills/blob/main/plugins/researchzy-reading/skills/researchzy-download/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Download the lawful full text of identified papers by DOI, exact title or a known PDF URL. Tries the PDF Researchzy holds, then open-access copies (PMC, Unpaywall, openly licensed publisher PDFs, arXiv) and Elsevier, Springer Nature or IEEE full text through the user's own API keys, and records every attempt in a per-paper manifest. Use when the user wants papers' PDFs or full text, or another skill needs a paper Researchzy has no PDF for."
+}

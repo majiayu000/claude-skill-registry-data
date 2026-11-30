@@ -1,0 +1,37 @@
+{
+  "name": "discord-announcement",
+  "repo": "aidenlx/zotlit",
+  "path": ".agents/skills/discord-announcement/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/aidenlx/zotlit",
+  "dir_name": "discord-announcement",
+  "downloaded_at": "2026-11-30T08:16:26.369495Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: docs, markdown",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "docs",
+      "markdown"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "aidenlx",
+  "source_url": "https://github.com/aidenlx/zotlit/blob/main/.agents/skills/discord-announcement/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/aidenlx/zotlit/blob/main/.agents/skills/discord-announcement/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Draft a Discord announcement from a changelog entry. Use when the user asks to \"draft discord message\", \"write discord announcement\", \"announce this release\", or references a changelog file and wants a Discord post."
+}

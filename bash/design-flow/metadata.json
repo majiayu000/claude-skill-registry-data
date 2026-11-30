@@ -1,0 +1,38 @@
+{
+  "name": "design-flow",
+  "repo": "achobgood/wxops",
+  "path": ".claude/skills/design-flow/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/achobgood/wxops",
+  "dir_name": "design-flow",
+  "downloaded_at": "2026-11-30T08:08:40.345961Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, script, cli",
+    "score": 3,
+    "runner_up": "design",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "achobgood",
+  "source_url": "https://github.com/achobgood/wxops/blob/main/.claude/skills/design-flow/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/achobgood/wxops/blob/main/.claude/skills/design-flow/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Design a WxCC Flow Designer voice flow from scratch. Interviews the user about\nrequirements, selects blueprints, composes activities, validates ports, and\nproduces a design document in docs/plans/. Covers inbound IVR, callback, queue\ntreatment, DNIS routing, skill-based routing, business hours, multilingual\nmenus, and post-call survey.\nUse for: starting a new Flow Designer voice flow \u2014 STEP 1 of the pipeline\n(design-flow \u2192 build-flow-designer). Run first for \"I need an IVR\" or \"design a voice flow\".\nNOT for: building from a finished design (build-flow-designer), AI agents (configure-ai-agent,\ndesign-scripted-agent), Webex Connect flows (build-action and the other Connect skills)."
+}

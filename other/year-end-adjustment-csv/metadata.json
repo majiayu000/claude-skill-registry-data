@@ -1,0 +1,38 @@
+{
+  "name": "year-end-adjustment-csv",
+  "repo": "Rih0z/Job-Automate",
+  "path": ".claude/skills/year-end-adjustment-csv/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/Rih0z/Job-Automate",
+  "dir_name": "year-end-adjustment-csv",
+  "downloaded_at": "2026-11-30T07:23:34.768790Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-llm=2, documents=2",
+    "score": 2,
+    "runner_up": "documents",
+    "runner_up_score": 2,
+    "signals": [
+      "ai",
+      "prompt"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Rih0z",
+  "source_url": "https://github.com/Rih0z/Job-Automate/blob/main/.claude/skills/year-end-adjustment-csv/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Rih0z/Job-Automate/blob/main/.claude/skills/year-end-adjustment-csv/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "給与明細データ・社員基本情報・企業独自項目情報を解析し、年末調整システムのインポート仕様に\n準拠したCSVデータを作成する。3ステップ (給与明細データ受領 → エクスポート基本データ受領 →\n帳簿入力画面情報受領) でユーザーからデータを収集し、指定のヘッダー・マッピングルールに従って\nCSVを生成、最終的に社員情報一致・金額一致の自己監査を行う。\n年末調整の税額計算そのもの、源泉徴収票の作成、給与計算、他の用途のCSV作成には使わない。\nTrigger phrases: '年末調整 CSV作成', '年末調整システム インポート', '給与明細から年末調整CSV',\n'年末調整 インポート用CSV', 'year-end adjustment csv'.",
+  "content_fingerprint": "be8a2806f1aaff6af5a8ccf5314db0b00d1d20e48f2b73ec9c4298aa0a118e82"
+}

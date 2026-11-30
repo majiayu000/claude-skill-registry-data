@@ -1,0 +1,38 @@
+{
+  "name": "wxc-calling-debug",
+  "repo": "achobgood/wxops",
+  "path": "src/wxcli/_playbook/.codex/skills/wxc-calling-debug/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/achobgood/wxops",
+  "dir_name": "wxc-calling-debug",
+  "downloaded_at": "2026-11-30T08:08:51.523599Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build, debug",
+    "score": 3,
+    "runner_up": "api",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build",
+      "debug"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "achobgood",
+  "source_url": "https://github.com/achobgood/wxops/blob/main/src/wxcli/_playbook/.codex/skills/wxc-calling-debug/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/achobgood/wxops/blob/main/src/wxcli/_playbook/.codex/skills/wxc-calling-debug/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Debug a failing Webex Calling API call or configuration. Use when an API\nreturns an error, a configuration doesn't apply, a resource is missing,\nor a wxcli command fails. Walks through systematic diagnosis.\nNOT for: building or configuring (a config skill) or querying current state without errors\n(query-live)."
+}

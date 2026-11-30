@@ -1,0 +1,37 @@
+{
+  "name": "stop-ai-slop-jp",
+  "repo": "Rih0z/Job-Automate",
+  "path": ".claude/skills/stop-ai-slop-jp/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/Rih0z/Job-Automate",
+  "dir_name": "stop-ai-slop-jp",
+  "downloaded_at": "2026-11-30T07:23:30.626302Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "top category ai-llm scored 1, below minimum score 2",
+    "score": 1,
+    "runner_up": "ai-ml",
+    "runner_up_score": 1,
+    "signals": [
+      "ai"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Rih0z",
+  "source_url": "https://github.com/Rih0z/Job-Automate/blob/main/.claude/skills/stop-ai-slop-jp/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Rih0z/Job-Automate/blob/main/.claude/skills/stop-ai-slop-jp/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "AI で書いた日本語の文章を、AI 臭(AI slop)の観点で直して人間が書いた文章に戻す。下書きの修正、編集、確定前のレビューと採点に使う。全角ダッシュや偏愛語だけでなく、主体の不在、命題型 H2、壮大化、両論併記、リズムの均一さも直す。Use when the user asks 'AI臭い日本語を直して', '校正して', 'slopチェック', '文章を人間らしく', '日本語をレビューして'. 英語の文章、翻訳そのもの、事実の裏取り(source-verification-scan を使う)、観点の選択だけをしたい場合(select-slop-viewpoints を使う)、スライド(pptx)の文面(slide-japanese-review を使う)には使わない。",
+  "content_fingerprint": "ca549fa6c287a7102739ad2f088ba386c3c2e10ab27bac2885d0b45f11d8806b"
+}

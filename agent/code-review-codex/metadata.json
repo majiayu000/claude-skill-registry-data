@@ -1,0 +1,37 @@
+{
+  "name": "code-review-codex",
+  "repo": "aidenlx/zotlit",
+  "path": ".agents/skills/code-review-codex/SKILL.md",
+  "github_branch": "main",
+  "category": "agent",
+  "source": "github.com/aidenlx/zotlit",
+  "dir_name": "code-review-codex",
+  "downloaded_at": "2026-11-30T08:16:25.677921Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "agent",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for agent: agent, sub-agent",
+    "score": 2,
+    "runner_up": "ai-llm",
+    "runner_up_score": 1,
+    "signals": [
+      "agent",
+      "sub-agent"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "aidenlx",
+  "source_url": "https://github.com/aidenlx/zotlit/blob/main/.agents/skills/code-review-codex/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/aidenlx/zotlit/blob/main/.agents/skills/code-review-codex/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Run the two-axis code review through the Codex CLI (GPT) instead of Claude sub-agents."
+}

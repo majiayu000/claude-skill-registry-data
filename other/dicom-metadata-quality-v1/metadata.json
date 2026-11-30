@@ -1,0 +1,37 @@
+{
+  "name": "dicom-metadata-quality-v1",
+  "repo": "NVIDIA-Medtech/medical-AI-skills",
+  "path": "verifiers/dicom-metadata-quality-v1/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/NVIDIA-Medtech/medical-AI-skills",
+  "dir_name": "dicom-metadata-quality-v1",
+  "downloaded_at": "2026-11-30T07:04:38.780562Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, quality=2",
+    "score": 2,
+    "runner_up": "quality",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "NVIDIA-Medtech",
+  "source_url": "https://github.com/NVIDIA-Medtech/medical-AI-skills/blob/master/verifiers/dicom-metadata-quality-v1/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/NVIDIA-Medtech/medical-AI-skills/blob/master/verifiers/dicom-metadata-quality-v1/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Used to verify dicom-metadata-extract evidence packs for source gate success, header fact completeness, PHI-flag consistency, and scope disclosure. Not for de-identification."
+}

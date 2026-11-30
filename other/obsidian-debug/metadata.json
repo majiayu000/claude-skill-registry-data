@@ -1,0 +1,39 @@
+{
+  "name": "obsidian-debug",
+  "repo": "aidenlx/zotlit",
+  "path": ".agents/skills/obsidian-debug/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/aidenlx/zotlit",
+  "dir_name": "obsidian-debug",
+  "downloaded_at": "2026-11-30T08:16:23.926792Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=4, platform=4",
+    "score": 4,
+    "runner_up": "platform",
+    "runner_up_score": 4,
+    "signals": [
+      "dev",
+      "code",
+      "build",
+      "debug"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "aidenlx",
+  "source_url": "https://github.com/aidenlx/zotlit/blob/main/.agents/skills/obsidian-debug/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/aidenlx/zotlit/blob/main/.agents/skills/obsidian-debug/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Drive the running Obsidian instance to verify plugin changes \u2014 build, reload, eval, screenshot.\nUse after editing plugin UI or behavior to confirm the change works in the real app, when\ndebugging why something looks wrong at runtime, or when another skill says \"verify in Obsidian.\"\nAlso use when the user asks to test, check, run, or screenshot the plugin, or to inspect\ndesktop Obsidian with CDP, iOS with Safari Web Inspector, or Android with adb and CDP."
+}

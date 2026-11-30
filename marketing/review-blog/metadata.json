@@ -1,0 +1,38 @@
+{
+  "name": "review-blog",
+  "repo": "Rih0z/Job-Automate",
+  "path": ".claude/skills/review-blog/SKILL.md",
+  "github_branch": "main",
+  "category": "marketing",
+  "source": "github.com/Rih0z/Job-Automate",
+  "dir_name": "review-blog",
+  "downloaded_at": "2026-11-30T07:23:29.388812Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "marketing",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for marketing: seo, content",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "seo",
+      "content"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Rih0z",
+  "source_url": "https://github.com/Rih0z/Job-Automate/blob/main/.claude/skills/review-blog/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Rih0z/Job-Automate/blob/main/.claude/skills/review-blog/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "任意のサイト（個人ブログ・企業ブログ・note/Qiita/Zenn/Medium/Dev.to/社内ポータル等）に公開予定の\nブログ記事（Markdown・HTML などのテキスト原稿）を、品質・有用性・読みやすさ・事実正確性・コンプライアンスの観点から独立エージェントで\n客観的にレビューする（自己レビューしない）。11観点・110点満点 + 0-gate（プラットフォーム固有制約）/\n4-gate（外部主体の財務・性能・評判断定）/ 9-gate（コンプライアンス・機密情報）の3ゲート条項で\n重大違反を即D判定する。\n手動専用（自動起動しない）。利用者が `/review-blog` に記事ファイルの絶対パスを付けて起動する。\n利用者がこういう依頼をしたときは、この skill を自動で実行せず `/review-blog` の使い方を案内する例:\n「ブログ記事をレビューして」「記事を採点して」「公開前レビュー」「ブログ記事のコンプライアンスチェック」。\n使わない場面: 記事の執筆・構成づくり、SEO 設計（blog-seo-growth-planner 等）、\n提案書・スライド・仕様書など記事以外の文書のレビュー（review-proposal / review-slides / review-specification 等）。",
+  "content_fingerprint": "7d675b9f8d85f51811a9731af80712b0f80bf35026a88c87ad68469c2bfea3ba"
+}

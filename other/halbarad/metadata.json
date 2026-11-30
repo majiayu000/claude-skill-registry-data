@@ -1,0 +1,36 @@
+{
+  "name": "halbarad",
+  "repo": "LarryHsiao/Skadi",
+  "path": "skills/halbarad/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/LarryHsiao/Skadi",
+  "dir_name": "halbarad",
+  "downloaded_at": "2026-11-30T06:41:51.745817Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "top category data scored 1, below minimum score 2",
+    "score": 1,
+    "runner_up": "documents",
+    "runner_up_score": 1,
+    "signals": [
+      "data"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "LarryHsiao",
+  "source_url": "https://github.com/LarryHsiao/Skadi/blob/master/skills/halbarad/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/LarryHsiao/Skadi/blob/master/skills/halbarad/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when the user runs /halbarad [mail|teams|jira]. One read-only sweep of Outlook, Teams and Jira that prints a single brief of what is new since the last run and wants the user \u2014 a ranked NEEDS ME list, then Mail, Teams and Jira sections. Mail and Teams come from /gwaihir unchanged; Jira is its own pass (assigned to the user, created by them, or mentioning them). Each source keeps its own cursor and a failed source never moves it. Never writes to Outlook, Teams or Jira; acting stays with /triage and /vor."
+}

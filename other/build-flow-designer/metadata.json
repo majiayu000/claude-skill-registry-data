@@ -1,0 +1,37 @@
+{
+  "name": "build-flow-designer",
+  "repo": "achobgood/wxops",
+  "path": ".claude/skills/build-flow-designer/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/achobgood/wxops",
+  "dir_name": "build-flow-designer",
+  "downloaded_at": "2026-11-30T08:08:44.239612Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, data=2",
+    "score": 2,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "achobgood",
+  "source_url": "https://github.com/achobgood/wxops/blob/main/.claude/skills/build-flow-designer/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/achobgood/wxops/blob/main/.claude/skills/build-flow-designer/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Build step-by-step instructions for a WxCC Flow Designer voice flow from an\nexisting design document in docs/plans/: activity-by-activity build\ninstructions for inbound IVR, callback, queue treatment, DNIS routing,\nskill-based routing, business hours, multilingual menus, and post-call survey.\nUse for: generating build instructions AFTER a design document exists \u2014 STEP 2\nof the pipeline (design-flow \u2192 build-flow-designer). REQUIRES a design doc.\nNOT for: creating the design (design-flow), AI agents (configure-ai-agent, design-scripted-agent),\nWebex Connect flows (build-action and the other Connect skills)."
+}

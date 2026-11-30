@@ -1,0 +1,38 @@
+{
+  "name": "select-slop-viewpoints",
+  "repo": "Rih0z/Job-Automate",
+  "path": ".claude/skills/select-slop-viewpoints/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/Rih0z/Job-Automate",
+  "dir_name": "select-slop-viewpoints",
+  "downloaded_at": "2026-11-30T07:23:33.945236Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-llm=2, bash=2",
+    "score": 2,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "ai",
+      "prompt"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Rih0z",
+  "source_url": "https://github.com/Rih0z/Job-Automate/blob/main/.claude/skills/select-slop-viewpoints/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Rih0z/Job-Automate/blob/main/.claude/skills/select-slop-viewpoints/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "作る資料の種類（ブログ・体験記、イベント参加報告資料、調査・分析レポート、技術文書など）に応じて、\nstop-ai-slop-jp の観点（コアルール 14 項目・採点 5 軸・blocker）のうち、どれをどう使うかを選び、\nJSON で返す。観点の目録と、種類ごとの選択は構造化データ（criteria/*.json）にあり、\nレビューを行う別エージェントにこの JSON を渡して、種類に合った観点だけで採点させる。\n日本語の資料を書く前と確定前のレビューで、その資料にどの観点を当てるかを決める時に使う。\n使わない場面: 文章の採点そのもの、AI 臭い文章の書き直し（stop-ai-slop-jp を使う）、事実の裏取り、スライドの文面（slide-japanese-review）。この skill は観点を選んで JSON を返すだけで、採点も書き直しもしない。\nTrigger phrases: '資料の種類に合わせて stop slop の観点を選んで', '報告資料の AI 臭レビューの観点',\n'ブログと報告資料で観点を切り替えて', 'stop-ai-slop の観点を JSON で', 'select slop viewpoints'.",
+  "content_fingerprint": "afb4515a4bdaa686ae052b0178dce4a768dcfbe9eebe62851c4a85c8ebf04b65"
+}

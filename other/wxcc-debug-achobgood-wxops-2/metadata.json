@@ -1,0 +1,37 @@
+{
+  "name": "wxcc-debug",
+  "repo": "achobgood/wxops",
+  "path": "src/wxcli/_playbook/.claude/skills/wxcc-debug/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/achobgood/wxops",
+  "dir_name": "wxcc-debug-achobgood-wxops-2",
+  "downloaded_at": "2026-11-30T08:08:46.832355Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: agent=2, bash=2",
+    "score": 2,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "agent",
+      "autonomous-agent"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "achobgood",
+  "source_url": "https://github.com/achobgood/wxops/blob/main/src/wxcli/_playbook/.claude/skills/wxcc-debug/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/achobgood/wxops/blob/main/src/wxcli/_playbook/.claude/skills/wxcc-debug/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Debug a failing WxCC AI agent action. Walks through a systematic checklist\ncovering the Webex Connect action flow, HTTP Request node, headers, Flow\nOutcomes, AI Agent Studio action config, and CCAI wiring.\nUse for: when an autonomous agent action doesn't fire, returns wrong data,\ntimes out, or produces an error.\nNOT for: Flow Designer voice flows, scripted agent fulfillment, or standalone Connect flows."
+}

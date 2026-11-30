@@ -1,0 +1,38 @@
+{
+  "name": "harness-compliance-audit",
+  "repo": "Rih0z/Job-Automate",
+  "path": ".claude/skills/harness-compliance-audit/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/Rih0z/Job-Automate",
+  "dir_name": "harness-compliance-audit",
+  "downloaded_at": "2026-11-30T07:23:35.107650Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, script",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Rih0z",
+  "source_url": "https://github.com/Rih0z/Job-Automate/blob/main/.claude/skills/harness-compliance-audit/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Rih0z/Job-Automate/blob/main/.claude/skills/harness-compliance-audit/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "CLAUDE.md・rules・skills・commands・agents・hooks 設定を新規作成または編集した直後のとき、その変更分が Anthropic 公式ベストプラクティスに従っているかを、機械検査 script と変更ファイルごとの独立エージェント判定の 2 段で監査し PASS/FAIL を出す。全 skill の一括監査（skills-audit）と単一 skill の 5 軸採点（/review-skill）には使わない。",
+  "content_fingerprint": "627762c206217bcd38e3f77a717d1c5b4ddc1ffa74ea6c03718d0dd971a9ae35"
+}

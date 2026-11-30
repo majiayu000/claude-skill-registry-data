@@ -1,0 +1,38 @@
+{
+  "name": "review-skill",
+  "repo": "Rih0z/Job-Automate",
+  "path": ".claude/skills/review-skill/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/Rih0z/Job-Automate",
+  "dir_name": "review-skill-rih0z-job-automate",
+  "downloaded_at": "2026-11-30T07:23:29.777268Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, quality=2",
+    "score": 2,
+    "runner_up": "quality",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Rih0z",
+  "source_url": "https://github.com/Rih0z/Job-Automate/blob/main/.claude/skills/review-skill/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Rih0z/Job-Automate/blob/main/.claude/skills/review-skill/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "作成・変更した skill を、別エージェント（readonly-reviewer）に 5 軸・100 点で採点させ、\n合否の記録を .claude/review-history/skill-review/ に保存する。作成者本人はレビューしない。\nskill を作成・変更したあとに /review-skill [skill 名] で手動起動する。\n全 skill の一括仕分けは skills-audit、直近の変更の公式準拠監査は harness-compliance-audit。",
+  "content_fingerprint": "da6c5b3eace0edac6f95f28b797821301a45c02b748c0c68c504d3620e74de8c"
+}

@@ -1,0 +1,38 @@
+{
+  "name": "checking-deploy-timing",
+  "repo": "PostHog/skills",
+  "path": "skills/omnibus/checking-deploy-timing/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/PostHog/skills",
+  "dir_name": "checking-deploy-timing",
+  "downloaded_at": "2026-11-30T07:17:38.984087Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: dev, code, build",
+    "score": 3,
+    "runner_up": "devops",
+    "runner_up_score": 2,
+    "signals": [
+      "dev",
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "PostHog",
+  "source_url": "https://github.com/PostHog/skills/blob/main/skills/omnibus/checking-deploy-timing/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/PostHog/skills/blob/main/skills/omnibus/checking-deploy-timing/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Determine when a PostHog code change reached a given environment by reading the hidden GIT deploy annotations in the project and correlating them with the merge commit on GitHub. Use when PostHog staff ask \"when was X deployed\", \"is my change live in the US/EU yet\", \"has my PR shipped\", \"did the fix roll out to prod-us\", or otherwise want to know whether/when a commit, PR, or feature went out to a region. Do not answer deploy-timing questions from event/data volume alone \u2014 that only shows when data changed, not when code shipped."
+}

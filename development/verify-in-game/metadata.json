@@ -1,0 +1,38 @@
+{
+  "name": "verify-in-game",
+  "repo": "VoxelIndustry/VoidHeart",
+  "path": ".claude/skills/verify-in-game/SKILL.md",
+  "github_branch": "master",
+  "category": "development",
+  "source": "github.com/VoxelIndustry/VoidHeart",
+  "dir_name": "verify-in-game",
+  "downloaded_at": "2026-11-30T07:54:07.130042Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build, compile",
+    "score": 3,
+    "runner_up": "gaming",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build",
+      "compile"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "VoxelIndustry",
+  "source_url": "https://github.com/VoxelIndustry/VoidHeart/blob/master/.claude/skills/verify-in-game/SKILL.md",
+  "license": "CC0-1.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/VoxelIndustry/VoidHeart/blob/master/.claude/skills/verify-in-game/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Run the VoidHeart mod in a real Minecraft client through Fabric client game tests, look at the screenshots, and report what was actually observed. Use after any change to gameplay, rendering, input, screens, block behavior, redstone, saved state or recipes, before calling the work done, and whenever the user reports an in-game bug such as flicker, z-fighting, a wrong look or something that does nothing. Compiling and passing unit tests is not enough for these changes, so use this even if the user doesn't ask for testing."
+}

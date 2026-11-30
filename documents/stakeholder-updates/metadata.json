@@ -1,0 +1,39 @@
+{
+  "name": "stakeholder-updates",
+  "repo": "Rigaro/Agent-Skills",
+  "path": "skills/stakeholder-updates/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/Rigaro/Agent-Skills",
+  "dir_name": "stakeholder-updates",
+  "downloaded_at": "2026-11-30T07:23:24.078387Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: doc, docs, pdf, word",
+    "score": 4,
+    "runner_up": "communication",
+    "runner_up_score": 3,
+    "signals": [
+      "doc",
+      "docs",
+      "pdf",
+      "word"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Rigaro",
+  "source_url": "https://github.com/Rigaro/Agent-Skills/blob/main/skills/stakeholder-updates/SKILL.md",
+  "license": "Unlicense",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Rigaro/Agent-Skills/blob/main/skills/stakeholder-updates/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Make a strategy, investor or board-style update in two parts: a one-screen visual email (a Gmail draft with a hero line, 4 big numbers, 5 coloured-dot rows and a \"For discussion\" box) and an on-brand A4 PDF that tells the month as a story in five one-word pages (Overview, Progress, Runway, Roadmap, Decisions) without repeating the email. Use for a monthly strategy or management meeting update, a quarterly shareholder or investor update, a board-style pack, or whenever someone asks for a strategy memo, investor update or meeting pack. Gathers figures from the newest finance paper and the live systems, writes the content once as data, builds Gmail-safe HTML and a Playwright-rendered PDF, checks both by rendering them, and never sends: the person attaches the PDF and sends it. Holds the method only; recipients, thread ids, brand, house rules and figures live in project memory or a shared context drive."
+}

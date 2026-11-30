@@ -1,0 +1,37 @@
+{
+  "name": "release",
+  "repo": "Roy-Kid/molcrafts-dev-harness",
+  "path": "plugins/mol/skills/release/SKILL.md",
+  "github_branch": "master",
+  "category": "development",
+  "source": "github.com/Roy-Kid/molcrafts-dev-harness",
+  "dir_name": "release-roy-kid-molcrafts-dev-harnes",
+  "downloaded_at": "2026-11-30T07:24:30.481071Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: dev, code",
+    "score": 2,
+    "runner_up": "ai-ml",
+    "runner_up_score": 1,
+    "signals": [
+      "dev",
+      "code"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Roy-Kid",
+  "source_url": "https://github.com/Roy-Kid/molcrafts-dev-harness/blob/master/plugins/mol/skills/release/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Roy-Kid/molcrafts-dev-harness/blob/master/plugins/mol/skills/release/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Release end-to-end for any mol* repo \u2014 libraries and this marketplace. Delegates the version bump + pre-release gate to the project's mol_project.release hook skills when declared, else uses built-in first-party dep/registry/docs gates + crate/py/npm bump; then /mol:commit \u2192 push(origin) \u2192 pr(upstream) \u2192 green checks \u2192 merge \u2192 /mol:tag. Never direct-push to upstream. User-only."
+}

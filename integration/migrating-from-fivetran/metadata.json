@@ -1,0 +1,37 @@
+{
+  "name": "migrating-from-fivetran",
+  "repo": "PostHog/skills",
+  "path": "skills/omnibus/migrating-from-fivetran/SKILL.md",
+  "github_branch": "main",
+  "category": "integration",
+  "source": "github.com/PostHog/skills",
+  "dir_name": "migrating-from-fivetran",
+  "downloaded_at": "2026-11-30T07:17:40.968173Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "integration",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for integration: connector, oauth",
+    "score": 2,
+    "runner_up": "api",
+    "runner_up_score": 1,
+    "signals": [
+      "connector",
+      "oauth"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "PostHog",
+  "source_url": "https://github.com/PostHog/skills/blob/main/skills/omnibus/migrating-from-fivetran/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/PostHog/skills/blob/main/skills/omnibus/migrating-from-fivetran/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Move a user's Fivetran connectors into PostHog data warehouse sources. Use when the user says \"migrate from Fivetran\", \"import my Fivetran setup\", \"replace Fivetran with PostHog\", or asks what of their Fivetran account PostHog can take over. Reads the Fivetran account with a read-only key or through the user's Fivetran MCP server, reports which connections move as they are, which move with caveats, and which PostHog cannot take yet, then creates the PostHog sources one at a time while the user enters only the secrets."
+}

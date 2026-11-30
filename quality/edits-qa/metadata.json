@@ -1,0 +1,38 @@
+{
+  "name": "edits-qa",
+  "repo": "TaricaTarica/instagram-edits-agent-skills",
+  "path": "plugin/skills/edits-qa/SKILL.md",
+  "github_branch": "main",
+  "category": "quality",
+  "source": "github.com/TaricaTarica/instagram-edits-agent-skills",
+  "dir_name": "edits-qa",
+  "downloaded_at": "2026-11-30T07:39:28.176287Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "quality",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for quality: quality, review, validate",
+    "score": 3,
+    "runner_up": "design",
+    "runner_up_score": 1,
+    "signals": [
+      "quality",
+      "review",
+      "validate"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "TaricaTarica",
+  "source_url": "https://github.com/TaricaTarica/instagram-edits-agent-skills/blob/main/plugin/skills/edits-qa/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/TaricaTarica/instagram-edits-agent-skills/blob/main/plugin/skills/edits-qa/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Quality check and export for Reels made in Instagram Edits for Mac \u2014 reviews rendered frames around every cut and at the start and end, checks the Instagram safe zone, caption collisions, framing and loudness, fixes issues in up to 3 passes, sets the export preset (1080\u00d71920 SDR), exports, validates the file and writes an edit report for the creator. Use before delivering or exporting any Edits project, when the user says \"export\", \"check it\", \"is it ready\", \"review the edit\", or after any other edits-* skill finishes."
+}

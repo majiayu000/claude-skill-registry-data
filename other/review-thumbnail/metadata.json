@@ -1,0 +1,37 @@
+{
+  "name": "review-thumbnail",
+  "repo": "Rih0z/Job-Automate",
+  "path": ".claude/skills/review-thumbnail/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/Rih0z/Job-Automate",
+  "dir_name": "review-thumbnail",
+  "downloaded_at": "2026-11-30T07:23:31.100004Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "top category ai-llm scored 1, below minimum score 2",
+    "score": 1,
+    "runner_up": "documents",
+    "runner_up_score": 1,
+    "signals": [
+      "prompt"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Rih0z",
+  "source_url": "https://github.com/Rih0z/Job-Automate/blob/main/.claude/skills/review-thumbnail/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Rih0z/Job-Automate/blob/main/.claude/skills/review-thumbnail/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "thumbnail-generation skillで生成したサムネイル画像(または任意のサムネイル画像。PNG/JPEG)を、整合性チェック (ブランド要素の破綻・実在文字の誤生成・架空要素の創作等・CRITICAL)とCTR(クリック率)観点チェック (視覚要素数・伝達力・表情の強さ・見出し文字量・縮小視認性)の2軸でレビューし、 PASS/REVISE/REGENERATEを判定する。自己レビューではなくチェックリストでの突き合わせを必須とする。 Trigger phrases: 'サムネイルをレビューして', 'このサムネCTR的にどう', 'サムネイル品質チェック', 'review thumbnail', 'サムネの整合性確認', 'サムネのクリック率を見て'. サムネイルの新規生成は thumbnail-generation、ブログ記事本文のレビューは review-blog を使い、 サムネイル以外の画像(図解・スライド)には使わない。",
+  "content_fingerprint": "e10c859dea68c1a2eec519a3a8b0e70fcebcf7ab25efaad7af6d7d644e4d9cbd"
+}

@@ -1,0 +1,38 @@
+{
+  "name": "idea-quality",
+  "repo": "PZQ-ship-it/codex-research-workflow-html",
+  "path": "skills/idea-quality/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/PZQ-ship-it/codex-research-workflow-html",
+  "dir_name": "idea-quality",
+  "downloaded_at": "2026-11-30T07:14:28.749047Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: documents=2, quality=2",
+    "score": 2,
+    "runner_up": "quality",
+    "runner_up_score": 2,
+    "signals": [
+      "word",
+      "markdown"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "PZQ-ship-it",
+  "source_url": "https://github.com/PZQ-ship-it/codex-research-workflow-html/blob/master/skills/idea-quality/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/PZQ-ship-it/codex-research-workflow-html/blob/master/skills/idea-quality/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Score the QUALITY of a research idea at the idea stage — given a Markdown file with Title / Motivation / Method sections (no experiments needed), produce a per-axis quality assessment with cited evidence and an overall 0–100 score plus a verdict; or, given two such idea files, a blind head-to-head comparison. TRIGGER when the user asks \"how good is this idea\", \"rate / score / grade this research idea or proposal\", \"review my idea .md before I write it up\", \"is this contribution strong enough to pursue\", \"which of these two idea files is stronger\", or hands over an idea Markdown file (Title/Motivation/Method) and wants a quality judgment. Use this even when the user does not say the word \"score\" but clearly wants an assessment of how strong an idea is. DO NOT trigger for prior-art / overlap / \"is this novel vs existing work\" checks (that is a literature-collision task), for full reviews of finished papers that already have results, or for generating the idea itself.",
+  "content_fingerprint": "e5f520c80901af81180e222b1cb6ba9bf844486c65d9654ac56afab06cadccf5"
+}

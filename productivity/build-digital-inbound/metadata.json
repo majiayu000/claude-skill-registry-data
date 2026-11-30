@@ -1,0 +1,38 @@
+{
+  "name": "build-digital-inbound",
+  "repo": "achobgood/wxops",
+  "path": ".claude/skills/build-digital-inbound/SKILL.md",
+  "github_branch": "main",
+  "category": "productivity",
+  "source": "github.com/achobgood/wxops",
+  "dir_name": "build-digital-inbound",
+  "downloaded_at": "2026-11-30T08:08:44.718521Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "productivity",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for productivity: workflow, task, memory",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "workflow",
+      "task",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "achobgood",
+  "source_url": "https://github.com/achobgood/wxops/blob/main/.claude/skills/build-digital-inbound/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/achobgood/wxops/blob/main/.claude/skills/build-digital-inbound/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Build a Webex Connect flow for a digital inbound AI agent conversation.\nHandles SMS, WhatsApp, Apple Messages, RCS, Email, Live Chat, and Messenger\nStart triggers, Webex Engage conversation nodes, Process Message, multi-turn\nloops, human escalation via Queue Task, and cross-channel escalation to voice\n(CJDS transcript handoff).\nUse for: setting up a new digital channel to work with an AI agent for inbound\ncustomer conversations \u2014 the multi-turn chat loop with escalation.\nNOT for: single action flows (build-action), outbound notifications (build-notification), voice IVRs (design-flow)."
+}

@@ -1,0 +1,40 @@
+{
+  "name": "suggesting-data-imports",
+  "repo": "PostHog/skills",
+  "path": "skills/omnibus/suggesting-data-imports/SKILL.md",
+  "github_branch": "main",
+  "category": "data",
+  "source": "github.com/PostHog/skills",
+  "dir_name": "suggesting-data-imports",
+  "downloaded_at": "2026-11-30T07:17:40.525353Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "data",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for data: data, analytics, sql, database, pipeline",
+    "score": 5,
+    "runner_up": "analysis",
+    "runner_up_score": 2,
+    "signals": [
+      "data",
+      "analytics",
+      "sql",
+      "database",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "PostHog",
+  "source_url": "https://github.com/PostHog/skills/blob/main/skills/omnibus/suggesting-data-imports/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/PostHog/skills/blob/main/skills/omnibus/suggesting-data-imports/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when the user asks about revenue, payments, subscriptions, billing, CRM deals, support tickets, ad spend, production database tables, bucket files, or local file uploads. Also use when the user wants to join PostHog events with external data, or when a query fails because an expected table is missing. The data warehouse can import from SaaS tools, ad platforms, databases, object storage, and uploaded files. Covers checking existing sources, identifying the right source type, and guiding setup."
+}

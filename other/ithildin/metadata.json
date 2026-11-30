@@ -1,0 +1,37 @@
+{
+  "name": "ithildin",
+  "repo": "LarryHsiao/Skadi",
+  "path": "skills/ithildin/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/LarryHsiao/Skadi",
+  "dir_name": "ithildin",
+  "downloaded_at": "2026-11-30T06:41:51.942215Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: documents=2, platform=2",
+    "score": 2,
+    "runner_up": "platform",
+    "runner_up_score": 2,
+    "signals": [
+      "docs",
+      "word"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "LarryHsiao",
+  "source_url": "https://github.com/LarryHsiao/Skadi/blob/master/skills/ithildin/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/LarryHsiao/Skadi/blob/master/skills/ithildin/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when the user runs /ithildin <ACs or a plan file>, or asks in plain words to \"capture proof for each acceptance criterion\", \"screenshot every AC\", \"record the screen while I walk through the ACs\", \"make a report that proves the AC\". Takes a list of acceptance criteria and shoots one screenshot of the running app for each, optionally alongside one continuous iOS Simulator recording with a start time marked per AC, and optionally one clip cut for each AC; reads each shot and gives the AC a pass, fail or unclear verdict with a one-line reason; and renders one HTML report into Henneth with a row per AC, a badge and tally for the verdicts, a play-from-here button per AC that seeks the recording (a player that docks in the corner as you scroll) and the AC's own clip beside its screenshot, and a plain missing-proof row for any capture that failed. Never drives the app \u2014 the user navigates, it captures. Built on F\u00ebanor's shot hooks."
+}
