@@ -1,0 +1,38 @@
+{
+  "name": "figma-design-to-code",
+  "repo": "danie2022157-ui/onethy-code",
+  "path": "packages/plugins/figma/skills/figma-design-to-code/SKILL.md",
+  "github_branch": "main",
+  "category": "design",
+  "source": "github.com/danie2022157-ui/onethy-code",
+  "dir_name": "figma-design-to-code-danie2022157-ui-onethy-code",
+  "downloaded_at": "2026-12-01T15:43:28.015056Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "design",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for design: design, component, figma",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "design",
+      "component",
+      "figma"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "danie2022157-ui",
+  "source_url": "https://github.com/danie2022157-ui/onethy-code/blob/main/packages/plugins/figma/skills/figma-design-to-code/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/danie2022157-ui/onethy-code/blob/main/packages/plugins/figma/skills/figma-design-to-code/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "**MANDATORY prerequisite** \u2014 you MUST invoke this skill BEFORE calling the `get_design_context` Figma MCP tool. You MUST trigger this skill whenever the user wants to implement, build, port, or code up a Figma design as code. Example prompts (not exhaustive) are 'implement this Figma design', 'build this screen from Figma', 'turn this Figma into code', 'design to code'. This skill provides critical instructions and steps to the agent on how to correctly implement Figma designs in code and must NOT be skipped."
+}

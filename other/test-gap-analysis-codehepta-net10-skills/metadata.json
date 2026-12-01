@@ -1,0 +1,37 @@
+{
+  "name": "test-gap-analysis",
+  "repo": "codehepta/net10-skills",
+  "path": "plugins/net10-testing/skills/test-gap-analysis/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/codehepta/net10-skills",
+  "dir_name": "test-gap-analysis-codehepta-net10-skills",
+  "downloaded_at": "2026-12-01T15:34:31.330991Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: analysis=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "analysis",
+      "analyze"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "codehepta",
+  "source_url": "https://github.com/codehepta/net10-skills/blob/main/plugins/net10-testing/skills/test-gap-analysis/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/codehepta/net10-skills/blob/main/plugins/net10-testing/skills/test-gap-analysis/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Find caller-visible production changes existing tests would miss through pseudo-mutation analysis; verify candidates or close gaps only when requested. Includes read-only per-test composition for grading. Polyglot. USE FOR: would tests catch a bug, behavioral blind spots, surviving mutations. DO NOT USE FOR: concrete fix/feature revision proof (test-value-evidence); suite taxonomy (test-tagging); .NET coverage, Cobertura, plateaus or coverage-backed priorities (coverage-analysis); named CRAP (crap-score); new suites (code-testing); assertion/smell audits; mutation tools."
+}

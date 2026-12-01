@@ -1,0 +1,39 @@
+{
+  "name": "story-lab",
+  "repo": "cateyephotos/agent-skills",
+  "path": "skills/story-lab/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/cateyephotos/agent-skills",
+  "dir_name": "story-lab",
+  "downloaded_at": "2026-12-01T15:23:31.225412Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: creative=3, productivity=3",
+    "score": 3,
+    "runner_up": "productivity",
+    "runner_up_score": 3,
+    "signals": [
+      "creative",
+      "story",
+      "writing"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "cateyephotos",
+  "source_url": "https://github.com/cateyephotos/agent-skills/blob/main/skills/story-lab/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/cateyephotos/agent-skills/blob/main/skills/story-lab/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Self-improving creative writing convergence loop. Computes quality deltas between review rounds, identifies recurring issues (voice drift, structural weakness, lore infidelity), applies targeted fixes, and converges on quality thresholds. Uses /review-story as the quality signal and /create-story for generation. Tracks convergence trajectory across rounds. Supports all Horus creative formats: song lyrics, screenplays, short stories, novellas.",
+  "content_fingerprint": "ed5add68be5bbe3308bef36f097fc564c188f73568a67b0708c7d18b9ec7245d"
+}

@@ -1,0 +1,38 @@
+{
+  "name": "layout-review",
+  "repo": "danny-sg/internals-viewer",
+  "path": ".claude/skills/layout-review/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/danny-sg/internals-viewer",
+  "dir_name": "layout-review",
+  "downloaded_at": "2026-12-01T15:43:55.546910Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: data=3, development=3",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 3,
+    "signals": [
+      "data",
+      "sql",
+      "database"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "danny-sg",
+  "source_url": "https://github.com/danny-sg/internals-viewer/blob/main/.claude/skills/layout-review/SKILL.md",
+  "license": "GPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/danny-sg/internals-viewer/blob/main/.claude/skills/layout-review/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Reviews the engine object fields the layout inference tool proposes for the layout_x_x_x_x.definition.psv files, class by class, from the evidence in Full Trace exports, then writes reviewed lines and applies the ones the user approves. Use when the user asks to infer, review, check, extend or port engine layouts or offsets, to map the fields of an engine class, to bring the layout to a new SQL Server version, to write or run layout probes, or asks what a field at an offset in an engine object holds. Also use it to derive what the parameters of compiled expression instructions mean, from expression probes, as Match lines for the Compilation Tree, and to name the number fields of the operators a query is compiled into (CRelOp_*, CLogOp_*, CPhyOp_*, CScaOp_*, CAncOp_*), so their memory shows marked fields."
+}

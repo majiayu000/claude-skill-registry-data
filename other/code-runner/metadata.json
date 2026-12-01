@@ -1,0 +1,38 @@
+{
+  "name": "code-runner",
+  "repo": "cateyephotos/agent-skills",
+  "path": "skills/code-runner/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/cateyephotos/agent-skills",
+  "dir_name": "code-runner",
+  "downloaded_at": "2026-12-01T15:23:38.419296Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-llm=2, api=2",
+    "score": 2,
+    "runner_up": "api",
+    "runner_up_score": 2,
+    "signals": [
+      "llm",
+      "prompt"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "cateyephotos",
+  "source_url": "https://github.com/cateyephotos/agent-skills/blob/main/skills/code-runner/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/cateyephotos/agent-skills/blob/main/skills/code-runner/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Minimal deterministic code runner for bounded implementation tasks. Runs one LLM backend through /scillm inside a disposable git worktree, enforces a write allowlist, runs a deterministic definition of done, and returns an allowlist-scoped patch artifact for project-agent review.",
+  "content_fingerprint": "4c3bd071ad4222288909fa40bca360281eb997d26e46f0497ee286e1c20cd52b"
+}

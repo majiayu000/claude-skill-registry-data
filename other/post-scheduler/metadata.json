@@ -1,0 +1,37 @@
+{
+  "name": "post-scheduler",
+  "repo": "blotato/contentskills",
+  "path": "skills/post-scheduler/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/blotato/contentskills",
+  "dir_name": "post-scheduler",
+  "downloaded_at": "2026-12-01T15:13:40.949837Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: marketing=2, writing=2",
+    "score": 2,
+    "runner_up": "writing",
+    "runner_up_score": 2,
+    "signals": [
+      "content",
+      "social"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "blotato",
+  "source_url": "https://github.com/blotato/contentskills/blob/main/skills/post-scheduler/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/blotato/contentskills/blob/main/skills/post-scheduler/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Schedule a finished social post to one or more platforms via the Blotato API. Handles single-platform and multi-platform scheduling, fetches connected accounts, applies a final pre-publish check, and returns scheduled time + post IDs. Triggers on \"schedule this,\" \"post this to [platform],\" or as the final step in content-coach and post-writer flows. Falls back to saving the post as a copy-paste file if Blotato isn't configured."
+}

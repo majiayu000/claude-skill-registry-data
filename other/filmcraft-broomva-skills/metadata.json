@@ -1,0 +1,37 @@
+{
+  "name": "filmcraft",
+  "repo": "broomva/skills",
+  "path": "skills/video/filmcraft/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/broomva/skills",
+  "dir_name": "filmcraft-broomva-skills",
+  "downloaded_at": "2026-12-01T15:17:00.043827Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: design=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "design",
+      "ui"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "broomva",
+  "source_url": "https://github.com/broomva/skills/blob/main/skills/video/filmcraft/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/broomva/skills/blob/main/skills/video/filmcraft/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Thin terminal-first video production router and delivery-gate runner uniting Broomva's modular video, motion, design, and audio skills without duplicating them. Dissects references (`scripts/video_ingest.py` / `ffprobe`), routes raw footage to `video-cut`, code-first motion and launch films to `motion-lab` (+ `liquid-midnight` or `liquid-dawn`), and sound design/QA to `soundcraft`, then runs unified visual + audio delivery gates (`filmcraft.py verify`) that fail closed when any sibling gate is missing. USE WHEN: starting an end-to-end video or launch film, deciding which video skills to chain, checking toolchain readiness (`doctor`), dissecting a reference video, or running visual + audio QA on an MP4. NOT FOR: audio-only work with no video deliverable (route to `soundcraft`), static UI design (`broomva-design`, `liquid-midnight`, `liquid-dawn`), or remote `bypassPermissions` daemons."
+}

@@ -1,0 +1,40 @@
+{
+  "name": "harden-playbook",
+  "repo": "athola/claude-night-market",
+  "path": "plugins/pensive/skills/harden-playbook/SKILL.md",
+  "github_branch": "master",
+  "category": "security",
+  "source": "github.com/athola/claude-night-market",
+  "dir_name": "harden-playbook",
+  "downloaded_at": "2026-12-01T15:00:36.608573Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for security: security, auth, crypto, audit",
+    "score": 4,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "security",
+      "auth",
+      "crypto",
+      "audit"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:list"
+    }
+  },
+  "author": "athola",
+  "source_url": "https://github.com/athola/claude-night-market/blob/master/plugins/pensive/skills/harden-playbook/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/athola/claude-night-market/blob/master/plugins/pensive/skills/harden-playbook/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Applies NIST/CWE security hardening to Python and Rust code. Use when auditing code for vulnerabilities or proposing concrete security remediations."
+}

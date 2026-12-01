@@ -1,0 +1,37 @@
+{
+  "name": "sdlc-plan",
+  "repo": "backblaze-labs/b2-mcp",
+  "path": ".claude/skills/sdlc-plan/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/backblaze-labs/b2-mcp",
+  "dir_name": "sdlc-plan",
+  "downloaded_at": "2026-12-01T15:05:23.477525Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build",
+    "score": 2,
+    "runner_up": "design",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "backblaze-labs",
+  "source_url": "https://github.com/backblaze-labs/b2-mcp/blob/main/.claude/skills/sdlc-plan/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/backblaze-labs/b2-mcp/blob/main/.claude/skills/sdlc-plan/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Produce and commit a plan.md before any code is written, working in plan mode from the approved spec.md and intent.md. Use when starting implementation of a change, when asked to \"plan this\", \"make an implementation plan\", or before editing code for a change that has an intent/spec; also use to keep plan.md in sync when implementation departs from it."
+}

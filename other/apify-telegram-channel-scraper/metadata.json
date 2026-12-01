@@ -1,0 +1,37 @@
+{
+  "name": "apify-telegram-channel-scraper",
+  "repo": "apify/awesome-skills",
+  "path": "skills/apify-telegram-channel-scraper/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/apify/awesome-skills",
+  "dir_name": "apify-telegram-channel-scraper",
+  "downloaded_at": "2026-12-01T14:54:38.317533Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-llm=2, security=2",
+    "score": 2,
+    "runner_up": "security",
+    "runner_up_score": 2,
+    "signals": [
+      "ai",
+      "prompt"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "apify",
+  "source_url": "https://github.com/apify/awesome-skills/blob/main/skills/apify-telegram-channel-scraper/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/apify/awesome-skills/blob/main/skills/apify-telegram-channel-scraper/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Scrape public Telegram channels and search Telegram posts by keyword with no Telegram account, API key or login, using two Apify Actors by the same author. george.the.developer/telegram-channel-scraper returns a channel's messages as JSON rows with text, date, view counts, links, forwarded source and media URLs plus free channel metadata, filtered by date range or keyword, at $0.005 per message and no start fee. george.the.developer/telegram-keyword-search finds posts containing a phrase across channels you name plus public channels found by web search, up to 50 channels per keyword, at $0.004 per matching post. Use when the user says scrape this Telegram channel, export t.me channel messages to JSON or CSV, what did a channel post last week, find Telegram posts mentioning a brand or token, monitor Telegram for a keyword, Telegram OSINT, crypto announcement feed, or asks for a Telegram scraper. Public channels with a web preview only. Both routed Actors are built by this skill's author (see Disclosure)."
+}

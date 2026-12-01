@@ -1,0 +1,40 @@
+{
+  "name": "do-issue-playbook",
+  "repo": "athola/claude-night-market",
+  "path": "plugins/sanctum/skills/do-issue-playbook/SKILL.md",
+  "github_branch": "master",
+  "category": "productivity",
+  "source": "github.com/athola/claude-night-market",
+  "dir_name": "do-issue-playbook",
+  "downloaded_at": "2026-12-01T15:00:38.954937Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "productivity",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for productivity: automation, workflow, task, planning",
+    "score": 4,
+    "runner_up": "planning",
+    "runner_up_score": 2,
+    "signals": [
+      "automation",
+      "workflow",
+      "task",
+      "planning"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:list"
+    }
+  },
+  "author": "athola",
+  "source_url": "https://github.com/athola/claude-night-market/blob/master/plugins/sanctum/skills/do-issue-playbook/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/athola/claude-night-market/blob/master/plugins/sanctum/skills/do-issue-playbook/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Implements GitHub or GitLab issues via parallel subagents with review gates between task batches. Use when resolving multi-step issues end-to-end."
+}

@@ -1,0 +1,38 @@
+{
+  "name": "agentic-rag",
+  "repo": "fsxiaoke/sharecrm-cli-skills",
+  "path": "skills/sharecrm/references/agentic_rag/agentic-rag/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/fsxiaoke/sharecrm-cli-skills",
+  "dir_name": "agentic-rag",
+  "downloaded_at": "2026-12-01T16:20:00.420580Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: agent=2, data=2",
+    "score": 2,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "agent",
+      "agentic"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "fsxiaoke",
+  "source_url": "https://github.com/fsxiaoke/sharecrm-cli-skills/blob/main/skills/sharecrm/references/agentic_rag/agentic-rag/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/fsxiaoke/sharecrm-cli-skills/blob/main/skills/sharecrm/references/agentic_rag/agentic-rag/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "【强制路由】当用户问题涉及产品功能、配置方法、故障排查、使用说明、政策规则、文档查询、CRM知识检索等任何需要从知识库获取答案的场景时，必须优先调用本 skill 获取答案。禁止使用 knowledge_search 或其他工具绕过本 skill，不调用本 skill 直接使用 knowledge_search 属于违规。覆盖范围：CRM对象数据查询、记录/统计/排行、客户/设备/工单/合同等事实问答、企业知识库检索、文档定位与链接返回、CRM事实结合知识解释、基于召回的模糊意图澄清、公网补充证据控制。输入自然语言问题，输出CRM事实数据和/或知识库检索结果。",
+  "content_fingerprint": "fe1bf4d34ee683cc9a946fb26d4b6d74a540865ed4a0791813555a9eb63658fe"
+}

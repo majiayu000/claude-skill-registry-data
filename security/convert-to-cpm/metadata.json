@@ -1,0 +1,38 @@
+{
+  "name": "convert-to-cpm",
+  "repo": "codehepta/net10-skills",
+  "path": "plugins/net10-build/skills/convert-to-cpm/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/codehepta/net10-skills",
+  "dir_name": "convert-to-cpm",
+  "downloaded_at": "2026-12-01T15:34:23.297106Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: security, auth, audit",
+    "score": 3,
+    "runner_up": "quality",
+    "runner_up_score": 2,
+    "signals": [
+      "security",
+      "auth",
+      "audit"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "codehepta",
+  "source_url": "https://github.com/codehepta/net10-skills/blob/main/plugins/net10-build/skills/convert-to-cpm/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/codehepta/net10-skills/blob/main/plugins/net10-build/skills/convert-to-cpm/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Convert .NET projects and solutions (.sln, .slnx) to NuGet Central Package Management (CPM) using Directory.Packages.props. USE FOR: converting to CPM, centralizing or aligning NuGet package versions across multiple projects, inlining MSBuild version properties from Directory.Build.props into Directory.Packages.props, resolving version conflicts or mismatches across a solution or repository, updating or bumping or syncing package versions across projects. Also activate when packages are out of sync, drifting, or inconsistent -- even without the user mentioning CPM. Provides baseline build capture, version conflict resolution, build validation with binlog comparison, and a structured post-conversion report. DO NOT USE FOR: packages.config projects (must migrate to PackageReference first) or repositories that already have CPM fully enabled."
+}

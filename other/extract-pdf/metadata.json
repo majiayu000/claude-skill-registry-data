@@ -1,0 +1,38 @@
+{
+  "name": "extract-pdf",
+  "repo": "cateyephotos/agent-skills",
+  "path": "skills/extract-pdf/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/cateyephotos/agent-skills",
+  "dir_name": "extract-pdf",
+  "downloaded_at": "2026-12-01T15:23:37.196492Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: data=2, productivity=2",
+    "score": 2,
+    "runner_up": "productivity",
+    "runner_up_score": 2,
+    "signals": [
+      "analytics",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "cateyephotos",
+  "source_url": "https://github.com/cateyephotos/agent-skills/blob/main/skills/extract-pdf/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/cateyephotos/agent-skills/blob/main/skills/extract-pdf/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Self-improving PDF extraction engine. Rust-native via pdf_oxide. Replaces PyMuPDF (AGPL) with MIT-licensed extraction: text, blocks, sections, tables, figures, profiling, engineering detection. Shadow-LEGO cascade for automatic quality improvement via predict-extract-verify loop.",
+  "content_fingerprint": "19d84d167887445ebac34f3c72849e90141738ec723a1b940fcc3c03b2c84380"
+}

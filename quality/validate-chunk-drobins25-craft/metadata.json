@@ -1,0 +1,38 @@
+{
+  "name": "validate-chunk",
+  "repo": "drobins25/craft",
+  "path": "plugins/craft/skills/validate-chunk/SKILL.md",
+  "github_branch": "main",
+  "category": "quality",
+  "source": "github.com/drobins25/craft",
+  "dir_name": "validate-chunk-drobins25-craft",
+  "downloaded_at": "2026-12-01T15:57:40.831219Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "quality",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for quality: quality, lint, validate",
+    "score": 3,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "quality",
+      "lint",
+      "validate"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "drobins25",
+  "source_url": "https://github.com/drobins25/craft/blob/main/plugins/craft/skills/validate-chunk/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/drobins25/craft/blob/main/plugins/craft/skills/validate-chunk/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Enforcement layer for chunk and story validation. Invokes the chunk-validator agent (haiku), enforces the verdict, routes failures to refine-chunk or test-fix, captures CLI learnings. The orchestrator invokes this skill \u2014 never the agent directly."
+}

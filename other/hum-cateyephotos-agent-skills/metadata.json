@@ -1,0 +1,37 @@
+{
+  "name": "hum",
+  "repo": "cateyephotos/agent-skills",
+  "path": "skills/hum/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/cateyephotos/agent-skills",
+  "dir_name": "hum-cateyephotos-agent-skills",
+  "downloaded_at": "2026-12-01T15:23:22.746952Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "top category ai-ml scored 1, below minimum score 2",
+    "score": 1,
+    "runner_up": "bash",
+    "runner_up_score": 1,
+    "signals": [
+      "model"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "cateyephotos",
+  "source_url": "https://github.com/cateyephotos/agent-skills/blob/main/skills/hum/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/cateyephotos/agent-skills/blob/main/skills/hum/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Persona humming pipeline. Downloads songs, separates vocals, converts to persona voice via RVC, and caches for playback during idle conversation. Orchestrates: /ingest-youtube, /create-stems, /learn-artist, /create-music.",
+  "content_fingerprint": "52da8564e57a73969d0bd44adeb7c3dce02debbf163e6ff2f343a52910933b72"
+}

@@ -1,0 +1,39 @@
+{
+  "name": "crypto-scanner",
+  "repo": "byttrade/bytx-skills",
+  "path": "crypto-scanner/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/byttrade/bytx-skills",
+  "dir_name": "crypto-scanner",
+  "downloaded_at": "2026-12-01T15:20:18.880286Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, script, cli",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 1,
+    "signals": [
+      "bash",
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "byttrade",
+  "source_url": "https://github.com/byttrade/bytx-skills/blob/main/crypto-scanner/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/byttrade/bytx-skills/blob/main/crypto-scanner/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Chart Scanner for crypto perpetuals. Scans the top perps of an exchange by 24h volume (or given symbols) for setups: a breakout of the session's opening range (crypto trades 24/7, so the session start is the user's, 00:00 UTC by default), RSI oversold/overbought. Use when the user says \"scan the market\", \"what's moving\", \"find setups\", \"any breakouts\", \"what should I look at today\".",
+  "content_fingerprint": "7d760c643821d06fa7b614df5b84983c6a0c8bfa86eb9d2b8fe961b699a9db4d"
+}

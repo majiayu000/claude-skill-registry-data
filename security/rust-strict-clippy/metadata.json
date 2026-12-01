@@ -1,0 +1,39 @@
+{
+  "name": "rust-strict-clippy",
+  "repo": "damacus/agent-skills",
+  "path": "skills/rust-strict-clippy/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/damacus/agent-skills",
+  "dir_name": "rust-strict-clippy",
+  "downloaded_at": "2026-12-01T15:42:56.002514Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: auth, crypto, audit",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "auth",
+      "crypto",
+      "audit"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "damacus",
+  "source_url": "https://github.com/damacus/agent-skills/blob/main/skills/rust-strict-clippy/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/damacus/agent-skills/blob/main/skills/rust-strict-clippy/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Apply a strict Clippy lint policy to a Rust codebase and drive it to zero warnings. Use when asked to tighten lints, enable pedantic/nursery/restriction lint groups, enforce unwrap/cast/indexing discipline, or replicate a strict lint setup in a Rust project.",
+  "content_fingerprint": "fbb1c932108e9453f866a740613a70cacc83f88ec0b9d24585148366421217a4"
+}

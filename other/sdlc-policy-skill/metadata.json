@@ -1,0 +1,37 @@
+{
+  "name": "sdlc-policy-skill",
+  "repo": "backblaze-labs/b2-mcp",
+  "path": ".claude/skills/sdlc-policy-skill/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/backblaze-labs/b2-mcp",
+  "dir_name": "sdlc-policy-skill",
+  "downloaded_at": "2026-12-01T15:05:26.271915Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, design=2",
+    "score": 2,
+    "runner_up": "design",
+    "runner_up_score": 2,
+    "signals": [
+      "shell",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "backblaze-labs",
+  "source_url": "https://github.com/backblaze-labs/b2-mcp/blob/main/.claude/skills/sdlc-policy-skill/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/backblaze-labs/b2-mcp/blob/main/.claude/skills/sdlc-policy-skill/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Write a Claude skill that encodes an organization policy or standard (security, API design, brand, compliance, UX), with a trigger test and a deterministic backstop. Use when asked to \"turn this policy into a skill\", \"encode our standard\", \"make Claude follow our X guidelines\", or when a rule is enforced inconsistently today."
+}

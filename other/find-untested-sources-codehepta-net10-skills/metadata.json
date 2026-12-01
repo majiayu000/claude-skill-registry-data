@@ -1,0 +1,37 @@
+{
+  "name": "find-untested-sources",
+  "repo": "codehepta/net10-skills",
+  "path": "plugins/net10-testing/skills/find-untested-sources/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/codehepta/net10-skills",
+  "dir_name": "find-untested-sources-codehepta-net10-skills",
+  "downloaded_at": "2026-12-01T15:34:27.990031Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: analysis=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "analysis",
+      "analyze"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "codehepta",
+  "source_url": "https://github.com/codehepta/net10-skills/blob/main/plugins/net10-testing/skills/find-untested-sources/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/codehepta/net10-skills/blob/main/plugins/net10-testing/skills/find-untested-sources/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "MANDATORY for static source-to-test pairing: find or list source files/modules without corresponding tests, or suggest test locations from repository structure. Invoke even for a tiny package; do not substitute manual globbing. Uses Roslyn for C#/.NET and tree-sitter for Python, TS/JS, Go, Java, Rust, Ruby, Kotlin, Swift, PowerShell, and C++. DO NOT USE FOR: real line/branch/Cobertura data, coverage-backed test priorities, CRAP risk, or grading existing tests."
+}

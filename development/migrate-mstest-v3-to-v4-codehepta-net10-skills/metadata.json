@@ -1,0 +1,38 @@
+{
+  "name": "migrate-mstest-v3-to-v4",
+  "repo": "codehepta/net10-skills",
+  "path": "plugins/net10-upgrade/skills/migrate-mstest-v3-to-v4/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/codehepta/net10-skills",
+  "dir_name": "migrate-mstest-v3-to-v4-codehepta-net10-skills",
+  "downloaded_at": "2026-12-01T15:34:28.629764Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: framework, build, compile",
+    "score": 3,
+    "runner_up": "planning",
+    "runner_up_score": 2,
+    "signals": [
+      "framework",
+      "build",
+      "compile"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "codehepta",
+  "source_url": "https://github.com/codehepta/net10-skills/blob/main/plugins/net10-upgrade/skills/migrate-mstest-v3-to-v4/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/codehepta/net10-skills/blob/main/plugins/net10-upgrade/skills/migrate-mstest-v3-to-v4/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use this skill before answering, planning, or editing any MSTest 3.x-to-4.x upgrade or post-upgrade failure. Triggers include \"MSTest v4 breaking changes\"; CS0507/CS0103/CS1061/CS1615; ExecuteAsync, CallerInfo, DisplayName, or custom TestMethodAttribute; ClassCleanupBehavior; ContainsKey; ThrowsExactly or ExpectedException; IsInstanceOfType out parameters; TestTimeout.Infinite; removed TestContext properties; ITestMethod changes; StringAssert overloads; MSTEST0056/MSTEST0057; renamed assemblies or executor URI; net6/net7 compatibility; TestCase.Id history; TestName in ClassInitialize; TreatDiscoveryWarningsAsErrors; ReflectionTypeLoadException during discovery; inherited test attributes; custom data-source display names; and MSTest.Sdk/MTP or vstest.console discovery changes. Do not use for v1/v2-to-v3 leftovers, framework conversion, runner-only migration, or a general .NET upgrade."
+}

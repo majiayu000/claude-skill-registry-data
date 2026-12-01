@@ -1,0 +1,39 @@
+{
+  "name": "surf-sdp-helm-flux",
+  "repo": "cedanl/.github",
+  "path": ".claude/skills/surf-sdp-helm-flux/SKILL.md",
+  "github_branch": "main",
+  "category": "devops",
+  "source": "github.com/cedanl/.github",
+  "dir_name": "surf-sdp-helm-flux",
+  "downloaded_at": "2026-12-01T15:24:46.464939Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "devops",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for devops: ci, kubernetes, deploy",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "ci",
+      "kubernetes",
+      "deploy"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "cedanl",
+  "source_url": "https://github.com/cedanl/.github/blob/main/.claude/skills/surf-sdp-helm-flux/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/cedanl/.github/blob/main/.claude/skills/surf-sdp-helm-flux/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Deploy and troubleshoot Helm/Flux workloads on the SURF SDP platform (GitLab CI → OCI chart in Harbor cr.surf.nl → FluxCD HelmRelease). Use this skill whenever the user works on GitLab CI pipelines that package or deploy Helm charts, debugs a failing or stuck HelmRelease, sees Flux reconciliation problems, hits 401/404 errors pulling charts from an OCI registry, encounters chart version mismatches in deploy verification, sets up cross-pipeline triggers, works on a Kubernetes CronJob or on-demand Job Helm template for scheduled/triggered batch runs, or mentions SDP, Harbor, cr.surf.nl, FluxCD, HelmRepository, or HelmRelease — even if they only paste a pipeline log or kubectl output without an explicit question.",
+  "content_fingerprint": "2bdaa388f83601c27f7a0d216f2bbe0ab92118610e031c49552d8ea1ee5572d6"
+}

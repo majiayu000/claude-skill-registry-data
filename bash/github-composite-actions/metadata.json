@@ -1,0 +1,40 @@
+{
+  "name": "github-composite-actions",
+  "repo": "damacus/agent-skills",
+  "path": "skills/github-composite-actions/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/damacus/agent-skills",
+  "dir_name": "github-composite-actions",
+  "downloaded_at": "2026-12-01T15:42:58.575875Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for bash: bash, shell, script, cli",
+    "score": 4,
+    "runner_up": "api",
+    "runner_up_score": 1,
+    "signals": [
+      "bash",
+      "shell",
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "damacus",
+  "source_url": "https://github.com/damacus/agent-skills/blob/main/skills/github-composite-actions/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/damacus/agent-skills/blob/main/skills/github-composite-actions/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when a GitHub composite action has complex YAML steps, shell logic, cross-platform behavior, many outputs, or is hard to test, lint, or debug.",
+  "content_fingerprint": "29485a459ddcc0914a4de0a009ba9b9bc8e12c59957f52a3ca3e11aae51aa7f0"
+}

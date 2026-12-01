@@ -1,0 +1,37 @@
+{
+  "name": "fidelity-scoring",
+  "repo": "epoko77-ai/design-diversity",
+  "path": ".claude/skills/fidelity-scoring/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/epoko77-ai/design-diversity",
+  "dir_name": "fidelity-scoring",
+  "downloaded_at": "2026-12-01T16:05:02.371646Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "top category ai-llm scored 1, below minimum score 2",
+    "score": 1,
+    "runner_up": "forensics",
+    "runner_up_score": 1,
+    "signals": [
+      "prompt"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "epoko77-ai",
+  "source_url": "https://github.com/epoko77-ai/design-diversity/blob/main/.claude/skills/fidelity-scoring/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/epoko77-ai/design-diversity/blob/main/.claude/skills/fidelity-scoring/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "팩 렌더를 원본 레퍼런스와 페이지 단위로 대조해 '원문 충실도'를 0~4점 7축으로 채점하고 합격·반려를 판정하는 방법론 스킬. fidelity-qa 에이전트가 사용한다. diversity-scoring(baseline 대비 차별성)과 역할이 다르며 서로를 대체할 수 없다. 변환 계약 이행률·시그니처 재현율·환각 요소 검출·관계 문법· 주목 위계·데이터 무결성·권리 경계 7축과 이종 모델 교차검증 절차를 규정한다.",
+  "content_fingerprint": "4990638d8b1982153c3188fc93056edf6cd272f6c37c1c49c9c63f9675a02b24"
+}

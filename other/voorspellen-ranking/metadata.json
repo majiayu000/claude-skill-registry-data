@@ -1,0 +1,38 @@
+{
+  "name": "voorspellen-ranking",
+  "repo": "cedanl/.github",
+  "path": ".claude/skills/voorspellen-ranking/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/cedanl/.github",
+  "dir_name": "voorspellen-ranking",
+  "downloaded_at": "2026-12-01T15:24:47.351615Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-ml=2, data=2",
+    "score": 2,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "model",
+      "training"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "cedanl",
+  "source_url": "https://github.com/cedanl/.github/blob/main/.claude/skills/voorspellen-ranking/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/cedanl/.github/blob/main/.claude/skills/voorspellen-ranking/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Bouw risicoscore-modellen (bipartite ranking) die individuen sorteren van hoog naar laag risico, voor situaties met beperkte capaciteit waarin je de top-N selecteert — bijv. een uitnodigingsregel voor studenten met uitvalrisico, prioriteringslijsten, triage, \"wie moeten we als eerste benaderen\". Gebruik deze skill altijd bij woorden als uitnodigingsregel, risicoscore, risicoprioritering, top-N, ranking op uitval/churn/risico, learning to rank met binaire labels — óók als de gebruiker het \"classificatie\" noemt maar het doel een gesorteerde lijst is. De ranking-benadering is methodologisch onderbouwd in Eegdeman et al. (2022) en wordt in de praktijk toegepast in de uitnodigingsregel van cedanl; daar blijkt dat sorteren op risicoscore bij beperkte capaciteit betere selecties oplevert dan classificatie met een vaste beslisgrens.",
+  "content_fingerprint": "052e7f9d9a32090a28a9b8e732b9073f4930f27a4fe4ca18e5123cd5582a621a"
+}

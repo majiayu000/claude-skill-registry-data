@@ -1,0 +1,37 @@
+{
+  "name": "antfu-upgrade-deps",
+  "repo": "antfu/skills",
+  "path": "skills/antfu-upgrade-deps/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/antfu/skills",
+  "dir_name": "antfu-upgrade-deps",
+  "downloaded_at": "2026-12-01T14:53:16.115383Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, quality=2",
+    "score": 2,
+    "runner_up": "quality",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "antfu",
+  "source_url": "https://github.com/antfu/skills/blob/main/skills/antfu-upgrade-deps/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/antfu/skills/blob/main/skills/antfu-upgrade-deps/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Upgrade the dependencies of the current project with taze, migrate code for major versions by reading their changelogs, dedupe the lockfile, verify tests, lint, and typecheck, then open a PR. Use when asked to upgrade, update, or bump dependencies."
+}

@@ -1,0 +1,38 @@
+{
+  "name": "craft-scoring",
+  "repo": "epoko77-ai/design-diversity",
+  "path": ".claude/skills/craft-scoring/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/epoko77-ai/design-diversity",
+  "dir_name": "craft-scoring",
+  "downloaded_at": "2026-12-01T16:05:01.834295Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: word, pptx",
+    "score": 2,
+    "runner_up": "ai-llm",
+    "runner_up_score": 1,
+    "signals": [
+      "word",
+      "pptx"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "epoko77-ai",
+  "source_url": "https://github.com/epoko77-ai/design-diversity/blob/main/.claude/skills/craft-scoring/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/epoko77-ai/design-diversity/blob/main/.claude/skills/craft-scoring/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "\"세련됨\"이라는 모호어를 렌더 산출물에서 실제로 판정 가능한 항목으로 분해해 채점하는 방법론 스킬. craft-qa 에이전트가 사용한다. 결정적 기계 검사(캔버스 규격·해시 신선도·대비·폰트 로드·그리드 스냅· 여백 토큰·차트 데이터잉크)를 먼저 돌리고, 기계가 못 잡는 광학 정렬·리듬만 시각 검수로 넘긴다. hard fail 항목은 점수와 무관하게 발행을 차단한다.",
+  "content_fingerprint": "08577a0b2f364912b1f619fb920ca395509a24ec2a9b4b3b0519dc46f2b93e3c"
+}

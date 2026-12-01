@@ -1,0 +1,37 @@
+{
+  "name": "component-review",
+  "repo": "davila7/claude-code-templates",
+  "path": "cloudflare-workers/mcp/skills/component-review/SKILL.md",
+  "github_branch": "main",
+  "category": "quality",
+  "source": "github.com/davila7/claude-code-templates",
+  "dir_name": "component-review",
+  "downloaded_at": "2026-12-01T15:46:59.782662Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "quality",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for quality: review, validate",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "review",
+      "validate"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "davila7",
+  "source_url": "https://github.com/davila7/claude-code-templates/blob/main/cloudflare-workers/mcp/skills/component-review/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/davila7/claude-code-templates/blob/main/cloudflare-workers/mcp/skills/component-review/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Review a Claude Code component (agent, command, skill, hook, MCP server config or setting) before sharing it or sending it to aitmpl.com. Use when the user asks to check, review or validate a component file or folder."
+}

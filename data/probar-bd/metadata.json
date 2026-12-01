@@ -1,0 +1,39 @@
+{
+  "name": "probar-bd",
+  "repo": "arielnoob24/Panaderia",
+  "path": ".claude/skills/probar-bd/SKILL.md",
+  "github_branch": "main",
+  "category": "data",
+  "source": "github.com/arielnoob24/Panaderia",
+  "dir_name": "probar-bd",
+  "downloaded_at": "2026-12-01T14:56:57.589386Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "data",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for data: data, sql, database",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "data",
+      "sql",
+      "database"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "arielnoob24",
+  "source_url": "https://github.com/arielnoob24/Panaderia/blob/main/.claude/skills/probar-bd/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/arielnoob24/Panaderia/blob/main/.claude/skills/probar-bd/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Prueba la base de datos de la panaderia (bd/BD_EL_TRADICIONAL.sql) sin PostgreSQL instalado - la ejecuta en PGlite, comprueba las reglas del modelo del plan (nombres ENTIDAD/ENT_Atributo, PK codigo, debiles, sin 1:1 ni herencia, todo conectado), que el catalogo coincida con data/productos.json, y los inserts que deben pasar y fallar. Usala despues de tocar el script de la base o data/productos.json, y antes de commitear.",
+  "content_fingerprint": "e5179a007f3ea249a4db948cc1e4b084fc809727b78fca26050bfb8be8ab0031"
+}

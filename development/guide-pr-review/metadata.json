@@ -1,0 +1,39 @@
+{
+  "name": "guide-pr-review",
+  "repo": "fcakyon/claude-codex-settings",
+  "path": "plugins/github-dev/skills/guide-pr-review/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/fcakyon/claude-codex-settings",
+  "dir_name": "guide-pr-review",
+  "downloaded_at": "2026-12-01T16:12:26.661098Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for development: dev, code, build, refactor",
+    "score": 4,
+    "runner_up": "design",
+    "runner_up_score": 2,
+    "signals": [
+      "dev",
+      "code",
+      "build",
+      "refactor"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "fcakyon",
+  "source_url": "https://github.com/fcakyon/claude-codex-settings/blob/main/plugins/github-dev/skills/guide-pr-review/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/fcakyon/claude-codex-settings/blob/main/plugins/github-dev/skills/guide-pr-review/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "This skill should be used when the user asks for a \"PR review guide\", \"PR walkthrough\", \"review map\", \"help me review this PR\", \"summarize what changed to review\", or explicitly invokes \"guide-pr-review\"."
+}

@@ -1,0 +1,38 @@
+{
+  "name": "explain-action",
+  "repo": "cheneeheng/ceh-claude-code-library",
+  "path": "plugins/standalone/ceh-every-session/skills/explain-action/SKILL.md",
+  "github_branch": "main",
+  "category": "context-management",
+  "source": "github.com/cheneeheng/ceh-claude-code-library",
+  "dir_name": "explain-action",
+  "downloaded_at": "2026-12-01T15:27:25.902501Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "context-management",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for context-management: context, compaction, memory",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "context",
+      "compaction",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "cheneeheng",
+  "source_url": "https://github.com/cheneeheng/ceh-claude-code-library/blob/main/plugins/standalone/ceh-every-session/skills/explain-action/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/cheneeheng/ceh-claude-code-library/blob/main/plugins/standalone/ceh-every-session/skills/explain-action/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Load this skill when the user asks why you did or did not do something this session: find the turn in the transcript, quote what applied and what you did, name the cause. Trigger on \"why didn't you use X\", \"why did you do that\". Not for a whole session (use ceh-session-learning:diagnose-session)."
+}

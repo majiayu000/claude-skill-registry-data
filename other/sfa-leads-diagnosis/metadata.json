@@ -1,0 +1,38 @@
+{
+  "name": "sfa-leads-diagnosis",
+  "repo": "fsxiaoke/sharecrm-cli-skills",
+  "path": "skills/sharecrm/references/sfa_leads_diagnosis/sfa-leads-diagnosis/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/fsxiaoke/sharecrm-cli-skills",
+  "dir_name": "sfa-leads-diagnosis",
+  "downloaded_at": "2026-12-01T16:20:02.859047Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-ml=2, bash=2",
+    "score": 2,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "ai",
+      "model"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "fsxiaoke",
+  "source_url": "https://github.com/fsxiaoke/sharecrm-cli-skills/blob/main/skills/sharecrm/references/sfa_leads_diagnosis/sfa-leads-diagnosis/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/fsxiaoke/sharecrm-cli-skills/blob/main/skills/sharecrm/references/sfa_leads_diagnosis/sfa-leads-diagnosis/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "当用户要求对线索（`LeadsObj`）做诊断、画像、风险识别或下一步跟进建议时使用。评分优先通过 `get_profile_score` CLI 查询，必要时回退 `sfa-leads-score`。如需生成 HTML 诊断报告，必须按本 skill 的串行流程渲染并保存诊断结果。不用于仅查字段或 knowhow、或非线索对象。",
+  "content_fingerprint": "823bfe09b684b1a8b952b5dcffe8be6019d4a058ea129d3421acb26cdfb51f71"
+}

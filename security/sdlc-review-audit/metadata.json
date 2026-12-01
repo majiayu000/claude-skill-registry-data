@@ -1,0 +1,38 @@
+{
+  "name": "sdlc-review-audit",
+  "repo": "backblaze-labs/b2-mcp",
+  "path": ".claude/skills/sdlc-review-audit/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/backblaze-labs/b2-mcp",
+  "dir_name": "sdlc-review-audit",
+  "downloaded_at": "2026-12-01T15:05:26.467726Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: security, auth, audit",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "security",
+      "auth",
+      "audit"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "backblaze-labs",
+  "source_url": "https://github.com/backblaze-labs/b2-mcp/blob/main/.claude/skills/sdlc-review-audit/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/backblaze-labs/b2-mcp/blob/main/.claude/skills/sdlc-review-audit/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Audit a repo against the code review adoption checklist (CLAUDE.md, REVIEW.md, PR and issue templates, CI and security checks, CODEOWNERS, branch protection, merge queue, evals, incident reviews) and report what is missing with the skill that fixes each gap. Use when asked to \"audit our review setup\", \"is this repo ready for the AI-native workflow\", \"what are we missing\", before rolling the workflow out to a new repo, or after an incident to see which layer was absent; also to fill in the 31-item Yes/No/N/A repo audit form."
+}

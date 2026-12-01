@@ -1,0 +1,38 @@
+{
+  "name": "music-lab",
+  "repo": "cateyephotos/agent-skills",
+  "path": "skills/music-lab/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/cateyephotos/agent-skills",
+  "dir_name": "music-lab",
+  "downloaded_at": "2026-12-01T15:23:29.381141Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-llm=2, analysis=2",
+    "score": 2,
+    "runner_up": "analysis",
+    "runner_up_score": 2,
+    "signals": [
+      "llm",
+      "prompt"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "cateyephotos",
+  "source_url": "https://github.com/cateyephotos/agent-skills/blob/main/skills/music-lab/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/cateyephotos/agent-skills/blob/main/skills/music-lab/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Self-improving music creation convergence loop for Horus persona. Generates audio from annotated lyrics + piano roll spec, analyzes with MIR tools, scores the delta between spec and output, re-quantizes prompts, and iterates until convergence. Thin orchestrator — ONE Python file of subprocess calls to existing skills.",
+  "content_fingerprint": "fb3c26cfa1c628fcb7fc350e0af1e86251d392b7359a63eda4be65c73ea8eff9"
+}

@@ -1,0 +1,37 @@
+{
+  "name": "surf-skill-run",
+  "repo": "eph5xx/surfskills.surf",
+  "path": ".agents/skills/surf-skill-run/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/eph5xx/surfskills.surf",
+  "dir_name": "surf-skill-run",
+  "downloaded_at": "2026-12-01T16:04:44.162661Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-llm=2, ai-ml=2",
+    "score": 2,
+    "runner_up": "ai-ml",
+    "runner_up_score": 2,
+    "signals": [
+      "ai",
+      "prompt"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "eph5xx",
+  "source_url": "https://github.com/eph5xx/surfskills.surf/blob/main/.agents/skills/surf-skill-run/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/eph5xx/surfskills.surf/blob/main/.agents/skills/surf-skill-run/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Step 3 of the surf-skill pipeline. Runs a card's demo task with the skill in a locked-down agy sandbox, checks the result with code and an AI reviewer, and writes run.json. Use when the surf-skill orchestrator launches the Run step for a card folder, or when asked to redo the run for one card."
+}

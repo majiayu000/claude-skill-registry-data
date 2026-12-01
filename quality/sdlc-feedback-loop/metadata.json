@@ -1,0 +1,38 @@
+{
+  "name": "sdlc-feedback-loop",
+  "repo": "backblaze-labs/b2-mcp",
+  "path": ".claude/skills/sdlc-feedback-loop/SKILL.md",
+  "github_branch": "main",
+  "category": "quality",
+  "source": "github.com/backblaze-labs/b2-mcp",
+  "dir_name": "sdlc-feedback-loop",
+  "downloaded_at": "2026-12-01T15:05:26.994640Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "quality",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for quality: quality, lint, review",
+    "score": 3,
+    "runner_up": "design",
+    "runner_up_score": 2,
+    "signals": [
+      "quality",
+      "lint",
+      "review"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "backblaze-labs",
+  "source_url": "https://github.com/backblaze-labs/b2-mcp/blob/main/.claude/skills/sdlc-feedback-loop/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/backblaze-labs/b2-mcp/blob/main/.claude/skills/sdlc-feedback-loop/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Give Claude a way to verify its own work (tests, build, lint, screenshot diff) and protect that check from being weakened. Use when starting implementation or a bug fix, when asked to \"set up verification\", \"fix this bug test-first\", or when Claude reports work done without proof; also for UI changes that need a visual check."
+}

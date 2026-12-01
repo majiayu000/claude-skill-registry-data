@@ -1,0 +1,39 @@
+{
+  "name": "sfa-journal-team-report",
+  "repo": "fsxiaoke/sharecrm-cli-skills",
+  "path": "skills/sharecrm/references/sfa_journal_team_report/sfa-journal-team-report/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/fsxiaoke/sharecrm-cli-skills",
+  "dir_name": "sfa-journal-team-report",
+  "downloaded_at": "2026-12-01T16:20:04.622150Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: excel, xlsx, markdown",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 1,
+    "signals": [
+      "excel",
+      "xlsx",
+      "markdown"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "fsxiaoke",
+  "source_url": "https://github.com/fsxiaoke/sharecrm-cli-skills/blob/main/skills/sharecrm/references/sfa_journal_team_report/sfa-journal-team-report/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/fsxiaoke/sharecrm-cli-skills/blob/main/skills/sharecrm/references/sfa_journal_team_report/sfa-journal-team-report/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "当销售管理者、销售主管、销售经理、销售总监明确需要查询或生成团队日报、团队周报、团队月报、团队销售周报、部门周报、区域周报、团队经营报表、团队 Pipeline 摘要、跨 AE 风险汇总、团队管理行动摘要，或要求将团队报表 Excel/xlsx 多页签转换为横向导航页签 HTML 时使用本技能。只有出现团队、部门、区域、销售经理/主管/总监、多个AE、下属、团队销售周报等团队管理信号时才优先命中。默认先输出 Markdown 正文，同时生成 HTML 自适应页面；用户只说“销售周报/本周销售周报/周日报/下周工作建议/html格式”且没有团队视角词时，转 `salesperson_personal_report`。只处理团队周期性报表产物；可以汇总 Pipeline 风险和管理建议，但不做独立管线预测、目标达成诊断或销售经理辅导方案。",
+  "content_fingerprint": "42dc4221ef93a6e48ea68429d1f6f78de83bdd1e673ec1145f30970bc24fc05e"
+}

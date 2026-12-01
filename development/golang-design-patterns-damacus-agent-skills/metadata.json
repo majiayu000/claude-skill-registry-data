@@ -1,0 +1,39 @@
+{
+  "name": "golang-design-patterns",
+  "repo": "damacus/agent-skills",
+  "path": "skills/golang-design-patterns/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/damacus/agent-skills",
+  "dir_name": "golang-design-patterns-damacus-agent-skills",
+  "downloaded_at": "2026-12-01T15:42:57.511869Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for development: code, build, compile, refactor",
+    "score": 4,
+    "runner_up": "context-management",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build",
+      "compile",
+      "refactor"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "damacus",
+  "source_url": "https://github.com/damacus/agent-skills/blob/main/skills/golang-design-patterns/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/damacus/agent-skills/blob/main/skills/golang-design-patterns/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Idiomatic Golang design patterns \u2014 functional options, constructor APIs, `init()` and global-state avoidance, enums, panic vs error decisions, resource management and lifecycle, graceful shutdown, timeouts and retries, streaming and iterators, and architecture styles (clean, hexagonal, DDD, flat). Apply when choosing between architectural patterns, implementing functional options, designing constructor APIs, setting up graceful shutdown, applying resilience patterns, or asking which idiomatic Go pattern fits a specific problem. Not for wiring a DI container or comparing DI libraries (\u2192 See `samber/cc-skills-golang@golang-dependency-injection` skill), nor for error wrapping, `errors.Is`/`As`, or logging mechanics (\u2192 See `samber/cc-skills-golang@golang-error-handling` skill)."
+}

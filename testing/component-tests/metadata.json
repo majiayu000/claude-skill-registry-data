@@ -1,0 +1,38 @@
+{
+  "name": "component-tests",
+  "repo": "danie2022157-ui/onethy-code",
+  "path": ".opencode/skills/component-tests/SKILL.md",
+  "github_branch": "main",
+  "category": "testing",
+  "source": "github.com/danie2022157-ui/onethy-code",
+  "dir_name": "component-tests",
+  "downloaded_at": "2026-12-01T15:43:32.224814Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "testing",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for testing: test, e2e, playwright",
+    "score": 3,
+    "runner_up": "creative",
+    "runner_up_score": 2,
+    "signals": [
+      "test",
+      "e2e",
+      "playwright"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "danie2022157-ui",
+  "source_url": "https://github.com/danie2022157-ui/onethy-code/blob/main/.opencode/skills/component-tests/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/danie2022157-ui/onethy-code/blob/main/.opencode/skills/component-tests/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when writing, changing, debugging, or reviewing the Playwright component tests that mount stories. That covers specs in packages/app/component-tests or packages/session-ui/component-tests, `*.fixture.tsx` files there or beside source (such as packages/gui-plugins/src/browser/panel.fixture.tsx), the stories they mount, and the shared harness in packages/stories (playwright/config.ts, playwright/story.ts, vite.config.ts, src/frame.tsx, src/index-plugin.ts, mocks). Also use when a component test is flaky, passed on retry, or fails with \"Execution context was destroyed\", \"Failed to fetch dynamically imported module\", or `#story-root` hidden. Covers mount args, source modules imported by URL, Vite dependency pre-bundling and reloads, a cold vs warm story server, mobile drawers, geometry, and checks before pushing."
+}

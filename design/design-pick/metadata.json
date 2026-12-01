@@ -1,0 +1,39 @@
+{
+  "name": "design-pick",
+  "repo": "epoko77-ai/design-diversity",
+  "path": "skills/design-pick/SKILL.md",
+  "github_branch": "main",
+  "category": "design",
+  "source": "github.com/epoko77-ai/design-diversity",
+  "dir_name": "design-pick",
+  "downloaded_at": "2026-12-01T16:05:01.635128Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "design",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for design: design, ui, css",
+    "score": 3,
+    "runner_up": "ai-llm",
+    "runner_up_score": 1,
+    "signals": [
+      "design",
+      "ui",
+      "css"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "epoko77-ai",
+  "source_url": "https://github.com/epoko77-ai/design-diversity/blob/main/skills/design-pick/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/epoko77-ai/design-diversity/blob/main/skills/design-pick/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Claude로 PPT·발표자료나 웹사이트를 만들 때, AI 기본 미감(보라 그라디언트·둥근 카드·천편일률)으로 수렴하지 않도록 100가지 검증된 디자인 스타일 팩 중 하나를 골라 그 명세대로 생성하게 하는 스킬. 사용자가 \"PPT/슬라이드/덱/발표자료\" 또는 \"웹사이트/랜딩페이지/UI\"를 만들어 달라고 하면서 \"디자인 팩\", \"특정 스타일로\", \"다양하게\", \"뻔하지 않게\", \"고급스럽게\", \"○○ 느낌으로\", \"design-pick\" 을 언급하거나, 팩 슬러그(예: web-swiss-grid, ppt-mckinsey-ghost-deck)를 직접 지정하면 반드시 이 스킬을 사용한다. 무슨 느낌인지 말하면 어울리는 팩 2~3개를 추천하고, 사용자가 고른 팩의 정밀 디자인 명세를 적용해 결과물을 생성한다. 후속으로 \"다른 팩으로\", \"팩 바꿔\", \"추천 다시\"도 이 스킬.\n단순 텍스트 작성·요약은 이 스킬을 쓰지 않는다 — 디자인 결과물(슬라이드/웹페이지) 생성에만 쓴다.",
+  "content_fingerprint": "3b4af7b63cf03d919b03210eb8b8114743764251b7c93a4b030ceedf6df04450"
+}

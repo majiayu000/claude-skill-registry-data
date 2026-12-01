@@ -1,0 +1,37 @@
+{
+  "name": "generate",
+  "repo": "blotato/contentskills",
+  "path": "skills/generate/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/blotato/contentskills",
+  "dir_name": "generate-blotato-contentskills",
+  "downloaded_at": "2026-12-01T15:13:39.338881Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-llm=2, ai-ml=2",
+    "score": 2,
+    "runner_up": "ai-ml",
+    "runner_up_score": 2,
+    "signals": [
+      "ai",
+      "prompt"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "blotato",
+  "source_url": "https://github.com/blotato/contentskills/blob/main/skills/generate/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/blotato/contentskills/blob/main/skills/generate/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "AI-generated footage (image-to-video through kie.ai, a paid service); for a narrated or edited video rendered free on this computer use make-video instead. Generate faceless video content cheaply and consistently. Draft a still on a cheap model, run a pre-animate quality check, then animate the approved still through kie.ai, always routing to the lowest cost model. Enforces a running spend cap with a cost ledger, applies reusable style and character presets so a whole channel stays consistent, and outputs a publish-ready clip that hands off to Blotato for scheduling. Triggers on /generate, generate image, generate video, make a POV clip, animate this."
+}

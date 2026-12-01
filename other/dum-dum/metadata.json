@@ -1,0 +1,38 @@
+{
+  "name": "dum-dum",
+  "repo": "cateyephotos/agent-skills",
+  "path": "skills/dum-dum/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/cateyephotos/agent-skills",
+  "dir_name": "dum-dum",
+  "downloaded_at": "2026-12-01T15:23:26.391134Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: data=2, performance=2",
+    "score": 2,
+    "runner_up": "performance",
+    "runner_up_score": 2,
+    "signals": [
+      "data",
+      "visualization"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "cateyephotos",
+  "source_url": "https://github.com/cateyephotos/agent-skills/blob/main/skills/dum-dum/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/cateyephotos/agent-skills/blob/main/skills/dum-dum/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Model integrity monitor. Detects LLM quality degradation via active probes (NIAH, SKILL.md extraction) and passive signals (hook denials, transcript corrections, duplicate reads). CUSUM drift detection on quality time series. D3 dashboard for visualization.",
+  "content_fingerprint": "acd41f91c61c4a852fb0d906ed650d002a61a81ee1421eefb4699ff7cfc41edf"
+}

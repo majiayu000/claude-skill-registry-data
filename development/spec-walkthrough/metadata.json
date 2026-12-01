@@ -1,0 +1,38 @@
+{
+  "name": "spec-walkthrough",
+  "repo": "benjaminthomas/spec-driven-dev",
+  "path": "plugin/skills/spec-walkthrough/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/benjaminthomas/spec-driven-dev",
+  "dir_name": "spec-walkthrough",
+  "downloaded_at": "2026-12-01T15:08:40.765951Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: dev, code, build",
+    "score": 3,
+    "runner_up": "context-management",
+    "runner_up_score": 2,
+    "signals": [
+      "dev",
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "benjaminthomas",
+  "source_url": "https://github.com/benjaminthomas/spec-driven-dev/blob/main/plugin/skills/spec-walkthrough/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/benjaminthomas/spec-driven-dev/blob/main/plugin/skills/spec-walkthrough/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Write a short reading guide for the person who will review and approve a finished change: what to read first and why, which code delivers each requirement, what verify and review already proved (with links), and what still needs human eyes. Built only from the spec's saved files and git, never from memory of building the change. Use after spec-checkpoint, before or after spec-ship, when the user says \"walk me through this change\", \"how should I review this PR\", \"reviewer guide\", \"where do I start reading this branch\", or \"/spec-walkthrough\". Works on any branch, commit range or pull request, with or without a spec, in any language. Does not hunt for bugs (that is spec-review) and never posts to a PR or chat without a yes on the exact text."
+}

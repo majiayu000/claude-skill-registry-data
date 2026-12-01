@@ -1,0 +1,40 @@
+{
+  "name": "dependabot-triage",
+  "repo": "cedanl/.github",
+  "path": ".claude/skills/dependabot-triage/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/cedanl/.github",
+  "dir_name": "dependabot-triage",
+  "downloaded_at": "2026-12-01T15:24:45.758947Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for security: security, auth, vulnerability, audit",
+    "score": 4,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "security",
+      "auth",
+      "vulnerability",
+      "audit"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "cedanl",
+  "source_url": "https://github.com/cedanl/.github/blob/main/.claude/skills/dependabot-triage/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/cedanl/.github/blob/main/.claude/skills/dependabot-triage/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Triage en ruim openstaande dependency-CVE-alerts op in een CEDA-repo (GitHub Dependabot óf GitLab Dependency Scanning). Dedupliceert het opgeblazen aantal alerts naar unieke packages, scheidt directe van transitieve deps, bumpt ze via de lockfile, verifieert de tests, en fixt de config-oorzaak (verkeerde ecosystem) zodat alerts niet blijven oplopen. Gebruik wanneer een repo een stapel open dependency-/CVE-alerts heeft, of wanneer iemand vraagt \"waarom staan er zoveel Dependabot-meldingen open\". Zusje van gate (die gaat over Sonar/CodeQL quality gates; deze over dependency-alerts).",
+  "content_fingerprint": "8dcd66b03da58aea79d2ad6e269b6a6c89ca315b66a928c616c373ce815311fa"
+}

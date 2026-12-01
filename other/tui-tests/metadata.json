@@ -1,0 +1,37 @@
+{
+  "name": "tui-tests",
+  "repo": "danie2022157-ui/onethy-code",
+  "path": ".opencode/skills/tui-tests/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/danie2022157-ui/onethy-code",
+  "dir_name": "tui-tests",
+  "downloaded_at": "2026-12-01T15:43:31.651382Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, productivity=2",
+    "score": 2,
+    "runner_up": "productivity",
+    "runner_up_score": 2,
+    "signals": [
+      "dev",
+      "code"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "danie2022157-ui",
+  "source_url": "https://github.com/danie2022157-ui/onethy-code/blob/main/.opencode/skills/tui-tests/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/danie2022157-ui/onethy-code/blob/main/.opencode/skills/tui-tests/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when writing, fixing, or reviewing tests that render OpenTUI (testRender, createTestRenderer, createAppFixture) in packages/tui or packages/cli. Covers frame waits (waitForFrame, waitFor, waitForVisualIdle, flush), started vs non-started renderers, injected clocks, mock keyboard and mouse input, terminal sizes, cleanup and shared paths, and the 30s budget. Also use when a TUI test fails with \"Timed out waiting for frame predicate after N passes\", or when a tui test file is slow. For cli subprocess and service tests, use the unit-tests skill."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "spec-quick",
+  "repo": "benjaminthomas/spec-driven-dev",
+  "path": "plugin/skills/spec-quick/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/benjaminthomas/spec-driven-dev",
+  "dir_name": "spec-quick",
+  "downloaded_at": "2026-12-01T15:08:40.425074Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: data=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "data",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "benjaminthomas",
+  "source_url": "https://github.com/benjaminthomas/spec-driven-dev/blob/main/plugin/skills/spec-quick/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/benjaminthomas/spec-driven-dev/blob/main/plugin/skills/spec-quick/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Quick lane for small, low-risk changes (a one-line bug fix, a copy change or a config change). It checks that the change fits the lane, writes a short spec (1-3 criteria, files and a test), writes a failing test first, makes the fix, then runs spec-verify, spec-review and spec-checkpoint, stopping at any failure. Anything bigger or riskier moves to the full pipeline. Use when the user says \"quick fix\", \"small change\", \"just fix this typo\", \"quick lane\", \"/spec-quick\", or when spec-investigate or spec-create suggests it. Does not push (offers spec-ship)."
+}

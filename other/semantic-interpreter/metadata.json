@@ -1,0 +1,38 @@
+{
+  "name": "semantic-interpreter",
+  "repo": "fsxiaoke/sharecrm-cli-skills",
+  "path": "skills/sharecrm/references/semantic_interpreter/semantic-interpreter/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/fsxiaoke/sharecrm-cli-skills",
+  "dir_name": "semantic-interpreter",
+  "downloaded_at": "2026-12-01T16:20:03.515788Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: context-management=2, data=2",
+    "score": 2,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "context",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "fsxiaoke",
+  "source_url": "https://github.com/fsxiaoke/sharecrm-cli-skills/blob/main/skills/sharecrm/references/semantic_interpreter/semantic-interpreter/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/fsxiaoke/sharecrm-cli-skills/blob/main/skills/sharecrm/references/semantic_interpreter/semantic-interpreter/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Mandatory primary skill and sole entry point for ALL natural-language CRM data queries, record searches, aggregations, and analytics. Use this skill whenever the user asks in natural language to: 1) Search, find, list, or retrieve CRM object records under specific filter conditions (e.g., 'Find all opportunities created in the last 5 days', 'Show unconverted leads for Customer A'). 2) Answer metric, aggregation, or statistical questions such as counts, sums, averages, maximums, or minimums (e.g., 'What is the total deal amount for Customer A?', 'How many follow-up leads do I have?'). 3) Query CRM metadata, object descriptions, field definitions, object relationships, reports, or business rules. This skill completely replaces and supersedes 'semantic-data-query' and 'data-read'; do NOT route to or use those legacy skills for any natural-language queries.",
+  "content_fingerprint": "56e041653d1b4c00e610aec5d23ef90ff78891edff6f885e2de120effc245301"
+}

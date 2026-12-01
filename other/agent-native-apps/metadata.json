@@ -1,0 +1,37 @@
+{
+  "name": "agent-native-apps",
+  "repo": "broomva/skills",
+  "path": "skills/tooling/agent-native-apps/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/broomva/skills",
+  "dir_name": "agent-native-apps",
+  "downloaded_at": "2026-12-01T15:17:01.544421Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: agent=2, bash=2",
+    "score": 2,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "agent",
+      "agentic"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "broomva",
+  "source_url": "https://github.com/broomva/skills/blob/main/skills/tooling/agent-native-apps/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/broomva/skills/blob/main/skills/tooling/agent-native-apps/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Build an agent-native app \u2014 a small web app installed as its own macOS app (Dock icon, menu bar, Cmd-Tab) with an agent wired into it that can use native features and rewrite the app itself. Uses Electron app shims for the window and a T3 Code thread, Claude Code or Codex as the app's agent. Ships a host kit, a scaffold, a validator and an end-to-end check. USE WHEN the user wants to turn an idea or a web page into an installed desktop app with an agent inside, asks for an agentic or agent-native app, wants a Dock or menu-bar tool backed by T3, or asks how Claude's Install as app works and how to build the same thing. NOT FOR ordinary web apps or PWAs, Windows or Linux desktop apps, mobile apps, or packaging an app for distribution."
+}

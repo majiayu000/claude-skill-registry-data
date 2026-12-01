@@ -1,0 +1,39 @@
+{
+  "name": "csharp-14",
+  "repo": "codehepta/net10-skills",
+  "path": "plugins/net10-core/skills/csharp-14/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/codehepta/net10-skills",
+  "dir_name": "csharp-14",
+  "downloaded_at": "2026-12-01T15:34:21.276181Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: build, compile, refactor",
+    "score": 3,
+    "runner_up": "ai-ml",
+    "runner_up_score": 1,
+    "signals": [
+      "build",
+      "compile",
+      "refactor"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "codehepta",
+  "source_url": "https://github.com/codehepta/net10-skills/blob/main/plugins/net10-core/skills/csharp-14/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/codehepta/net10-skills/blob/main/plugins/net10-core/skills/csharp-14/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when writing or reviewing C# in a project that targets net10.0 (C# 14 by default), or when choosing LangVersion: extension members/extension blocks, extension properties, the `field` keyword, null-conditional assignment, partial constructors/events, user-defined compound assignment operators, first-class span conversions, and modeling a closed set of cases (\"discriminated union\", \"one of several types\", exhaustive switch) without C# 15 unions. USE FOR: \"extension property\", \"extension block\", \"static extension\", \"field keyword\", \"backing field\", \"?.= assignment\", \"union type\", \"closed hierarchy\", \"OneOf\", \"exhaustive switch\", \"CS8509\", \"CS9258\", \"LangVersion latest\", \"LangVersion preview\", \"C# 15\". DO NOT USE FOR: projects targeting net11.0 or later (C# 15 unions and closed classes are real there), F# discriminated unions, or behavior-preserving refactors (use csharp-refactoring).",
+  "content_fingerprint": "c8bce159a011c4bb47a5cebfe5d728173f4fb970235333297256ec6eae9fe273"
+}

@@ -1,0 +1,39 @@
+{
+  "name": "fusionauth-to-descope",
+  "repo": "descope/skills",
+  "path": "skills/fusionauth-to-descope/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/descope/skills",
+  "dir_name": "fusionauth-to-descope",
+  "downloaded_at": "2026-12-01T15:49:12.950898Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: devops=4, integration=4",
+    "score": 4,
+    "runner_up": "integration",
+    "runner_up_score": 4,
+    "signals": [
+      "docker",
+      "kubernetes",
+      "infra",
+      "infrastructure"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "descope",
+  "source_url": "https://github.com/descope/skills/blob/main/skills/fusionauth-to-descope/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/descope/skills/blob/main/skills/fusionauth-to-descope/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use this skill whenever anyone asks about migrating from FusionAuth to Descope \u2014 whether they're a developer doing it themselves or a technical lead evaluating the move. Triggers on: \"how do I migrate from FusionAuth\", \"replace FusionAuth with Descope\", \"we're moving off FusionAuth\", \"FusionAuth to Descope\", \"switch from FusionAuth\", \"our app uses @fusionauth/react-sdk / @fusionauth/typescript-client / next-auth with the FusionAuth provider / a self-hosted FusionAuth instance / FusionAuth Cloud and we want to use Descope instead\", or any question about FusionAuth features (tenants, applications, registrations, application roles, groups, hosted login pages and themes, lambdas, webhooks, identity providers, connectors, entity management, MFA, passkeys, SCIM, Kickstart, password hash export) in the context of Descope. Works for any language or framework with a Descope SDK. Always use this skill before producing migration guidance \u2014 do not rely on memory alone."
+}

@@ -1,0 +1,39 @@
+{
+  "name": "godot-distiller",
+  "repo": "fmoris/DBVR",
+  "path": ".agents/skills/godot-distiller/SKILL.md",
+  "github_branch": "main",
+  "category": "gaming",
+  "source": "github.com/fmoris/DBVR",
+  "dir_name": "godot-distiller",
+  "downloaded_at": "2026-12-01T16:16:51.114371Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "gaming",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for gaming: game, gameplay, godot",
+    "score": 3,
+    "runner_up": "design",
+    "runner_up_score": 2,
+    "signals": [
+      "game",
+      "gameplay",
+      "godot"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "fmoris",
+  "source_url": "https://github.com/fmoris/DBVR/blob/main/.agents/skills/godot-distiller/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/fmoris/DBVR/blob/main/.agents/skills/godot-distiller/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Requirements Distiller — takes complex game design documents (GDDs, PRDs, feature lists)\nand produces a scoped, single-session build plan that the builder can actually deliver.\nPrevents scope explosion by identifying the core gameplay loop and stripping everything else.\nTriggers on: \"distill\", \"scope\", \"session plan\", or when the builder detects complex multi-doc input.",
+  "content_fingerprint": "00f85eba488684cb6982a5e342a67f80091fc33a494cc02673d0e2ab6b4b1325"
+}

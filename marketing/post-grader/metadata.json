@@ -1,0 +1,39 @@
+{
+  "name": "post-grader",
+  "repo": "blotato/contentskills",
+  "path": "skills/post-grader/SKILL.md",
+  "github_branch": "main",
+  "category": "marketing",
+  "source": "github.com/blotato/contentskills",
+  "dir_name": "post-grader",
+  "downloaded_at": "2026-12-01T15:13:39.871683Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "marketing",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for marketing: marketing, content, social, brand",
+    "score": 4,
+    "runner_up": "ai-llm",
+    "runner_up_score": 1,
+    "signals": [
+      "marketing",
+      "content",
+      "social",
+      "brand"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "blotato",
+  "source_url": "https://github.com/blotato/contentskills/blob/main/skills/post-grader/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/blotato/contentskills/blob/main/skills/post-grader/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Grade a social media post for VIRALITY. Scores hook strength (50% \u2014 most critical), curiosity, emotional charge, share-worthiness, voice match, polarity, and platform fit. Returns a score out of 10, a scorecard, and the top 3 fixes ranked by impact. Auto-invoked by post-writer; usable standalone when a user pastes their own draft and asks \"is this good?\" or \"grade this post.\""
+}

@@ -1,0 +1,38 @@
+{
+  "name": "unit-tests",
+  "repo": "danie2022157-ui/onethy-code",
+  "path": ".opencode/skills/unit-tests/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/danie2022157-ui/onethy-code",
+  "dir_name": "unit-tests-danie2022157-ui-onethy-code",
+  "downloaded_at": "2026-12-01T15:43:31.813587Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=3, testing=3",
+    "score": 3,
+    "runner_up": "testing",
+    "runner_up_score": 3,
+    "signals": [
+      "shell",
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "danie2022157-ui",
+  "source_url": "https://github.com/danie2022157-ui/onethy-code/blob/main/.opencode/skills/unit-tests/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/danie2022157-ui/onethy-code/blob/main/.opencode/skills/unit-tests/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when writing, reviewing, speeding up, or fixing a flaky `bun test` unit test in any package (core, cli, server, ai, codemode, util, client, sdk, plugin, http-recorder, merman, app src and test-browser, desktop, gui-plugins, ui, session-ui, latex, ...), except OpenTUI renderer tests (see tui-tests). Also use when a test \"timed out after 5000ms\" on Windows CI, fails only on Windows, when the unit job is slow, when adding cli subprocess or service tests, or when adding a package's test task to turbo.json. Covers controlling time instead of sleeping, per-test timeouts, process and git spawn cost on Windows, Windows-only failures, temp dirs and process state, leaks between files, and reading CI timeouts."
+}

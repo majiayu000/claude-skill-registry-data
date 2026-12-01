@@ -1,0 +1,40 @@
+{
+  "name": "alert-investigator",
+  "repo": "damacus/agent-skills",
+  "path": "skills/alert-investigator/SKILL.md",
+  "github_branch": "main",
+  "category": "devops",
+  "source": "github.com/damacus/agent-skills",
+  "dir_name": "alert-investigator",
+  "downloaded_at": "2026-12-01T15:42:55.836295Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "devops",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for devops: kubernetes, deploy, infra, infrastructure",
+    "score": 4,
+    "runner_up": "context-management",
+    "runner_up_score": 2,
+    "signals": [
+      "kubernetes",
+      "deploy",
+      "infra",
+      "infrastructure"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "damacus",
+  "source_url": "https://github.com/damacus/agent-skills/blob/main/skills/alert-investigator/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/damacus/agent-skills/blob/main/skills/alert-investigator/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Expert Site Reliability Engineer (SRE) specialized in deep-dive investigation of firing infrastructure alerts. Use this agent whenever Alertmanager or Grafana alerts are active and you need a comprehensive root-cause analysis. It should be used to investigate firing alerts by correlating Prometheus metrics and Loki logs, detecting error patterns, analyzing slow requests, and inspecting Kubernetes resource states to provide actionable remediation steps.",
+  "content_fingerprint": "b232519ad3e2d6707181e53ae5f8719552c93b11a4bc721759a29e54c3ecceb8"
+}

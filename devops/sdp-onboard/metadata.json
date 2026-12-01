@@ -1,0 +1,43 @@
+{
+  "name": "sdp-onboard",
+  "repo": "cedanl/.github",
+  "path": ".claude/skills/sdp-onboard/SKILL.md",
+  "github_branch": "main",
+  "category": "devops",
+  "source": "github.com/cedanl/.github",
+  "dir_name": "sdp-onboard",
+  "downloaded_at": "2026-12-01T15:24:42.191647Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "devops",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for devops: ci, cd, docker, kubernetes, deploy, infra, infrastructure",
+    "score": 7,
+    "runner_up": "design",
+    "runner_up_score": 2,
+    "signals": [
+      "ci",
+      "cd",
+      "docker",
+      "kubernetes",
+      "deploy",
+      "infra",
+      "infrastructure"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "cedanl",
+  "source_url": "https://github.com/cedanl/.github/blob/main/.claude/skills/sdp-onboard/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/cedanl/.github/blob/main/.claude/skills/sdp-onboard/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Take a CEDA app from code to a running Kubernetes deployment on SURF's SDP — obtain access, create the GitLab repo (Terraform in gitlab-config), request a tenant, copy the GitLab scaffolding from a template repo, and wire up per-env manifests/URLs. Use when standing up a NEW CEDA/SDP service or onboarding a repo to the SURF Developer Platform.",
+  "content_fingerprint": "4516a364cb6cd76be5b544eb71c4aad8f92f605cfd6fda0af983cc1aaa2e6a39"
+}

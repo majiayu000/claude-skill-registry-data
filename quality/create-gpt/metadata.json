@@ -1,0 +1,39 @@
+{
+  "name": "create-gpt",
+  "repo": "cateyephotos/agent-skills",
+  "path": "skills/create-gpt/SKILL.md",
+  "github_branch": "main",
+  "category": "quality",
+  "source": "github.com/cateyephotos/agent-skills",
+  "dir_name": "create-gpt",
+  "downloaded_at": "2026-12-01T15:23:32.513492Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "quality",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for quality: quality, review, validate",
+    "score": 3,
+    "runner_up": "ai-ml",
+    "runner_up_score": 2,
+    "signals": [
+      "quality",
+      "review",
+      "validate"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "cateyephotos",
+  "source_url": "https://github.com/cateyephotos/agent-skills/blob/main/skills/create-gpt/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/cateyephotos/agent-skills/blob/main/skills/create-gpt/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Train task-specific small GPTs (0.5B-1.7B) for Tier 1.5 inference. Supports QLoRA SFT, GRPO with pluggable rewards, Karpathy microgpt from-scratch training, Optuna HP search, iterative self-improvement with holdout gates, and GGUF export for production inference.",
+  "content_fingerprint": "428a4f1bd31b22ce1771a5d671d5701cf9cf12ef40c1d4b6ed53c6c8765ab73d"
+}

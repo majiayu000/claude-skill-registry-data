@@ -1,0 +1,38 @@
+{
+  "name": "sdlc-harness-translate",
+  "repo": "backblaze-labs/b2-mcp",
+  "path": ".claude/skills/sdlc-harness-translate/SKILL.md",
+  "github_branch": "main",
+  "category": "quality",
+  "source": "github.com/backblaze-labs/b2-mcp",
+  "dir_name": "sdlc-harness-translate",
+  "downloaded_at": "2026-12-01T15:05:27.699219Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "quality",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for quality: quality, lint, review",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "quality",
+      "lint",
+      "review"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "backblaze-labs",
+  "source_url": "https://github.com/backblaze-labs/b2-mcp/blob/main/.claude/skills/sdlc-harness-translate/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/backblaze-labs/b2-mcp/blob/main/.claude/skills/sdlc-harness-translate/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Translate a repo or artifact between the AI-native SDLC playbook convention (CLAUDE.md, intent/<slug>/intent.md+spec.md+plan.md, skills, hooks, REVIEW.md) and the harness-engineering convention (AGENTS.md map, docs/ system of record with product-specs, design-docs, exec-plans, ARCHITECTURE.md, layer linters, garbage-collection jobs), in either direction. Use when asked to \"convert this repo to the harness layout\", \"adopt the playbook in our harness repo\", \"map AGENTS.md to CLAUDE.md\", or to compare the two approaches."
+}

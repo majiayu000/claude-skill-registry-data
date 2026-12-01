@@ -1,0 +1,37 @@
+{
+  "name": "triage-prs",
+  "repo": "fcakyon/claude-codex-settings",
+  "path": "plugins/github-dev/skills/triage-prs/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/fcakyon/claude-codex-settings",
+  "dir_name": "triage-prs-fcakyon-claude-codex-setting",
+  "downloaded_at": "2026-12-01T16:12:26.121438Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, forensics=2",
+    "score": 2,
+    "runner_up": "forensics",
+    "runner_up_score": 2,
+    "signals": [
+      "dev",
+      "code"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "fcakyon",
+  "source_url": "https://github.com/fcakyon/claude-codex-settings/blob/main/plugins/github-dev/skills/triage-prs/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/fcakyon/claude-codex-settings/blob/main/plugins/github-dev/skills/triage-prs/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "This skill should be used when the user asks to \"triage PRs\", \"triage contributions\", \"check PR queue\", \"review incoming PRs\", \"close invalid PRs\", or explicitly invokes \"triage-prs\"."
+}

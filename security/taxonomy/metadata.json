@@ -1,0 +1,41 @@
+{
+  "name": "taxonomy",
+  "repo": "cateyephotos/agent-skills",
+  "path": "skills/taxonomy/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/cateyephotos/agent-skills",
+  "dir_name": "taxonomy",
+  "downloaded_at": "2026-12-01T15:23:27.891831Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for security: security, auth, vulnerability, audit, pentest",
+    "score": 5,
+    "runner_up": "development",
+    "runner_up_score": 3,
+    "signals": [
+      "security",
+      "auth",
+      "vulnerability",
+      "audit",
+      "pentest"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "cateyephotos",
+  "source_url": "https://github.com/cateyephotos/agent-skills/blob/main/skills/taxonomy/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/cateyephotos/agent-skills/blob/main/skills/taxonomy/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Extract Federated Taxonomy tags from text for multi-hop graph traversal. Mind tags (8 tactical: Detect/Evade/Exploit/Harden/Isolate/Model/Persist/Restore), Heart tags (5 emotional: anger/fear/joy/sadness/trust), Intent tags (8 interaction: Navigate/Expand/Filter/Analyze/Compare/Trace/Layout/Persist), and collection-specific tags. Multi-hop traversal uses grounded MITRE taxonomy (CWE pillars, CAPEC, ATT&CK) instead of LLM-generated bridge attributes (removed 2026-03-21).",
+  "content_fingerprint": "dc706ff4d159b24b72f9a919601ff42eb51ebe390857d9f9cb7b01a8051a2cbd"
+}

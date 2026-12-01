@@ -1,0 +1,37 @@
+{
+  "name": "harden",
+  "repo": "duthaho/skillhub",
+  "path": ".claude/skills/harden/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/duthaho/skillhub",
+  "dir_name": "harden-duthaho-skillhub",
+  "downloaded_at": "2026-12-01T15:59:01.575063Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: context-management=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "context",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "duthaho",
+  "source_url": "https://github.com/duthaho/skillhub/blob/main/.claude/skills/harden/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/duthaho/skillhub/blob/main/.claude/skills/harden/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Production-readiness audit for implemented code \u2014 five named failure modes, each finding paired with the pattern that prevents it. Audits code in context (a file, directory, or diff) for: silent error swallowing, missing observability at trust boundaries, infrastructure coupling in domain logic, no resilience at external calls (timeout/retry/circuit-breaker), and missing input validation at entry points. Every recommendation names the failure it prevents, not just the pattern to apply. Findings are BLOCK (ship-stopper) or ADVISE (before first traffic). Persists gap history in out/harden/tracker.md so repeat runs open with what changed and flag recurring issues. Use when code works but needs to be production-grade \u2014 e.g. \"/harden\", \"/harden src/orders/\", \"/harden the new auth module\", \"make this feature enterprise-grade\", \"is my code production-ready\". For structural refactoring use refactor; for shipping verification use done."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "surf-skill",
+  "repo": "eph5xx/surfskills.surf",
+  "path": ".agents/skills/surf-skill/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/eph5xx/surfskills.surf",
+  "dir_name": "surf-skill",
+  "downloaded_at": "2026-12-01T16:04:44.503259Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: agent=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "agent",
+      "sub-agent"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "eph5xx",
+  "source_url": "https://github.com/eph5xx/surfskills.surf/blob/main/.agents/skills/surf-skill/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/eph5xx/surfskills.surf/blob/main/.agents/skills/surf-skill/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Builds a batch of \"skill of the day\" cards for surfskills.surf, end to end, and stops at the first problem for the owner to look at. Picks a never-featured skill, plans and runs a demo task in a locked-down agent sandbox, writes the card text, makes the preview video, and publishes the card with its date. Use when asked to build skill-of-the-day cards, fill the upcoming days, or run the card pipeline."
+}

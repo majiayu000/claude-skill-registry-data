@@ -1,0 +1,38 @@
+{
+  "name": "hard-news",
+  "repo": "damacus/agent-skills",
+  "path": "skills/hard-news/SKILL.md",
+  "github_branch": "main",
+  "category": "forensics",
+  "source": "github.com/damacus/agent-skills",
+  "dir_name": "hard-news",
+  "downloaded_at": "2026-12-01T15:42:49.760109Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "forensics",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for forensics: incident, evidence",
+    "score": 2,
+    "runner_up": "communication",
+    "runner_up_score": 1,
+    "signals": [
+      "incident",
+      "evidence"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "damacus",
+  "source_url": "https://github.com/damacus/agent-skills/blob/main/skills/hard-news/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/damacus/agent-skills/blob/main/skills/hard-news/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Prepare difficult technical or delivery news for a client, stakeholder, or team. Use for delays, incidents, security findings, cost changes, failed approaches, or other conversations where clarity and trust matter.",
+  "content_fingerprint": "8e28ec331fa05720ddbf9543fe171a2a93c015c212f9dcdbcb73794690a842f8"
+}

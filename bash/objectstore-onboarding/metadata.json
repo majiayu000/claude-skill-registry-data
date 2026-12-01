@@ -1,0 +1,39 @@
+{
+  "name": "objectstore-onboarding",
+  "repo": "cedanl/.github",
+  "path": ".claude/skills/objectstore-onboarding/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/cedanl/.github",
+  "dir_name": "objectstore-onboarding",
+  "downloaded_at": "2026-12-01T15:24:50.131661Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, shell, cli",
+    "score": 3,
+    "runner_up": "communication",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "shell",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "cedanl",
+  "source_url": "https://github.com/cedanl/.github/blob/main/.claude/skills/objectstore-onboarding/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/cedanl/.github/blob/main/.claude/skills/objectstore-onboarding/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Take a user from \"granted access\" to a least-privilege setup on the SURF Object Store (Ceph RGW, S3 at objectstore.surf.nl); detect account type, configure aws-cli, split root and non-root profiles, verify S3 access. Use when onboarding to Object Store, setting up aws profiles for objectstore.surf.nl, or debugging a login 401/AccessDenied. LET OP — MinIO on SDP is `surf-sdp-operations`.",
+  "content_fingerprint": "dbaa5cb98add187c2a735c993351fb2d6d899b8458cd6908d64bdb7a6b2e84da"
+}

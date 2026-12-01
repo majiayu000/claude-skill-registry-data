@@ -1,0 +1,39 @@
+{
+  "name": "chutes-call",
+  "repo": "cateyephotos/agent-skills",
+  "path": "skills/chutes-call/SKILL.md",
+  "github_branch": "main",
+  "category": "devops",
+  "source": "github.com/cateyephotos/agent-skills",
+  "dir_name": "chutes-call",
+  "downloaded_at": "2026-12-01T15:23:36.715638Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "devops",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for devops: docker, infra, infrastructure",
+    "score": 3,
+    "runner_up": "ai-llm",
+    "runner_up_score": 2,
+    "signals": [
+      "docker",
+      "infra",
+      "infrastructure"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "cateyephotos",
+  "source_url": "https://github.com/cateyephotos/agent-skills/blob/main/skills/chutes-call/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/cateyephotos/agent-skills/blob/main/skills/chutes-call/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Centralized Chutes.ai LLM gateway as a shared Docker service. Global 5-slot semaphore enforces account concurrency limit across all agents. Single and batch calls with tenacious retry mode, circuit breaker, fallback chain, NDJSON streaming, and structured request/response objects with JSON cleaning.",
+  "content_fingerprint": "5aaebb9f919cb8f6d1a9508c50561d85041322dc6d64a2785b9d1d41e071d34f"
+}

@@ -1,0 +1,37 @@
+{
+  "name": "lqa-evaluation",
+  "repo": "crowdin/skills",
+  "path": "skills/lqa-evaluation/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/crowdin/skills",
+  "dir_name": "lqa-evaluation",
+  "downloaded_at": "2026-12-01T15:38:57.904030Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: productivity=2, quality=2",
+    "score": 2,
+    "runner_up": "quality",
+    "runner_up_score": 2,
+    "signals": [
+      "workflow",
+      "task"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "crowdin",
+  "source_url": "https://github.com/crowdin/skills/blob/main/skills/lqa-evaluation/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/crowdin/skills/blob/main/skills/lqa-evaluation/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Evaluates translation quality the LQA way in a Crowdin project that has the Linguistic Quality Assurance (LQA) app, through the Crowdin connector or the Crowdin CLI. Judges each translation against its source text, glossary and style guide, records every error in the app with a type and a severity from the project's quality model, and reports penalty points per 1,000 words with Pass or Fail. Also answers questions about LQA scores, errors, projects and quality models. Use when someone asks to evaluate, assess, score, audit or QA translations, or to run LQA on a language, a task or a file (\"run LQA on this file\", \"check the quality of the Ukrainian translations\"), or asks about LQA (\"why did Polish fail\", \"which projects have LQA\", \"show the LQA errors of \u2026\", \"what quality models are there\", \"what does Major mean in MQM Core\"). Not for Crowdin's built-in QA checks or picking a quality app (how-to-crowdin), for fixing, rewriting or approving translations, or for translating strings (translate)."
+}

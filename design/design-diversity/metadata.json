@@ -1,0 +1,38 @@
+{
+  "name": "design-diversity",
+  "repo": "epoko77-ai/design-diversity",
+  "path": ".claude/skills/design-diversity/SKILL.md",
+  "github_branch": "main",
+  "category": "design",
+  "source": "github.com/epoko77-ai/design-diversity",
+  "dir_name": "design-diversity",
+  "downloaded_at": "2026-12-01T16:05:02.576358Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "design",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for design: design, frontend",
+    "score": 2,
+    "runner_up": "ai-llm",
+    "runner_up_score": 1,
+    "signals": [
+      "design",
+      "frontend"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "epoko77-ai",
+  "source_url": "https://github.com/epoko77-ai/design-diversity/blob/main/.claude/skills/design-diversity/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/epoko77-ai/design-diversity/blob/main/.claude/skills/design-diversity/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Claude가 산출하는 PPT·웹사이트 디자인의 천편일률 문제를 해결하는 '디자인 팩 카탈로그' 제작 오케스트레이터. 공개 디자인 시스템·비주얼 스타일을 수집·증류해, Claude Code에 복붙하면 그 스타일이 재현되는 디자인 팩 (prompt.md + tokens.json + preview.png + meta.yaml)을 만들고, baseline 대조로 다양성을 검증한 뒤 GitHub 공개 레포 + 카탈로그 웹사이트로 발행한다. 7인 에이전트 팀(소싱·스키마·PPT집필·웹집필·렌더·다양성QA·발행)을 파이프라인으로 조율한다. 트리거 — \"디자인 다양성\", \"디자인 팩\", \"디자인 팩 카탈로그\", \"디자인 시스템 카탈로그\", \"PPT 디자인 다양화\", \"웹 디자인 팩\", \"프롬프트형 디자인 시스템\", \"Claude 디자인 천편일률\", \"디자인 팩 만들어줘\". 후속 작업 — \"팩 추가\", \"PPT 팩 N개 더\", \"웹 팩 추가\", \"특정 팩만 다시\", \"다양성 검증 다시\", \"팩 재집필\", \"스키마 변경\", \"카탈로그 사이트 재배포\", \"레포 갱신\", \"재실행\"도 모두 이 스킬로 처리한다. 단순 PPT 1건 제작은 korean-premium-deck, 단순 웹사이트 1건은 frontend-design을 사용한다.",
+  "content_fingerprint": "79fea7cd24bc39c78aef6e0eb6315b21ebf0cb8b36e8899acd5f6081af616983"
+}

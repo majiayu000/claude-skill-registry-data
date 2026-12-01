@@ -1,0 +1,38 @@
+{
+  "name": "data-edit",
+  "repo": "fsxiaoke/sharecrm-cli-skills",
+  "path": "skills/sharecrm/references/data_edit/data-edit/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/fsxiaoke/sharecrm-cli-skills",
+  "dir_name": "data-edit",
+  "downloaded_at": "2026-12-01T16:20:00.100819Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: script, cli",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "fsxiaoke",
+  "source_url": "https://github.com/fsxiaoke/sharecrm-cli-skills/blob/main/skills/sharecrm/references/data_edit/data-edit/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/fsxiaoke/sharecrm-cli-skills/blob/main/skills/sharecrm/references/data_edit/data-edit/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "自然语言编辑、修改、更新、变更或调整 CRM 主对象已有记录的字段值；禁止修改从对象、子对象、明细行或 details。用于修改客户信息、变更联系人电话、调整商机主对象金额、编辑主对象字段等业务对象，或用户表达 帮我改一下/把XX改成/更新一下/修改这条记录/调整字段值/编辑一下XX 等意图。线索状态流转或线索专属动作不走本 skill，包括把线索改为跟进中、将线索修改为无效/作废/关闭、记录线索跟进结果、设置下次跟进时间等，应优先走线索专属 skill 或 CLI 专用命令。",
+  "content_fingerprint": "0043e90a819d9fa5771d5015051a3cf7b3df6e4d9f37efa722a2160be566af76"
+}

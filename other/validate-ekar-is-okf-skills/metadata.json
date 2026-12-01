@@ -1,0 +1,37 @@
+{
+  "name": "validate",
+  "repo": "ekar-is/okf-skills",
+  "path": "skills/validate/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/ekar-is/okf-skills",
+  "dir_name": "validate-ekar-is-okf-skills",
+  "downloaded_at": "2026-12-01T16:02:23.213805Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, quality=2",
+    "score": 2,
+    "runner_up": "quality",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "ekar-is",
+  "source_url": "https://github.com/ekar-is/okf-skills/blob/main/skills/validate/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/ekar-is/okf-skills/blob/main/skills/validate/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Check that an Open Knowledge Format (OKF) bundle is conformant with the v0.3 spec (\u00a711). Use when asked to validate, lint, or check an OKF bundle, or before committing changes to one. Runs a deterministic Python checker \u2014 not an eyeball pass. Also migrates a v0.1 or v0.2 bundle to v0.3 in place with `--migrate`."
+}

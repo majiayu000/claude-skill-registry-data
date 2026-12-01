@@ -1,0 +1,38 @@
+{
+  "name": "descope-byos-builder",
+  "repo": "descope/skills",
+  "path": "skills/descope-byos-builder/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/descope/skills",
+  "dir_name": "descope-byos-builder",
+  "downloaded_at": "2026-12-01T15:49:12.663722Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build, debug",
+    "score": 3,
+    "runner_up": "design",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build",
+      "debug"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "descope",
+  "source_url": "https://github.com/descope/skills/blob/main/skills/descope-byos-builder/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/descope/skills/blob/main/skills/descope-byos-builder/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when building React \"Bring Your Own Screen\" (BYOS) custom UI on top of a Descope flow \u2014 reads the flow JSON (through the Descope MCP Server when connected, otherwise from Console exports), extracts the real screen names, interaction IDs and outputs, generates BYOS components that match hosted parity, and avoids the rediscovery-the-hard-way failure modes (silent form rejection, shared screen-name collisions, anonymous-session stickiness, nested-form hydration errors, wrong form keys, dead-end buttons, missing OAuth provider field)."
+}

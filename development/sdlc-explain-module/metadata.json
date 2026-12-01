@@ -1,0 +1,37 @@
+{
+  "name": "sdlc-explain-module",
+  "repo": "backblaze-labs/b2-mcp",
+  "path": ".claude/skills/sdlc-explain-module/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/backblaze-labs/b2-mcp",
+  "dir_name": "sdlc-explain-module",
+  "downloaded_at": "2026-12-01T15:05:27.160318Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "backblaze-labs",
+  "source_url": "https://github.com/backblaze-labs/b2-mcp/blob/main/.claude/skills/sdlc-explain-module/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/backblaze-labs/b2-mcp/blob/main/.claude/skills/sdlc-explain-module/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Explain a slice of the codebase on demand before changing it (purpose, entry points, data flow, invariants, tests, history, gotchas), with every claim tied to file and line, optionally as a small visual artifact shaped to how the learner learns. Use when asked to \"explain this module\", \"walk me through how X works\", \"I'm about to change Y, what should I know\", when onboarding someone, or after an agent-written change nobody fully read."
+}

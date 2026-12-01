@@ -1,0 +1,38 @@
+{
+  "name": "sdlc-pr-review",
+  "repo": "backblaze-labs/b2-mcp",
+  "path": ".claude/skills/sdlc-pr-review/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/backblaze-labs/b2-mcp",
+  "dir_name": "sdlc-pr-review",
+  "downloaded_at": "2026-12-01T15:05:25.118130Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: docs, word, markdown",
+    "score": 3,
+    "runner_up": "ai-ml",
+    "runner_up_score": 2,
+    "signals": [
+      "docs",
+      "word",
+      "markdown"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "backblaze-labs",
+  "source_url": "https://github.com/backblaze-labs/b2-mcp/blob/main/.claude/skills/sdlc-pr-review/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/backblaze-labs/b2-mcp/blob/main/.claude/skills/sdlc-pr-review/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Set up REVIEW.md and run layered AI review on a diff or PR (bugs, security, compliance against spec.md/plan.md) with verified, severity-tagged findings (Important, Nit, Pre-existing), a separate blocking security pass, round caps, and a PR template; or address review comments on a PR. Use when asked to \"review this PR/diff\", \"set up PR review\", \"write REVIEW.md\", \"address the review comments\", \"set up AI review in CI\", or before a PR is marked ready."
+}

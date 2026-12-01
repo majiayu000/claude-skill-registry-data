@@ -1,0 +1,39 @@
+{
+  "name": "nico-qa",
+  "repo": "cateyephotos/agent-skills",
+  "path": "skills/nico-qa/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/cateyephotos/agent-skills",
+  "dir_name": "nico-qa",
+  "downloaded_at": "2026-12-01T15:23:25.902018Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: dev, code, framework",
+    "score": 3,
+    "runner_up": "api",
+    "runner_up_score": 2,
+    "signals": [
+      "dev",
+      "code",
+      "framework"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "cateyephotos",
+  "source_url": "https://github.com/cateyephotos/agent-skills/blob/main/skills/nico-qa/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/cateyephotos/agent-skills/blob/main/skills/nico-qa/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Automated data quality audit for SPARTA Explorer. Runs deterministic httpx checks against the Express API (localhost:3001) to verify all 6 ArangoDB collections have complete, non-placeholder data. Produces structured JSON findings with severity levels.",
+  "content_fingerprint": "69376d909043c363b8e9f3b4c7f225501abebdf4c41d5d965ced6f23a36802e8"
+}

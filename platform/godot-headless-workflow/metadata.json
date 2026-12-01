@@ -1,0 +1,40 @@
+{
+  "name": "godot-headless-workflow",
+  "repo": "fmoris/DBVR",
+  "path": ".agents/skills/godot-headless-workflow/SKILL.md",
+  "github_branch": "main",
+  "category": "platform",
+  "source": "github.com/fmoris/DBVR",
+  "dir_name": "godot-headless-workflow",
+  "downloaded_at": "2026-12-01T16:17:02.026311Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "platform",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for platform: platform, device, adb, android, ios",
+    "score": 5,
+    "runner_up": "bash",
+    "runner_up_score": 4,
+    "signals": [
+      "platform",
+      "device",
+      "adb",
+      "android",
+      "ios"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "fmoris",
+  "source_url": "https://github.com/fmoris/DBVR/blob/main/.agents/skills/godot-headless-workflow/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/fmoris/DBVR/blob/main/.agents/skills/godot-headless-workflow/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "AI-agent development loop for Godot 4.x without opening the editor: headless validation (--check-only), project import, gdUnit4 testing, safe hand-editing of text scenes (.tscn), CLI export pipeline for Android/iOS, mobile checklist, and RevenueCat plugin integration. Use when building or modifying a Godot game as a coding agent, running Godot in CI, validating GDScript changes, exporting mobile builds, or integrating in-app purchases."
+}

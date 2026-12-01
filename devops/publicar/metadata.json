@@ -1,0 +1,39 @@
+{
+  "name": "publicar",
+  "repo": "arielnoob24/Panaderia",
+  "path": ".claude/skills/publicar/SKILL.md",
+  "github_branch": "main",
+  "category": "devops",
+  "source": "github.com/arielnoob24/Panaderia",
+  "dir_name": "publicar",
+  "downloaded_at": "2026-12-01T14:56:57.028770Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "devops",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for devops: ci, cd, deploy",
+    "score": 3,
+    "runner_up": "design",
+    "runner_up_score": 2,
+    "signals": [
+      "ci",
+      "cd",
+      "deploy"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "arielnoob24",
+  "source_url": "https://github.com/arielnoob24/Panaderia/blob/main/.claude/skills/publicar/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/arielnoob24/Panaderia/blob/main/.claude/skills/publicar/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Sube un cambio del sitio de la panaderia a GitHub Pages - verifica el build y las pruebas, commitea solo lo tocado, pasa el CI en local, pushea a efra en el fork (no publica) y, solo cuando el usuario lo pide, sube main al repo original (que publica en Pages) y espera al deploy. Usala al terminar cualquier cambio del sitio; el usuario quiere que todo se suba sin preguntar.",
+  "content_fingerprint": "0c1d0b27d13c0c83aad1331c2637967075d7bb02005e74d1520949607b8d9073"
+}
