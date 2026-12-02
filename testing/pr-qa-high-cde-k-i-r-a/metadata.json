@@ -1,0 +1,40 @@
+{
+  "name": "pr-qa",
+  "repo": "high-cde/K.I.R.A",
+  "path": "packages/starter/templates/marketplace/runtime/skills/pr-qa/SKILL.md",
+  "github_branch": "master",
+  "category": "testing",
+  "source": "github.com/high-cde/K.I.R.A",
+  "dir_name": "pr-qa-high-cde-k-i-r-a",
+  "downloaded_at": "2026-12-02T20:50:31.959953Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "testing",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for testing: test, qa, integration, e2e",
+    "score": 4,
+    "runner_up": "devops",
+    "runner_up_score": 3,
+    "signals": [
+      "test",
+      "qa",
+      "integration",
+      "e2e"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "high-cde",
+  "source_url": "https://github.com/high-cde/K.I.R.A/blob/master/packages/starter/templates/marketplace/runtime/skills/pr-qa/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/high-cde/K.I.R.A/blob/master/packages/starter/templates/marketplace/runtime/skills/pr-qa/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Persistent-session, per-sweep QA runbook for {{target_repo}}. Discovers PRs since the last check, then for each one checks out the branch, runs the full verification suite, deploys the change to the test environment, exercises it through the edge, and posts a pass/fail result as a GitHub check and comment. Test environment only — no production access, no merge.",
+  "content_fingerprint": "6e7636aa20c1cc6b7e4b9cfd3099f3c3f14599571dd52780b25c638bb377d029"
+}

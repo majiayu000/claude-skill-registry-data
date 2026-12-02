@@ -1,0 +1,38 @@
+{
+  "name": "appstore-push-release-build",
+  "repo": "jimmynotjames/simple-recurring-budgets",
+  "path": ".claude/skills/appstore-push-release-build/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/jimmynotjames/simple-recurring-budgets",
+  "dir_name": "appstore-push-release-build",
+  "downloaded_at": "2026-12-02T21:16:19.536964Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jimmynotjames",
+  "source_url": "https://github.com/jimmynotjames/simple-recurring-budgets/blob/main/.claude/skills/appstore-push-release-build/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jimmynotjames/simple-recurring-budgets/blob/main/.claude/skills/appstore-push-release-build/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Build and upload the App Store release-candidate build — confirms the release checklist has been worked through, prompts for the new App Store version number, bumps MARKETING_VERSION on a release branch, then runs `fastlane ios beta` so the candidate lands in TestFlight (auto-bumps build number from ASC, archives, uploads, auto-commits the pbxproj bump), then hands the commit to `/create-pr` (gate, push, PR) and stops; `/merge-pr` lands it on a later turn. The same binary is then manually tested via TestFlight and attached to the App Store version in ASC — one build serves both. Does NOT submit for review — that stays a manual App Store Connect step. Use when the release checklist reaches the release-candidate build step, or when asked to push a release build. Invoked via /appstore-push-release-build.",
+  "content_fingerprint": "d1f5be1bacbe76a13ed95aef22b77a16a666ab98dda1e2038cc9db90e659d444"
+}

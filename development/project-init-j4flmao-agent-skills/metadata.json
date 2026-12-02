@@ -1,0 +1,40 @@
+{
+  "name": "project-init",
+  "repo": "j4flmao/agent-skills",
+  "path": "skills/core/project-init/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/j4flmao/agent-skills",
+  "dir_name": "project-init-j4flmao-agent-skills",
+  "downloaded_at": "2026-12-02T21:08:22.703154Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for development: dev, code, framework, build",
+    "score": 4,
+    "runner_up": "quality",
+    "runner_up_score": 2,
+    "signals": [
+      "dev",
+      "code",
+      "framework",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:list"
+    }
+  },
+  "author": "j4flmao",
+  "source_url": "https://github.com/j4flmao/agent-skills/blob/main/skills/core/project-init/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/j4flmao/agent-skills/blob/main/skills/core/project-init/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when the user asks to scaffold a project, create the project structure, initialize a new repo from scratch, set up folders and config files or generate AGENTS.md. Scaffolds the directory tree and starter config for the detected or stated stack. Not for onboarding people (use core-onboarding) or dev containers (use dev-loop-dev-container)."
+}

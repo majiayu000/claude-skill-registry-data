@@ -1,0 +1,37 @@
+{
+  "name": "bugs-triage",
+  "repo": "jpablodrexler/backlog-kit",
+  "path": "skills/bugs-triage/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/jpablodrexler/backlog-kit",
+  "dir_name": "bugs-triage",
+  "downloaded_at": "2026-12-02T21:21:20.350926Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: docs, word",
+    "score": 2,
+    "runner_up": "bash",
+    "runner_up_score": 1,
+    "signals": [
+      "docs",
+      "word"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jpablodrexler",
+  "source_url": "https://github.com/jpablodrexler/backlog-kit/blob/main/skills/bugs-triage/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jpablodrexler/backlog-kit/blob/main/skills/bugs-triage/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Triages the open bugs in the backlog: finds the ones bug-fix could not start from (no usable steps to reproduce, no Expected or Actual), possible duplicates of each other, open bugs that look like one already fixed, vague summaries, and bugs missing from the recommended fix order, then proposes what to do about each. Read-only: it never edits the backlog; the fixes go through bug-report, bugs-archive and bugs-next once the user agrees. TRIGGER when asked to triage, clean up, refine or review the bug backlog, to find duplicate bugs, or to check which bugs are ready to be fixed. For counts and progress use bugs-status instead."
+}

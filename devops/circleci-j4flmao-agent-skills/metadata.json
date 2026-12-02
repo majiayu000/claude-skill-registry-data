@@ -1,0 +1,41 @@
+{
+  "name": "circleci",
+  "repo": "j4flmao/agent-skills",
+  "path": "skills/devops/circleci/SKILL.md",
+  "github_branch": "main",
+  "category": "devops",
+  "source": "github.com/j4flmao/agent-skills",
+  "dir_name": "circleci-j4flmao-agent-skills",
+  "downloaded_at": "2026-12-02T21:08:16.851649Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "devops",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for devops: devops, ci, cd, docker, deploy",
+    "score": 5,
+    "runner_up": "development",
+    "runner_up_score": 3,
+    "signals": [
+      "devops",
+      "ci",
+      "cd",
+      "docker",
+      "deploy"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:list"
+    }
+  },
+  "author": "j4flmao",
+  "source_url": "https://github.com/j4flmao/agent-skills/blob/main/skills/devops/circleci/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/j4flmao/agent-skills/blob/main/skills/devops/circleci/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when the user asks about CircleCI, .circleci/config.yml, orbs, executors, workflows, contexts, save_cache/restore_cache, test splitting, parallelism, self-hosted runners, or SSH debug. Produces CircleCI configs. Not for GitHub Actions (use github-actions) or GitLab CI (use devops-gitlab-ci)."
+}

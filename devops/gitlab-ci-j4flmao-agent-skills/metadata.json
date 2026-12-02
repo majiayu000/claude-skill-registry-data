@@ -1,0 +1,42 @@
+{
+  "name": "devops-gitlab-ci",
+  "repo": "j4flmao/agent-skills",
+  "path": "skills/devops/gitlab-ci/SKILL.md",
+  "github_branch": "main",
+  "category": "devops",
+  "source": "github.com/j4flmao/agent-skills",
+  "dir_name": "gitlab-ci-j4flmao-agent-skills",
+  "downloaded_at": "2026-12-02T21:08:19.996395Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "devops",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for devops: devops, ci, cd, docker, kubernetes, deploy",
+    "score": 6,
+    "runner_up": "security",
+    "runner_up_score": 3,
+    "signals": [
+      "devops",
+      "ci",
+      "cd",
+      "docker",
+      "kubernetes",
+      "deploy"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:list"
+    }
+  },
+  "author": "j4flmao",
+  "source_url": "https://github.com/j4flmao/agent-skills/blob/main/skills/devops/gitlab-ci/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/j4flmao/agent-skills/blob/main/skills/devops/gitlab-ci/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when the user asks about GitLab CI, .gitlab-ci.yml, stages and needs, rules, parent-child or multi-project pipelines, include templates, CI/CD components, GitLab runners, container builds, or GitLab SAST/DAST scanning. Produces GitLab pipeline configs. Not for GitHub Actions (use github-actions) or Jenkins (use jenkins)."
+}

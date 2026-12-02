@@ -1,0 +1,38 @@
+{
+  "name": "apply-docs-structure",
+  "repo": "k2works/getting-started-economics",
+  "path": ".agents/skills/apply-docs-structure/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/k2works/getting-started-economics",
+  "dir_name": "apply-docs-structure-k2works-getting-started-econ",
+  "downloaded_at": "2026-12-02T21:25:09.563527Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, documents=2",
+    "score": 2,
+    "runner_up": "documents",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "k2works",
+  "source_url": "https://github.com/k2works/getting-started-economics/blob/main/.agents/skills/apply-docs-structure/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/k2works/getting-started-economics/blob/main/.agents/skills/apply-docs-structure/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "ドキュメント構成ガイド（単一企業・統合戦略・複数プロジェクト）に従って docs/ と apps/ の配置を適用する日常運用スキル。文書をどのディレクトリに置くか判断する、新しいプロジェクトのディレクトリ一式（apps/<project>/ とプロジェクト別 7 カテゴリの <project>/index.md）を作る、既存構成がガイドに適合しているか検証する、といった操作を行う。「この設計書はどこに置く？」「新しいプロジェクトを始めるのでディレクトリを用意して」「docs の構成が正しいか確認して」「ドキュメントをプロジェクト別に整理して」「apps とドキュメントの対応を確認して」といった場面で発動する。analyzing-*・planning-releases・creating-adr・creating-journal・operating-setup などが docs/ 配下に文書を新規作成する直前には、明示的な依頼が無くても配置先の判断に積極的に使うこと。フロントマター・index/log の OKF 規約は apply-okf、既存文書の一括移行は migrating-okf の担当。",
+  "content_fingerprint": "91057643f7b0ebc9eef9b9940693989e1c649659c9589f2e9663064ae6d75e05"
+}

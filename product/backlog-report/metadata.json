@@ -1,0 +1,37 @@
+{
+  "name": "backlog-report",
+  "repo": "jpablodrexler/backlog-kit",
+  "path": "skills/backlog-report/SKILL.md",
+  "github_branch": "main",
+  "category": "product",
+  "source": "github.com/jpablodrexler/backlog-kit",
+  "dir_name": "backlog-report",
+  "downloaded_at": "2026-12-02T21:21:21.539200Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "product",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for product: feature, backlog",
+    "score": 2,
+    "runner_up": "bash",
+    "runner_up_score": 1,
+    "signals": [
+      "feature",
+      "backlog"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jpablodrexler",
+  "source_url": "https://github.com/jpablodrexler/backlog-kit/blob/main/skills/backlog-report/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jpablodrexler/backlog-kit/blob/main/skills/backlog-report/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Reports what the backlog delivered over a period: features archived and bugs fixed per week, story points per week (velocity), the bugs fixed by severity, the list of what was delivered, and how many weeks the pending points would take at the recent pace. Feature dates come from the git history of features-implemented.md and bug dates from the Fixed column of bugs-fixed.md. TRIGGER when asked for a velocity, throughput or burndown report, \"what did we ship this month\", how fast the team is going, when the planned backlog could be done, or release-note material for a period. For the current state of the backlog (counts, breakdowns, integrity) use features-status / bugs-status instead."
+}

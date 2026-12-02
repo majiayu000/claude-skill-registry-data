@@ -1,0 +1,41 @@
+{
+  "name": "ui-tokens",
+  "repo": "glebis/claude-skills",
+  "path": "ui-tokens/SKILL.md",
+  "github_branch": "main",
+  "category": "design",
+  "source": "github.com/glebis/claude-skills",
+  "dir_name": "ui-tokens-glebis-claude-skills",
+  "downloaded_at": "2026-12-02T20:34:52.526841Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "design",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for design: design, ui, css, component, tailwind, animation",
+    "score": 6,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "design",
+      "ui",
+      "css",
+      "component",
+      "tailwind",
+      "animation"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "glebis",
+  "source_url": "https://github.com/glebis/claude-skills/blob/main/ui-tokens/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/glebis/claude-skills/blob/main/ui-tokens/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Extract a product's design tokens \u2014 colours (light and dark), type families and scale, spacing, radii, shadows and the product's own transitions and keyframes \u2014 from its code (CSS, HTML <style>, Google Fonts links) and screens, into tokens.json, a tokens.ts that raea components import, and a token sheet PNG. Use before animating or making a video of existing software (\"extract the tokens\", \"what's this app's palette\", \"token sheet\", \"make the video in the product's own look\"), and as step one of the interface-to-video chain (ui-tokens \u2192 user-journeys \u2192 ui-motion \u2192 raea-animate)."
+}

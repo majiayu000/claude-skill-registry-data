@@ -1,0 +1,37 @@
+{
+  "name": "scenario-probe",
+  "repo": "m1nga/skills",
+  "path": "scenario-probe/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/m1nga/skills",
+  "dir_name": "scenario-probe",
+  "downloaded_at": "2026-12-02T21:57:02.483325Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-llm=2, ai-ml=2",
+    "score": 2,
+    "runner_up": "ai-ml",
+    "runner_up_score": 2,
+    "signals": [
+      "ai",
+      "prompt"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "m1nga",
+  "source_url": "https://github.com/m1nga/skills/blob/main/scenario-probe/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/m1nga/skills/blob/main/scenario-probe/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Wind-tunnel any instruction text that configures AI behavior \u2014 a SKILL.md, system prompt, CLAUDE.md rule, agent definition, or plugin command \u2014 by projecting it into persona \u00d7 scenario simulations before it ships. Derives personas from the owner's real contexts, predicts trigger decisions from the target harness\u2019s pre-load routing metadata, walks the body line-by-line per scenario, and reports false-fires, missed triggers, sibling-skill collisions, stale-world failures, silent-failure paths, and stranger-usability gaps, each with line-anchored fixes. Use for \"probe / wind-tunnel / stress-test this skill, prompt, or instruction\", \"will this description misfire?\", \u98ce\u6d1e / \u573a\u666f\u63a8\u6f14 / \u4f1a\u4e0d\u4f1a\u8bef\u89e6, or after writing/editing any SKILL.md or long-lived prompt. NOT for experiencing a runnable product with a UI (use product-experience-officer), NOT for interrogating a plan (thinking-partner's interview mode), NOT for evaluating model outputs (write an eval grader instead), NOT for unbuilt ideas (thinking-partner)."
+}

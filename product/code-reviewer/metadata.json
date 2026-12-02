@@ -1,0 +1,38 @@
+{
+  "name": "code-reviewer",
+  "repo": "jpablodrexler/backlog-kit",
+  "path": "extras/code-reviewer/SKILL.md",
+  "github_branch": "main",
+  "category": "product",
+  "source": "github.com/jpablodrexler/backlog-kit",
+  "dir_name": "code-reviewer",
+  "downloaded_at": "2026-12-02T21:21:20.959623Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "product",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for product: product, feature, backlog",
+    "score": 3,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "product",
+      "feature",
+      "backlog"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jpablodrexler",
+  "source_url": "https://github.com/jpablodrexler/backlog-kit/blob/main/extras/code-reviewer/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jpablodrexler/backlog-kit/blob/main/extras/code-reviewer/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Code review skill. TRIGGER after implementing any feature, fix, or refactor \u2014 including after completing a task or a set of tasks. Do not wait to be asked: review code proactively after writing it. Also triggers when explicitly asked to review a pull request, file, or change. Covers architecture layering, naming, state handling, data-access usage, and testing conventions, as spelled out by the project's own checklists. Schema and migration changes are reviewed by the `database-reviewer` skill instead \u2014 invoke that one for migration files, not this one. A full-codebase sweep produces one report per architecture layer instead of a single consolidated report \u2014 see \"Full-Codebase Sweeps\" below. Also TRIGGERS when asked to fix, address, resolve, or work through findings from an existing dated CODE_REVIEW_FINDINGS report \u2014 see the \"Fix Workflow\" section (\u00a712)."
+}

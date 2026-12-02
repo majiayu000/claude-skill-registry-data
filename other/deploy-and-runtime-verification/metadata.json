@@ -1,0 +1,40 @@
+{
+  "name": "deploy-and-runtime-verification",
+  "repo": "heymegabyte/agent-skills",
+  "path": ".agents/skills/deploy-and-runtime-verification/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/heymegabyte/agent-skills",
+  "dir_name": "deploy-and-runtime-verification",
+  "downloaded_at": "2026-12-02T20:49:45.142903Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: data=4, testing=4",
+    "score": 4,
+    "runner_up": "testing",
+    "runner_up_score": 4,
+    "signals": [
+      "data",
+      "analytics",
+      "database",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "heymegabyte",
+  "source_url": "https://github.com/heymegabyte/agent-skills/blob/main/.agents/skills/deploy-and-runtime-verification/SKILL.md",
+  "license": "Rutgers",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/heymegabyte/agent-skills/blob/main/.agents/skills/deploy-and-runtime-verification/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "unknown",
+  "description": "MANDATORY deploy after every code change. Typecheck → deploy → purge CDN → E2E on production → visual verify → fix-forward loop. Workers Builds native CI/CD, D1 Time Travel PIT recovery, D1→R2 long-term backups, wrangler rollback, wrangler secrets management, structured observability, cross-browser smoke tests, rollback procedures, and GitHub auto-configuration.",
+  "content_fingerprint": "0ac943bc5eea77ccb7fc4b1d79d7c506cf154f853fa3cf6ab3d24d547015d4f5"
+}

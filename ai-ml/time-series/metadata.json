@@ -1,0 +1,39 @@
+{
+  "name": "ml-time-series",
+  "repo": "j4flmao/agent-skills",
+  "path": "skills/ml/time-series/SKILL.md",
+  "github_branch": "main",
+  "category": "ai-ml",
+  "source": "github.com/j4flmao/agent-skills",
+  "dir_name": "time-series",
+  "downloaded_at": "2026-12-02T21:08:13.758955Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "ai-ml",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for ai-ml: ml, model, training",
+    "score": 3,
+    "runner_up": "business",
+    "runner_up_score": 2,
+    "signals": [
+      "ml",
+      "model",
+      "training"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:list"
+    }
+  },
+  "author": "j4flmao",
+  "source_url": "https://github.com/j4flmao/agent-skills/blob/main/skills/ml/time-series/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/j4flmao/agent-skills/blob/main/skills/ml/time-series/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when the user asks to forecast weekly demand for the next quarter, time series forecasting, ARIMA/SARIMA, Prophet, ETS, statsforecast, LightGBM lag models, TFT, seasonality or backtesting with temporal cross-validation. Produces model choice, backtest design and MASE/sMAPE evaluation. Not for anomaly alerts (use ml-anomaly-detection)."
+}

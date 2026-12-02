@@ -1,0 +1,39 @@
+{
+  "name": "oak-backend",
+  "repo": "j4flmao/agent-skills",
+  "path": "skills/backend/deno/oak/SKILL.md",
+  "github_branch": "main",
+  "category": "data",
+  "source": "github.com/j4flmao/agent-skills",
+  "dir_name": "oak",
+  "downloaded_at": "2026-12-02T21:08:21.195045Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "data",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for data: data, database, pipeline",
+    "score": 3,
+    "runner_up": "devops",
+    "runner_up_score": 2,
+    "signals": [
+      "data",
+      "database",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:list"
+    }
+  },
+  "author": "j4flmao",
+  "source_url": "https://github.com/j4flmao/agent-skills/blob/main/skills/backend/deno/oak/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/j4flmao/agent-skills/blob/main/skills/backend/deno/oak/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when the user asks about Oak, jsr:@oak/oak, Deno Oak router, Oak middleware, ctx.state or Oak body parsing. Produces Oak apps with router modules, ordered middleware, error handling and tests. Not for general Deno runtime setup (use deno)."
+}

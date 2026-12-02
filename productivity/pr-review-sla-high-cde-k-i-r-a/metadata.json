@@ -1,0 +1,38 @@
+{
+  "name": "pr-review-sla",
+  "repo": "high-cde/K.I.R.A",
+  "path": "packages/starter/templates/marketplace/runtime/skills/pr-review-sla/SKILL.md",
+  "github_branch": "master",
+  "category": "productivity",
+  "source": "github.com/high-cde/K.I.R.A",
+  "dir_name": "pr-review-sla-high-cde-k-i-r-a",
+  "downloaded_at": "2026-12-02T20:50:41.777846Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "productivity",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for productivity: workflow, memory",
+    "score": 2,
+    "runner_up": "bash",
+    "runner_up_score": 1,
+    "signals": [
+      "workflow",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "high-cde",
+  "source_url": "https://github.com/high-cde/K.I.R.A/blob/master/packages/starter/templates/marketplace/runtime/skills/pr-review-sla/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/high-cde/K.I.R.A/blob/master/packages/starter/templates/marketplace/runtime/skills/pr-review-sla/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Daily PR review SLA sweep for {{target_repos}}. Flags PRs awaiting review past {{review_sla_hours}}h, stale PRs with no activity in {{stale_days}}d, and PRs sitting on unaddressed requested changes, then nudges the author or reviewer in {{alert_channel}} with what's blocking. Read-only against GitHub — never merges, closes, or approves.",
+  "content_fingerprint": "018fb80ea96721b43016024b68ba7091428fbf948bfde0ac9990dbbbc83eb4b1"
+}

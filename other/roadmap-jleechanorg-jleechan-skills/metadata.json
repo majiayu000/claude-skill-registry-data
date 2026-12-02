@@ -1,0 +1,38 @@
+{
+  "name": "roadmap",
+  "repo": "jleechanorg/jleechan-skills",
+  "path": "hermes/skills/roadmap/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/jleechanorg/jleechan-skills",
+  "dir_name": "roadmap-jleechanorg-jleechan-skills",
+  "downloaded_at": "2026-12-02T21:17:41.585395Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-llm=2, security=2",
+    "score": 2,
+    "runner_up": "security",
+    "runner_up_score": 2,
+    "signals": [
+      "ai",
+      "llm"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:list"
+    }
+  },
+  "author": "jleechanorg",
+  "source_url": "https://github.com/jleechanorg/jleechan-skills/blob/main/hermes/skills/roadmap/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jleechanorg/jleechan-skills/blob/main/hermes/skills/roadmap/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "/roadmap slash command + automated Slack-thread-audit skill. Runs a 48h Slack thread sweep across user channels, classifies each thread as finished/pending/needs-human-decision, runs /nextsteps on each pending thread, drafts auto-action proposals, pushes the audit report to a roadmap repo (jleechanorg/worldarchitect-roadmap by default), and posts the URL to the originating Slack thread. Use when the user types /roadmap, asks to 'audit slack threads', 'push roadmap repo', 'show me the report', 'what's still pending', 'nextsteps on all threads', or invokes any of the trigger phrases below."
+}

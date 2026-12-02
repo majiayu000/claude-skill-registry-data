@@ -1,0 +1,39 @@
+{
+  "name": "hermes-model-switch",
+  "repo": "igorferreira/agentstookit",
+  "path": "skills/claude/hermes-model-switch/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/igorferreira/agentstookit",
+  "dir_name": "hermes-model-switch",
+  "downloaded_at": "2026-12-02T21:00:42.369079Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, script, cli",
+    "score": 3,
+    "runner_up": "ai-ml",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "igorferreira",
+  "source_url": "https://github.com/igorferreira/agentstookit/blob/main/skills/claude/hermes-model-switch/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/igorferreira/agentstookit/blob/main/skills/claude/hermes-model-switch/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use whenever Usuário asks to change/switch/troca the model or provider that Hermes uses (primary model, fallback chain, or both), or asks to check which model Hermes is on, whether a provider is rate-limited, or why Hermes is failing/erroring on every message. Triggers on \"troca o hermes para X\", \"muda o modelo do hermes\", \"coloca [provider] como fallback\", \"por que o hermes ta dando erro\", \"reinicia o hermes\", \"hermes travado\". Encodes the exact CLI commands and known gotchas discovered through repeated trial and error, so this doesn't need to be re-derived from scratch each time.",
+  "content_fingerprint": "7d796e5c8c3a5d08579bf5a737a7d7015bf102dff3ebd224be6b7830550786aa"
+}

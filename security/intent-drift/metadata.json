@@ -1,0 +1,37 @@
+{
+  "name": "intent-drift",
+  "repo": "github/awesome-copilot",
+  "path": "skills/intent-drift/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/github/awesome-copilot",
+  "dir_name": "intent-drift",
+  "downloaded_at": "2026-12-02T20:34:18.309947Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: security, auth",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "security",
+      "auth"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "github",
+  "source_url": "https://github.com/github/awesome-copilot/blob/main/skills/intent-drift/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/github/awesome-copilot/blob/main/skills/intent-drift/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when the user asks whether current work still matches the original request, or when an agent has made several edits and is about to continue. Compares the working-tree diff against the stated request and lists out-of-scope changes before more edits are made."
+}

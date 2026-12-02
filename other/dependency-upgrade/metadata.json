@@ -1,0 +1,38 @@
+{
+  "name": "dependency-upgrade",
+  "repo": "jpablodrexler/backlog-kit",
+  "path": "extras/dependency-upgrade/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/jpablodrexler/backlog-kit",
+  "dir_name": "dependency-upgrade",
+  "downloaded_at": "2026-12-02T21:21:23.735111Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=3, security=3",
+    "score": 3,
+    "runner_up": "security",
+    "runner_up_score": 3,
+    "signals": [
+      "code",
+      "framework",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jpablodrexler",
+  "source_url": "https://github.com/jpablodrexler/backlog-kit/blob/main/extras/dependency-upgrade/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jpablodrexler/backlog-kit/blob/main/extras/dependency-upgrade/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Routine dependency-upgrade workflow. TRIGGER when asked to upgrade dependencies, bump package versions, check for outdated packages, or do routine dependency maintenance. This is distinct from `security-reviewer` \u00a71, which reactively flags a dependency with a known CVE while reviewing code \u2014 this skill proactively drives the update-and-regression-test cycle itself, on a cadence, whether or not anything is currently flagged as vulnerable. The package managers, survey commands, special packages and per-group test commands come from the `Dependency upgrade checks` section of the project's docs."
+}

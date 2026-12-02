@@ -1,0 +1,37 @@
+{
+  "name": "kongor-crash-triage",
+  "repo": "guccid0nut/PKV",
+  "path": ".agents/skills/kongor-crash-triage/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/guccid0nut/PKV",
+  "dir_name": "kongor-crash-triage",
+  "downloaded_at": "2026-12-02T20:40:49.279483Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, debug",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "debug"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "guccid0nut",
+  "source_url": "https://github.com/guccid0nut/PKV/blob/main/.agents/skills/kongor-crash-triage/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/guccid0nut/PKV/blob/main/.agents/skills/kongor-crash-triage/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Deterministic 4-step crash-to-fix pipeline for Project Kongor native minidumps (*.dmp): (1) Sub-second dump discovery via Everything MCP, (2) WinDbg CDB automated extraction (!analyze -v, .exr -1, kn, r, lm vm), (3) Exact Ghidra RVA calculation and decompilation against ProjectKongor.rep, and (4) Root-cause & thread-safety verification before writing any fix. Use whenever hon_x64.exe or hon_server.exe crashes, produces a minidump, or throws 0xC0000005 / 0xE06D7363."
+}

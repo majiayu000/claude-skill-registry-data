@@ -1,0 +1,37 @@
+{
+  "name": "openspec-update-change",
+  "repo": "jdanley-bib/ide-factory",
+  "path": ".cursor/skills/openspec-update-change/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/jdanley-bib/ide-factory",
+  "dir_name": "openspec-update-change-jdanley-bib-ide-factory",
+  "downloaded_at": "2026-12-02T21:13:13.084780Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, planning=2",
+    "score": 2,
+    "runner_up": "planning",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jdanley-bib",
+  "source_url": "https://github.com/jdanley-bib/ide-factory/blob/main/.cursor/skills/openspec-update-change/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jdanley-bib/ide-factory/blob/main/.cursor/skills/openspec-update-change/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Update an OpenSpec change by revising its existing planning artifacts and keeping them coherent with one another. Use when the user wants to revise a change's plan, fold new decisions into it, or reconcile its artifacts after an edit. Also use when the user says \"openspec update change\" or \"opsx update\". If the user means the openspec update CLI command, which refreshes generated files, run that command instead. Never edits code."
+}

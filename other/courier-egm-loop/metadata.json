@@ -1,0 +1,37 @@
+{
+  "name": "courier-egm-loop",
+  "repo": "ivopogace/opencode-courier",
+  "path": ".claude/skills/courier-egm-loop/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/ivopogace/opencode-courier",
+  "dir_name": "courier-egm-loop",
+  "downloaded_at": "2026-12-02T21:07:25.761232Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: planning=2, productivity=2",
+    "score": 2,
+    "runner_up": "productivity",
+    "runner_up_score": 2,
+    "signals": [
+      "planning",
+      "plan"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "ivopogace",
+  "source_url": "https://github.com/ivopogace/opencode-courier/blob/main/.claude/skills/courier-egm-loop/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/ivopogace/opencode-courier/blob/main/.claude/skills/courier-egm-loop/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Run EGM review rounds on the courier-orchestrate skill until one confirms no finding: a review session per round, the orchestrator verifies and files the findings as issues, a courier-wave wave fixes them, the round's review PR is closed, the next round reviews main again. Load when the user asks to loop, repeat or automate the EGM review of the skill, or invokes /courier-egm-loop. Arguments: the maximum number of rounds (default 3)."
+}

@@ -1,0 +1,41 @@
+{
+  "name": "data-streaming",
+  "repo": "j4flmao/agent-skills",
+  "path": "skills/data/streaming/SKILL.md",
+  "github_branch": "main",
+  "category": "data",
+  "source": "github.com/j4flmao/agent-skills",
+  "dir_name": "streaming-j4flmao-agent-skills",
+  "downloaded_at": "2026-12-02T21:08:14.351728Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "data",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for data: data, sql, database, etl, pipeline",
+    "score": 5,
+    "runner_up": "context-management",
+    "runner_up_score": 2,
+    "signals": [
+      "data",
+      "sql",
+      "database",
+      "etl",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:list"
+    }
+  },
+  "author": "j4flmao",
+  "source_url": "https://github.com/j4flmao/agent-skills/blob/main/skills/data/streaming/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/j4flmao/agent-skills/blob/main/skills/data/streaming/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when the user asks to stream database changes with Debezium into Kafka, CDC, Kafka topic and partition design, Flink or Kafka Streams processing, exactly-once, watermarks or Kinesis. Produces streaming architecture, topic design and processing jobs with delivery guarantees. Not for batch pipelines (use data-etl-pipeline) or app messaging (use backend-message-queue)."
+}

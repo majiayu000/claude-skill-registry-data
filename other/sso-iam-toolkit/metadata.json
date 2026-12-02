@@ -1,0 +1,37 @@
+{
+  "name": "sso-iam-toolkit",
+  "repo": "igorferreira/agentstookit",
+  "path": "skills/claude/sso-iam-toolkit/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/igorferreira/agentstookit",
+  "dir_name": "sso-iam-toolkit",
+  "downloaded_at": "2026-12-02T21:00:39.628473Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "igorferreira",
+  "source_url": "https://github.com/igorferreira/agentstookit/blob/main/skills/claude/sso-iam-toolkit/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/igorferreira/agentstookit/blob/main/skills/claude/sso-iam-toolkit/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Reusable procedures for enterprise/cross-system authentication and identity architecture \u2014 SAML 2.0 metadata validation, OAuth2/OIDC integration checklists (authorization code + PKCE, client credentials, device code, refresh rotation), JWT/JWK/JWKS inspection, and generating a CTO-ready IAM architecture presentation outline (build vs. buy, roadmap, risk, ROI). Use when validating SAML metadata XML, scaffolding an OAuth2/OIDC client integration, reviewing JWT claims/signature setup, or drafting an executive IAM deck. Distinct from better-auth/create-auth-skill, which cover the Better Auth TypeScript library specifically \u2014 this skill is protocol/vendor-agnostic for enterprise SSO/IAM."
+}

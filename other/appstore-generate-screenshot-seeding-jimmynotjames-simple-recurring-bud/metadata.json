@@ -1,0 +1,38 @@
+{
+  "name": "appstore-generate-screenshot-seeding",
+  "repo": "jimmynotjames/simple-recurring-budgets",
+  "path": ".claude/skills/appstore-generate-screenshot-seeding/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/jimmynotjames/simple-recurring-budgets",
+  "dir_name": "appstore-generate-screenshot-seeding-jimmynotjames-simple-recurring-bud",
+  "downloaded_at": "2026-12-02T21:16:20.438916Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: data=2, documents=2",
+    "score": 2,
+    "runner_up": "documents",
+    "runner_up_score": 2,
+    "signals": [
+      "data",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jimmynotjames",
+  "source_url": "https://github.com/jimmynotjames/simple-recurring-budgets/blob/main/.claude/skills/appstore-generate-screenshot-seeding/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jimmynotjames/simple-recurring-budgets/blob/main/.claude/skills/appstore-generate-screenshot-seeding/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Generate the culturally-tuned, per-locale demo content (the \"seeding\" data) the Wren app is seeded with when capturing App Store screenshots (≤3 budgets per locale with locally realistic names, emoji, currency, and amounts). Drives the scripts/screenshot_content/ pipeline with parallel per-storefront Opus subagents and writes the runtime-keyed catalog under simple-recurring-budgetsUITests/ScreenshotSeeds/. Invoked via /appstore-generate-screenshot-seeding. Use before capturing localized screenshots, or after editing SOURCE.json. This generates seed content only; capture + upload is the sibling /appstore-generate-push-screenshots.",
+  "content_fingerprint": "ad554c0c721db2df745c1f4d23b1f189ac9f5eab7a11d2f000d7317ef4df0a7c"
+}

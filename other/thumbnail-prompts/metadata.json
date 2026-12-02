@@ -1,0 +1,37 @@
+{
+  "name": "thumbnail-prompts",
+  "repo": "jsath/claude-skills",
+  "path": "skills/video/thumbnail-prompts/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/jsath/claude-skills",
+  "dir_name": "thumbnail-prompts",
+  "downloaded_at": "2026-12-02T21:22:15.241607Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-llm=2, ai-ml=2",
+    "score": 2,
+    "runner_up": "ai-ml",
+    "runner_up_score": 2,
+    "signals": [
+      "ai",
+      "prompt"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jsath",
+  "source_url": "https://github.com/jsath/claude-skills/blob/main/skills/video/thumbnail-prompts/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jsath/claude-skills/blob/main/skills/video/thumbnail-prompts/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Turn a YouTube video into 3 outlier-backed thumbnail concepts and paste-ready ChatGPT image prompts. Finds outlier thumbnails in adjacent niches (views >= 3x the channel's own median, public yt-dlp data), extracts the winning patterns, and adapts the best 3 to you: your real face, official tool logos, 0-4 words. Use for \"thumbnail\", \"thumbnail ideas\", \"thumbnail prompts\", \"make a thumbnail for this video\", \"ChatGPT thumbnail\"."
+}

@@ -1,0 +1,39 @@
+{
+  "name": "ml-model-serving",
+  "repo": "j4flmao/agent-skills",
+  "path": "skills/ml/model-serving/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/j4flmao/agent-skills",
+  "dir_name": "model-serving",
+  "downloaded_at": "2026-12-02T21:08:21.556412Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: performance=3, product=3",
+    "score": 3,
+    "runner_up": "product",
+    "runner_up_score": 3,
+    "signals": [
+      "performance",
+      "optimize",
+      "latency"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:list"
+    }
+  },
+  "author": "j4flmao",
+  "source_url": "https://github.com/j4flmao/agent-skills/blob/main/skills/ml/model-serving/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/j4flmao/agent-skills/blob/main/skills/ml/model-serving/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when the user asks to serve a PyTorch model with batching and autoscaling, BentoML, Ray Serve, KServe, Triton Inference Server, Seldon, canary or A/B model rollout, model versioning and rollback. Produces serving framework choice, deployment config and rollback procedure. Not for LLM engine tuning (use ml-inference-optimization) or TensorRT engines (use tensorrt-optimization)."
+}

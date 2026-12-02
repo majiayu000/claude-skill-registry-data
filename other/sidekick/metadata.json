@@ -1,0 +1,37 @@
+{
+  "name": "sidekick",
+  "repo": "jleechanorg/jleechan-skills",
+  "path": ".claude/skills/sidekick/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/jleechanorg/jleechan-skills",
+  "dir_name": "sidekick",
+  "downloaded_at": "2026-12-02T21:17:46.383030Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: context-management=2, data=2",
+    "score": 2,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "context",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jleechanorg",
+  "source_url": "https://github.com/jleechanorg/jleechan-skills/blob/main/.claude/skills/sidekick/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jleechanorg/jleechan-skills/blob/main/.claude/skills/sidekick/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Spawn or respawn a persistent, crash-recoverable Sonnet sidekick for ANY long-running mission \u2014 PR/CI fleets, research sweeps, migrations, monitoring, ops runbooks, data pipelines, multi-day projects in any repo or no repo at all. The sidekick is ALWAYS a named in-session Claude Agent-Team teammate (model sonnet, SendMessage-addressable, visible in the user's panel) durable via STATE.md + a P1 resumption bead + commit-often. There is NO tmux mode and NO codex engine \u2014 external tmux sidekicks and -p print-mode sidekicks are banned. Use when the user says /sidekick, \"respawn the sidekick\", or wants long work to survive conversation crashes."
+}

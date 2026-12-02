@@ -1,0 +1,38 @@
+{
+  "name": "cloudkit-deploy-schema",
+  "repo": "jimmynotjames/simple-recurring-budgets",
+  "path": ".claude/skills/cloudkit-deploy-schema/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/jimmynotjames/simple-recurring-budgets",
+  "dir_name": "cloudkit-deploy-schema",
+  "downloaded_at": "2026-12-02T21:16:18.621397Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: api=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "api",
+      "endpoint"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jimmynotjames",
+  "source_url": "https://github.com/jimmynotjames/simple-recurring-budgets/blob/main/.claude/skills/cloudkit-deploy-schema/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jimmynotjames/simple-recurring-budgets/blob/main/.claude/skills/cloudkit-deploy-schema/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Deploy this app's CloudKit record schema from the Development environment to Production, safely — includes preflight checks and mandatory human-confirmation gates before anything destructive or production-affecting. Use when promoting a new or changed CloudKit schema to Production (including the first-ever/greenfield deploy for a new container), or when asked to update/sync the Production CloudKit schema.",
+  "content_fingerprint": "bf52cbc98d11a8dd22e8e134f11f5e1f66d7b3e0bc5e0c735083a85217e82e49"
+}

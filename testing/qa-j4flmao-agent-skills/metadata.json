@@ -1,0 +1,40 @@
+{
+  "name": "qa",
+  "repo": "j4flmao/agent-skills",
+  "path": "skills/management/qa/SKILL.md",
+  "github_branch": "main",
+  "category": "testing",
+  "source": "github.com/j4flmao/agent-skills",
+  "dir_name": "qa-j4flmao-agent-skills",
+  "downloaded_at": "2026-12-02T21:08:08.371316Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "testing",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for testing: test, qa, integration, e2e",
+    "score": 4,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "test",
+      "qa",
+      "integration",
+      "e2e"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:list"
+    }
+  },
+  "author": "j4flmao",
+  "source_url": "https://github.com/j4flmao/agent-skills/blob/main/skills/management/qa/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/j4flmao/agent-skills/blob/main/skills/management/qa/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when the user asks for a test strategy, test plan, test cases, equivalence partitioning, boundary value analysis, defect reports, test metrics or test automation strategy. Produces a QA strategy with test design and defect workflow. Not for code quality gates (use qc) or writing unit tests (use quality-unit-testing)."
+}

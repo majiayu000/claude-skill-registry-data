@@ -1,0 +1,40 @@
+{
+  "name": "repro",
+  "repo": "jleechanorg/jleechan-skills",
+  "path": ".claude/skills/repro/SKILL.md",
+  "github_branch": "main",
+  "category": "testing",
+  "source": "github.com/jleechanorg/jleechan-skills",
+  "dir_name": "repro",
+  "downloaded_at": "2026-12-02T21:17:38.872554Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "testing",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for testing: test, pytest, integration, e2e, playwright",
+    "score": 5,
+    "runner_up": "development",
+    "runner_up_score": 3,
+    "signals": [
+      "test",
+      "pytest",
+      "integration",
+      "e2e",
+      "playwright"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jleechanorg",
+  "source_url": "https://github.com/jleechanorg/jleechan-skills/blob/main/.claude/skills/repro/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jleechanorg/jleechan-skills/blob/main/.claude/skills/repro/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Reproduce a bug, then drive a root-cause-classified fix. Use when asked to /repro a bug, file a REPRO issue, or escalate a regression. Triggers on the words: repro, reproduce, regression, root cause, \"what broke\", \"file an issue\"."
+}

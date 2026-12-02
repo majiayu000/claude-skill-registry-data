@@ -1,0 +1,38 @@
+{
+  "name": "web3d-webgl",
+  "repo": "j4flmao/agent-skills",
+  "path": "skills/web/web3d/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/j4flmao/agent-skills",
+  "dir_name": "web3d",
+  "downloaded_at": "2026-12-02T21:08:01.556596Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: context-management=2, gaming=2",
+    "score": 2,
+    "runner_up": "gaming",
+    "runner_up_score": 2,
+    "signals": [
+      "context",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:list"
+    }
+  },
+  "author": "j4flmao",
+  "source_url": "https://github.com/j4flmao/agent-skills/blob/main/skills/web/web3d/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/j4flmao/agent-skills/blob/main/skills/web/web3d/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when the user asks about Three.js, React Three Fiber (R3F), drei, GLTF/Draco/KTX2 model loading, 3D product configurators, WebGL scene performance or three.js memory leaks. Produces Three.js/R3F scenes with loading, instancing, disposal and frame-loop rules. Not for raw WebGPU/WebGL pipelines (use webgpu-webgl-rendering) or game engines (use unity)."
+}

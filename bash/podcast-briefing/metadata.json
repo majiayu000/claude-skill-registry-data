@@ -1,0 +1,38 @@
+{
+  "name": "podcast-briefing",
+  "repo": "glebis/claude-skills",
+  "path": "podcast-briefing/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/glebis/claude-skills",
+  "dir_name": "podcast-briefing",
+  "downloaded_at": "2026-12-02T20:34:54.908656Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, script, cli",
+    "score": 3,
+    "runner_up": "documents",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "glebis",
+  "source_url": "https://github.com/glebis/claude-skills/blob/main/podcast-briefing/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/glebis/claude-skills/blob/main/podcast-briefing/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "This skill should be used to turn any text (news digest, notes, article, brief) into a short multi-voice podcast MP3 with intro, stings and outro. Cleans the text for reading aloud (flags URLs, long numbers, tables, code, IDs, emoji), alternates two voices, optionally writes emotion markup tuned to the chosen TTS model, then generates speech (ElevenLabs or Canopy Labs Orpheus via Groq / a local server), mixes with one of three sound packs and masters to \u221216 LUFS. Triggers when the user asks to \"make a podcast from this\", \"turn this into an audio briefing\", \"read this as a news bulletin\", wants a NotebookLM-style audio overview, or wants to set up podcast voices/providers."
+}

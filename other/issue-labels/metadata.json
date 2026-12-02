@@ -1,0 +1,37 @@
+{
+  "name": "issue-labels",
+  "repo": "mattbrailsford/umbraco-devkit",
+  "path": "plugins/umbraco-devkit/skills/issue-labels/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/mattbrailsford/umbraco-devkit",
+  "dir_name": "issue-labels",
+  "downloaded_at": "2026-12-02T22:04:57.960529Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, planning=2",
+    "score": 2,
+    "runner_up": "planning",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "mattbrailsford",
+  "source_url": "https://github.com/mattbrailsford/umbraco-devkit/blob/main/plugins/umbraco-devkit/skills/issue-labels/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/mattbrailsford/umbraco-devkit/blob/main/plugins/umbraco-devkit/skills/issue-labels/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "The tracker's state labels (`state/*`): what each means, which skill sets it at which event, from triage until the fix merges, and the line where the work's state passes to the team's release and tracking tools. Ships a script that checks or fixes an issue's state label against the PRs that fix it, and a GitHub Action that does the same the moment a PR merges. Use whenever a skill sets, checks or counts a state label, when a fix starts or merges, or to set up the Action."
+}

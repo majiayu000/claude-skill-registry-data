@@ -1,0 +1,37 @@
+{
+  "name": "taskdock",
+  "repo": "m1nga/skills",
+  "path": "taskdock/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/m1nga/skills",
+  "dir_name": "taskdock",
+  "downloaded_at": "2026-12-02T21:57:02.819353Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: script, cli",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "m1nga",
+  "source_url": "https://github.com/m1nga/skills/blob/main/taskdock/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/m1nga/skills/blob/main/taskdock/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "TaskDock keeps a multi-session task in one portable folder (TASK.json plus README, STATE and PLAN) so a later session, another agent (Claude Code, Codex, ChatGPT) or another machine can resume it, find it after a move, and reorganize its files with a reversible plan. Use when work will outlive this conversation or hand off to someone else, or when the user asks to create, resume, find, hand off, or reorganize a task folder (\u4efb\u52a1\u6587\u4ef6\u5939 / \u7eed\u63a5\u4efb\u52a1 / \u63a5\u624b / \u627e\u56de\u4efb\u52a1 / \u6574\u7406\u4efb\u52a1\u6587\u4ef6). Not for one-off questions, tiny edits, or code that already lives in its own git repository."
+}

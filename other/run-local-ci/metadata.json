@@ -1,0 +1,37 @@
+{
+  "name": "run-local-ci",
+  "repo": "jimmynotjames/checklists",
+  "path": ".claude/skills/run-local-ci/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/jimmynotjames/checklists",
+  "dir_name": "run-local-ci",
+  "downloaded_at": "2026-12-02T21:16:05.713983Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "top category bash scored 1, below minimum score 2",
+    "score": 1,
+    "runner_up": "design",
+    "runner_up_score": 1,
+    "signals": [
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jimmynotjames",
+  "source_url": "https://github.com/jimmynotjames/checklists/blob/main/.claude/skills/run-local-ci/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jimmynotjames/checklists/blob/main/.claude/skills/run-local-ci/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Run the full unit and UI suites on this machine in place of CI's macOS jobs, mark the commit local-tests-passed, and push, so the PR's CI runs only the Linux gates. Works before /create-pr or on an open PR. Does not open, review or merge a PR. Invoked via /run-local-ci [<PR>].",
+  "content_fingerprint": "4cd437e968d283d482465f82b6600dd06406113c8bdcf7c7daa58471fc6ed2f8"
+}

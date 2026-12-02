@@ -1,0 +1,37 @@
+{
+  "name": "backlog-import",
+  "repo": "jpablodrexler/backlog-kit",
+  "path": "skills/backlog-import/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/jpablodrexler/backlog-kit",
+  "dir_name": "backlog-import",
+  "downloaded_at": "2026-12-02T21:21:21.888122Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: documents=2, product=2",
+    "score": 2,
+    "runner_up": "product",
+    "runner_up_score": 2,
+    "signals": [
+      "docs",
+      "markdown"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jpablodrexler",
+  "source_url": "https://github.com/jpablodrexler/backlog-kit/blob/main/skills/backlog-import/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jpablodrexler/backlog-kit/blob/main/skills/backlog-import/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Imports open issues from a tracker (GitHub Issues or GitLab issues) into the backlog: reads them, classifies each as a bug or a feature, picks up priority, severity, story points and area from its labels, skips pull requests, closed issues and issues already imported, shows the plan, and after the user approves hands each issue to feature-plan or bug-report to draft, estimate and write. Nothing is closed or edited in the tracker. TRIGGER when asked to import, bring in, migrate or sync issues into the backlog, to start a backlog from the existing issues, or to turn issue #N into a feature or bug. Not for creating a new item from a description: use feature-plan or bug-report."
+}

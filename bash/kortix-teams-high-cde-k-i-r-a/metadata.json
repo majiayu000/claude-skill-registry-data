@@ -1,0 +1,38 @@
+{
+  "name": "kortix-teams",
+  "repo": "high-cde/K.I.R.A",
+  "path": "packages/starter/templates/managed/skills/kortix-teams/SKILL.md",
+  "github_branch": "master",
+  "category": "bash",
+  "source": "github.com/high-cde/K.I.R.A",
+  "dir_name": "kortix-teams-high-cde-k-i-r-a",
+  "downloaded_at": "2026-12-02T20:50:27.485224Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: shell, cli",
+    "score": 2,
+    "runner_up": "ai-llm",
+    "runner_up_score": 1,
+    "signals": [
+      "shell",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "high-cde",
+  "source_url": "https://github.com/high-cde/K.I.R.A/blob/master/packages/starter/templates/managed/skills/kortix-teams/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/high-cde/K.I.R.A/blob/master/packages/starter/templates/managed/skills/kortix-teams/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "How to CONNECT Microsoft Teams (`kortix channels connect --platform teams`, prints a tenant-admin consent URL) and how to answer in Teams as a teammate. Covers the live Adaptive Card stream (`teams step` with --detail/--output/--source, `teams send` to finalize the answer), sending and downloading files (the consent-card upload flow + `teams download`), reading teams/channels/members through connector calls, asking the user, and the tone the bot should use. Load this when the turn is triggered from Teams (the prompt mentions a Teams tenant/conversation, or `$MS_TEAMS_CONVERSATION_ID` is set in the env), or when the user asks how to do anything in Teams.",
+  "content_fingerprint": "6aa1d9d7a58bc71bbe867745bb1e3ce631c6957d25e3b23820e4b26d970e33e1"
+}

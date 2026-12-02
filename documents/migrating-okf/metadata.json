@@ -1,0 +1,38 @@
+{
+  "name": "migrating-okf",
+  "repo": "k2works/getting-started-economics",
+  "path": ".claude/skills/migrating-okf/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/k2works/getting-started-economics",
+  "dir_name": "migrating-okf",
+  "downloaded_at": "2026-12-02T21:24:58.439488Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: docs, markdown",
+    "score": 2,
+    "runner_up": "ai-ml",
+    "runner_up_score": 1,
+    "signals": [
+      "docs",
+      "markdown"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "k2works",
+  "source_url": "https://github.com/k2works/getting-started-economics/blob/main/.claude/skills/migrating-okf/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/k2works/getting-started-economics/blob/main/.claude/skills/migrating-okf/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "プロジェクトドキュメント（docs/ 配下の要件定義・設計・運用手順・ADR など）を Open Knowledge Format（OKF）の知識バンドルに移行し、OKF 仕様のバージョンアップ（v0.1→v0.2 など）にも追従させる。移行は `docs/reference/OKF導入ガイド_V0.2.md` に準拠する。「ドキュメントを OKF に移行したい」「知識バンドルを作りたい」「Markdown にフロントマターを付けてエージェントが読める形にしたい」「OKF のバージョンを上げたい」「timestamp を generated に置き換えたい」「OKF に適合しているか検証したい」「index.md / log.md を整備したい」「エージェント向けのナレッジベースを整備したい」といった場面で必ず発動する。既存ドキュメントに来歴（sources）・信頼（generated/verified）・ライフサイクル（status/stale_after）を付与する作業や、エージェントが生成した知識の検証状態を管理したい場面でも積極的に使うこと。",
+  "content_fingerprint": "2b35f8786b77c56ecb8a54ad29803f8c1dc5f06f87acca9a448904b70e6dc2b7"
+}

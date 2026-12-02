@@ -1,0 +1,37 @@
+{
+  "name": "user-journeys",
+  "repo": "glebis/claude-skills",
+  "path": "user-journeys/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/glebis/claude-skills",
+  "dir_name": "user-journeys-glebis-claude-skills",
+  "downloaded_at": "2026-12-02T20:34:54.753456Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: api=2, bash=2",
+    "score": 2,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "api",
+      "endpoint"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "glebis",
+  "source_url": "https://github.com/glebis/claude-skills/blob/main/user-journeys/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/glebis/claude-skills/blob/main/user-journeys/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Read a product (code, docs, UI screenshots) and produce a customer journey map (CJM) and user stories ranked as candidate scenes for a product video \u2014 every story has an action in the interface and a visible result. Outputs journeys.json, cjm.png, stories.png and stories.md. Use when planning a product video or demo of existing software (\"what should the video show\", \"user journeys\", \"CJM\", \"user stories for the demo\", \"which scenes\"), as step two of the interface-to-video chain (ui-tokens \u2192 user-journeys \u2192 ui-motion \u2192 raea-animate)."
+}

@@ -1,0 +1,39 @@
+{
+  "name": "ml-nlp",
+  "repo": "j4flmao/agent-skills",
+  "path": "skills/ml/nlp/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/j4flmao/agent-skills",
+  "dir_name": "nlp-j4flmao-agent-skills",
+  "downloaded_at": "2026-12-02T21:08:01.345843Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-ml=3, context-management=3",
+    "score": 3,
+    "runner_up": "context-management",
+    "runner_up_score": 3,
+    "signals": [
+      "ml",
+      "model",
+      "training"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:list"
+    }
+  },
+  "author": "j4flmao",
+  "source_url": "https://github.com/j4flmao/agent-skills/blob/main/skills/ml/nlp/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/j4flmao/agent-skills/blob/main/skills/ml/nlp/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when the user asks about NLP pipelines with spaCy or Hugging Face Transformers: tokenization, NER, text classification, sentiment, summarization, QA, or fine-tuning BERT-style models with Trainer. Produces pipeline design, model choice and fine-tuning code. Not for LLM chat fine-tuning with LoRA (use llm-finetuning) or RAG (use llm-rag-retrieval-internals)."
+}

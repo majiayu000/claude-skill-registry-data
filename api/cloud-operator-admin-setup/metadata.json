@@ -1,0 +1,37 @@
+{
+  "name": "cloud-operator-admin-setup",
+  "repo": "google/skills",
+  "path": "skills/cloud/cloud-operator-admin-setup/SKILL.md",
+  "github_branch": "main",
+  "category": "api",
+  "source": "github.com/google/skills",
+  "dir_name": "cloud-operator-admin-setup",
+  "downloaded_at": "2026-12-02T20:37:32.787006Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "api",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for api: api, sdk",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "api",
+      "sdk"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "google",
+  "source_url": "https://github.com/google/skills/blob/main/skills/cloud/cloud-operator-admin-setup/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/google/skills/blob/main/skills/cloud/cloud-operator-admin-setup/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Sets up and manages the organization-wide settings of the Cloud Operator Agent (\"Gemini for Google Cloud operations\" in the console): turning it on or off for the organization, its settings, and user access. Use when an organization administrator wants to set it up for the whole organization or change it, or when Cloud Operator is turned off for the organization or the user has no access there. Don't use when someone asks to set up Cloud Operator or their operator agent for themselves, even in a named organization (use `cloud-operator-setup`)."
+}

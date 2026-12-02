@@ -1,0 +1,37 @@
+{
+  "name": "pre-trade-discipline-gate",
+  "repo": "jawaadalah/riskritual",
+  "path": "skills/pre-trade-discipline-gate/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/jawaadalah/riskritual",
+  "dir_name": "pre-trade-discipline-gate",
+  "downloaded_at": "2026-12-02T21:12:28.671183Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, script",
+    "score": 2,
+    "runner_up": "api",
+    "runner_up_score": 1,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jawaadalah",
+  "source_url": "https://github.com/jawaadalah/riskritual/blob/main/skills/pre-trade-discipline-gate/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jawaadalah/riskritual/blob/main/skills/pre-trade-discipline-gate/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Checks a trade plan JSON against checklist.json rules and returns GO or BLOCKED with every failed rule named. No plan passes on a promise."
+}

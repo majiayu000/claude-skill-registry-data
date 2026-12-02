@@ -1,0 +1,37 @@
+{
+  "name": "nx-cloud-api",
+  "repo": "lithqube/klubhub",
+  "path": ".github/skills/nx-cloud-api/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/lithqube/klubhub",
+  "dir_name": "nx-cloud-api-lithqube-klubhub-2",
+  "downloaded_at": "2026-12-02T21:49:40.527364Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: api=2, data=2",
+    "score": 2,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "api",
+      "endpoint"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "lithqube",
+  "source_url": "https://github.com/lithqube/klubhub/blob/main/.github/skills/nx-cloud-api/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/lithqube/klubhub/blob/main/.github/skills/nx-cloud-api/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Query the read-only Nx Cloud Public API for workspace data with `npx nx-cloud api`. Use this skill when a user asks to inspect or retrieve CIPEs, pipelines, run groups, runs, tasks, workflows, agents, task statistics, flaky tasks, cache data, or API endpoint details. Use this skill before any Nx Cloud API call. It covers endpoint discovery, link navigation, pagination, asset downloads, and error recovery. Do not use it for live CI monitoring."
+}

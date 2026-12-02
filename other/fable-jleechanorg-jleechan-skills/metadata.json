@@ -1,0 +1,37 @@
+{
+  "name": "fable",
+  "repo": "jleechanorg/jleechan-skills",
+  "path": ".claude/skills/fable/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/jleechanorg/jleechan-skills",
+  "dir_name": "fable-jleechanorg-jleechan-skills",
+  "downloaded_at": "2026-12-02T21:17:39.222510Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, productivity=2",
+    "score": 2,
+    "runner_up": "productivity",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "debug"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jleechanorg",
+  "source_url": "https://github.com/jleechanorg/jleechan-skills/blob/main/.claude/skills/fable/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jleechanorg/jleechan-skills/blob/main/.claude/skills/fable/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Agent model rule: no Fable subagents. Delegated agents, subagents and workflow stages run on Sonnet (claude-sonnet-5-5) for judgement and Haiku (claude-haiku-5-5) for collection. Use when the user types /fable, mentions agent models or agent count, or before spawning or dispatching any agent."
+}

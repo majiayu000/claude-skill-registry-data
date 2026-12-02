@@ -1,0 +1,38 @@
+{
+  "name": "qualiloop",
+  "repo": "kortix-ai/CompanyOS",
+  "path": ".agents/skills/qualiloop/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/kortix-ai/CompanyOS",
+  "dir_name": "qualiloop",
+  "downloaded_at": "2026-12-02T21:36:28.527836Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-llm=2, ai-ml=2",
+    "score": 2,
+    "runner_up": "ai-ml",
+    "runner_up_score": 2,
+    "signals": [
+      "ai",
+      "prompt"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "kortix-ai",
+  "source_url": "https://github.com/kortix-ai/CompanyOS/blob/main/.agents/skills/qualiloop/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/kortix-ai/CompanyOS/blob/main/.agents/skills/qualiloop/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "QualiLoop tests and traces the My Kortix agent from outside: it chats with it through POST /v1/qualiloop/chat on dev, reads each turn's trace, and judges the replies. Load WHENEVER you run, read or change QualiLoop tests, suites, problems or checks (`npx qualiloop ...`); touch apps/api/src/qualiloop or apps/api/src/projects/qualiloop; or change a system prompt, a tool or a managed skill of the agent, since QualiLoop's system knowledge must then be sent again.",
+  "content_fingerprint": "6f9d86964fd0eabd2e22dbbef5f9f1924a46398999b04e8ed2f0af2098cdef76"
+}

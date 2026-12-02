@@ -1,0 +1,40 @@
+{
+  "name": "llm-finetuning",
+  "repo": "j4flmao/agent-skills",
+  "path": "skills/ai/llm-finetuning/SKILL.md",
+  "github_branch": "main",
+  "category": "ai-llm",
+  "source": "github.com/j4flmao/agent-skills",
+  "dir_name": "llm-finetuning",
+  "downloaded_at": "2026-12-02T21:08:22.515171Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "ai-llm",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for ai-llm: ai, llm, prompt, prompting",
+    "score": 4,
+    "runner_up": "ai-ml",
+    "runner_up_score": 3,
+    "signals": [
+      "ai",
+      "llm",
+      "prompt",
+      "prompting"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:list"
+    }
+  },
+  "author": "j4flmao",
+  "source_url": "https://github.com/j4flmao/agent-skills/blob/main/skills/ai/llm-finetuning/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/j4flmao/agent-skills/blob/main/skills/ai/llm-finetuning/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when the user asks to fine-tune an open model with LoRA or QLoRA, PEFT, SFT, instruction tuning, TRL SFTTrainer, DPO, train on my data or merge an adapter. Produces a go/no-go decision, chat-format dataset spec, training config, eval plan and serving steps. Not for multi-node training (use distributed-training) or post-training quantization (use llm-model-quantization)."
+}

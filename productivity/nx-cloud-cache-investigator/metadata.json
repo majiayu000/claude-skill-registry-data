@@ -1,0 +1,37 @@
+{
+  "name": "nx-cloud-cache-investigator",
+  "repo": "lithqube/klubhub",
+  "path": ".agents/skills/nx-cloud-cache-investigator/SKILL.md",
+  "github_branch": "main",
+  "category": "productivity",
+  "source": "github.com/lithqube/klubhub",
+  "dir_name": "nx-cloud-cache-investigator",
+  "downloaded_at": "2026-12-02T21:49:38.823266Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "productivity",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for productivity: workflow, task",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "workflow",
+      "task"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "lithqube",
+  "source_url": "https://github.com/lithqube/klubhub/blob/main/.agents/skills/nx-cloud-cache-investigator/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/lithqube/klubhub/blob/main/.agents/skills/nx-cloud-cache-investigator/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Investigate a specific Nx cache miss, artifact download or extraction failure, same-hash non-replay, or suspected unsafe cache replay. Use this skill whenever a user asks why an Nx task did not use the cache, why cache artifact restoration failed, why a cache hit restored stale or wrong output, or to compare two cached task executions. Use the nx-cloud-api skill for every Nx Cloud read. This skill supports API-only investigations, preserves strict hash-evidence limits, and requests local configuration only when the question requires it."
+}

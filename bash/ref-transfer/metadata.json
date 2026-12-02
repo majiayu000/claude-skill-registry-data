@@ -1,0 +1,37 @@
+{
+  "name": "ref-transfer",
+  "repo": "glebis/claude-skills",
+  "path": "ref-transfer/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/glebis/claude-skills",
+  "dir_name": "ref-transfer",
+  "downloaded_at": "2026-12-02T20:34:54.599599Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, script",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "glebis",
+  "source_url": "https://github.com/glebis/claude-skills/blob/main/ref-transfer/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/glebis/claude-skills/blob/main/ref-transfer/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Break a reference video (an ad, a launch film, a YouTube link or a local file) into a measured shot list, a scenario and a board of stills, then transfer its moves onto the user's own product as a 25\u201330 s shot plan with a user story and the real interface moment for each shot. Use when the user says \"analyse this ad\", \"break down this reference\", \"shot list from this video\", \"make our video like this one\", \"steal the structure of this film\", \"transfer this reference to my app\", or gives a video link as a model for a product video. Step zero of the interface-to-video chain (ref-transfer \u2192 ui-tokens \u2192 user-journeys \u2192 ui-motion \u2192 raea-animate). Uses raea media/song and ffmpeg."
+}

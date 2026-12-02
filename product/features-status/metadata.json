@@ -1,0 +1,37 @@
+{
+  "name": "features-status",
+  "repo": "jpablodrexler/backlog-kit",
+  "path": "skills/features-status/SKILL.md",
+  "github_branch": "main",
+  "category": "product",
+  "source": "github.com/jpablodrexler/backlog-kit",
+  "dir_name": "features-status",
+  "downloaded_at": "2026-12-02T21:21:22.398935Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "product",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for product: feature, backlog",
+    "score": 2,
+    "runner_up": "bash",
+    "runner_up_score": 1,
+    "signals": [
+      "feature",
+      "backlog"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jpablodrexler",
+  "source_url": "https://github.com/jpablodrexler/backlog-kit/blob/main/skills/features-status/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jpablodrexler/backlog-kit/blob/main/skills/features-status/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Reports feature tracking progress by counting rows in the backlog's features-planned.md and features-implemented.md. Returns total, implemented, pending, and percent-complete counts, a priority-tier, effort and artifacts-readiness breakdown of pending features, the pending feature names, and data-integrity issues (duplicate feature numbers, stale dependency notes claiming a feature is still pending when it is already implemented, and brief-file problems such as a row without its features/NNN-<name>.md file, a file without a row, a wrong H1, a bad planned Summary, a missing [brief] link or a dangling [spec] link). TRIGGER when asked for a feature status report, progress report, \"features vs implemented features\", how many features are done/pending, or similar summary requests about the feature backlog."
+}

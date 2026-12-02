@@ -1,0 +1,37 @@
+{
+  "name": "advisory-fix",
+  "repo": "mattbrailsford/umbraco-devkit",
+  "path": "plugins/umbraco-devkit/skills/advisory-fix/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/mattbrailsford/umbraco-devkit",
+  "dir_name": "advisory-fix",
+  "downloaded_at": "2026-12-02T22:04:58.167654Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, security=2",
+    "score": 2,
+    "runner_up": "security",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "mattbrailsford",
+  "source_url": "https://github.com/mattbrailsford/umbraco-devkit/blob/main/plugins/umbraco-devkit/skills/advisory-fix/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/mattbrailsford/umbraco-devkit/blob/main/plugins/umbraco-devkit/skills/advisory-fix/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Fixes a confirmed security vulnerability in an Umbraco package from report to published advisory, under embargo: checks the issues without changing code, records an embargo so the fix can't reach a public remote early, plans and builds the fix on every affected version line with the builder and reviewer agents, works out the affected and fixed version ranges for the security team, prepares and times the release, and publishes the advisory. Follows the project's own security process from `CLAUDE.md`. Use when a vulnerability report, security advisory, GHSA or security ticket needs fixing. Owns the `## Security process` section of `CLAUDE.md`."
+}

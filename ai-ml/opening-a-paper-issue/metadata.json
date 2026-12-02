@@ -1,0 +1,38 @@
+{
+  "name": "opening-a-paper-issue",
+  "repo": "linuxarena/ct-replications",
+  "path": ".agents/skills/opening-a-paper-issue/SKILL.md",
+  "github_branch": "main",
+  "category": "ai-ml",
+  "source": "github.com/linuxarena/ct-replications",
+  "dir_name": "opening-a-paper-issue",
+  "downloaded_at": "2026-12-02T21:48:08.178647Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "ai-ml",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for ai-ml: ai, model, training",
+    "score": 3,
+    "runner_up": "ai-llm",
+    "runner_up_score": 2,
+    "signals": [
+      "ai",
+      "model",
+      "training"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "linuxarena",
+  "source_url": "https://github.com/linuxarena/ct-replications/blob/main/.agents/skills/opening-a-paper-issue/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/linuxarena/ct-replications/blob/main/.agents/skills/opening-a-paper-issue/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Guide for drafting a ct-replications issue for an AI control paper that has none yet, in the format of the existing issues, with the mechanisms to replicate, the labels and a `gh issue create` command for the user to run. Use when the user gives a paper, arXiv, blog or LessWrong link and wants an issue for it, or asks whether a paper has anything to replicate. To replicate a paper that already has an issue, use `replicating-a-monitor` or `replicating-a-protocol`."
+}

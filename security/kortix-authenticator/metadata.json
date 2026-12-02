@@ -1,0 +1,38 @@
+{
+  "name": "kortix-authenticator",
+  "repo": "kortix-ai/CompanyOS",
+  "path": "packages/starter/templates/managed/skills/kortix-authenticator/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/kortix-ai/CompanyOS",
+  "dir_name": "kortix-authenticator",
+  "downloaded_at": "2026-12-02T21:36:28.955591Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: security, auth",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "security",
+      "auth"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "kortix-ai",
+  "source_url": "https://github.com/kortix-ai/CompanyOS/blob/main/packages/starter/templates/managed/skills/kortix-authenticator/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/kortix-ai/CompanyOS/blob/main/packages/starter/templates/managed/skills/kortix-authenticator/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Your own authenticator app for two-factor sign-in: the Kortix Agent Authenticator connector stores the TOTP/HOTP keys and recovery codes of the sites you sign in to, encrypted in Kortix, and gives you one code at a time. Load when a site asks you to set up two-factor authentication with an authenticator app, shows a QR code or a setup key, shows recovery or backup codes, or asks for a 6-digit code from an authenticator app.",
+  "content_fingerprint": "54d707cb00c963fdedf4717887af8e5beda3ee111b7abc1ef49aa79ff1ab9885"
+}

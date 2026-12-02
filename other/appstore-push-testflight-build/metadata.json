@@ -1,0 +1,38 @@
+{
+  "name": "appstore-push-testflight-build",
+  "repo": "jimmynotjames/simple-recurring-budgets",
+  "path": ".claude/skills/appstore-push-testflight-build/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/jimmynotjames/simple-recurring-budgets",
+  "dir_name": "appstore-push-testflight-build",
+  "downloaded_at": "2026-12-02T21:16:20.029079Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, productivity=2",
+    "score": 2,
+    "runner_up": "productivity",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jimmynotjames",
+  "source_url": "https://github.com/jimmynotjames/simple-recurring-budgets/blob/main/.claude/skills/appstore-push-testflight-build/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jimmynotjames/simple-recurring-budgets/blob/main/.claude/skills/appstore-push-testflight-build/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Build and ship a TestFlight build end-to-end — creates a release branch, runs `fastlane ios beta` (auto-bumps build number from ASC, archives, uploads, auto-commits the pbxproj bump), then hands the commit to `/create-pr` (gate, push, PR) and stops; `/merge-pr` lands it on a later turn. Use when cutting a new TestFlight build. Invoked via /appstore-push-testflight-build.",
+  "content_fingerprint": "ff1374e913350ec983e1e52f29a12948d3f81f8648062a61085d0ce4992ad2c2"
+}

@@ -1,0 +1,39 @@
+{
+  "name": "kortix-release",
+  "repo": "high-cde/K.I.R.A",
+  "path": ".agents/skills/kortix-release/SKILL.md",
+  "github_branch": "master",
+  "category": "devops",
+  "source": "github.com/high-cde/K.I.R.A",
+  "dir_name": "kortix-release-high-cde-k-i-r-a",
+  "downloaded_at": "2026-12-02T20:50:23.069829Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "devops",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for devops: ci, deploy, infra",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "ci",
+      "deploy",
+      "infra"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "high-cde",
+  "source_url": "https://github.com/high-cde/K.I.R.A/blob/master/.agents/skills/kortix-release/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/high-cde/K.I.R.A/blob/master/.agents/skills/kortix-release/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "How to cut a Kortix production release — the versioning philosophy (when patch vs minor vs major) and the exact flow: one Promote to Production dispatch takes the dev HEAD through staging to a release PR into prod, whose one release suite is the only gate; fix forward on dev until it is green, then merge and verify prod. Load WHENEVER the user wants to release, promote, cut/ship a version, publish a release, bump the version, or asks why a promotion is stuck. Load it too whenever another skill or doc needs to describe the release/promotion flow — this file is the one place it is written out in full.",
+  "content_fingerprint": "9d68336d8a35dab0c459ae1fce814e43cf1596ebde8b0a6ae1b396661f569c8d"
+}

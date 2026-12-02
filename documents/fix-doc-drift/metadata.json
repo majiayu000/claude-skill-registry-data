@@ -1,0 +1,38 @@
+{
+  "name": "fix-doc-drift",
+  "repo": "jabbott-iii/Doctrina",
+  "path": "skills/fix-doc-drift/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/jabbott-iii/Doctrina",
+  "dir_name": "fix-doc-drift",
+  "downloaded_at": "2026-12-02T21:08:31.815608Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: doc, docs, documentation",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "doc",
+      "docs",
+      "documentation"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jabbott-iii",
+  "source_url": "https://github.com/jabbott-iii/Doctrina/blob/main/skills/fix-doc-drift/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jabbott-iii/Doctrina/blob/main/skills/fix-doc-drift/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Find statements in the project's documentation that no longer match the code, the tools, or the project's own records, and correct them, asking first wherever the documentation may be right and the code wrong."
+}

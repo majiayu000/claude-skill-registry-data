@@ -1,0 +1,37 @@
+{
+  "name": "backlog-cycle",
+  "repo": "jpablodrexler/backlog-kit",
+  "path": "skills/backlog-cycle/SKILL.md",
+  "github_branch": "main",
+  "category": "product",
+  "source": "github.com/jpablodrexler/backlog-kit",
+  "dir_name": "backlog-cycle",
+  "downloaded_at": "2026-12-02T21:21:21.167660Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "product",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for product: feature, backlog",
+    "score": 2,
+    "runner_up": "bash",
+    "runner_up_score": 1,
+    "signals": [
+      "feature",
+      "backlog"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jpablodrexler",
+  "source_url": "https://github.com/jpablodrexler/backlog-kit/blob/main/skills/backlog-cycle/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jpablodrexler/backlog-kit/blob/main/skills/backlog-cycle/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Keeps a record of each cycle so the estimates can be checked: plans a cycle from the forecast (committing the prudent set of features by default), closes it against what was really archived (delivered, carried over and why), writes a light retro, and shows what the closed cycles say about the estimates: how often the forecast capacity was reached, which share of the commitment was delivered, which sizes slip. backlog-forecast uses that to calibrate the next cycle. Cycle files live in the backlog's cycles folder and are committed by the user. TRIGGER when asked to plan, start, close or review a cycle or a week, for a retro, whether the estimates were right, or how reliable the commitments have been. For what fits in a cycle without recording it use backlog-forecast."
+}

@@ -1,0 +1,39 @@
+{
+  "name": "kortix-cli",
+  "repo": "high-cde/K.I.R.A",
+  "path": "packages/starter/templates/base/skills/kortix-cli/SKILL.md",
+  "github_branch": "master",
+  "category": "bash",
+  "source": "github.com/high-cde/K.I.R.A",
+  "dir_name": "kortix-cli-high-cde-k-i-r-a",
+  "downloaded_at": "2026-12-02T20:50:25.556387Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, script, cli",
+    "score": 3,
+    "runner_up": "documents",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "high-cde",
+  "source_url": "https://github.com/high-cde/K.I.R.A/blob/master/packages/starter/templates/base/skills/kortix-cli/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/high-cde/K.I.R.A/blob/master/packages/starter/templates/base/skills/kortix-cli/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Drive Kortix itself from the terminal with the `kortix` CLI — preinstalled and pre-authenticated in every session sandbox. Use whenever a task means acting on THIS project's Kortix control plane rather than just editing files: manage secrets, list/spawn/watch/talk-to sessions, open or inspect change requests to land work on main, fire or manage triggers, set a reminder to check back on this task later (`kortix remind \"…\" --in 24h --every 1h`, when the project's `reminders` feature flag is on), search the screen, action and audio timeline Kortix Capture recorded for the person this session acts for (`kortix capture search \"…\"`, when Capture is on for the account), call connectors, connect Slack, or read project info. This is a discovery stub — the full, always-current reference is served live via `kortix skills get kortix-system` and its reference files.",
+  "content_fingerprint": "26ac00159646a59778b3d2cbd09663d8fb9a2a712fd267c51946247dae7749f8"
+}

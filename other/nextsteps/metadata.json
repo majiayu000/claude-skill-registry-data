@@ -1,0 +1,38 @@
+{
+  "name": "nextsteps",
+  "repo": "jleechanorg/jleechan-skills",
+  "path": ".claude/skills/nextsteps/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/jleechanorg/jleechan-skills",
+  "dir_name": "nextsteps",
+  "downloaded_at": "2026-12-02T21:17:50.030919Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: documents=3, planning=3",
+    "score": 3,
+    "runner_up": "planning",
+    "runner_up_score": 3,
+    "signals": [
+      "doc",
+      "docs",
+      "markdown"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jleechanorg",
+  "source_url": "https://github.com/jleechanorg/jleechan-skills/blob/main/.claude/skills/nextsteps/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jleechanorg/jleechan-skills/blob/main/.claude/skills/nextsteps/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Situational assessment and roadmap sync after a work block. Default mode reads ONLY beads (`br`) and `~/roadmap` (lean: independent nextsteps markdown doc + beads update + roadmap activity + ~/roadmap learnings log). `--full` preserves the legacy all-source behavior (adds Claude auto-memory writes, mem0 sync, and GitHub Issue creation). Prefers editing existing roadmap docs over creating new files."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "courier-wave",
+  "repo": "ivopogace/opencode-courier",
+  "path": ".claude/skills/courier-wave/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/ivopogace/opencode-courier",
+  "dir_name": "courier-wave",
+  "downloaded_at": "2026-12-02T21:07:25.557854Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, documents=2",
+    "score": 2,
+    "runner_up": "documents",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "ivopogace",
+  "source_url": "https://github.com/ivopogace/opencode-courier/blob/main/.claude/skills/courier-wave/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/ivopogace/opencode-courier/blob/main/.claude/skills/courier-wave/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Orchestrate a wave of opencode-courier issues in Claude Code cloud child sessions: choose what runs in parallel and what waits, spawn one child per issue, monitor without polling, relay decisions, verify the merge bar first-hand, merge in order, close out. Load when the user asks to spawn child sessions for issues, run issues \"in parallel\" or \"in sequence\", or take over a running wave from another session."
+}

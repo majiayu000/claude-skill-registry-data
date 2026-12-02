@@ -1,0 +1,37 @@
+{
+  "name": "bug-report",
+  "repo": "jpablodrexler/backlog-kit",
+  "path": "skills/bug-report/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/jpablodrexler/backlog-kit",
+  "dir_name": "bug-report-jpablodrexler-backlog-kit",
+  "downloaded_at": "2026-12-02T21:21:19.973539Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: documents=2, product=2",
+    "score": 2,
+    "runner_up": "product",
+    "runner_up_score": 2,
+    "signals": [
+      "docs",
+      "markdown"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jpablodrexler",
+  "source_url": "https://github.com/jpablodrexler/backlog-kit/blob/main/skills/bug-report/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jpablodrexler/backlog-kit/blob/main/skills/bug-report/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Adds a bug to the backlog's bugs-open.md: drafts the row (Severity, Area, Environment, Status, Summary), assigns the next BUG-NNN id, writes the details file bugs/BUG-NNN.md (repro / expected / actual), inserts it into the Recommended fix order, and confirms with the user before writing. Creates the backlog files on first use \u2014 a missing backlog is a reason to run this skill, never to skip it. TRIGGER proactively whenever the user reports a bug, asks to file/log one, describes something broken or producing a wrong result (symptom, stack trace, console error), or hands over testing-session notes, even mid-task. When fresh bugs should also be fixed now (\"plan and fix these bugs\"), run this once per bug FIRST, THEN hand off to bug-fix (one) or bugs-batch-fix (several). Bug-family counterpart to feature-plan."
+}

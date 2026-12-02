@@ -1,0 +1,37 @@
+{
+  "name": "nx-cloud-ci-failure-review",
+  "repo": "lithqube/klubhub",
+  "path": ".github/skills/nx-cloud-ci-failure-review/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/lithqube/klubhub",
+  "dir_name": "nx-cloud-ci-failure-review-lithqube-klubhub-2",
+  "downloaded_at": "2026-12-02T21:49:41.145230Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: api=2, data=2",
+    "score": 2,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "api",
+      "endpoint"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "lithqube",
+  "source_url": "https://github.com/lithqube/klubhub/blob/main/.github/skills/nx-cloud-ci-failure-review/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/lithqube/klubhub/blob/main/.github/skills/nx-cloud-ci-failure-review/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Review failed Nx Cloud CI pipeline executions and group recurring, evidence-based failure patterns. Use this skill whenever a user asks about failed CI pipelines, recurring task failures, failed CIPEs, a CI failure review, or a last-24-hours CI report. Use the nx-cloud-api skill for every Nx Cloud read. This read-only skill separates task, workflow, agent, timeout, cancellation, and unknown cases. It suggests diagnostic next steps without changing systems."
+}

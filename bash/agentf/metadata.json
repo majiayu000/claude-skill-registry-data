@@ -1,0 +1,38 @@
+{
+  "name": "agentf",
+  "repo": "jleechanorg/jleechan-skills",
+  "path": "hermes/skills/agentf/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/jleechanorg/jleechan-skills",
+  "dir_name": "agentf",
+  "downloaded_at": "2026-12-02T21:17:37.061744Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, shell, cli",
+    "score": 3,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "bash",
+      "shell",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jleechanorg",
+  "source_url": "https://github.com/jleechanorg/jleechan-skills/blob/main/hermes/skills/agentf/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jleechanorg/jleechan-skills/blob/main/hermes/skills/agentf/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Private-org (Agnt-F) dispatch plumbing for Agent-Orchestrator. Load this companion to the `agento` skill when dispatching AO work against repos under the user's private `$USER-af` GitHub account / Agnt-F org, which the default AO bot token cannot see. Documents the token-override spawn pattern, project base stub, and self-push/gist authoring under the private account. This skill is machine-local and intentionally NOT tracked in jleechanorg/jleechanclaw (the block-agentf-push hook keeps private-org names out of the public org)."
+}
