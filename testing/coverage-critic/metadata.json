@@ -1,0 +1,39 @@
+{
+  "name": "coverage-critic",
+  "repo": "uhhkiko/qa-portfolio-akiko",
+  "path": ".claude/skills/coverage-critic/SKILL.md",
+  "github_branch": "main",
+  "category": "testing",
+  "source": "github.com/uhhkiko/qa-portfolio-akiko",
+  "dir_name": "coverage-critic",
+  "downloaded_at": "2026-12-04T13:49:43.293936Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "testing",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for testing: test, qa, e2e",
+    "score": 3,
+    "runner_up": "quality",
+    "runner_up_score": 2,
+    "signals": [
+      "test",
+      "qa",
+      "e2e"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "uhhkiko",
+  "source_url": "https://github.com/uhhkiko/qa-portfolio-akiko/blob/main/.claude/skills/coverage-critic/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/uhhkiko/qa-portfolio-akiko/blob/main/.claude/skills/coverage-critic/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Reviews Akiko's existing test suite and coaches her toward the next meaningful coverage gap — without writing the missing tests. Use when she wants to know what to test next, whether her coverage is adequate, or to prioritize. Triggers on \"what should I test next\", \"is my coverage good\", \"what am I missing\", \"review my suite\", \"prioritize my tests\". Inherits the test-coach coaching contract.",
+  "content_fingerprint": "2e5b623d7c8d81b58acc9371a85c546ac260256172d40b2036b0cca7b8cbcee0"
+}

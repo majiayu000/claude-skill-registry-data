@@ -1,0 +1,38 @@
+{
+  "name": "cleanup-unnecessary-variables",
+  "repo": "timmo001/skills",
+  "path": "cleanup-unnecessary-variables/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/timmo001/skills",
+  "dir_name": "cleanup-unnecessary-variables",
+  "downloaded_at": "2026-12-04T13:40:36.730451Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, debug, refactor",
+    "score": 3,
+    "runner_up": "quality",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "debug",
+      "refactor"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "timmo001",
+  "source_url": "https://github.com/timmo001/skills/blob/main/cleanup-unnecessary-variables/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/timmo001/skills/blob/main/cleanup-unnecessary-variables/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Safe removal of unnecessary variables during code review and refactoring. Use when simplifying code, inlining temporary or single-use variables, or removing redundant aliases, while preserving runtime behaviour, evaluation order, and variables kept for readability or debugging."
+}

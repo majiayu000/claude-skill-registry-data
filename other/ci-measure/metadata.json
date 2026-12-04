@@ -1,0 +1,37 @@
+{
+  "name": "ci-measure",
+  "repo": "usejog/joggernaut",
+  "path": "skills/ci-measure/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/usejog/joggernaut",
+  "dir_name": "ci-measure",
+  "downloaded_at": "2026-12-04T13:51:46.936424Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, workflow=2",
+    "score": 2,
+    "runner_up": "workflow",
+    "runner_up_score": 2,
+    "signals": [
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "usejog",
+  "source_url": "https://github.com/usejog/joggernaut/blob/main/skills/ci-measure/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/usejog/joggernaut/blob/main/skills/ci-measure/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when a CI change needs a baseline before work starts, when someone asks \"did that make CI faster?\" or \"prove this speedup\", and before any agent claims CI got faster. Compares GitHub Actions runs before and after, and checks by name that every test still ran."
+}

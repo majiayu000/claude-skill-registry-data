@@ -1,0 +1,37 @@
+{
+  "name": "ci-cache",
+  "repo": "usejog/joggernaut",
+  "path": "skills/ci-cache/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/usejog/joggernaut",
+  "dir_name": "ci-cache",
+  "downloaded_at": "2026-12-04T13:51:46.784510Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "usejog",
+  "source_url": "https://github.com/usejog/joggernaut/blob/main/skills/ci-cache/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/usejog/joggernaut/blob/main/skills/ci-cache/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when GitHub Actions reinstalls dependencies on every pull request, a cache \"never hits\" or logs \"Cache not found\", sccache or ccache shows 0% hits, or restoring a cache looks slower than rebuilding, Python installs take minutes (uv and its cache), a Gradle, Maven or Android build downloads its dependencies on every run, or a build tool's own cache (Gradle, Bazel, Turborepo, Nx) restores but its tasks still run. Not for application caches such as Redis."
+}

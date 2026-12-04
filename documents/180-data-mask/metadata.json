@@ -1,0 +1,45 @@
+{
+  "name": "data-mask",
+  "repo": "winlem2024/workbuddy-skills",
+  "path": "skills/180-data-mask/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/winlem2024/workbuddy-skills",
+  "dir_name": "180-data-mask",
+  "downloaded_at": "2026-12-04T14:08:57.875247Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for documents: doc, pdf, word, excel, pptx, xlsx, docx, markdown",
+    "score": 8,
+    "runner_up": "ai-llm",
+    "runner_up_score": 1,
+    "signals": [
+      "doc",
+      "pdf",
+      "word",
+      "excel",
+      "pptx",
+      "xlsx",
+      "docx",
+      "markdown"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:list"
+    }
+  },
+  "author": "winlem2024",
+  "source_url": "https://github.com/winlem2024/workbuddy-skills/blob/main/skills/180-data-mask/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/winlem2024/workbuddy-skills/blob/main/skills/180-data-mask/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "敏感数据脱敏工具。当用户需要对文本中的数字进行脱敏处理时使用此技能——包括将文件或对话中的真实数字替换为模糊值、 区间、占位符或哈希映射值。支持 4 种脱敏策略（hash/blur/placeholder/range），覆盖 12+ 种文件格式。\n触发场景：用户说\"帮我把这段文字的数字脱敏\"、\"把报告里的敏感数据模糊化\"、 \"脱敏后发给大模型\"、\"把这个文件里的数字都替换掉\"、\"对这篇文档做数据脱敏\"、 \"这份数据要发给外部但不想暴露真实数字\"、\"表格数据脱敏\"、\"Word文档脱敏\"、\"PPT脱敏\"、 \"图片里的数字帮我模糊化\"、\"PDF脱敏\"、\"批量脱敏多个文件\"。\n子模块路由： - 提到「Excel」「CSV」「表格」「列」→ 触发 dataframe_mask.py（列级精准脱敏） - 提到「Word」「docx」「PPT」「pptx」「PDF」「图片」「HTML」「Markdown」→ 触发 file_mask.py（文档级脱敏） - 提到「文字」「文本」「段落」「粘贴」→ 触发 mask.py（纯文本脱敏） - 提到「还原」「恢复」「unmask」→ 触发映射表还原模式 - 提到「批量」「目录下所有」→ 触发批量处理模式 未指定策略时默认使用哈希映射(hash)，脱敏完成后提示其他可用策略及效果对比。\n采用混合策略处理不同文件格式： 内置解析 + 同格式输出：Word(.docx)、PowerPoint(.pptx)、Excel(.xlsx/.csv)、Markdown(.md)、纯文本(.txt) 内置解析 → .txt 输出：HTML(.html)、PDF(.pdf)、图片(.png/.jpg/.gif/.bmp/.webp/.tiff) 委托专项 skill 提取文本后脱敏：扫描版 PDF、复杂 HTML 未知格式回退：自动尝试文本读取 → .txt 输出",
+  "content_fingerprint": "e683df5a6c1d5930df5d8dea3eac203b196d841cb8038f9cd8c3b28ede0fa464"
+}

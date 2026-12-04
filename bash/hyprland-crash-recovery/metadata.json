@@ -1,0 +1,37 @@
+{
+  "name": "hyprland-crash-recovery",
+  "repo": "timmo001/skills",
+  "path": "hyprland-crash-recovery/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/timmo001/skills",
+  "dir_name": "hyprland-crash-recovery",
+  "downloaded_at": "2026-12-04T13:40:35.942545Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: shell, cli",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "shell",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "timmo001",
+  "source_url": "https://github.com/timmo001/skills/blob/main/hyprland-crash-recovery/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/timmo001/skills/blob/main/hyprland-crash-recovery/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Recover a Hyprland desktop after the compositor crashed and restarted: point commands at the new instance, restart the user services and apps still tied to the old one, and put the cursor theme back. Use when Hyprland shows its safe mode banner or restarted unexpectedly, or when, after a crash, hyprctl says it can't connect to a socket, an app's global shortcut keybinds do nothing, the cursor has the wrong theme or size, or the wallpaper, bar or a background app is gone or stuck."
+}

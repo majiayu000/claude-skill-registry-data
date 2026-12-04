@@ -1,0 +1,39 @@
+{
+  "name": "remote-change-diff",
+  "repo": "timmo001/skills",
+  "path": "remote-change-diff/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/timmo001/skills",
+  "dir_name": "remote-change-diff",
+  "downloaded_at": "2026-12-04T13:40:34.306494Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for bash: bash, shell, script, cli",
+    "score": 4,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "shell",
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "timmo001",
+  "source_url": "https://github.com/timmo001/skills/blob/main/remote-change-diff/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/timmo001/skills/blob/main/remote-change-diff/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Show a proposed change to a live system outside Git as a diff for approval before applying it, then snapshot, apply, read back and keep a rollback record. Use before every write to an external server, service or device, such as Home Assistant automations, scripts, helpers, entity or device settings (ha-bridge or the API), device web APIs like WLED or ESPHome, servers over SSH, containers, databases or cloud APIs, and when asked what was changed there. Not for calling actions that only operate devices, such as turning a light on."
+}

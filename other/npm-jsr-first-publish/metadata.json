@@ -1,0 +1,37 @@
+{
+  "name": "npm-jsr-first-publish",
+  "repo": "timmo001/skills",
+  "path": "npm-jsr-first-publish/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/timmo001/skills",
+  "dir_name": "npm-jsr-first-publish",
+  "downloaded_at": "2026-12-04T13:40:35.266187Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, productivity=2",
+    "score": 2,
+    "runner_up": "productivity",
+    "runner_up_score": 2,
+    "signals": [
+      "shell",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "timmo001",
+  "source_url": "https://github.com/timmo001/skills/blob/main/npm-jsr-first-publish/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/timmo001/skills/blob/main/npm-jsr-first-publish/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Prepare a brand-new npm and JSR package for its first release from GitHub Actions. The bundled script publishes an npm 0.0.0 placeholder, adds the npm trusted publisher, and creates and links the JSR package. Use before a new package's first release, or when its release fails because the npm package doesn't exist, has no trusted publisher, or the JSR package isn't linked."
+}

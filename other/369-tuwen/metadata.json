@@ -1,0 +1,37 @@
+{
+  "name": "小红书图文内容生产流水线",
+  "repo": "winlem2024/workbuddy-skills",
+  "path": "skills/369-tuwen/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/winlem2024/workbuddy-skills",
+  "dir_name": "369-tuwen",
+  "downloaded_at": "2026-12-04T14:08:47.355859Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "top category api scored 1, below minimum score 2",
+    "score": 1,
+    "runner_up": "bash",
+    "runner_up_score": 1,
+    "signals": [
+      "api"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "winlem2024",
+  "source_url": "https://github.com/winlem2024/workbuddy-skills/blob/main/skills/369-tuwen/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/winlem2024/workbuddy-skills/blob/main/skills/369-tuwen/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "完整的小红书图文内容生产 10 步工作流。用户说「图文：<主题>」「生图文」「做小红书」「内容创作」时立即触发。\n覆盖：文案生成 → 图片提示词 → SVG 插图 → HTML 预览 → 高清 PNG 导出 → 文案保存。\n强制执行两个用户确认节点（Step 4 提示词确认、Step 7 预览确认），保证质量可控。\n包含完整技术规范：Apple 深色主题、3:4 输出比例、Playwright 3×DPR 渲染、SVG 多边形透视规则。\n不满意时自动输出分方向改进提示词菜单，所有纠错自动写入 .learnings/。",
+  "content_fingerprint": "8f2fb680e3a50937eddb10cf539f57bb2ba3915f3831a09241d5f2ba1ef3c7f1"
+}

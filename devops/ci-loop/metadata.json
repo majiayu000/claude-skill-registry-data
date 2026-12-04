@@ -1,0 +1,38 @@
+{
+  "name": "ci-loop",
+  "repo": "timmo001/skills",
+  "path": "ci-loop/SKILL.md",
+  "github_branch": "main",
+  "category": "devops",
+  "source": "github.com/timmo001/skills",
+  "dir_name": "ci-loop",
+  "downloaded_at": "2026-12-04T13:40:28.246270Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "devops",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for devops: ci, infra, infrastructure",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "ci",
+      "infra",
+      "infrastructure"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "timmo001",
+  "source_url": "https://github.com/timmo001/skills/blob/main/ci-loop/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/timmo001/skills/blob/main/ci-loop/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Run a watch, triage, fix and push loop on a directly pushed branch, such as the default branch, until every GitHub Actions run on its latest commit passes. Use as an OpenCode `/goal` objective (`/goal @ci-loop`) or when asked to keep fixing CI on a branch pushed without a pull request."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "ci-flaky-tests",
+  "repo": "usejog/joggernaut",
+  "path": "skills/ci-flaky-tests/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/usejog/joggernaut",
+  "dir_name": "ci-flaky-tests",
+  "downloaded_at": "2026-12-04T13:51:47.497571Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: script, cli",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "usejog",
+  "source_url": "https://github.com/usejog/joggernaut/blob/main/skills/ci-flaky-tests/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/usejog/joggernaut/blob/main/skills/ci-flaky-tests/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when a test \"passes on rerun\", fails now and then on the same commit, changes result with test order or machine load, or someone says \"this test is flaky\". Fixes the cause; never adds a retry, a longer timeout or a skip."
+}

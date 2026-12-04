@@ -1,0 +1,37 @@
+{
+  "name": "stats-consistency-review",
+  "repo": "valentinklotzbuecher/third-pair-of-eyes",
+  "path": ".claude/skills/stats-consistency-review/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/valentinklotzbuecher/third-pair-of-eyes",
+  "dir_name": "stats-consistency-review",
+  "downloaded_at": "2026-12-04T13:53:14.632337Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, security=2",
+    "score": 2,
+    "runner_up": "security",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "compile"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "valentinklotzbuecher",
+  "source_url": "https://github.com/valentinklotzbuecher/third-pair-of-eyes/blob/main/.claude/skills/stats-consistency-review/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/valentinklotzbuecher/third-pair-of-eyes/blob/main/.claude/skills/stats-consistency-review/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Compile a finished `stats-review` run into the consistency-review form for the human reviewer: Assignment, Decision boxes (computed), General comments, Major and Minor issues, Answers to the issues listed in the assignment, and what the review could not check. Writes the issue ledger ISSUES.md, gates it for facts, coverage and register, renders CONSISTENCY_REVIEW.md/.html (and .org), and can write REVIEW comments into a copy of the Quarto source, and hands the review to the human reviewer with the evidence behind each issue and a file for their decisions. Use when asked for \"the consistency review\", \"the review form\", \"the reviewer's draft\" or to \"write up the review\"; also when the human reviewer works through a finished review (explain an issue's evidence, re-run with changed inputs, record which issues they keep)."
+}

@@ -1,0 +1,39 @@
+{
+  "name": "debug-with-me",
+  "repo": "uhhkiko/qa-portfolio-akiko",
+  "path": ".claude/skills/debug-with-me/SKILL.md",
+  "github_branch": "main",
+  "category": "testing",
+  "source": "github.com/uhhkiko/qa-portfolio-akiko",
+  "dir_name": "debug-with-me",
+  "downloaded_at": "2026-12-04T13:49:43.135410Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "testing",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for testing: test, e2e, playwright",
+    "score": 3,
+    "runner_up": "design",
+    "runner_up_score": 2,
+    "signals": [
+      "test",
+      "e2e",
+      "playwright"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "uhhkiko",
+  "source_url": "https://github.com/uhhkiko/qa-portfolio-akiko/blob/main/.claude/skills/debug-with-me/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/uhhkiko/qa-portfolio-akiko/blob/main/.claude/skills/debug-with-me/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Socratic debugging for failing or flaky tests on the portfolio site. Use when Akiko has a test that fails, errors, or behaves unexpectedly and wants to diagnose the root cause herself. Triggers on \"my test is failing\", \"this test errors\", \"strict mode violation\", \"why does this break\", \"help me debug\", \"read this trace/stack\". Inherits the test-coach coaching contract.",
+  "content_fingerprint": "e163bfbe16b9a8dfce114934f3ad4fc3576ce6dc033fdc7d4c917cf902f886e1"
+}

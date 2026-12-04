@@ -1,0 +1,38 @@
+{
+  "name": "pr-visual",
+  "repo": "zer0ken/my-skills",
+  "path": "skills/pr-visual/SKILL.md",
+  "github_branch": "main",
+  "category": "performance",
+  "source": "github.com/zer0ken/my-skills",
+  "dir_name": "pr-visual",
+  "downloaded_at": "2026-12-04T14:28:58.998884Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "performance",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for performance: performance, speed",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "performance",
+      "speed"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "zer0ken",
+  "source_url": "https://github.com/zer0ken/my-skills/blob/main/skills/pr-visual/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/zer0ken/my-skills/blob/main/skills/pr-visual/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Draw the change visual, the one image at the top of a PR body that shows what the PR changes at a glance: a hand-positioned SVG card that draws as-is (base) and to-be (PR head) on the same real input with the PR's observable result, for code hygiene, behaviour, and performance changes alike, rendered to PNG, and drawn again from the current head whenever the head it shows is not the PR head, and with every text on the card checked by anti-slop to zero findings before it is rendered. Use whenever you make or update the image of a PR body (PR 변경 그림, PR 이미지를 만들거나 고칠 때), together with the pr skill, which posts it.",
+  "content_fingerprint": "70a20d899231cff461199dd61f630e68f1621aea50e3b2ee83642ecfc2dd39b3"
+}

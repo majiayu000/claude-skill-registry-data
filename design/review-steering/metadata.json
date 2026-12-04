@@ -1,0 +1,37 @@
+{
+  "name": "review-steering",
+  "repo": "timmo001/skills",
+  "path": "review-steering/SKILL.md",
+  "github_branch": "main",
+  "category": "design",
+  "source": "github.com/timmo001/skills",
+  "dir_name": "review-steering",
+  "downloaded_at": "2026-12-04T13:40:32.300725Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "design",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for design: design, ui",
+    "score": 2,
+    "runner_up": "ai-ml",
+    "runner_up_score": 1,
+    "signals": [
+      "design",
+      "ui"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "timmo001",
+  "source_url": "https://github.com/timmo001/skills/blob/main/review-steering/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/timmo001/skills/blob/main/review-steering/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Review mode for long autonomous work whose design is already settled, with no review requests, sign-offs or design questions. Changes are pushed as they reach a working point, decisions are made from the given design and reported, and the user steers only when they choose to. Use ONLY as an explicitly invoked OpenCode `/goal` objective alongside a loop skill, such as `/goal @issue-loop @inbox-reporting @review-steering`; use `review-stages` instead when each stage needs sign-off."
+}

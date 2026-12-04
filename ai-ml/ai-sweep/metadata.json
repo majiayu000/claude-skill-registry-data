@@ -1,0 +1,37 @@
+{
+  "name": "ai-sweep",
+  "repo": "valentinklotzbuecher/third-pair-of-eyes",
+  "path": ".claude/skills/stats-consistency-review/ai-sweep/SKILL.md",
+  "github_branch": "main",
+  "category": "ai-ml",
+  "source": "github.com/valentinklotzbuecher/third-pair-of-eyes",
+  "dir_name": "ai-sweep",
+  "downloaded_at": "2026-12-04T13:53:14.966589Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "ai-ml",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for ai-ml: ai, model",
+    "score": 2,
+    "runner_up": "ai-llm",
+    "runner_up_score": 1,
+    "signals": [
+      "ai",
+      "model"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "valentinklotzbuecher",
+  "source_url": "https://github.com/valentinklotzbuecher/third-pair-of-eyes/blob/main/.claude/skills/stats-consistency-review/ai-sweep/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/valentinklotzbuecher/third-pair-of-eyes/blob/main/.claude/skills/stats-consistency-review/ai-sweep/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Sweep a piece of writing for machine-register prose AND for exposed plumbing \u2014 stock AI filler ('it is worth noting', 'delve', evaluative adverbs), rhetorical scaffolding, fact-free sentences, and deliberation leak (self-narrating verification, tours of rejected alternatives, pre-empted objections, process autopsies, stale hedging, trivial-derivation apparatus). Two layers: a mechanical tell pass plus a model-scored scan (the passage scanner, PASSAGE_SCANNER), resolved by a judgment pass that edits in place. Use whenever the operator asks to \"sweep for AI language\", \"de-AI this\", \"check the register\", \"check for plumbing\", \"did I leave my working showing\", \"is this defensive\", or runs a pre-publication hygiene pass on anything going to a reader \u2014 a post, chapter, appendix, report, README, email \u2014 or to net AI tells over the rendered fields of a structured file. LOOK IN THE FOOTNOTES AND FIGURE/TABLE NOTES \u2014 that is where plumbing hides. Report plus worklist resolved by an in-place judgment pass \u2014 the sweep writes no sidecar files; register items the pass may rewrite (facts preserved), plumbing items the operator rules on \u2014 never a silent cut (unattended, they are reported, not cut). It judges how the prose reads and whose activity it narrates; it does not check facts, quotations, numbers or attribution."
+}

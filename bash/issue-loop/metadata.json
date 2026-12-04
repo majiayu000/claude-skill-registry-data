@@ -1,0 +1,37 @@
+{
+  "name": "issue-loop",
+  "repo": "timmo001/skills",
+  "path": "issue-loop/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/timmo001/skills",
+  "dir_name": "issue-loop",
+  "downloaded_at": "2026-12-04T13:40:29.330777Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: shell, cli",
+    "score": 2,
+    "runner_up": "ai-ml",
+    "runner_up_score": 1,
+    "signals": [
+      "shell",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "timmo001",
+  "source_url": "https://github.com/timmo001/skills/blob/main/issue-loop/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/timmo001/skills/blob/main/issue-loop/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Work through a GitHub issue and every issue related to it until they are done, committing each change and pushing at each working point, with the issue tracker, any project board and the Plannotator Inbox checklist kept current and the user's steering folded in as it arrives. Use ONLY as an explicitly invoked OpenCode `/goal` objective naming the issue, such as `/goal @issue-loop` followed by its number, usually alongside `inbox-reporting` and one review mode (`review-stages` or `review-steering`)."
+}

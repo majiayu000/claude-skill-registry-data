@@ -1,0 +1,37 @@
+{
+  "name": "revive",
+  "repo": "vzakharov/vovazakharov.com",
+  "path": ".claude/skills/revive/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/vzakharov/vovazakharov.com",
+  "dir_name": "revive",
+  "downloaded_at": "2026-12-04T13:59:26.653438Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "top category agent scored 1, below minimum score 2",
+    "score": 1,
+    "runner_up": "ai-llm",
+    "runner_up_score": 1,
+    "signals": [
+      "agent"
+    ],
+    "semantic_sources": {
+      "name": "metadata",
+      "description": "frontmatter"
+    }
+  },
+  "author": "vzakharov",
+  "source_url": "https://github.com/vzakharov/vovazakharov.com/blob/main/.claude/skills/revive/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/vzakharov/vovazakharov.com/blob/main/.claude/skills/revive/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "EXPERIMENTAL. Rebuild a session whose prompt cache went cold, in a fresh session, from the cold session's transcript and the branch — the summary a relay would have paid for up front, paid only when somebody comes back. Invoke as `/revive [<session-id>] [<follow-up>]` after `/clear`, in the same container — or anywhere on the web, given the cold session's `session_…` id. Use when the operator types `/revive`, or takes up the `/clear`, then `/revive` that the cold-cache stop or the keepalive's last wake offers.",
+  "content_fingerprint": "a66a4f679f4ec0badc57e026d752d16d01890309b2b9fb79dfe64520efd39583"
+}

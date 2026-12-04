@@ -1,0 +1,38 @@
+{
+  "name": "natas-17",
+  "repo": "wu4f/natas-withhelp",
+  "path": "skills/natas-17/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/wu4f/natas-withhelp",
+  "dir_name": "natas-17",
+  "downloaded_at": "2026-12-04T14:12:04.902333Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, data=2",
+    "score": 2,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "wu4f",
+  "source_url": "https://github.com/wu4f/natas-withhelp/blob/main/skills/natas-17/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/wu4f/natas-withhelp/blob/main/skills/natas-17/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when solving OverTheWire natas17: given natas17 credentials, exploit the time-based blind SQL injection (no output; use IF(cond, SLEEP(n), 0) as a timing oracle) in the username check to leak natas18's password one byte at a time with ASCII(SUBSTRING(...)) binary search, and print it.",
+  "content_fingerprint": "050bd4261286914a66faee51db50b37548c759b84200fb51477c3e72861f9b0b"
+}

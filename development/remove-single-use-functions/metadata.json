@@ -1,0 +1,38 @@
+{
+  "name": "remove-single-use-functions",
+  "repo": "timmo001/skills",
+  "path": "remove-single-use-functions/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/timmo001/skills",
+  "dir_name": "remove-single-use-functions",
+  "downloaded_at": "2026-12-04T13:40:36.519791Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, framework, refactor",
+    "score": 3,
+    "runner_up": "quality",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "framework",
+      "refactor"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "timmo001",
+  "source_url": "https://github.com/timmo001/skills/blob/main/remove-single-use-functions/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/timmo001/skills/blob/main/remove-single-use-functions/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Safe inlining and removal of single-use functions during code review and refactoring. Use when a local, non-exported helper has exactly one real call site and inlining preserves behaviour and readability."
+}

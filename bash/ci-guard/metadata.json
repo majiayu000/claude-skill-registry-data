@@ -1,0 +1,37 @@
+{
+  "name": "ci-guard",
+  "repo": "usejog/joggernaut",
+  "path": "skills/ci-guard/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/usejog/joggernaut",
+  "dir_name": "ci-guard",
+  "downloaded_at": "2026-12-04T13:51:46.622415Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: script, cli",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "usejog",
+  "source_url": "https://github.com/usejog/joggernaut/blob/main/skills/ci-guard/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/usejog/joggernaut/blob/main/skills/ci-guard/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when coding agents push again and again to find format, lint or type errors in CI, use many CI rounds per pull request, or keep bringing branches up to date with main, or when someone asks to catch those failures before a push. Keeps every CI check required."
+}

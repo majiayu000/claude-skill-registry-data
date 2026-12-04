@@ -1,0 +1,37 @@
+{
+  "name": "one",
+  "repo": "withoneai/cli",
+  "path": "skills/one/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/withoneai/cli",
+  "dir_name": "one-withoneai-cli",
+  "downloaded_at": "2026-12-04T14:09:03.363561Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-llm=2, bash=2",
+    "score": 2,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "ai",
+      "prompt"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "withoneai",
+  "source_url": "https://github.com/withoneai/cli/blob/main/skills/one/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/withoneai/cli/blob/main/skills/one/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use the One CLI (`one`) to act on 1000+ third-party platforms (Gmail, Slack, Stripe, HubSpot, Notion, Shopify and more) through their APIs. One handles auth, request building and execution.\n\nTRIGGER when the user wants to:\n- Read or change data in any external app or service (\"send an email\", \"create a Shopify order\", \"find a HubSpot contact\", \"post to Slack\"), even if they never say \"One\"\n- See which platforms are connected, or what a platform's API can do\n- Chain actions across platforms as a saved workflow, or forward one platform's webhooks to another\n- Sync a platform's data locally and search it, or keep notes in One's memory (`one mem`, `one sync`)\n- Set up One for a project, connect a platform, or add One Connect to an app they are building\n\nAlways list connections and read their `access` first, find the action and read its docs before executing, and add `--confirm-write` only for a change the user asked for."
+}

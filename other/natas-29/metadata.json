@@ -1,0 +1,37 @@
+{
+  "name": "natas-29",
+  "repo": "wu4f/natas-withhelp",
+  "path": "skills/natas-29/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/wu4f/natas-withhelp",
+  "dir_name": "natas-29",
+  "downloaded_at": "2026-12-04T14:12:05.286653Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "top category bash scored 1, below minimum score 2",
+    "score": 1,
+    "runner_up": "development",
+    "runner_up_score": 1,
+    "signals": [
+      "shell"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "wu4f",
+  "source_url": "https://github.com/wu4f/natas-withhelp/blob/main/skills/natas-29/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/wu4f/natas-withhelp/blob/main/skills/natas-29/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when solving OverTheWire natas29 — given natas29 credentials, exploit the Perl index.pl open(FD,\"$f.txt\") command injection (leading-pipe payload, %00 null byte to drop .txt, ? wildcards to dodge the \"natas\" filter) to cat /etc/natas_webpass/natas30, reading the password from the page tail.",
+  "content_fingerprint": "01b688e5396418dc61050191cae0c9daa4c51efa36aa31cde712af877abffadd"
+}

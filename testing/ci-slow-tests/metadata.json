@@ -1,0 +1,38 @@
+{
+  "name": "ci-slow-tests",
+  "repo": "usejog/joggernaut",
+  "path": "skills/ci-slow-tests/SKILL.md",
+  "github_branch": "main",
+  "category": "testing",
+  "source": "github.com/usejog/joggernaut",
+  "dir_name": "ci-slow-tests",
+  "downloaded_at": "2026-12-04T13:51:47.344629Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "testing",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for testing: test, jest, pytest",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "test",
+      "jest",
+      "pytest"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "usejog",
+  "source_url": "https://github.com/usejog/joggernaut/blob/main/skills/ci-slow-tests/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/usejog/joggernaut/blob/main/skills/ci-slow-tests/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when the test step is most of the CI wait, someone asks \"which tests are slowest?\" or \"why is our test suite slow?\", or one shard keeps the others waiting. Makes tests faster without dropping one."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "stats-review",
+  "repo": "valentinklotzbuecher/third-pair-of-eyes",
+  "path": ".claude/skills/stats-review/SKILL.md",
+  "github_branch": "main",
+  "category": "planning",
+  "source": "github.com/valentinklotzbuecher/third-pair-of-eyes",
+  "dir_name": "stats-review",
+  "downloaded_at": "2026-12-04T13:53:13.328325Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "planning",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for planning: planning, plan",
+    "score": 2,
+    "runner_up": "analysis",
+    "runner_up_score": 1,
+    "signals": [
+      "planning",
+      "plan"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "valentinklotzbuecher",
+  "source_url": "https://github.com/valentinklotzbuecher/third-pair-of-eyes/blob/main/.claude/skills/stats-review/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/valentinklotzbuecher/third-pair-of-eyes/blob/main/.claude/skills/stats-review/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Pre-human consistency review of a statistical product written in Quarto/R: a sample size estimation (SSE), the statistics sections of a protocol, a statistical analysis plan (SAP), a statistical analysis report or a results manuscript. Reads the rendered document against its source code and the documents that govern it (protocol, SSE, SAP, registry entry), recomputes what can be recomputed without patient data, runs the code on synthetic data where data cannot be shared, challenges every finding in a fresh context, and records statement by statement what the product establishes. Use when asked to review, check or consistency-review a statistical product, an SSE, a SAP or a statistical report."
+}

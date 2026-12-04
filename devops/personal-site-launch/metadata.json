@@ -1,0 +1,37 @@
+{
+  "name": "personal-site-launch",
+  "repo": "tarotene/dotfiles",
+  "path": "config/agents/skills/personal-site-launch/SKILL.md",
+  "github_branch": "main",
+  "category": "devops",
+  "source": "github.com/tarotene/dotfiles",
+  "dir_name": "personal-site-launch",
+  "downloaded_at": "2026-12-04T13:31:30.977359Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "devops",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for devops: ci, deploy",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "ci",
+      "deploy"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tarotene",
+  "source_url": "https://github.com/tarotene/dotfiles/blob/main/config/agents/skills/personal-site-launch/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tarotene/dotfiles/blob/main/config/agents/skills/personal-site-launch/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "\u65b0\u3057\u3044\u500b\u4eba\u7528\u306e\u30b5\u30a4\u30c8(private \u306a\u9759\u7684\u30b5\u30a4\u30c8)\u307e\u305f\u306f Web \u30a2\u30d7\u30ea(Worker + D1 + Cloudflare Access)\u3092\u3001\u521d\u56de\u306e\u914d\u4fe1\u307e\u3067 1 \u56de\u306e\u8d77\u52d5\u3067\u9032\u3081\u308b\u624b\u9806\u3002\u30b5\u30a4\u30c8\u3092\u65b0\u8a2d\u30fb\u65b0\u3057\u3044\u30a2\u30d7\u30ea\u3092\u4f5c\u308b\u30fbWorker \u3092\u8db3\u3059\u30fb\u30b5\u30a4\u30c8\u3092 Cloudflare \u306b\u8f09\u305b\u308b\u30fb\u500b\u4eba\u7528\u30a2\u30d7\u30ea\u306e\u521d\u56de\u914d\u4fe1\u30fb\u30b5\u30a4\u30c8\u306e\u96db\u5f62\u30fbdeploy job \u306e\u96db\u5f62\u30fb\u30b5\u30a4\u30c8\u4e00\u89a7\u306b\u8db3\u3059\u30fb\u8a31\u53ef\u30ea\u30b9\u30c8\u306b\u8db3\u3059\u3001\u3068\u3044\u3063\u305f\u4f9d\u983c\u3067\u4f7f\u3046\u3002add a new personal site, launch a private Worker, first deploy of a personal web app\u3001\u3068\u3044\u3063\u305f\u82f1\u8a9e\u306e\u6587\u8108\u3067\u3082\u4f7f\u3046\u3002\u975e\u516c\u958b\u306e\u30a4\u30f3\u30d5\u30e9\u306e\u30ea\u30dd\u30b8\u30c8\u30ea 2 \u3064\u306b 1 \u884c\u305a\u3064\u8db3\u3059 PR \u3092\u4f5c\u308a\u3001\u4eba\u304c `bootstrap/` \u3092\u9069\u7528\u3059\u308b\u306e\u3092 1 \u624b\u9806\u305a\u3064\u6848\u5185\u3057\u3001\u30b5\u30a4\u30c8\u306e\u30ea\u30dd\u30b8\u30c8\u30ea\u306b\u96db\u5f62\u3092\u7f6e\u3044\u3066\u914d\u4fe1\u3092\u78ba\u304b\u3081\u308b\u3002\u6a19\u6e96\u306f docs/agents/personal-web-app.md \u3068 docs/agents/deploy-worker.md\u3001\u8a2d\u8a08\u306f docs/agents/personal-site-launch.md\u3002"
+}
