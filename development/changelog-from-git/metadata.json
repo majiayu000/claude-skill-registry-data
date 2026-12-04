@@ -1,0 +1,39 @@
+{
+  "name": "changelog-from-git",
+  "repo": "milad-ahmd/agent-skills",
+  "path": "skills/changelog-from-git/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/milad-ahmd/agent-skills",
+  "dir_name": "changelog-from-git",
+  "downloaded_at": "2026-12-04T00:09:43.368322Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for development: dev, code, build, refactor",
+    "score": 4,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "dev",
+      "code",
+      "build",
+      "refactor"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "milad-ahmd",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/main/skills/changelog-from-git/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/milad-ahmd/agent-skills/blob/main/skills/changelog-from-git/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Turns git commits into release notes people can read and CHANGELOG entries, grouped by impact, with a SemVer bump. Use when the user asks for release notes, a changelog, \"what's new\" or \"what changed since vX\", or a GitHub release draft."
+}

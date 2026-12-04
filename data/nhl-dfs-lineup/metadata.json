@@ -1,0 +1,37 @@
+{
+  "name": "nhl-dfs-lineup",
+  "repo": "sports-data-hq/sportsdatahq-skills",
+  "path": "plugins/nhl-data/skills/nhl-dfs-lineup/SKILL.md",
+  "github_branch": "main",
+  "category": "data",
+  "source": "github.com/sports-data-hq/sportsdatahq-skills",
+  "dir_name": "nhl-dfs-lineup",
+  "downloaded_at": "2026-12-04T01:37:36.120840Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "data",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for data: data, pipeline",
+    "score": 2,
+    "runner_up": "ai-ml",
+    "runner_up_score": 1,
+    "signals": [
+      "data",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "sports-data-hq",
+  "source_url": "https://github.com/sports-data-hq/sportsdatahq-skills/blob/main/plugins/nhl-data/skills/nhl-dfs-lineup/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/sports-data-hq/sportsdatahq-skills/blob/main/plugins/nhl-data/skills/nhl-dfs-lineup/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when someone has an NHL daily fantasy slate: 'build my hockey DraftKings lineup', 'salary file for tonight, make a lineup', 'line stack with a power play', 'cheap goalie options', 'which line to stack', 'value defensemen', 'project the slate', 'FanDuel hockey lineup'. Builds lineups under the cap from the user's salary file using projected goals, assists, shots, blocks and saves (the model's tonight projections on paid plans, otherwise prop medians). Also for bare follow-ups with no names: load this skill first, then ask for what is missing, rather than answering from memory. Load this skill first, before calling any data tool, for short fragments and follow-ups too; it says which tools to call. Not for entry fees, contest choice or how much to play, which it will not advise; not for weekly streaming (see nhl-fantasy-streamers), game previews or prop research (see nhl-player-props-research). Needs the salary file pasted."
+}

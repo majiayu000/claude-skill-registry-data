@@ -1,0 +1,37 @@
+{
+  "name": "soccer-team-style-profile",
+  "repo": "sports-data-hq/sportsdatahq-skills",
+  "path": "plugins/soccer-data/skills/soccer-team-style-profile/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/sports-data-hq/sportsdatahq-skills",
+  "dir_name": "soccer-team-style-profile",
+  "downloaded_at": "2026-12-04T01:37:46.604561Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: context-management=2, data=2",
+    "score": 2,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "context",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "sports-data-hq",
+  "source_url": "https://github.com/sports-data-hq/sportsdatahq-skills/blob/main/plugins/soccer-data/skills/soccer-team-style-profile/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/sports-data-hq/sportsdatahq-skills/blob/main/plugins/soccer-data/skills/soccer-team-style-profile/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when the user asks how a soccer club plays, in fan or analyst wording: 'how do Brighton play', 'do they press high', 'do they sit deep', 'who counter-attacks', 'long ball or short passing', 'is it a possession team', 'how direct are Villa', 'what's their shape', 'tactical identity', 'Barca vs Real styles', 'attacking or defensive side'. Use this whenever a club's style, tactics, formation or identity is the subject, even for one club with no opponent, and load it for bare follow-ups instead of answering from memory or going straight to the raw tools. Profiles possession, shot volume and distance, set pieces, discipline and lineups relative to the league; says plainly that pressing and passing-pattern data are not held. Not for whether results matched chances, xG for or against, or finishing (see soccer-xg-breakdown), match previews (see soccer-match-preview), finishing positions (see soccer-season-simulation) or set pieces alone (see soccer-set-pieces)."
+}

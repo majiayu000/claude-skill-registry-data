@@ -1,0 +1,37 @@
+{
+  "name": "docs-review",
+  "repo": "rhizomatics/hq",
+  "path": ".claude/skills/docs-review/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/rhizomatics/hq",
+  "dir_name": "docs-review-rhizomatics-hq",
+  "downloaded_at": "2026-12-04T01:07:48.201050Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, documents=2",
+    "score": 2,
+    "runner_up": "documents",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "rhizomatics",
+  "source_url": "https://github.com/rhizomatics/hq/blob/main/.claude/skills/docs-review/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/rhizomatics/hq/blob/main/.claude/skills/docs-review/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Quarterly batched documentation review of each of the org's products for readability, accessibility and fidelity to the code. Runs daily during the review window and reviews only the next small batch of products each run."
+}

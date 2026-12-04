@@ -1,0 +1,38 @@
+{
+  "name": "skill-bench",
+  "repo": "prasadtalasila/chitragupta",
+  "path": ".agents/skills/skill-bench/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/prasadtalasila/chitragupta",
+  "dir_name": "skill-bench-prasadtalasila-chitragupta",
+  "downloaded_at": "2026-12-04T00:53:20.994046Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, local-ai-infrastructure=2",
+    "score": 2,
+    "runner_up": "local-ai-infrastructure",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:list"
+    }
+  },
+  "author": "prasadtalasila",
+  "source_url": "https://github.com/prasadtalasila/chitragupta/blob/main/.agents/skills/skill-bench/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/prasadtalasila/chitragupta/blob/main/.agents/skills/skill-bench/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Measures whether a change to a skill changes what a model does with it, for this repository's developers -- runs every user skill's Tier 2 task on Claude Code, Codex and OpenCode (local Qwen3.6 on llama-server, one per GPU), before and after the change, and compares which chitragupta commands each run executed and whether its draft passed the gate. Triggers when a developer asks to bench, benchmark or measure a skill change, a skill-shrink PR, or a baseline of the skills. Writes no draft and cites nothing. Developer-only -- no wheel, release zip or `chitragupta init` project carries it."
+}

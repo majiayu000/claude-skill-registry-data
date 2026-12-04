@@ -1,0 +1,37 @@
+{
+  "name": "nfl-fantasy-draft-board",
+  "repo": "sports-data-hq/sportsdatahq-skills",
+  "path": "plugins/nfl-data/skills/nfl-fantasy-draft-board/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/sports-data-hq/sportsdatahq-skills",
+  "dir_name": "nfl-fantasy-draft-board",
+  "downloaded_at": "2026-12-04T01:37:43.063397Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: context-management=2, data=2",
+    "score": 2,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "context",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "sports-data-hq",
+  "source_url": "https://github.com/sports-data-hq/sportsdatahq-skills/blob/main/plugins/nfl-data/skills/nfl-fantasy-draft-board/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/sports-data-hq/sportsdatahq-skills/blob/main/plugins/nfl-data/skills/nfl-fantasy-draft-board/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when someone is preparing a fantasy football draft: 'build me a draft board', 'tiers for running backs', 'who is overrated at his ADP', 'sleepers for this year', 'value over replacement', 'best available at pick 24', 'superflex rankings', 'who falls in my draft', 'Underdog or best ball board'. Builds tiered position rankings from last season's production, usage and depth chart, with value over replacement for the user's league size, and compares them with an ADP list the user pastes. Also for bare follow-ups with no names: load this skill first, then ask for what is missing, rather than answering from memory. Not for in-season waivers (see nfl-fantasy-waivers), weekly start/sit, trades, or DFS salary lineups. Cannot know ADP unless pasted."
+}

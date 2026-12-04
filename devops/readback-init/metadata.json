@@ -1,0 +1,38 @@
+{
+  "name": "readback-init",
+  "repo": "smrafiz/readback",
+  "path": "skills/readback-init/SKILL.md",
+  "github_branch": "main",
+  "category": "devops",
+  "source": "github.com/smrafiz/readback",
+  "dir_name": "readback-init",
+  "downloaded_at": "2026-12-04T01:34:12.549245Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "devops",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for devops: ci, deploy, infra",
+    "score": 3,
+    "runner_up": "security",
+    "runner_up_score": 2,
+    "signals": [
+      "ci",
+      "deploy",
+      "infra"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "smrafiz",
+  "source_url": "https://github.com/smrafiz/readback/blob/main/skills/readback-init/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/smrafiz/readback/blob/main/skills/readback-init/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use once per project, when READBACK.md is missing or still the empty template, to draft its per-project table from the repo's own files."
+}

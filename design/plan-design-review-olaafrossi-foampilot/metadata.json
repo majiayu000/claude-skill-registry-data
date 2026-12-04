@@ -1,0 +1,39 @@
+{
+  "name": "plan-design-review",
+  "repo": "olaafrossi/FoamPilot",
+  "path": ".claude/skills/plan-design-review/SKILL.md",
+  "github_branch": "main",
+  "category": "design",
+  "source": "github.com/olaafrossi/FoamPilot",
+  "dir_name": "plan-design-review-olaafrossi-foampilot",
+  "downloaded_at": "2026-12-04T00:35:46.277328Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "design",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for design: design, ui, ux, component",
+    "score": 4,
+    "runner_up": "ai-llm",
+    "runner_up_score": 1,
+    "signals": [
+      "design",
+      "ui",
+      "ux",
+      "component"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "olaafrossi",
+  "source_url": "https://github.com/olaafrossi/FoamPilot/blob/main/.claude/skills/plan-design-review/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/olaafrossi/FoamPilot/blob/main/.claude/skills/plan-design-review/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Designer's eye plan review \u2014 interactive, like CEO and Eng review.\nRates each design dimension 0-10, explains what would make it a 10,\nthen fixes the plan to get there. Works in plan mode. For live site\nvisual audits, use /design-review. Use when asked to \"review the design plan\"\nor \"design critique\".\nProactively suggest when the user has a plan with UI/UX components that\nshould be reviewed before implementation."
+}

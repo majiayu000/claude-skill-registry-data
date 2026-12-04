@@ -1,0 +1,38 @@
+{
+  "name": "handoff",
+  "repo": "serpro69/agentstakk",
+  "path": "kodex-plugin/skills/handoff/SKILL.md",
+  "github_branch": "master",
+  "category": "context-management",
+  "source": "github.com/serpro69/agentstakk",
+  "dir_name": "handoff-serpro69-agentstakk",
+  "downloaded_at": "2026-12-04T01:22:56.353075Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "context-management",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for context-management: context, retrieval, compaction",
+    "score": 3,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "context",
+      "retrieval",
+      "compaction"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "serpro69",
+  "source_url": "https://github.com/serpro69/agentstakk/blob/master/kodex-plugin/skills/handoff/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/serpro69/agentstakk/blob/master/kodex-plugin/skills/handoff/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Explicitly invoke $kk:handoff to publish active-task context and a fresh-session\nstarter prompt to a new secret GitHub gist. For restarting a conversation or\nswitching providers or machines; requires the GitHub CLI. Not a local save."
+}

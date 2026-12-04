@@ -1,0 +1,37 @@
+{
+  "name": "nhl-xg-model",
+  "repo": "sports-data-hq/sportsdatahq-skills",
+  "path": "plugins/nhl-data/skills/nhl-xg-model/SKILL.md",
+  "github_branch": "main",
+  "category": "quality",
+  "source": "github.com/sports-data-hq/sportsdatahq-skills",
+  "dir_name": "nhl-xg-model",
+  "downloaded_at": "2026-12-04T01:37:35.360849Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "quality",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for quality: quality, validate",
+    "score": 2,
+    "runner_up": "ai-ml",
+    "runner_up_score": 1,
+    "signals": [
+      "quality",
+      "validate"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "sports-data-hq",
+  "source_url": "https://github.com/sports-data-hq/sportsdatahq-skills/blob/main/plugins/nhl-data/skills/nhl-xg-model/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/sports-data-hq/sportsdatahq-skills/blob/main/plugins/nhl-data/skills/nhl-xg-model/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when the user wants to build or train their own hockey shot-quality model, in fan or analyst wording: 'train an xG model', 'score the quality of every shot', 'LightGBM on shot outcomes', 'how do I model shot danger from coordinates', 'make my own xGF%', 'detect rebounds and rush shots', 'chance a wrist shot from the slot scores', 'fit goal probability on shot events'. Use this whenever the task is fitting a model to shots rather than reading existing numbers. Load this skill first, before calling any data tool, for short fragments and follow-ups too; it says which tools to call. Trains XGBoost or LightGBM on shot events and locations with a time-ordered split, and reports log loss and calibration. Not for existing xG numbers (see nhl-advanced-stats or nhl-xg-report), game win models (see model-building) or goalie evaluation (see nhl-goalie-gsax-report)."
+}

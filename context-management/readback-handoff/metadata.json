@@ -1,0 +1,37 @@
+{
+  "name": "readback-handoff",
+  "repo": "smrafiz/readback",
+  "path": "skills/readback-handoff/SKILL.md",
+  "github_branch": "main",
+  "category": "context-management",
+  "source": "github.com/smrafiz/readback",
+  "dir_name": "readback-handoff",
+  "downloaded_at": "2026-12-04T01:34:12.384439Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "context-management",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for context-management: context, memory",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "context",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "smrafiz",
+  "source_url": "https://github.com/smrafiz/readback/blob/main/skills/readback-handoff/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/smrafiz/readback/blob/main/skills/readback-handoff/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use at the end of each PR or chunk of work, or after two failed attempts at the same gate, to write a handoff note so the next session starts fresh without the old context."
+}

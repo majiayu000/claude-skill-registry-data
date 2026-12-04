@@ -1,0 +1,37 @@
+{
+  "name": "mlb-batter-spray-profile",
+  "repo": "sports-data-hq/sportsdatahq-skills",
+  "path": "plugins/mlb-data/skills/mlb-batter-spray-profile/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/sports-data-hq/sportsdatahq-skills",
+  "dir_name": "mlb-batter-spray-profile",
+  "downloaded_at": "2026-12-04T01:37:43.629230Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: context-management=2, data=2",
+    "score": 2,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "context",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "sports-data-hq",
+  "source_url": "https://github.com/sports-data-hq/sportsdatahq-skills/blob/main/plugins/mlb-data/skills/mlb-batter-spray-profile/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/sports-data-hq/sportsdatahq-skills/blob/main/plugins/mlb-data/skills/mlb-batter-spray-profile/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when the user asks where or how an MLB hitter hits the ball, in fan or analyst wording: 'Tatis spray chart', 'does Seager go oppo', 'is he a pull hitter', 'too many ground balls?', 'fly ball guy?', 'where do his hits go', 'line drive rate for Freeman', 'batted ball mix'. Use this whenever a named hitter and batted-ball direction or type come up. Load it for short fragments and follow-ups too, even with no name given, instead of answering from memory or going straight to the raw tools. Reports balls in play by trajectory and by field (left, center, right) with hit rates and counts, for a season or the postseason. Not for a game preview (see mlb-game-preview), luck screens (see mlb-regression-candidates), a pitcher's pitch mix (see mlb-pitcher-skill-change), exit velocity leaders or prop prices."
+}

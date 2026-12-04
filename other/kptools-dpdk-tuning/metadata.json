@@ -1,0 +1,38 @@
+{
+  "name": "kptools-dpdk-tuning",
+  "repo": "openeuler-mirror/KPBot",
+  "path": "Plugins/app-tuner/skills/kptools-dpdk-tuning/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/openeuler-mirror/KPBot",
+  "dir_name": "kptools-dpdk-tuning",
+  "downloaded_at": "2026-12-04T00:39:58.051315Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: performance=3, productivity=3",
+    "score": 3,
+    "runner_up": "productivity",
+    "runner_up_score": 3,
+    "signals": [
+      "optimize",
+      "latency",
+      "benchmark"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "openeuler-mirror",
+  "source_url": "https://github.com/openeuler-mirror/KPBot/blob/master/Plugins/app-tuner/skills/kptools-dpdk-tuning/SKILL.md",
+  "license": "MulanPSL-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/openeuler-mirror/KPBot/blob/master/Plugins/app-tuner/skills/kptools-dpdk-tuning/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "unknown",
+  "description": "DPDK \u5e94\u7528\u6027\u80fd\u8c03\u4f18 Skill\uff1a\u53cc\u6a21\u5f0f\u5de5\u4f5c\u6d41\u3002\u8bca\u65ad\u6a21\u5f0f \u2014 \u73b0\u8c61\u9a71\u52a8\uff08PPS \u4f4e\u4e8e\u9884\u671f\u3001\u65f6\u5ef6\u9ad8\u3001\u4e22\u5305\u3001 CPU \u6253\u6ee1\u4f46\u541e\u5410\u4e0d\u6da8\u3001EAL \u542f\u52a8\u5185\u5b58\u62a5\u9519\uff09\uff0c\u6309\u6392\u67e5\u6811\u81ea\u5e95\u5411\u4e0a\u5b9a\u4f4d\u74f6\u9888\uff1b\u987e\u95ee\u6a21\u5f0f \u2014 \u786c\u4ef6+\u573a\u666f\u9a71\u52a8\uff0c \u8f93\u51fa\u5206\u5c42\u63a8\u8350\u914d\u7f6e\uff08BIOS / \u5185\u6838\u542f\u52a8\u53c2\u6570 / EAL / mbuf \u5185\u5b58\u6c60 / PMD \u7f51\u5361 / \u8f6c\u53d1\u5e94\u7528\u914d\u7f6e / \u529f\u8017\u4f4e\u65f6\u5ef6\uff09\uff0c\u4e0d\u4fee\u6539\u4e1a\u52a1\u6e90\u7801\u3002\u5185\u5bb9\u4ee5 DPDK \u5b98\u65b9\u6587\u6863\uff08doc.dpdk.org guides\uff0c\u7248\u672c\u6eaf\u6e90\u89c1 references/UPSTREAM.md\uff09\u4e3a\u51c6\uff1b\u76ee\u6807\u5de5\u4f5c\u533a\u82e5\u4e3a dpdk \u6e90\u7801\u4ed3\uff0c\u5176 doc/guides/ \u4e3a\u7248\u672c\u7cbe\u786e\u6765\u6e90\uff0c \u4f18\u5148\u5f15\u7528\u3002\u9762\u5411\u9cb2\u9e4f/ARM \u5e73\u53f0\uff08Kunpeng 920 + hns3/Hi1822 \u4e3a\u4e3b\u573a\u666f\uff09\u3002 \u89e6\u53d1\u5173\u952e\u8bcd\uff1adpdk\u8c03\u4f18, dpdk\u6027\u80fd, \u6027\u80fd\u8c03\u4f18, perf tuning, PPS\u4f4e, \u541e\u5410\u4f4e, \u65f6\u5ef6\u9ad8, \u4e22\u5305, testpmd\u57fa\u51c6, EAL\u53c2\u6570, \u6838\u9694\u79bb, isolcpus, hugepages, \u5927\u9875, NUMA, RSS, \u4f4e\u65f6\u5ef6, hns3, \u9cb2\u9e4f920, mlx5, connectx, mprq, dv_flow"
+}

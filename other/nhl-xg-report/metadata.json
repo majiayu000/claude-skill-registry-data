@@ -1,0 +1,37 @@
+{
+  "name": "nhl-xg-report",
+  "repo": "sports-data-hq/sportsdatahq-skills",
+  "path": "plugins/nhl-data/skills/nhl-xg-report/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/sports-data-hq/sportsdatahq-skills",
+  "dir_name": "nhl-xg-report",
+  "downloaded_at": "2026-12-04T01:37:35.538151Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: context-management=2, data=2",
+    "score": 2,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "context",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "sports-data-hq",
+  "source_url": "https://github.com/sports-data-hq/sportsdatahq-skills/blob/main/plugins/nhl-data/skills/nhl-xg-report/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/sports-data-hq/sportsdatahq-skills/blob/main/plugins/nhl-data/skills/nhl-xg-report/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when the user asks whether an NHL team's or game's result matches the chances created, in fan or analyst wording: 'were the Oilers lucky last night', 'who really won that game', 'is the Panthers' record legit', 'are they due to slide', 'got outshot but won?', 'good process bad results', 'where did the shots come from', 'was the win deserved', 'is that record a mirage'. Use this whenever results are compared with shot quality or chances. Also use it for bare follow-ups with no name given, and load it instead of answering from memory or going straight to the raw tools. Reports 5v5 expected goals for and against from team stats, and a game's shot volume and locations from the shot map, saying what is and is not an xG figure. Not for a game preview (see nhl-game-preview), goalies against shot quality (see nhl-goalie-gsax-report), what a stat means (see nhl-advanced-stats) or building a model (see nhl-xg-model)."
+}

@@ -1,0 +1,38 @@
+{
+  "name": "survey-writer",
+  "repo": "prasadtalasila/chitragupta",
+  "path": ".claude/skills/survey-writer/SKILL.md",
+  "github_branch": "main",
+  "category": "writing",
+  "source": "github.com/prasadtalasila/chitragupta",
+  "dir_name": "survey-writer-prasadtalasila-chitragupta",
+  "downloaded_at": "2026-12-04T00:53:21.521844Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "writing",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for writing: writing, writer",
+    "score": 2,
+    "runner_up": "analysis",
+    "runner_up_score": 1,
+    "signals": [
+      "writing",
+      "writer"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:list"
+    }
+  },
+  "author": "prasadtalasila",
+  "source_url": "https://github.com/prasadtalasila/chitragupta/blob/main/.claude/skills/survey-writer/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/prasadtalasila/chitragupta/blob/main/.claude/skills/survey-writer/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Drafts a topic-clustered literature survey / background section / \"state of the art\" from the synced corpus, with a comparison table and a gap analysis. Every claim is grounded in a citekey pulled from content/ledger.sqlite via `python -m chitragupta.draft retrieve search` -- never a fabricated one. Triggers when the user asks to write or draft a survey paper, literature review, background section, or related-work section for a given topic. To change or update a survey that already exists in content/drafts/, use draft-reviser instead -- never re-run this skill to make a change. Must run `python -m chitragupta.draft gate` on its own output and only present the draft once it passes. Refuses (and tells the user to run `python -m chitragupta.corpus sync` first) if the ledger is empty."
+}

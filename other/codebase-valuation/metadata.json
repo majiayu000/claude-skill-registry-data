@@ -1,0 +1,37 @@
+{
+  "name": "codebase-valuation",
+  "repo": "milad-ahmd/agent-skills",
+  "path": "skills/codebase-valuation/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/milad-ahmd/agent-skills",
+  "dir_name": "codebase-valuation",
+  "downloaded_at": "2026-12-04T00:09:42.903385Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "milad-ahmd",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/main/skills/codebase-valuation/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/milad-ahmd/agent-skills/blob/main/skills/codebase-valuation/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Estimates what a codebase would cost to build from scratch with COCOMO, honestly caveated, plus a shareable card. Use when asked what a repo would cost to build or rewrite, what it's worth, the team and time a rewrite needs, or lines of code."
+}

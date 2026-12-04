@@ -1,0 +1,38 @@
+{
+  "name": "launch-post-writer",
+  "repo": "milad-ahmd/agent-skills",
+  "path": "skills/launch-post-writer/SKILL.md",
+  "github_branch": "main",
+  "category": "writing",
+  "source": "github.com/milad-ahmd/agent-skills",
+  "dir_name": "launch-post-writer",
+  "downloaded_at": "2026-12-04T00:09:43.193844Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "writing",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for writing: writer, blog, article",
+    "score": 3,
+    "runner_up": "product",
+    "runner_up_score": 2,
+    "signals": [
+      "writer",
+      "blog",
+      "article"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "milad-ahmd",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/main/skills/launch-post-writer/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/milad-ahmd/agent-skills/blob/main/skills/launch-post-writer/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Writes launch posts for an open-source project or feature from the real repo, such as an X thread, Show HN, Reddit, Product Hunt or dev.to post. Use when asked to announce, launch or promote a repo, release or feature, or write a thread about it."
+}

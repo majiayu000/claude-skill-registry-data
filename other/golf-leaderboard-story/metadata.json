@@ -1,0 +1,37 @@
+{
+  "name": "golf-leaderboard-story",
+  "repo": "sports-data-hq/sportsdatahq-skills",
+  "path": "plugins/golf-data/skills/golf-leaderboard-story/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/sports-data-hq/sportsdatahq-skills",
+  "dir_name": "golf-leaderboard-story",
+  "downloaded_at": "2026-12-04T01:37:42.804226Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: context-management=2, data=2",
+    "score": 2,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "context",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "sports-data-hq",
+  "source_url": "https://github.com/sports-data-hq/sportsdatahq-skills/blob/main/plugins/golf-data/skills/golf-leaderboard-story/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/sports-data-hq/sportsdatahq-skills/blob/main/plugins/golf-data/skills/golf-leaderboard-story/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when the user wants the story of a golf tournament that has been played or is under way, in fan or analyst wording: 'what happened at Riviera', 'how did Scottie win', 'who charged on Sunday', 'where did he blow it', 'why did the leader collapse', 'recap the Open', 'back nine breakdown', 'how did he lose a 4 shot lead', 'how did he win it', 'who made a charge on the final day', 'where did it go wrong for him', 'how did the lead slip away'. Use this whenever someone asks how a result came about. Also use it for bare follow-ups with no name given. Load this skill first, before calling any data tool, for short fragments and follow-ups too; it says which tools to call. Builds a round-by-round and hole-by-hole account from the leaderboard and scorecards, with strokes versus the field. Not for who will win (see golf-finish-simulation), a field preview (see golf-tournament-preview), a player's form over time (see golf-strokes-vs-field) or course history (see golf-course-history)."
+}

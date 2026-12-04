@@ -1,0 +1,37 @@
+{
+  "name": "mlb-streaming-planner",
+  "repo": "sports-data-hq/sportsdatahq-skills",
+  "path": "plugins/mlb-data/skills/mlb-streaming-planner/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/sports-data-hq/sportsdatahq-skills",
+  "dir_name": "mlb-streaming-planner",
+  "downloaded_at": "2026-12-04T01:37:40.395265Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: context-management=2, data=2",
+    "score": 2,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "context",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "sports-data-hq",
+  "source_url": "https://github.com/sports-data-hq/sportsdatahq-skills/blob/main/plugins/mlb-data/skills/mlb-streaming-planner/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/sports-data-hq/sportsdatahq-skills/blob/main/plugins/mlb-data/skills/mlb-streaming-planner/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when the user is planning an MLB or fantasy baseball week around the schedule, in fan or analyst wording: 'who do I stream Tuesday', 'best pickups this week', 'two-start pitchers', 'teams with 7 games', 'soft matchups for my SP', 'who plays at Coors', 'worst offenses to face', 'any bullpen days', 'most games this week', 'who to stream', 'which clubs are home all week', 'best matchups for my pitchers'. Use this whenever a week of games, streaming or pickups is the subject. Also use it for bare follow-ups with no name given. Load this skill first, before calling any data tool, for short fragments and follow-ups too; it says which tools to call. Builds a week view from the schedule, opponents' offence and run prevention, recent form of named players, injuries and the market's total. Not for luck screens (see mlb-regression-candidates), a pitcher's pitch changes (see mlb-pitcher-skill-change), one game's preview (see mlb-game-preview) or prop prices."
+}

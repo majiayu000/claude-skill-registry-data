@@ -1,0 +1,37 @@
+{
+  "name": "golf-course-history",
+  "repo": "sports-data-hq/sportsdatahq-skills",
+  "path": "plugins/golf-data/skills/golf-course-history/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/sports-data-hq/sportsdatahq-skills",
+  "dir_name": "golf-course-history",
+  "downloaded_at": "2026-12-04T01:37:39.987188Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: context-management=2, data=2",
+    "score": 2,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "context",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "sports-data-hq",
+  "source_url": "https://github.com/sports-data-hq/sportsdatahq-skills/blob/main/plugins/golf-data/skills/golf-course-history/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/sports-data-hq/sportsdatahq-skills/blob/main/plugins/golf-data/skills/golf-course-history/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when the user asks how a golfer has done at a course or event before, in fan or analyst wording: 'Cantlay at Torrey', 'does Schauffele like Riviera', 'is he a course horse', 'any good here?', 'his old finishes at Sawgrass', 'has he ever won at Bay Hill', 'cuts made at Pebble', 'what has he shot here'. Use this whenever a player is paired with a venue or event, or 'this course' is the subject. Load it for short fragments and follow-ups too, even with no name given, instead of answering from memory or going straight to the raw tools. Reports finishes and strokes versus the field at that event or course across years, then sets them against current form, because course fit is small. Not for a tournament preview (see golf-tournament-preview), current form or par-3 and par-5 scoring (see golf-strokes-vs-field), finish odds (see golf-finish-simulation) or one hole's difficulty."
+}

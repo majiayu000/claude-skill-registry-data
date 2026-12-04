@@ -1,0 +1,37 @@
+{
+  "name": "nba-game-preview",
+  "repo": "sports-data-hq/sportsdatahq-skills",
+  "path": "plugins/nba-data/skills/nba-game-preview/SKILL.md",
+  "github_branch": "main",
+  "category": "data",
+  "source": "github.com/sports-data-hq/sportsdatahq-skills",
+  "dir_name": "nba-game-preview",
+  "downloaded_at": "2026-12-04T01:37:36.752709Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "data",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for data: data, pipeline",
+    "score": 2,
+    "runner_up": "ai-ml",
+    "runner_up_score": 1,
+    "signals": [
+      "data",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "sports-data-hq",
+  "source_url": "https://github.com/sports-data-hq/sportsdatahq-skills/blob/main/plugins/nba-data/skills/nba-game-preview/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/sports-data-hq/sportsdatahq-skills/blob/main/plugins/nba-data/skills/nba-game-preview/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when the user wants a preview of one NBA or WNBA game: 'preview Celtics vs Knicks', 'break down tonight's Lakers game', 'who's out for the Nuggets', 'pace and efficiency matchup for this game', 'what's the line on Bucks Heat'. College games have their own skill (see ncaam-game-preview). Produces a one-page report: records, ratings, pace and efficiency (offensive, defensive, net rating, four factors), injuries, the line and what it implies. Load this skill first, before calling any data tool, for short fragments and follow-ups too; it says which tools to call. Not for college basketball (see ncaam-game-preview), player props (see nba-player-props-research), minutes when a star sits (see nba-minutes-usage-redistribution) or modeling (see model-building)."
+}

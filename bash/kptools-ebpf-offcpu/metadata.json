@@ -1,0 +1,37 @@
+{
+  "name": "kptools-ebpf-offcpu",
+  "repo": "openeuler-mirror/KPBot",
+  "path": "Plugins/app-tuner/skills/kptools-ebpf-offcpu/SKILL.md",
+  "github_branch": "master",
+  "category": "bash",
+  "source": "github.com/openeuler-mirror/KPBot",
+  "dir_name": "kptools-ebpf-offcpu",
+  "downloaded_at": "2026-12-04T00:39:57.080639Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, script",
+    "score": 2,
+    "runner_up": "forensics",
+    "runner_up_score": 1,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "openeuler-mirror",
+  "source_url": "https://github.com/openeuler-mirror/KPBot/blob/master/Plugins/app-tuner/skills/kptools-ebpf-offcpu/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/openeuler-mirror/KPBot/blob/master/Plugins/app-tuner/skills/kptools-ebpf-offcpu/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "\u4f7f\u7528 bcc offcputime \u91c7\u96c6\u7ebf\u7a0b\u4e0b CPU \u540e\u7684\u7761\u7720\u6808\u4e0e\u65f6\u957f\u5206\u5e03\uff08\u5185\u6838+\u7528\u6237\u6808\uff09\uff0c\u56de\u7b54\u300c\u7ebf\u7a0b\u4e3a\u4ec0\u4e48\u5728\u7761\u89c9\u300d\uff1a\u9501\u7b49\u5f85\u3001IO \u7b49\u5f85\u3001\u7a7a\u95f2 epoll\u3001\u7f3a\u9875\u7b49\u5f52\u56e0\u3002\u5f53\u7528\u6237\u63d0\u5230 off-CPU\u3001\u7ebf\u7a0b\u7761\u7720\u539f\u56e0\u3001CPU \u9ad8\u4f46\u8fdb\u7a0b\u6ca1\u5728\u8dd1\u3001\u7ebf\u7a0b\u5728\u7b49\u4ec0\u4e48\u65f6\u89e6\u53d1\u3002on-CPU \u70ed\u70b9 \u2192 kptools-devkit\uff1b\u8c03\u5ea6\u6392\u961f \u2192 kptools-ebpf-runqlat\u3002"
+}

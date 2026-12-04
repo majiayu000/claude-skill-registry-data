@@ -1,0 +1,38 @@
+{
+  "name": "contributing",
+  "repo": "mlrun/ce",
+  "path": ".claude/skills/contributing/SKILL.md",
+  "github_branch": "master",
+  "category": "quality",
+  "source": "github.com/mlrun/ce",
+  "dir_name": "contributing",
+  "downloaded_at": "2026-12-04T00:12:15.159552Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "quality",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for quality: lint, review, validate",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "lint",
+      "review",
+      "validate"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "mlrun",
+  "source_url": "https://github.com/mlrun/ce/blob/master/.claude/skills/contributing/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/mlrun/ce/blob/master/.claude/skills/contributing/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "The contribution workflow for MLRun CE and how to change its installer \u2014 branching off development, the [Scope] commit and PR title format, the Chart.yaml version bump, keeping the install-mode values files in sync, the tests to run, the PR checklist, and the conventions of scripts/install.py and the scripts/ce_installer package (adding a flag, environment variable, ce-config.yaml key, chart value or validator). Use when a developer asks how to start a change, name a branch or commit, prepare or open a PR, what is required before a change can merge, or how to add or change an installer option."
+}

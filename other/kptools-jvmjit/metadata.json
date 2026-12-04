@@ -1,0 +1,37 @@
+{
+  "name": "kptools-jvmjit",
+  "repo": "openeuler-mirror/KPBot",
+  "path": "Plugins/app-tuner/skills/kptools-jvmjit/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/openeuler-mirror/KPBot",
+  "dir_name": "kptools-jvmjit",
+  "downloaded_at": "2026-12-04T00:39:49.342199Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "openeuler-mirror",
+  "source_url": "https://github.com/openeuler-mirror/KPBot/blob/master/Plugins/app-tuner/skills/kptools-jvmjit/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/openeuler-mirror/KPBot/blob/master/Plugins/app-tuner/skills/kptools-jvmjit/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "\u4f7f\u7528 perf + JVMTI agent\uff08libperf-jvmti.so\uff09\u5bf9 JVM \u8fdb\u7a0b\u505a JIT \u7b26\u53f7\u5316\u91c7\u6837\u5206\u6790\uff1a \u65b9\u6cd5\u7ea7 CPU/\u6307\u4ee4\u70ed\u70b9\uff08perf inject --jit \u628a JIT \u4ee3\u7801\u6ce8\u5165\u7b26\u53f7\u8868\uff09\u3001JIT \u4ee3\u7801\u53cd\u6c47\u7f16\u7ea7 \u4e0b\u94bb\uff08jitted-*.so \u53ef\u76f4\u63a5 objdump\uff09\u3001\u5bb9\u5668\u5185 Java \u8fdb\u7a0b\u7684\u6307\u4ee4\u7ea7\u91c7\u96c6\u3002\u5f53\u7528\u6237\u9047\u5230 Java \u8fdb\u7a0b perf \u91c7\u6837\u5168\u662f unknown / [JIT] \u88f8\u5730\u5740\u3001\u9700\u8981 JIT \u53cd\u6c47\u7f16\u6216\u6307\u4ee4\u7ea7\u70ed\u70b9\u3001 \u63d0\u5230 libperf-jvmti\u3001perf inject --jit\u3001-agentpath\u3001\u5bb9\u5668\u91cc Java \u8fdb\u7a0b perf \u91c7\u96c6\u65f6 \u89e6\u53d1\u3002\u8fd0\u884c\u4e2d Java \u7684\u514d\u91cd\u542f\u65b9\u6cd5\u7ea7\u4ea4\u4e92\u5206\u6790 \u2192 \u5916\u90e8\u5de5\u5177 arthas\uff08\u975e\u672c\u4ed3\u5e93 skill\uff09\uff1b \u91c7\u6837\u706b\u7130\u56fe\u5168\u666f \u2192 kptools-devkit java-perf\u3002"
+}

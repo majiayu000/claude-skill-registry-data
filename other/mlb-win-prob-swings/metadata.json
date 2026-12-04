@@ -1,0 +1,37 @@
+{
+  "name": "mlb-win-prob-swings",
+  "repo": "sports-data-hq/sportsdatahq-skills",
+  "path": "plugins/mlb-data/skills/mlb-win-prob-swings/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/sports-data-hq/sportsdatahq-skills",
+  "dir_name": "mlb-win-prob-swings",
+  "downloaded_at": "2026-12-04T01:37:39.591623Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: context-management=2, data=2",
+    "score": 2,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "context",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "sports-data-hq",
+  "source_url": "https://github.com/sports-data-hq/sportsdatahq-skills/blob/main/plugins/mlb-data/skills/mlb-win-prob-swings/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/sports-data-hq/sportsdatahq-skills/blob/main/plugins/mlb-data/skills/mlb-win-prob-swings/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when the user wants to know what decided a played MLB game, in fan or analyst wording: 'what flipped last night's game', 'the big moment in Game 7', 'key at-bat of the night', 'who was the hero', 'how did they come back', 'biggest play of the series', 'show me the win probability graph', 'when was it over', 'the biggest momentum shift', 'when did they actually win it'. Use this whenever a finished game's turning points are the subject. Also use it for bare follow-ups with no name given. Load this skill first, before calling any data tool, for short fragments and follow-ups too; it says which tools to call. Orders a game's plate appearances by change in our home win probability and run value, with the base-out state. Not for a game preview (see mlb-game-preview), pitch trends (see mlb-pitcher-skill-change), luck screens (see mlb-regression-candidates), batted-ball profiles (see mlb-batter-spray-profile) or line movement."
+}

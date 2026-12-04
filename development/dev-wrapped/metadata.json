@@ -1,0 +1,38 @@
+{
+  "name": "dev-wrapped",
+  "repo": "milad-ahmd/agent-skills",
+  "path": "skills/dev-wrapped/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/milad-ahmd/agent-skills",
+  "dir_name": "dev-wrapped",
+  "downloaded_at": "2026-12-04T00:09:31.310753Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: dev, code, build",
+    "score": 3,
+    "runner_up": "api",
+    "runner_up_score": 2,
+    "signals": [
+      "dev",
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "milad-ahmd",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/main/skills/dev-wrapped/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/milad-ahmd/agent-skills/blob/main/skills/dev-wrapped/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Builds a Spotify Wrapped-style year in review of the user's coding from local git history (streaks, time of day, top languages) with a shareable card. Use when asked for a GitHub or git wrapped, their year in code, yearly commit stats, or a recap."
+}

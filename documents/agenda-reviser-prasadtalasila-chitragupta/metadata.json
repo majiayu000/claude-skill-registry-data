@@ -1,0 +1,38 @@
+{
+  "name": "agenda-reviser",
+  "repo": "prasadtalasila/chitragupta",
+  "path": ".agents/skills/agenda-reviser/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/prasadtalasila/chitragupta",
+  "dir_name": "agenda-reviser-prasadtalasila-chitragupta",
+  "downloaded_at": "2026-12-04T00:53:23.314274Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: docs, word",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "docs",
+      "word"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:list"
+    }
+  },
+  "author": "prasadtalasila",
+  "source_url": "https://github.com/prasadtalasila/chitragupta/blob/main/.agents/skills/agenda-reviser/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/prasadtalasila/chitragupta/blob/main/.agents/skills/agenda-reviser/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Repairs the unattended findings on an existing draft's review agenda, one item at a time. Reads `python -m chitragupta.review agenda <draft>` and acts only on items whose `unattended` field says so; every other class is surfaced for a person to decide. One R4 cycle is one command, `review agenda <draft> --baseline <stem>.agenda.json --json`; passes continue only while `objective_class_count` strictly falls, and stop at `pass_bound`. Every repair must re-pass `python -m chitragupta.draft gate` and the same baseline recheck before it is kept, and every attempt is logged in revisions.md. Triggers when the user asks to work the review agenda, fix what an agenda run found, or act on unattended findings -- before rendering or submitting, after a sync moved the corpus, or on returning to a draft after weeks away. Judgement calls go to draft-reviser or the human. Never edits the allowlist, never adds a claim, never fabricates a citekey, and never runs unless a person asked for it."
+}

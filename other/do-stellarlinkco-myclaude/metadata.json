@@ -1,0 +1,37 @@
+{
+  "name": "do",
+  "repo": "stellarlinkco/myclaude",
+  "path": "skills/do/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/stellarlinkco/myclaude",
+  "dir_name": "do-stellarlinkco-myclaude",
+  "downloaded_at": "2026-12-04T01:40:18.909877Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "stellarlinkco",
+  "source_url": "https://github.com/stellarlinkco/myclaude/blob/master/skills/do/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/stellarlinkco/myclaude/blob/master/skills/do/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "This skill should be used for structured feature development with codebase understanding. Triggers on /do command. Provides a 5-phase workflow (Understand, Clarify, Design, Implement, Complete) using codeagent-wrapper to orchestrate code-explorer, code-architect, code-reviewer, and develop agents in parallel."
+}

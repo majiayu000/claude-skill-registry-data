@@ -1,0 +1,38 @@
+{
+  "name": "arm-spe-analysis",
+  "repo": "openeuler-mirror/KPBot",
+  "path": "Plugins/code-optimizer/skills/arm-spe-analysis/SKILL.md",
+  "github_branch": "master",
+  "category": "performance",
+  "source": "github.com/openeuler-mirror/KPBot",
+  "dir_name": "arm-spe-analysis",
+  "downloaded_at": "2026-12-04T00:40:03.208631Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "performance",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for performance: performance, optimize, latency",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "performance",
+      "optimize",
+      "latency"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "openeuler-mirror",
+  "source_url": "https://github.com/openeuler-mirror/KPBot/blob/master/Plugins/code-optimizer/skills/arm-spe-analysis/SKILL.md",
+  "license": "MulanPSL-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/openeuler-mirror/KPBot/blob/master/Plugins/code-optimizer/skills/arm-spe-analysis/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "unknown",
+  "description": "Use when needing ARM SPE (Statistical Profiling Extension) sampling on aarch64 \u2014 arm_spe keyword mentioned, traditional perf record precision insufficient, instruction-level latency or cache behavior analysis needed, microarchitecture bottleneck suspected (high latency, cache miss, branch mispredict, TLB miss); also for instruction latency distribution, cache hit hierarchy (L1/L2/L3/DRAM/ remote), per-PC weighted hotspot (\"instruction chasing\"), high-latency root cause analysis, and generating an ARM SPE performance report from spe-parser CSV."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "tennis-match-preview",
+  "repo": "sports-data-hq/sportsdatahq-skills",
+  "path": "plugins/tennis-data/skills/tennis-match-preview/SKILL.md",
+  "github_branch": "main",
+  "category": "data",
+  "source": "github.com/sports-data-hq/sportsdatahq-skills",
+  "dir_name": "tennis-match-preview",
+  "downloaded_at": "2026-12-04T01:37:42.651602Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "data",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for data: data, pipeline",
+    "score": 2,
+    "runner_up": "ai-ml",
+    "runner_up_score": 1,
+    "signals": [
+      "data",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "sports-data-hq",
+  "source_url": "https://github.com/sports-data-hq/sportsdatahq-skills/blob/main/plugins/tennis-data/skills/tennis-match-preview/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/sports-data-hq/sportsdatahq-skills/blob/main/plugins/tennis-data/skills/tennis-match-preview/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when the user asks about a specific tennis match, in fan or analyst wording: 'Sinner vs Zverev tonight', 'break down tonight's match', 'who is favored in the final', 'how do they match up on grass', 'how does Rybakina match up with Sabalenka', 'preview the semi', 'will Fritz upset him', 'who wins this one', 'is the underdog live'. Use this whenever two players are named together for an upcoming or live match, even with no tournament given. Also use it for bare follow-ups with no name given. Load this skill first, before calling any data tool, for short fragments and follow-ups too; it says which tools to call. Produces a one-page report: our surface Elo and pregame win probability, surface records, form, head to head with its caveat and the market's prices. Not for only a head-to-head record (see tennis-head-to-head), one player's surface split (see tennis-surface-form), title chances (see tennis-tournament-simulation), rankings or modeling."
+}

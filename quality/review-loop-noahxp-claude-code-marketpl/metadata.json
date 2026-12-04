@@ -1,0 +1,38 @@
+{
+  "name": "review-loop",
+  "repo": "noahxp/claude-code-marketplace",
+  "path": "plugins/noah-tools/skills/review-loop/SKILL.md",
+  "github_branch": "main",
+  "category": "quality",
+  "source": "github.com/noahxp/claude-code-marketplace",
+  "dir_name": "review-loop-noahxp-claude-code-marketpl",
+  "downloaded_at": "2026-12-04T00:28:57.123540Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "quality",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for quality: lint, review",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "lint",
+      "review"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "noahxp",
+  "source_url": "https://github.com/noahxp/claude-code-marketplace/blob/main/plugins/noah-tools/skills/review-loop/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/noahxp/claude-code-marketplace/blob/main/plugins/noah-tools/skills/review-loop/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "分支審查迴圈：xhigh 起手、medium 追到清零，每項發現交 subagent 盲審複查，由獨立判定決定是否再審一輪。",
+  "content_fingerprint": "31dd7f28b20d477345aa26b9bc91f671a7aed99a40e9b4fe3d05176e94d9c1a9"
+}

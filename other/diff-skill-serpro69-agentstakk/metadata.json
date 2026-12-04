@@ -1,0 +1,37 @@
+{
+  "name": "diff-skill",
+  "repo": "serpro69/agentstakk",
+  "path": "kodex-plugin/skills/diff-skill/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/serpro69/agentstakk",
+  "dir_name": "diff-skill-serpro69-agentstakk",
+  "downloaded_at": "2026-12-04T01:22:58.575956Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-llm=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "llm",
+      "prompt"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "serpro69",
+  "source_url": "https://github.com/serpro69/agentstakk/blob/master/kodex-plugin/skills/diff-skill/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/serpro69/agentstakk/blob/master/kodex-plugin/skills/diff-skill/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Compare two versions of a skill's instructions to detect degradations and complexity increases.\nTRIGGER when: user asks to diff, compare, or review changes to a skill's markdown instructions.\nAsymmetric check \u2014 only regressions count. Additions, clarifications, and strengthenings are not degradations.\nCompares HEAD \u2192 working tree by default. Walks the full reachable file set from SKILL.md via markdown links.\nProduces a report file under docs/reviews/diff-skill/ and an inline summary."
+}

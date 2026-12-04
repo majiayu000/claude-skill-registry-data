@@ -1,0 +1,37 @@
+{
+  "name": "support-sweep",
+  "repo": "rhizomatics/hq",
+  "path": ".claude/skills/support-sweep/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/rhizomatics/hq",
+  "dir_name": "support-sweep",
+  "downloaded_at": "2026-12-04T01:07:48.500277Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: security, auth",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "security",
+      "auth"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "rhizomatics",
+  "source_url": "https://github.com/rhizomatics/hq/blob/main/.claude/skills/support-sweep/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/rhizomatics/hq/blob/main/.claude/skills/support-sweep/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Daily sweep of unanswered GitHub issues and discussions across all the org's repos. Produces a ranked report of who is waiting on a maintainer reply."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "repo-diet",
+  "repo": "milad-ahmd/agent-skills",
+  "path": "skills/repo-diet/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/milad-ahmd/agent-skills",
+  "dir_name": "repo-diet",
+  "downloaded_at": "2026-12-04T00:09:30.322379Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "milad-ahmd",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/main/skills/repo-diet/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/milad-ahmd/agent-skills/blob/main/skills/repo-diet/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Finds why a git repo is heavy or slow to clone (big or deleted files bloating history, committed junk, Git LFS candidates) and plans a safe cleanup. Use when asked why the .git folder is so big, to find large files in history, or shrink the repo."
+}

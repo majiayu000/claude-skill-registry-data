@@ -1,0 +1,38 @@
+{
+  "name": "plan-griller",
+  "repo": "milad-ahmd/agent-skills",
+  "path": "skills/plan-griller/SKILL.md",
+  "github_branch": "main",
+  "category": "product",
+  "source": "github.com/milad-ahmd/agent-skills",
+  "dir_name": "plan-griller",
+  "downloaded_at": "2026-12-04T00:09:32.900402Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "product",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for product: prd, feature, metrics",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "prd",
+      "feature",
+      "metrics"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "milad-ahmd",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/main/skills/plan-griller/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/milad-ahmd/agent-skills/blob/main/skills/plan-griller/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Grills the user on a planned feature one question at a time, then writes a SPEC.md with requirements, edge cases and Given/When/Then criteria. Use when the user says \"grill me\" or \"interview me\", wants a plan pressure-tested before coding, or a PRD."
+}

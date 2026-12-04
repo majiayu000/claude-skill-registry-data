@@ -1,0 +1,37 @@
+{
+  "name": "tech-debt-receipt",
+  "repo": "milad-ahmd/agent-skills",
+  "path": "skills/tech-debt-receipt/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/milad-ahmd/agent-skills",
+  "dir_name": "tech-debt-receipt",
+  "downloaded_at": "2026-12-04T00:09:41.601967Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, documents=2",
+    "score": 2,
+    "runner_up": "documents",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "milad-ahmd",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/main/skills/tech-debt-receipt/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/milad-ahmd/agent-skills/blob/main/skills/tech-debt-receipt/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Prints a repo's tech debt as a receipt of TODO, FIXME, HACK, temporary-workaround and lint-suppression comments aged by git blame. Use when asked to count or age TODOs, audit eslint-disable or noqa, pick hacks to fix first, or fail CI as debt grows."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "tennis-surface-form",
+  "repo": "sports-data-hq/sportsdatahq-skills",
+  "path": "plugins/tennis-data/skills/tennis-surface-form/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/sports-data-hq/sportsdatahq-skills",
+  "dir_name": "tennis-surface-form",
+  "downloaded_at": "2026-12-04T01:37:41.871818Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: context-management=2, data=2",
+    "score": 2,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "context",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "sports-data-hq",
+  "source_url": "https://github.com/sports-data-hq/sportsdatahq-skills/blob/main/plugins/tennis-data/skills/tennis-surface-form/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/sports-data-hq/sportsdatahq-skills/blob/main/plugins/tennis-data/skills/tennis-surface-form/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when the user asks how a tennis player does on each surface, in fan or analyst wording: 'is Ruud a clay specialist', 'Djokovic on grass lately', 'how is she on hard courts', 'best clay player right now', 'is he any good indoors', 'surface record for Medvedev', 'grass court form', 'does he live on clay', 'her record on hardcourt', 'which surface suits him'. Use this whenever one player or a surface is the subject and no opponent is named. Also use it for bare follow-ups with no name given, and load it instead of answering from memory or going straight to the raw tools. Compares record, sets and tiebreaks and our Elo by surface and by season, with matches counted. Not for a match preview (see tennis-match-preview), two players' history (see tennis-head-to-head), a draw simulation (see tennis-tournament-simulation) or serve statistics such as aces, which are not held."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "soccer-set-pieces",
+  "repo": "sports-data-hq/sportsdatahq-skills",
+  "path": "plugins/soccer-data/skills/soccer-set-pieces/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/sports-data-hq/sportsdatahq-skills",
+  "dir_name": "soccer-set-pieces",
+  "downloaded_at": "2026-12-04T01:37:40.128809Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: context-management=2, data=2",
+    "score": 2,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "context",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "sports-data-hq",
+  "source_url": "https://github.com/sports-data-hq/sportsdatahq-skills/blob/main/plugins/soccer-data/skills/soccer-set-pieces/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/sports-data-hq/sportsdatahq-skills/blob/main/plugins/soccer-data/skills/soccer-set-pieces/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when the user wants set-piece numbers in soccer: 'how many goals do Arsenal score from corners', 'who takes the set pieces', 'are they good at defending corners', 'penalty record this season', 'free kick goals', 'set piece dependence'. Pulls set-piece events from match event data, counts them and what came from them, and says when the events are not held for a league or season. Not for a match preview (see soccer-match-preview), shot quality by location (see soccer-xg-breakdown) or playing style (see soccer-team-style-profile)."
+}

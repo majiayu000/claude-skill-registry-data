@@ -1,0 +1,37 @@
+{
+  "name": "nfl-fantasy-trade-value",
+  "repo": "sports-data-hq/sportsdatahq-skills",
+  "path": "plugins/nfl-data/skills/nfl-fantasy-trade-value/SKILL.md",
+  "github_branch": "main",
+  "category": "data",
+  "source": "github.com/sports-data-hq/sportsdatahq-skills",
+  "dir_name": "nfl-fantasy-trade-value",
+  "downloaded_at": "2026-12-04T01:37:42.130520Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "data",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for data: data, pipeline",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "data",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "sports-data-hq",
+  "source_url": "https://github.com/sports-data-hq/sportsdatahq-skills/blob/main/plugins/nfl-data/skills/nfl-fantasy-trade-value/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/sports-data-hq/sportsdatahq-skills/blob/main/plugins/nfl-data/skills/nfl-fantasy-trade-value/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when a fantasy football manager asks about a trade: 'is this trade fair', 'my Barkley for his Chase', 'should I trade for him', 'who wins this trade', 'sell high on him?', 'buy low candidates', '2 for 1 offer', 'what is he worth rest of season', 'trade deadline moves'. Compares the two sides by rest-of-season points over replacement from the market's projection, usage and the remaining schedule and byes, for the user's scoring and roster. Also for bare follow-ups with no names: load this skill first, then ask for what is missing, rather than answering from memory. Not for start/sit, waivers, draft boards, dynasty pick values or DFS. Does not use trade charts it cannot verify."
+}

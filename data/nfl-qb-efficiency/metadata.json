@@ -1,0 +1,37 @@
+{
+  "name": "nfl-qb-efficiency",
+  "repo": "sports-data-hq/sportsdatahq-skills",
+  "path": "plugins/nfl-data/skills/nfl-qb-efficiency/SKILL.md",
+  "github_branch": "main",
+  "category": "data",
+  "source": "github.com/sports-data-hq/sportsdatahq-skills",
+  "dir_name": "nfl-qb-efficiency",
+  "downloaded_at": "2026-12-04T01:37:38.587528Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "data",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for data: data, pipeline",
+    "score": 2,
+    "runner_up": "context-management",
+    "runner_up_score": 1,
+    "signals": [
+      "data",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "sports-data-hq",
+  "source_url": "https://github.com/sports-data-hq/sportsdatahq-skills/blob/main/plugins/nfl-data/skills/nfl-qb-efficiency/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/sports-data-hq/sportsdatahq-skills/blob/main/plugins/nfl-data/skills/nfl-qb-efficiency/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when the user wants an efficiency profile of an NFL quarterback or a comparison of two: 'how efficient is Jordan Love', 'compare Burrow and Herbert', 'is Daniels' pressure rate a problem', 'QB EPA and success rate', 'is he better than his completion percentage', 'CPOE for Purdy'. Reports EPA per dropback, success rate, completion percentage above expectation where the data has it, air yards, time to throw and pressure splits with sample sizes. Not for QB prop lines (see nfl-player-props-research), league-wide EPA lists (see nfl-epa-leaderboards) or a game preview (see nfl-game-preview)."
+}

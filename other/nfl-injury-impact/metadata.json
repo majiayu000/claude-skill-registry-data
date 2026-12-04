@@ -1,0 +1,37 @@
+{
+  "name": "nfl-injury-impact",
+  "repo": "sports-data-hq/sportsdatahq-skills",
+  "path": "plugins/nfl-data/skills/nfl-injury-impact/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/sports-data-hq/sportsdatahq-skills",
+  "dir_name": "nfl-injury-impact",
+  "downloaded_at": "2026-12-04T01:37:38.171592Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: context-management=2, data=2",
+    "score": 2,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "context",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "sports-data-hq",
+  "source_url": "https://github.com/sports-data-hq/sportsdatahq-skills/blob/main/plugins/nfl-data/skills/nfl-injury-impact/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/sports-data-hq/sportsdatahq-skills/blob/main/plugins/nfl-data/skills/nfl-injury-impact/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when the user asks what an NFL injury or absence changes for a team, in fan or analyst wording: 'how bad is losing their LT', 'Chiefs without Kelce', 'does the D fall off with no Micah', 'who steps in at center', 'how do they play when he sits', 'is the injury report a big deal', 'record without their QB'. Use this whenever a missing player and a team's results or lineup are discussed. Load it for short fragments and follow-ups too, even with no name given, instead of answering from memory or going straight to the raw tools. Combines the injury report, depth chart, snap counts and with-and-without splits from play-by-play, with sample sizes. Not for fantasy waiver or usage (see nfl-weekly-usage-report), prop lines (see nfl-player-props-research), a game preview (see nfl-game-preview) or other sports' injuries."
+}

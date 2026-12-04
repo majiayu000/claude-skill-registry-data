@@ -1,0 +1,37 @@
+{
+  "name": "nhl-odds-explorer",
+  "repo": "sports-data-hq/sportsdatahq-skills",
+  "path": "plugins/nhl-data/skills/nhl-odds-explorer/SKILL.md",
+  "github_branch": "main",
+  "category": "ai-ml",
+  "source": "github.com/sports-data-hq/sportsdatahq-skills",
+  "dir_name": "nhl-odds-explorer",
+  "downloaded_at": "2026-12-04T01:37:38.043464Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "ai-ml",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for ai-ml: ml, model",
+    "score": 2,
+    "runner_up": "context-management",
+    "runner_up_score": 1,
+    "signals": [
+      "ml",
+      "model"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "sports-data-hq",
+  "source_url": "https://github.com/sports-data-hq/sportsdatahq-skills/blob/main/plugins/nhl-data/skills/nhl-odds-explorer/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/sports-data-hq/sportsdatahq-skills/blob/main/plugins/nhl-data/skills/nhl-odds-explorer/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when the user asks what the NHL lines or prices are for a game, in fan or analyst wording: 'what are the books saying about Panthers tonight', 'who is the favorite and by how much', 'which book has the best number on the Oilers', 'did the line move today', 'what is the total on Sabres Bruins', 'how big is the juice here', 'alt puck lines', 'first period market'. Use this whenever a hockey game and its price, spread, total or market chance come up. Load this skill first, before calling any data tool, for short fragments and follow-ups too; it says which tools to call. Compares moneylines, puck lines and totals across books with implied and no-margin probability and line movement. Odds are information only, no stakes or picks. Not for odds math or our model against the market (see market-vs-model), player props (see nhl-player-props-research) or results."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "cricket-phase-analysis",
+  "repo": "sports-data-hq/sportsdatahq-skills",
+  "path": "plugins/cricket-data/skills/cricket-phase-analysis/SKILL.md",
+  "github_branch": "main",
+  "category": "data",
+  "source": "github.com/sports-data-hq/sportsdatahq-skills",
+  "dir_name": "cricket-phase-analysis",
+  "downloaded_at": "2026-12-04T01:37:44.865873Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "data",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for data: data, pipeline",
+    "score": 2,
+    "runner_up": "analysis",
+    "runner_up_score": 1,
+    "signals": [
+      "data",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "sports-data-hq",
+  "source_url": "https://github.com/sports-data-hq/sportsdatahq-skills/blob/main/plugins/cricket-data/skills/cricket-phase-analysis/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/sports-data-hq/sportsdatahq-skills/blob/main/plugins/cricket-data/skills/cricket-phase-analysis/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when the user wants cricket numbers split by stage of an innings, in fan or analyst wording: 'how does he go in the powerplay', 'who is good at the death', 'is he a finisher', 'economy in the middle overs', 'best team in the last 5 overs', 'first six overs', 'slog overs', 'who leaks runs at the end', 'how does he bat in the powerplay', 'phase by phase for the innings'. Use this whenever a batter, bowler or team is asked about by innings phase. Also use it for bare follow-ups with no name given. Load this skill first, before calling any data tool, for short fragments and follow-ups too; it says which tools to call. Splits runs, strike rate, economy, dot balls and wickets by powerplay, middle and death overs from ball-by-ball data, with balls counted. Not for batter against a named bowler (see cricket-batter-vs-bowler), a match preview (see cricket-match-preview), chase win probability (see cricket-chase-win-probability), ground effects (see cricket-venue-effects) or cricket rules."
+}

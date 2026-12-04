@@ -1,0 +1,37 @@
+{
+  "name": "nfl-player-props-research",
+  "repo": "sports-data-hq/sportsdatahq-skills",
+  "path": "plugins/nfl-data/skills/nfl-player-props-research/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/sports-data-hq/sportsdatahq-skills",
+  "dir_name": "nfl-player-props-research",
+  "downloaded_at": "2026-12-04T01:37:44.441036Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: context-management=2, data=2",
+    "score": 2,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "context",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "sports-data-hq",
+  "source_url": "https://github.com/sports-data-hq/sportsdatahq-skills/blob/main/plugins/nfl-data/skills/nfl-player-props-research/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/sports-data-hq/sportsdatahq-skills/blob/main/plugins/nfl-data/skills/nfl-player-props-research/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when the user asks about NFL player prop lines or how a player did against his line, in fan or analyst wording: 'Mahomes passing yards number', 'Henry rushing over?', 'Nacua receptions line', 'who has the best price on Lamb', 'did his yards line move', 'how often does he cash anytime TD', 'prop history for Chase'. Use this whenever a player is mentioned with a stat line. Load it for short fragments and follow-ups too, even with no name given, instead of answering from memory or going straight to the raw tools. Shows lines by sportsbook, a player's record against his line with sample size, line movement and no-margin probability. Never says which side to take. Not for game spreads and totals, game previews (see nfl-game-preview), fantasy start or sit (see nfl-weekly-usage-report) or basketball props (see nba-player-props-research)."
+}

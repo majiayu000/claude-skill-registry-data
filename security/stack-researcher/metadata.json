@@ -1,0 +1,37 @@
+{
+  "name": "stack-researcher",
+  "repo": "serejaris/cyber",
+  "path": "skills/stack-researcher/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/serejaris/cyber",
+  "dir_name": "stack-researcher",
+  "downloaded_at": "2026-12-04T01:21:32.540823Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: security, auth",
+    "score": 2,
+    "runner_up": "ai-ml",
+    "runner_up_score": 1,
+    "signals": [
+      "security",
+      "auth"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "serejaris",
+  "source_url": "https://github.com/serejaris/cyber/blob/main/skills/stack-researcher/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/serejaris/cyber/blob/main/skills/stack-researcher/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Mandatory post-fingerprint research round for a security engagement. Use when a client's technology stack has been identified: record it in engagements/<client>/stack.md, then research each component for known CVEs, advisories, and hardening guidance, and produce applicability findings. Triggers on stack research, \u0444\u0430\u0437\u0430 \u0440\u0435\u0441\u0435\u0440\u0447\u0430, CVE round, \u0441\u0442\u0435\u043a\u0430 \u0440\u0435\u0441\u0435\u0447."
+}

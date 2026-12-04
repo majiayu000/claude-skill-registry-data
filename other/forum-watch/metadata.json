@@ -1,0 +1,37 @@
+{
+  "name": "forum-watch",
+  "repo": "rhizomatics/hq",
+  "path": ".claude/skills/forum-watch/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/rhizomatics/hq",
+  "dir_name": "forum-watch",
+  "downloaded_at": "2026-12-04T01:07:48.052643Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: design=2, product=2",
+    "score": 2,
+    "runner_up": "product",
+    "runner_up_score": 2,
+    "signals": [
+      "design",
+      "frontend"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "rhizomatics",
+  "source_url": "https://github.com/rhizomatics/hq/blob/main/.claude/skills/forum-watch/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/rhizomatics/hq/blob/main/.claude/skills/forum-watch/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Daily scan of Home Assistant and SignalK community forums for discussions mentioning the org's products, or where one of them would be a good answer. Drafts replies; never posts."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "event-app-space-report",
+  "repo": "sap-tutorials/tutorials-ims",
+  "path": ".claude/skills/event-app-space-report/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/sap-tutorials/tutorials-ims",
+  "dir_name": "event-app-space-report",
+  "downloaded_at": "2026-12-04T01:16:41.557939Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, documents=2",
+    "score": 2,
+    "runner_up": "documents",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "sap-tutorials",
+  "source_url": "https://github.com/sap-tutorials/tutorials-ims/blob/main/.claude/skills/event-app-space-report/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/sap-tutorials/tutorials-ims/blob/main/.claude/skills/event-app-space-report/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when asked for completion statistics / a report for an SAP event (TechEd, ASUG Tech Connect, DSAG, etc.) on the tutorials-ims / developers.sap.com platform, given an app-space URL (\u2026/app-space/?eventId=NNN) or a bare eventId. Produces the four-section report: tutorial completions by Track, abandonment + step-drop histogram, completer email-domain breakdown, and SAP-vs-external. Triggers on \"report/statistics from the event <url|eventId>\", \"app-space stats for \u2026\", \"event completion numbers\"."
+}

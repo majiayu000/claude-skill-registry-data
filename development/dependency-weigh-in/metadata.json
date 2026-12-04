@@ -1,0 +1,38 @@
+{
+  "name": "dependency-weigh-in",
+  "repo": "milad-ahmd/agent-skills",
+  "path": "skills/dependency-weigh-in/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/milad-ahmd/agent-skills",
+  "dir_name": "dependency-weigh-in",
+  "downloaded_at": "2026-12-04T00:09:44.208287Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: dev, code, build",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "dev",
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "milad-ahmd",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/main/skills/dependency-weigh-in/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/milad-ahmd/agent-skills/blob/main/skills/dependency-weigh-in/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Weighs installed dependencies on disk (node_modules, venv, Go modules), finds the heaviest packages and what pulls them in, with a meme-worthy card. Use when asked how big node_modules or a venv is, which package eats disk space, or to slim installs."
+}

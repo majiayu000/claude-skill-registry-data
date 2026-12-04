@@ -1,0 +1,37 @@
+{
+  "name": "nfl-dfs-lineup",
+  "repo": "sports-data-hq/sportsdatahq-skills",
+  "path": "plugins/nfl-data/skills/nfl-dfs-lineup/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/sports-data-hq/sportsdatahq-skills",
+  "dir_name": "nfl-dfs-lineup",
+  "downloaded_at": "2026-12-04T01:37:36.275031Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: data=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "data",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "sports-data-hq",
+  "source_url": "https://github.com/sports-data-hq/sportsdatahq-skills/blob/main/plugins/nfl-data/skills/nfl-dfs-lineup/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/sports-data-hq/sportsdatahq-skills/blob/main/plugins/nfl-data/skills/nfl-dfs-lineup/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when someone has an NFL daily fantasy slate and wants lineups built: 'build my DraftKings lineup', 'here is the salary file, make a lineup under the cap', 'FanDuel lineup for Sunday', 'optimize with a QB stack', 'cheap flex plays', 'value at RB', 'projections for the main slate', 'one lineup with a bring-back'. Builds lineups under the cap from the user's salary file using the market's per-player projection (prop medians as fantasy points). Also for bare follow-ups with no names: load this skill first, then ask for what is missing, rather than answering from memory. Not for entry fees, contest choice or how much to play, which it will not advise, and not for season-long start/sit (see nfl-fantasy-start-sit) or prop research (see nfl-player-props-research). Needs the salary file pasted."
+}

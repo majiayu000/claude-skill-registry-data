@@ -1,0 +1,38 @@
+{
+  "name": "codex-gemini-subagents-for-claude-code",
+  "repo": "mestrecs/skills",
+  "path": "skills/codex-gemini-subagents-for-claude-code/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/mestrecs/skills",
+  "dir_name": "codex-gemini-subagents-for-claude-code",
+  "downloaded_at": "2026-12-04T00:05:54.063039Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, script, cli",
+    "score": 3,
+    "runner_up": "productivity",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "mestrecs",
+  "source_url": "https://github.com/mestrecs/skills/blob/main/skills/codex-gemini-subagents-for-claude-code/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/mestrecs/skills/blob/main/skills/codex-gemini-subagents-for-claude-code/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Routes Claude Code subagent work to Codex CLI, Gemini CLI, or Antigravity CLI per chat instead of spending Claude quota, enforced by a PreToolUse guard hook that blocks unintended Claude subagents. Claude subagents run only when the active engine (and configured fallback) has a verified quota-ceiling marker or when a task requires a connector that exists only in Claude Code on this machine, found by setup. Use when the user wants to use Codex or Gemini for Claude Code helpers or subagents, switch helper engines per chat, save Claude quota, enforce subagent routing with a hook, or configure automatic fallback at quota limits."
+}

@@ -1,0 +1,38 @@
+{
+  "name": "sql-optimizer",
+  "repo": "milad-ahmd/agent-skills",
+  "path": "skills/sql-optimizer/SKILL.md",
+  "github_branch": "main",
+  "category": "data",
+  "source": "github.com/milad-ahmd/agent-skills",
+  "dir_name": "sql-optimizer-milad-ahmd-agent-skills",
+  "downloaded_at": "2026-12-04T00:09:35.215632Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "data",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for data: data, sql, database",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "data",
+      "sql",
+      "database"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "milad-ahmd",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/main/skills/sql-optimizer/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/milad-ahmd/agent-skills/blob/main/skills/sql-optimizer/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Explains slow SQL queries and EXPLAIN plans and suggests rewrites and indexes (PostgreSQL, MySQL, SQLite, ORM N+1). Use when the user shares a slow query or EXPLAIN output, asks why a query or page loads slowly, or wants index advice."
+}

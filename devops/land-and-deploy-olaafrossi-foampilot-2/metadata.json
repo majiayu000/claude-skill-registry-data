@@ -1,0 +1,37 @@
+{
+  "name": "land-and-deploy",
+  "repo": "olaafrossi/FoamPilot",
+  "path": ".claude/skills/gstack/land-and-deploy/SKILL.md",
+  "github_branch": "main",
+  "category": "devops",
+  "source": "github.com/olaafrossi/FoamPilot",
+  "dir_name": "land-and-deploy-olaafrossi-foampilot-2",
+  "downloaded_at": "2026-12-04T00:35:48.315377Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "devops",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for devops: ci, deploy",
+    "score": 2,
+    "runner_up": "ai-llm",
+    "runner_up_score": 1,
+    "signals": [
+      "ci",
+      "deploy"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "olaafrossi",
+  "source_url": "https://github.com/olaafrossi/FoamPilot/blob/main/.claude/skills/gstack/land-and-deploy/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/olaafrossi/FoamPilot/blob/main/.claude/skills/gstack/land-and-deploy/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Land and deploy workflow. Merges the PR, waits for CI and deploy,\nverifies production health via canary checks. Takes over after /ship\ncreates the PR. Use when: \"merge\", \"land\", \"deploy\", \"merge and verify\",\n\"land it\", \"ship it to production\"."
+}

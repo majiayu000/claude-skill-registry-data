@@ -1,0 +1,38 @@
+{
+  "name": "kpbot-excalidraw-diagrams",
+  "repo": "openeuler-mirror/KPBot",
+  "path": "Plugins/common/skills/kpbot-excalidraw-diagrams/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/openeuler-mirror/KPBot",
+  "dir_name": "kpbot-excalidraw-diagrams",
+  "downloaded_at": "2026-12-04T00:40:09.658348Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=3, workflow=3",
+    "score": 3,
+    "runner_up": "workflow",
+    "runner_up_score": 3,
+    "signals": [
+      "bash",
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "openeuler-mirror",
+  "source_url": "https://github.com/openeuler-mirror/KPBot/blob/master/Plugins/common/skills/kpbot-excalidraw-diagrams/SKILL.md",
+  "license": "MulanPSL-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/openeuler-mirror/KPBot/blob/master/Plugins/common/skills/kpbot-excalidraw-diagrams/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "unknown",
+  "description": "Create clear, editable Excalidraw diagrams from user descriptions, Markdown documents, or Mermaid flowcharts. Use when the user requests Excalidraw, .excalidraw files, MD/Mermaid-to-Excalidraw conversion, or diagrams with collision-checked nodes, text and arrows. Supports Chinese labels, nested groups, branches and cycles. Do not use for generic bitmap illustration or silently flatten sequence/class/ER diagrams into flowcharts."
+}

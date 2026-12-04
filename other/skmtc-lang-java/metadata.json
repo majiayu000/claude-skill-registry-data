@@ -1,0 +1,37 @@
+{
+  "name": "skmtc-lang-java",
+  "repo": "skmtc/skmtc",
+  "path": "deno/docs/skills/skmtc-lang-java/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/skmtc/skmtc",
+  "dir_name": "skmtc-lang-java",
+  "downloaded_at": "2026-12-04T01:31:55.328560Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: api=2, documents=2",
+    "score": 2,
+    "runner_up": "documents",
+    "runner_up_score": 2,
+    "signals": [
+      "api",
+      "sdk"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "skmtc",
+  "source_url": "https://github.com/skmtc/skmtc/blob/main/deno/docs/skills/skmtc-lang-java/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/skmtc/skmtc/blob/main/deno/docs/skills/skmtc-lang-java/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "The Java target-language layer for Skmtc generators (@skmtc/lang-java). It covers the projection base factories for a model, an operation and an Index, JavaSnippet, the register shape with full type names, the three identifier kinds, one folder as one package, a public type in the file of its name, declarations that render themselves, nested types for inline schemas, methods as members of a class, and the producers for records, enums, classes, methods, annotations, doc comments and names. It has the conventions of the reference Java SDK. Use ALONGSIDE skmtc-generator whenever a generator writes Java."
+}

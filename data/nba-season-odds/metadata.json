@@ -1,0 +1,37 @@
+{
+  "name": "nba-season-odds",
+  "repo": "sports-data-hq/sportsdatahq-skills",
+  "path": "plugins/nba-data/skills/nba-season-odds/SKILL.md",
+  "github_branch": "main",
+  "category": "data",
+  "source": "github.com/sports-data-hq/sportsdatahq-skills",
+  "dir_name": "nba-season-odds",
+  "downloaded_at": "2026-12-04T01:37:36.426309Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "data",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for data: data, pipeline",
+    "score": 2,
+    "runner_up": "ai-ml",
+    "runner_up_score": 1,
+    "signals": [
+      "data",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "sports-data-hq",
+  "source_url": "https://github.com/sports-data-hq/sportsdatahq-skills/blob/main/plugins/nba-data/skills/nba-season-odds/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/sports-data-hq/sportsdatahq-skills/blob/main/plugins/nba-data/skills/nba-season-odds/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when the user asks about an NBA team's chances over the rest of the season, in fan or analyst wording: 'will the Lakers make the playoffs', 'playoff odds for the Hawks', 'who makes the play-in', 'chance the Celtics get the 1 seed', 'title odds for OKC', 'who wins the West', 'the lottery race', 'who has the best odds at the first pick', 'how many wins will the Spurs get', 'is my team tanking into the top 4'. Reads our daily simulation of the rest of the season, play-in and playoffs: seed odds, play-in, playoffs, conference finals, Finals, title, expected wins and draft lottery odds. Load this skill first, before calling any data tool, for short fragments and follow-ups too; it says which tools to call. It does not pick a champion or compare our odds with futures prices. Not for one game (see nba-game-preview), college tournament fields (see ncaam-bracket-research), the WNBA, or building your own simulation (see model-building)."
+}

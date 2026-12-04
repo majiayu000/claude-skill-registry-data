@@ -1,0 +1,38 @@
+{
+  "name": "fast-run",
+  "repo": "shenxingy/Clade",
+  "path": "configs/skills/fast-run/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/shenxingy/Clade",
+  "dir_name": "fast-run",
+  "downloaded_at": "2026-12-04T01:26:08.856504Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=3, productivity=3",
+    "score": 3,
+    "runner_up": "productivity",
+    "runner_up_score": 3,
+    "signals": [
+      "code",
+      "build",
+      "compile"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "shenxingy",
+  "source_url": "https://github.com/shenxingy/Clade/blob/main/configs/skills/fast-run/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/shenxingy/Clade/blob/main/configs/skills/fast-run/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "\u5feb\u8dd1 \u2014 split the goal into tasks that each own their files and name a verify command, then hand the graph to the fast-run dispatcher: it runs headless Claude Code, Codex and Kimi workers at once, each in its own worktree, checks every attempt itself, gates and merges each task as its own pull request, and keeps going after this chat ends"
+}

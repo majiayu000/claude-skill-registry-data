@@ -1,0 +1,36 @@
+{
+  "name": "kv-service-architecture",
+  "repo": "openeuler-mirror/KPBot",
+  "path": "Plugins/app-tuner/skills/kv-service-architecture/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/openeuler-mirror/KPBot",
+  "dir_name": "kv-service-architecture",
+  "downloaded_at": "2026-12-04T00:40:12.369838Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "top category analysis scored 1, below minimum score 2",
+    "score": 1,
+    "runner_up": "context-management",
+    "runner_up_score": 1,
+    "signals": [
+      "analysis"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "openeuler-mirror",
+  "source_url": "https://github.com/openeuler-mirror/KPBot/blob/master/Plugins/app-tuner/skills/kv-service-architecture/SKILL.md",
+  "license": "MulanPSL-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/openeuler-mirror/KPBot/blob/master/Plugins/app-tuner/skills/kv-service-architecture/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "unknown",
+  "description": "KV \u670d\u52a1\uff08XBase = Apache Kvrocks \u6d3e\u751f\u7684 proxy + datanode \u53cc\u89d2\u8272\uff0c\u5ba2\u6237\u7aef\u8d70 Redis RESP\uff09\u7684 \u8fdb\u7a0b/\u7ebf\u7a0b\u67b6\u6784\u3001\u8bf7\u6c42\u4e0e\u54cd\u5e94\u94fe\u8def\u3001\u4ee3\u7406\u5c42\u4e0e\u5b58\u50a8\u5c42\u804c\u8d23\u5207\u5206\u3001\u74f6\u9888\u5206\u5c42\u5224\u636e\u3001\u914d\u7f6e\u4e0e\u5bb9\u91cf\u914d\u6bd4 \u77e5\u8bc6\u5e93\uff08\u53ea\u8bfb\uff1a\u4e0d\u6267\u884c\u6784\u5efa\u3001\u91c7\u96c6\u3001\u538b\u6d4b\u6216\u4f18\u5316\uff09\u3002\u5185\u5bb9\u6765\u81ea AArch64 \u9cb2\u9e4f 920G\uff08192 \u7269\u7406\u6838 / 384 \u903b\u8f91 CPU / 4 NUMA \u8282\u70b9\uff0cXBase \u56fa\u5b9a CPU 32-47\uff09\u4e0a workloada 5M \u64cd\u4f5c\u7684\u5b9e\u6d4b\u8bb0\u5f55\uff0c\u542b 119K\u2192197K ops/s \u5355\u673a\u5355\u5b9e\u4f8b\u8c03\u4f18\u94fe\u53ca\u5404\u9636\u6bb5 CPU/\u7ebf\u7a0b\u8bc1\u636e\u3002\u7528\u4e8e\u56de\u7b54\u201cproxy \u4e0e datanode \u5404\u7ba1 \u4ec0\u4e48\u201d\u201c\u4e3a\u4ec0\u4e48 4 \u6838 proxy \u5148\u9971\u548c\u800c 12 \u6838 datanode \u6709\u4f59\u91cf\u201d\u201cevent worker \u4e0e brpc worker \u5982\u4f55 \u5206\u5de5\u201d\u201c\u67d0\u914d\u7f6e\u9879\u5f71\u54cd\u54ea\u4e00\u5c42\u201d\u201c\u4e3a\u4f55\u9009 UDS \u800c\u975e loopback TCP\u201d\u201c\u6539\u54ea\u91cc\u201d\u3002 \u4e0d\u9002\u7528\uff1a\u5f15\u64ce\u5185\u90e8\uff08LSM/compaction/block cache\uff09\u2192 storage/rocksdb-*\uff1b\u91c7\u6837\u4e0e\u70ed\u70b9\u5f52\u56e0 \u2192 kv-service-hotspot-analysis\uff08\u672c\u7cfb\u5217\u540e\u7eed\u4ea4\u4ed8\uff09\uff1bYCSB \u57fa\u7ebf\u3001\u6709\u6548\u6027\u5224\u5b9a\u4e0e A/B \u566a\u58f0\u5224\u5b9a \u2192 kv-service-test-verification\uff08\u672c\u7cfb\u5217\u540e\u7eed\u4ea4\u4ed8\uff09\uff1b\u4f18\u5316\u5b9e\u65bd\u4e0e\u91c7\u7eb3/\u56de\u9000 \u2192  kv-service-performance-optimization\uff08\u672c\u7cfb\u5217\u540e\u7eed\u4ea4\u4ed8\uff09\uff1b\u7f16\u8bd1\u3001\u90e8\u7f72\u4e0e\u914d\u7f6e\u843d\u5730 \u2192 kv-service-build-deployment\uff08\u672c\u7cfb\u5217\u540e\u7eed\u4ea4\u4ed8\uff09\u3002 \u89e6\u53d1\u8bcd\uff1aKV \u670d\u52a1\u67b6\u6784\u3001XBase \u67b6\u6784\u3001kvrocks proxy\u3001datanode\u3001proxy \u74f6\u9888\u3001\u53cc\u89d2\u8272\u3001 event worker\u3001brpc worker\u3001bthread\u3001WorkerCompletionQueue\u3001proxy.conf\u3001datanode.conf\u3001 CPU split\u30014-12\u3001UDS \u540e\u7aef\u3001kvrocks \u7ebf\u7a0b\u6a21\u578b\u3002"
+}

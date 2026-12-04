@@ -1,0 +1,37 @@
+{
+  "name": "probability-calibration",
+  "repo": "sports-data-hq/sportsdatahq-skills",
+  "path": "plugins/sports-analytics-core/skills/probability-calibration/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/sports-data-hq/sportsdatahq-skills",
+  "dir_name": "probability-calibration-sports-data-hq-sportsdatahq-skills",
+  "downloaded_at": "2026-12-04T01:37:47.677050Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-ml=2, data=2",
+    "score": 2,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "model",
+      "training"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "sports-data-hq",
+  "source_url": "https://github.com/sports-data-hq/sportsdatahq-skills/blob/main/plugins/sports-analytics-core/skills/probability-calibration/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/sports-data-hq/sportsdatahq-skills/blob/main/plugins/sports-analytics-core/skills/probability-calibration/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when the user asks about the quality of a model's probabilities, for any sport, in plain wording: 'what's my Brier score', 'log loss of my predictions', 'reliability plot for my model', 'is 63 percent really 63 percent', 'is it overconfident', 'Platt or isotonic', 'are my probabilities off at the extremes', 'did calibration drift', 'fix my probabilities'. Use this whenever a Brier score, log loss, reliability diagram or calibration fix is asked for, even on a one-off set of predictions. Load this skill first, before calling any data tool, for short fragments and follow-ups too; it says which tools to call. Verifies and fixes predicted probabilities against results with sample sizes and intervals. Not for logging predictions as they happen and grading them over time (see prediction-tracker), odds math or market comparison (see market-vs-model) or training (see model-building)."
+}

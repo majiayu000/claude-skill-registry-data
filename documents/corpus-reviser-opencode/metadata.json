@@ -1,0 +1,38 @@
+{
+  "name": "corpus-reviser-opencode",
+  "repo": "prasadtalasila/chitragupta",
+  "path": ".opencode/skills/corpus-reviser-opencode/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/prasadtalasila/chitragupta",
+  "dir_name": "corpus-reviser-opencode",
+  "downloaded_at": "2026-12-04T00:53:26.228256Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: docs, word",
+    "score": 2,
+    "runner_up": "creative",
+    "runner_up_score": 1,
+    "signals": [
+      "docs",
+      "word"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:list"
+    }
+  },
+  "author": "prasadtalasila",
+  "source_url": "https://github.com/prasadtalasila/chitragupta/blob/main/.opencode/skills/corpus-reviser-opencode/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/prasadtalasila/chitragupta/blob/main/.opencode/skills/corpus-reviser-opencode/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Revises an existing draft in content/drafts/ by re-searching the whole corpus, instead of working from the dossier alone as draft-reviser-opencode does -- re-searches every sub-theme the dossier records, reads the whole draft, and says what it will cost before it starts. Triggers ONLY when the user explicitly asks for a whole-corpus pass (\"re-check the entire draft against the corpus\", \"search everything, cost regardless\"), when a scope change they agreed to has invalidated the recorded queries, or when a draft is being re-targeted at a different reader. For every other change to an existing draft -- including repairing citations after a sync moved the corpus -- use draft-reviser-opencode instead, which is far cheaper and is the right default. Never re-runs the genre skill, never discards the dossier, honours rejected.md, and must pass `python -m chitragupta.draft gate` before presenting."
+}

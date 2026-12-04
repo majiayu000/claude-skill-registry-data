@@ -1,0 +1,38 @@
+{
+  "name": "draft-reviser-opencode",
+  "repo": "prasadtalasila/chitragupta",
+  "path": ".opencode/skills/draft-reviser-opencode/SKILL.md",
+  "github_branch": "main",
+  "category": "writing",
+  "source": "github.com/prasadtalasila/chitragupta",
+  "dir_name": "draft-reviser-opencode",
+  "downloaded_at": "2026-12-04T00:53:26.080871Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "writing",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for writing: writing, copy",
+    "score": 2,
+    "runner_up": "communication",
+    "runner_up_score": 1,
+    "signals": [
+      "writing",
+      "copy"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:list"
+    }
+  },
+  "author": "prasadtalasila",
+  "source_url": "https://github.com/prasadtalasila/chitragupta/blob/main/.opencode/skills/draft-reviser-opencode/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/prasadtalasila/chitragupta/blob/main/.opencode/skills/draft-reviser-opencode/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Revises an existing draft in content/drafts/ from its dossier instead of re-running the genre skill that produced it -- reads the recorded scope, reader, glossary, kept evidence and rejected candidates, edits only the affected sections, and logs what changed. Triggers when the user asks to revise, shorten, expand, restructure or correct an existing draft, including in a session that did not write it. Also covers copy-editing that touches no evidence (\"fix the grammar\", \"convert this to British English\", \"make it en-GB\") and re-grounding after the corpus moves (\"re-ground\", \"a cited paper left the corpus\", a `dossier status --all` report naming a draft). The cheap, scoped default for any change. A whole-corpus re-search (\"search everything, cost regardless\") is corpus-reviser-opencode; a NEW draft is a genre skill's job. Must pass `python -m chitragupta.draft gate` before presenting and never invents a citekey."
+}

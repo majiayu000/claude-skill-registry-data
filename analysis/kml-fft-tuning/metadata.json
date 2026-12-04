@@ -1,0 +1,37 @@
+{
+  "name": "kml-fft-tuning",
+  "repo": "openeuler-mirror/KPBot",
+  "path": "Plugins/app-tuner/skills/mathlib/kml-fft-tuning/SKILL.md",
+  "github_branch": "master",
+  "category": "analysis",
+  "source": "github.com/openeuler-mirror/KPBot",
+  "dir_name": "kml-fft-tuning",
+  "downloaded_at": "2026-12-04T00:40:09.126166Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "analysis",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for analysis: analysis, analyze",
+    "score": 2,
+    "runner_up": "ai-ml",
+    "runner_up_score": 1,
+    "signals": [
+      "analysis",
+      "analyze"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "openeuler-mirror",
+  "source_url": "https://github.com/openeuler-mirror/KPBot/blob/master/Plugins/app-tuner/skills/mathlib/kml-fft-tuning/SKILL.md",
+  "license": "MulanPSL-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/openeuler-mirror/KPBot/blob/master/Plugins/app-tuner/skills/mathlib/kml-fft-tuning/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "unknown",
+  "description": "KML_FFT \u4f7f\u7528\u4e0e\u8c03\u4f18\uff1aplan/flags\u3001\u7ebf\u7a0b\u6570\u3001MPI \u672c\u5730\u5c3a\u5bf8\u30013D \u6269\u5c55\u3001FFTW \u8fc1\u79fb\u3002 \u9cb2\u9e4f\u6570\u5b66\u5e93\uff08BoostKit\uff09FFT \u63a5\u53e3\u7684\u53ea\u8bfb\u77e5\u8bc6\u5e93\uff1aplan \u5efa\u7acb\u4e0e destroy \u7ea6\u675f\u3001flags \u53ea\u6709 ESTIMATE / PATIENT \u4e24\u6863\uff08\u6ca1\u6709 MEASURE\u3001\u672c\u7248\u6ca1\u6709 wisdom \u5e8f\u5217\u5316\uff09\u3001\u7ebf\u7a0b\u6570\u5fc5\u987b\u5728\u5efa plan \u4e4b\u524d\u8bbe\u7f6e \uff08init_threads \u2192 plan_with_nthreads\uff0c\u53ea\u5f71\u54cd\u540e\u7eed plan\uff09\u3001MPI \u672c\u5730\u5c3a\u5bf8\u4e0e SCRAMBLED/TRANSPOSED \u6807\u5fd7\u3001 guru / guru_split / guru64 / many \u7684\u8de8\u6b65\u4e0e\u6279\u5904\u7406\u8bed\u4e49\u30013D \u6269\u5c55\u7684 SCALFFT_PROC_GRID / SCALFFT_DECOMPOSE_TYPE / SCALFFT_*_A2A_ALGO \u73af\u5883\u53d8\u91cf\uff0c\u4ee5\u53ca FFTW \u2192 KML \u65f6\u5fc5\u987b\u6539\u7684\u4e94\u5904\u3002 \u5f53\u7528\u6237\u63d0\u5230 KML_FFT\u3001kml_fft_plan_dft\u3001kml_fft_plan_with_nthreads\u3001KML \u7684 FFT \u7ebf\u7a0b\u6570\u3001 kml_fft_mpi_local_size\u3001SCALFFT_ \u73af\u5883\u53d8\u91cf\u3001\u628a FFTW \u4ee3\u7801\u8fc1\u5230\u9cb2\u9e4f\u6570\u5b66\u5e93\u3001r2c \u7684 out \u8981\u5f00\u591a\u5927\u65f6\u4f7f\u7528\u3002 \u4e0d\u6267\u884c\u7f16\u8bd1/\u538b\u6d4b/\u6539\u7801\uff0c\u4e5f\u4e0d\u505a\u8de8\u67b6\u6784\u6d6e\u70b9\u7ed3\u679c\u4e00\u81f4\u6027\u5224\u5b9a\uff08\u5f52 precision \u57df\u8d1f\u8d23\uff09\uff1b \u53ea\u95ee FFTW / cuFFT / numpy.fft \u81ea\u8eab\u673a\u5236\uff08wisdom\u3001\u591a stream\u3001\u94fe\u63a5\u9519\u8bef\u3001\u5e93\u9009\u578b\uff09\u65f6\u4e0d\u9002\u7528\u3002"
+}

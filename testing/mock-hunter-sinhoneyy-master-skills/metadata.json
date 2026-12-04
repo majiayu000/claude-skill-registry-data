@@ -1,0 +1,39 @@
+{
+  "name": "mock-hunter",
+  "repo": "sinhoneyy/master-skills",
+  "path": "plugins/master-skills-qa-testing/skills/mock-hunter/SKILL.md",
+  "github_branch": "master",
+  "category": "testing",
+  "source": "github.com/sinhoneyy/master-skills",
+  "dir_name": "mock-hunter-sinhoneyy-master-skills",
+  "downloaded_at": "2026-12-04T01:30:35.373125Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "testing",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for testing: test, qa, playwright",
+    "score": 3,
+    "runner_up": "ai-llm",
+    "runner_up_score": 2,
+    "signals": [
+      "test",
+      "qa",
+      "playwright"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:list"
+    }
+  },
+  "author": "sinhoneyy",
+  "source_url": "https://github.com/sinhoneyy/master-skills/blob/master/plugins/master-skills-qa-testing/skills/mock-hunter/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/sinhoneyy/master-skills/blob/master/plugins/master-skills-qa-testing/skills/mock-hunter/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Audit a live web page in five phases (catalog, click, trace, classify, report) to identify mock data, hardcoded values, LLM-generated metrics, and broken endpoints. Outputs a markdown report with REAL/MOCK/LLM/HARDCODED/BROKEN/UNKNOWN verdicts per visible value."
+}

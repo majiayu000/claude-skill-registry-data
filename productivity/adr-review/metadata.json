@@ -1,0 +1,38 @@
+{
+  "name": "adr-review",
+  "repo": "rjmurillo/ai-agents",
+  "path": "src/muse/skills/adr-review/SKILL.md",
+  "github_branch": "main",
+  "category": "productivity",
+  "source": "github.com/rjmurillo/ai-agents",
+  "dir_name": "adr-review",
+  "downloaded_at": "2026-12-04T01:09:13.857514Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "productivity",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for productivity: automation, task, memory",
+    "score": 3,
+    "runner_up": "orchestration",
+    "runner_up_score": 2,
+    "signals": [
+      "automation",
+      "task",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "rjmurillo",
+  "source_url": "https://github.com/rjmurillo/ai-agents/blob/main/src/muse/skills/adr-review/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/rjmurillo/ai-agents/blob/main/src/muse/skills/adr-review/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Multi-agent ADR debate review; apply open-debate findings. Use for \"review this ADR\" or when an ADR changes. Do NOT use to author/amend outside a debate (use adr-generator)."
+}

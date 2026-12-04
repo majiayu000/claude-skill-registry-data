@@ -1,0 +1,41 @@
+{
+  "name": "integration-test",
+  "repo": "orange-case/JoustMania",
+  "path": ".claude/skills/integration-test/SKILL.md",
+  "github_branch": "main",
+  "category": "testing",
+  "source": "github.com/orange-case/JoustMania",
+  "dir_name": "integration-test-orange-case-joustmania",
+  "downloaded_at": "2026-12-04T00:40:50.813313Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "testing",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for testing: test, pytest, integration, e2e, playwright",
+    "score": 5,
+    "runner_up": "ai-llm",
+    "runner_up_score": 2,
+    "signals": [
+      "test",
+      "pytest",
+      "integration",
+      "e2e",
+      "playwright"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "orange-case",
+  "source_url": "https://github.com/orange-case/JoustMania/blob/main/.claude/skills/integration-test/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/orange-case/JoustMania/blob/main/.claude/skills/integration-test/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Generates or reconciles a docker-compose end-to-end test in tests/integration for ONE JoustMania use case (UC-XXX) or test-case journey (TC-XXX), driven through the real stack on mock PS Move controllers (menu, game coordinator, controller manager, flagd, OTel collector, Jaeger, and the agent built at HEAD when the use case involves it). Reuses the session docker_compose fixture and tests/integration/helpers.py, tags each test with @pytest.mark.uc(..., tc=\"TC-XXX\" when chaining). JoustMania's analogue of AIUP's playwright-test. Use when the user asks for \"an e2e test for UC-040\", \"an integration test\", \"test it through the real stack\", or \"automate TC-XXX\". Unit tests: /pytest-test, /go-test.",
+  "content_fingerprint": "f62771683be06447b7a63d087aff73484d6d876d0e5d6e02f7bf2f9f3e2973f2"
+}

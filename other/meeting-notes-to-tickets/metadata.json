@@ -1,0 +1,37 @@
+{
+  "name": "meeting-notes-to-tickets",
+  "repo": "milad-ahmd/agent-skills",
+  "path": "skills/meeting-notes-to-tickets/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/milad-ahmd/agent-skills",
+  "dir_name": "meeting-notes-to-tickets",
+  "downloaded_at": "2026-12-04T00:09:46.334846Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, testing=2",
+    "score": 2,
+    "runner_up": "testing",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "milad-ahmd",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/main/skills/meeting-notes-to-tickets/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/milad-ahmd/agent-skills/blob/main/skills/meeting-notes-to-tickets/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Turns meeting notes, transcripts or Slack threads into de-duplicated GitHub, Linear or Jira tickets with acceptance criteria, owners and priorities. Use when the user pastes notes or a transcript and asks for tasks, issues, tickets or action items."
+}

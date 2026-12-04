@@ -1,0 +1,37 @@
+{
+  "name": "nfl-fantasy-start-sit",
+  "repo": "sports-data-hq/sportsdatahq-skills",
+  "path": "plugins/nfl-data/skills/nfl-fantasy-start-sit/SKILL.md",
+  "github_branch": "main",
+  "category": "data",
+  "source": "github.com/sports-data-hq/sportsdatahq-skills",
+  "dir_name": "nfl-fantasy-start-sit",
+  "downloaded_at": "2026-12-04T01:37:40.681438Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "data",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for data: data, pipeline",
+    "score": 2,
+    "runner_up": "bash",
+    "runner_up_score": 1,
+    "signals": [
+      "data",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "sports-data-hq",
+  "source_url": "https://github.com/sports-data-hq/sportsdatahq-skills/blob/main/plugins/nfl-data/skills/nfl-fantasy-start-sit/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/sports-data-hq/sportsdatahq-skills/blob/main/plugins/nfl-data/skills/nfl-fantasy-start-sit/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when a fantasy football manager asks who to start: 'start or sit', 'Flex: Chase or Waddle', 'QB1 or streamer this week', 'should I start my RB2', 'who is better this week, X or Y', 'rank my WRs for Sunday', 'is he startable with that injury', 'sit him vs that defense?'. Also for bare follow-ups with no names: load this skill first, then ask for what is missing, rather than answering from memory. Ranks the user's own players for one week from the market's per-player projection (prop medians turned into fantasy points), role and injury status. Asks for the league's scoring if unstated. Not for waiver pickups (see nfl-fantasy-waivers), DFS salary lineups (see nfl-dfs-lineup), trade offers (see nfl-fantasy-trade-value) or prop research (see nfl-player-props-research)."
+}

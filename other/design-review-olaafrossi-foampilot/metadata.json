@@ -1,0 +1,37 @@
+{
+  "name": "design-review",
+  "repo": "olaafrossi/FoamPilot",
+  "path": ".claude/skills/design-review/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/olaafrossi/FoamPilot",
+  "dir_name": "design-review-olaafrossi-foampilot",
+  "downloaded_at": "2026-12-04T00:35:43.653952Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-llm=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "ai",
+      "prompt"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "olaafrossi",
+  "source_url": "https://github.com/olaafrossi/FoamPilot/blob/main/.claude/skills/design-review/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/olaafrossi/FoamPilot/blob/main/.claude/skills/design-review/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Designer's eye QA: finds visual inconsistency, spacing issues, hierarchy problems,\nAI slop patterns, and slow interactions \u2014 then fixes them. Iteratively fixes issues\nin source code, committing each fix atomically and re-verifying with before/after\nscreenshots. For plan-mode design review (before implementation), use /plan-design-review.\nUse when asked to \"audit the design\", \"visual QA\", \"check if it looks good\", or \"design polish\".\nProactively suggest when the user mentions visual inconsistencies or\nwants to polish the look of a live site."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "tennis-head-to-head",
+  "repo": "sports-data-hq/sportsdatahq-skills",
+  "path": "plugins/tennis-data/skills/tennis-head-to-head/SKILL.md",
+  "github_branch": "main",
+  "category": "data",
+  "source": "github.com/sports-data-hq/sportsdatahq-skills",
+  "dir_name": "tennis-head-to-head",
+  "downloaded_at": "2026-12-04T01:37:42.004680Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "data",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for data: data, pipeline",
+    "score": 2,
+    "runner_up": "ai-ml",
+    "runner_up_score": 1,
+    "signals": [
+      "data",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "sports-data-hq",
+  "source_url": "https://github.com/sports-data-hq/sportsdatahq-skills/blob/main/plugins/tennis-data/skills/tennis-head-to-head/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/sports-data-hq/sportsdatahq-skills/blob/main/plugins/tennis-data/skills/tennis-head-to-head/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when the user asks about two tennis players' record against each other, in fan or analyst wording: 'Federer vs Murray record', 'who has the edge in the rivalry', 'how often have they met', 'has Gauff ever beaten Swiatek', 'their record on hard', 'do they split sets', 'lifetime head to head'. Use this whenever two players and their past meetings come up. With no players named ('what's their record', 'who usually wins'), load it anyway, then ask which two players. Load this skill first, before calling any data tool, for short fragments and follow-ups too; it says which tools to call. Shows the record, by surface and round, every meeting's score, and sets it against current ratings and rankings with the caveat that ratings usually beat head-to-head. Not for a full match preview or prediction (see tennis-match-preview), a draw simulation (see tennis-tournament-simulation), one player's surface record (see tennis-surface-form) or rankings lists (call get_rankings)."
+}

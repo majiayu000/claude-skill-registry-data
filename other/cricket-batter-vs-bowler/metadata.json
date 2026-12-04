@@ -1,0 +1,37 @@
+{
+  "name": "cricket-batter-vs-bowler",
+  "repo": "sports-data-hq/sportsdatahq-skills",
+  "path": "plugins/cricket-data/skills/cricket-batter-vs-bowler/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/sports-data-hq/sportsdatahq-skills",
+  "dir_name": "cricket-batter-vs-bowler",
+  "downloaded_at": "2026-12-04T01:37:46.336535Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: context-management=2, data=2",
+    "score": 2,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "context",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "sports-data-hq",
+  "source_url": "https://github.com/sports-data-hq/sportsdatahq-skills/blob/main/plugins/cricket-data/skills/cricket-batter-vs-bowler/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/sports-data-hq/sportsdatahq-skills/blob/main/plugins/cricket-data/skills/cricket-batter-vs-bowler/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when the user asks how a cricket batter fares against a bowler or a kind of bowling, in fan or analyst wording: 'Root vs Jadeja', 'does Smith handle Archer', 'is he scared of left-arm pace', 'struggles against leg spin?', 'who keeps getting Rohit out', 'his bunny in T20s', 'Babar versus Naseem', 'any good against turners', 'does he fear pace', 'who has dismissed him the most times'. Use this whenever a batter and bowler, or a batter and a bowling type, are mentioned together. Also use it for bare follow-ups with no name given, and load it instead of answering from memory or going straight to the raw tools. Reports balls, runs, dismissals and strike rate for the pair or type, and says plainly when the sample is too small. Not for a match preview (see cricket-match-preview), a phase split (see cricket-phase-analysis), ground effects (see cricket-venue-effects) or chase win probability (see cricket-chase-win-probability)."
+}

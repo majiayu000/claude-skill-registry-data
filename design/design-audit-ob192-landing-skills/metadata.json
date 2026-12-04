@@ -1,0 +1,39 @@
+{
+  "name": "design-audit",
+  "repo": "ob192/landing-skills",
+  "path": "skills/design-audit/SKILL.md",
+  "github_branch": "main",
+  "category": "design",
+  "source": "github.com/ob192/landing-skills",
+  "dir_name": "design-audit-ob192-landing-skills",
+  "downloaded_at": "2026-12-04T00:33:21.552119Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "design",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for design: design, ui, css, tailwind",
+    "score": 4,
+    "runner_up": "development",
+    "runner_up_score": 3,
+    "signals": [
+      "design",
+      "ui",
+      "css",
+      "tailwind"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "ob192",
+  "source_url": "https://github.com/ob192/landing-skills/blob/main/skills/design-audit/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/ob192/landing-skills/blob/main/skills/design-audit/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Design audit of a rendered page or block in a Next.js + shadcn/ui + Tailwind v4 site \u2014 looks at it the way a designer does (screenshots at phone, tablet and desktop widths, first read, balance, scale of imagery, proportions and padding, rhythm, contrast on the real pixels behind text), then checks the code against the design linter and the rules in .claude/rules/design/ and returns one deduplicated report. Quick mode (two widths, visual rules) closes any UI change; full mode before shipping a section. Use when asked whether a page or block looks right, to review UI code against the design rules, before shipping a section, or after building one."
+}

@@ -1,0 +1,39 @@
+{
+  "name": "ai-images",
+  "repo": "prasadtalasila/chitragupta",
+  "path": ".claude/skills/ai-images/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/prasadtalasila/chitragupta",
+  "dir_name": "ai-images-prasadtalasila-chitragupta",
+  "downloaded_at": "2026-12-04T00:53:20.694347Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, script, cli",
+    "score": 3,
+    "runner_up": "ai-llm",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:list"
+    }
+  },
+  "author": "prasadtalasila",
+  "source_url": "https://github.com/prasadtalasila/chitragupta/blob/main/.claude/skills/ai-images/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/prasadtalasila/chitragupta/blob/main/.claude/skills/ai-images/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Generates one image from a text prompt with FLUX.2 klein 4B (Apache-2.0, ungated) on this machine's GPU -- runs a script in the project's `.venv-full` that takes the prompt and a model and writes a PNG, and installs the `images` extra there first if it is missing. Triggers when the user asks to generate, draw, render or make an image, picture, illustration, cover or title artwork from a prompt, or to try another diffusers model on the same prompt. For a figure inside a draft, use figure-drawer instead, since that is a TikZ picture and not a generated one. Writes no draft and cites nothing, and a generated image is never evidence for a claim."
+}

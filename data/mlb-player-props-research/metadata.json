@@ -1,0 +1,37 @@
+{
+  "name": "mlb-player-props-research",
+  "repo": "sports-data-hq/sportsdatahq-skills",
+  "path": "plugins/mlb-data/skills/mlb-player-props-research/SKILL.md",
+  "github_branch": "main",
+  "category": "data",
+  "source": "github.com/sports-data-hq/sportsdatahq-skills",
+  "dir_name": "mlb-player-props-research",
+  "downloaded_at": "2026-12-04T01:37:43.758135Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "data",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for data: data, pipeline",
+    "score": 2,
+    "runner_up": "ai-ml",
+    "runner_up_score": 1,
+    "signals": [
+      "data",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "sports-data-hq",
+  "source_url": "https://github.com/sports-data-hq/sportsdatahq-skills/blob/main/plugins/mlb-data/skills/mlb-player-props-research/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/sports-data-hq/sportsdatahq-skills/blob/main/plugins/mlb-data/skills/mlb-player-props-research/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when the user asks about MLB player prop lines as information: 'Skenes strikeout line tonight', 'how often does Judge go over his total bases', 'compare hits lines across books', 'did his K prop move', 'what's the home run price for Ohtani', 'is the outs recorded line high for this starter'. Shows lines by sportsbook, the player's record against his line with sample size, the pitcher's or batter's recent workload and matchup context, and line movement. Covers strikeouts, outs, hits, home runs, total bases and RBI. Never says which side to take. Load this skill first, before calling any data tool, for short fragments and follow-ups too; it says which tools to call. Not for game previews (see mlb-game-preview), pitch-mix changes (see mlb-pitcher-skill-change) or general odds math (see market-vs-model)."
+}

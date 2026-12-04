@@ -1,0 +1,40 @@
+{
+  "name": "dev-council",
+  "repo": "noahxp/claude-code-marketplace",
+  "path": "plugins/noah-tools/skills/dev-council/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/noahxp/claude-code-marketplace",
+  "dir_name": "dev-council",
+  "downloaded_at": "2026-12-04T00:28:56.978034Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for bash: bash, shell, script, cli",
+    "score": 4,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "shell",
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "noahxp",
+  "source_url": "https://github.com/noahxp/claude-code-marketplace/blob/main/plugins/noah-tools/skills/dev-council/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/noahxp/claude-code-marketplace/blob/main/plugins/noah-tools/skills/dev-council/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "執行 `/mattpocock-skills:implement` 或 `/noah-tools:review-loop` 期間，向使用者提問前的三方評議：main agent 原本要問使用者的問題，先由 Claude subagent、codex cli、agy cli 各自獨立回答後互評，main agent 統整，能定案的直接照做，只把需要使用者仲裁的帶給使用者。Use only while running /mattpocock-skills:implement or /noah-tools:review-loop, before asking the user a question or for a decision (via AskUserQuestion or in plain text) — except authorization to act (commit, push, delete, publish), information only the user has (accounts, credentials, outside context), or actions the user must perform — or when the user asks for a council or multi-model consultation.",
+  "content_fingerprint": "6bbe1d3368e0185b6f2ce4c3db6d13da8e085affb5628c8f648ceb73f9a8a84f"
+}

@@ -1,0 +1,37 @@
+{
+  "name": "rea-bug-fix",
+  "repo": "morluto/rea",
+  "path": ".agents/skills/rea-bug-fix/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/morluto/rea",
+  "dir_name": "rea-bug-fix",
+  "downloaded_at": "2026-12-04T00:14:49.320492Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: documents=2, product=2",
+    "score": 2,
+    "runner_up": "product",
+    "runner_up_score": 2,
+    "signals": [
+      "docs",
+      "word"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "morluto",
+  "source_url": "https://github.com/morluto/rea/blob/main/.agents/skills/rea-bug-fix/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/morluto/rea/blob/main/.agents/skills/rea-bug-fix/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Fix a reproduced REA defect at its owning boundary; use when a tool, contract, recovery, lifecycle, or result is wrong, not for new features or suite-wide CI audits."
+}

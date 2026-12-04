@@ -1,0 +1,37 @@
+{
+  "name": "nfl-epa-leaderboards",
+  "repo": "sports-data-hq/sportsdatahq-skills",
+  "path": "plugins/nfl-data/skills/nfl-epa-leaderboards/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/sports-data-hq/sportsdatahq-skills",
+  "dir_name": "nfl-epa-leaderboards",
+  "downloaded_at": "2026-12-04T01:37:40.266889Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: data=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "data",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "sports-data-hq",
+  "source_url": "https://github.com/sports-data-hq/sportsdatahq-skills/blob/main/plugins/nfl-data/skills/nfl-epa-leaderboards/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/sports-data-hq/sportsdatahq-skills/blob/main/plugins/nfl-data/skills/nfl-epa-leaderboards/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when the user wants NFL rankings built on expected points added: 'who leads the league in EPA per play', 'best rushing offense by EPA', 'top receivers by receiving EPA', 'which defense is best by EPA allowed', 'EPA leaders on third down', 'rank the teams by efficiency'. Builds a leaderboard with the filters stated, the sample size per row and penalties, kneels and spikes excluded. Not for one quarterback's efficiency profile (see nfl-qb-efficiency), a game preview (see nfl-game-preview) or fourth-down decisions (see nfl-fourth-down-review)."
+}

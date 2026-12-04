@@ -1,0 +1,38 @@
+{
+  "name": "security-escalation",
+  "repo": "rhizomatics/hq",
+  "path": ".claude/skills/security-escalation/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/rhizomatics/hq",
+  "dir_name": "security-escalation",
+  "downloaded_at": "2026-12-04T01:07:50.698011Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: dev, code, build",
+    "score": 3,
+    "runner_up": "forensics",
+    "runner_up_score": 2,
+    "signals": [
+      "dev",
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "rhizomatics",
+  "source_url": "https://github.com/rhizomatics/hq/blob/main/.claude/skills/security-escalation/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/rhizomatics/hq/blob/main/.claude/skills/security-escalation/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Daily check for serious security issues across the org's repos (Dependabot, code scanning, secret scanning, private advisories, platform advisories). Escalates only what matters, excluding purely transitive vulnerabilities inherited from Home Assistant or SignalK."
+}

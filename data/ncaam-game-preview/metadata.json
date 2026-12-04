@@ -1,0 +1,37 @@
+{
+  "name": "ncaam-game-preview",
+  "repo": "sports-data-hq/sportsdatahq-skills",
+  "path": "plugins/nba-data/skills/ncaam-game-preview/SKILL.md",
+  "github_branch": "main",
+  "category": "data",
+  "source": "github.com/sports-data-hq/sportsdatahq-skills",
+  "dir_name": "ncaam-game-preview",
+  "downloaded_at": "2026-12-04T01:37:39.166083Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "data",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for data: data, pipeline",
+    "score": 2,
+    "runner_up": "context-management",
+    "runner_up_score": 1,
+    "signals": [
+      "data",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "sports-data-hq",
+  "source_url": "https://github.com/sports-data-hq/sportsdatahq-skills/blob/main/plugins/nba-data/skills/ncaam-game-preview/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/sports-data-hq/sportsdatahq-skills/blob/main/plugins/nba-data/skills/ncaam-game-preview/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when the user wants a preview of one college basketball game, men's or women's (any university or school team, not the NBA): 'preview Duke vs UNC', 'break down tonight's Kansas game', 'what's the line on Gonzaga', 'how good is South Carolina women's team tonight', 'who has the edge in the Illinois game', 'is tonight's Houston game a mismatch', 'is this a mismatch', 'women's hoops preview UConn vs Texas'. Produces a one-page report: records, our Elo, pace and efficiency, the four factors, venue and neutral-site flag, and the market line with its no-margin probability. College has no injury report in these tools, so it says so instead of guessing. Not for NBA or WNBA previews (see nba-game-preview), tournament or bracket research across many teams (see ncaam-bracket-research), player props (see ncaam-player-props-research), line movement (see nba-line-movement) or football."
+}

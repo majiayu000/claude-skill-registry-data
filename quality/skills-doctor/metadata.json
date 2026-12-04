@@ -1,0 +1,38 @@
+{
+  "name": "skills-doctor",
+  "repo": "milad-ahmd/agent-skills",
+  "path": "skills/skills-doctor/SKILL.md",
+  "github_branch": "main",
+  "category": "quality",
+  "source": "github.com/milad-ahmd/agent-skills",
+  "dir_name": "skills-doctor",
+  "downloaded_at": "2026-12-04T00:09:35.057773Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "quality",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for quality: quality, lint, review",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "quality",
+      "lint",
+      "review"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "milad-ahmd",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/main/skills/skills-doctor/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/milad-ahmd/agent-skills/blob/main/skills/skills-doctor/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Audits skills (SKILL.md) for broken frontmatter, vague or overlapping descriptions and missing scripts, and proposes fixes. Use when asked to lint, check, audit or clean up skills or ~/.claude/skills, find overlap, or why a skill isn't triggering."
+}

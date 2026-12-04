@@ -1,0 +1,38 @@
+{
+  "name": "alignment-review",
+  "repo": "rhizomatics/hq",
+  "path": ".claude/skills/alignment-review/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/rhizomatics/hq",
+  "dir_name": "alignment-review",
+  "downloaded_at": "2026-12-04T01:07:50.205845Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: quality=3, testing=3",
+    "score": 3,
+    "runner_up": "testing",
+    "runner_up_score": 3,
+    "signals": [
+      "quality",
+      "lint",
+      "review"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "rhizomatics",
+  "source_url": "https://github.com/rhizomatics/hq/blob/main/.claude/skills/alignment-review/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/rhizomatics/hq/blob/main/.claude/skills/alignment-review/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Monthly cross-repo alignment review \u2014 find improvements or fixes made in one of the org's repos that should be applied to others (pyproject rules, pre-commit, docs plugins, tooling config, templates; CI workflows are covered by /github-review), and check each product's platform rating (HA quality scale, SignalK registry score) against policy."
+}

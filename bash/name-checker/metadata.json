@@ -1,0 +1,38 @@
+{
+  "name": "name-checker",
+  "repo": "milad-ahmd/agent-skills",
+  "path": "skills/name-checker/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/milad-ahmd/agent-skills",
+  "dir_name": "name-checker",
+  "downloaded_at": "2026-12-04T00:09:32.439769Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, script, cli",
+    "score": 3,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "milad-ahmd",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/main/skills/name-checker/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/milad-ahmd/agent-skills/blob/main/skills/name-checker/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Brainstorms names for a product, library, CLI or app and checks each one's domain, GitHub, npm, PyPI and crates.io availability. Use when asked to name or rename a project, for name ideas, \"is this name taken\", or to compare candidate names."
+}

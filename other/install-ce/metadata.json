@@ -1,0 +1,38 @@
+{
+  "name": "install-ce",
+  "repo": "mlrun/ce",
+  "path": ".claude/skills/install-ce/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/mlrun/ce",
+  "dir_name": "install-ce",
+  "downloaded_at": "2026-12-04T00:12:14.822836Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=3, devops=3",
+    "score": 3,
+    "runner_up": "devops",
+    "runner_up_score": 3,
+    "signals": [
+      "bash",
+      "shell",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "mlrun",
+  "source_url": "https://github.com/mlrun/ce/blob/master/.claude/skills/install-ce/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/mlrun/ce/blob/master/.claude/skills/install-ce/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Guide a user step by step through installing MLRun CE with scripts/install.py \u2014 local (Docker Desktop, kind, minikube) or a remote cluster (existing context, kubeconfig file, or reachable only over SSH) \u2014 then choose the registry, secret, configuration and clean-up, dry-run, install, and debug a failure. Use when a user asks to install, deploy, set up, reinstall or upgrade MLRun CE, or asks why an install failed."
+}

@@ -1,0 +1,39 @@
+{
+  "name": "passive-recon",
+  "repo": "serejaris/cyber",
+  "path": "skills/passive-recon/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/serejaris/cyber",
+  "dir_name": "passive-recon",
+  "downloaded_at": "2026-12-04T01:21:32.395143Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for security: security, auth, vulnerability, pentest",
+    "score": 4,
+    "runner_up": "communication",
+    "runner_up_score": 2,
+    "signals": [
+      "security",
+      "auth",
+      "vulnerability",
+      "pentest"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "serejaris",
+  "source_url": "https://github.com/serejaris/cyber/blob/main/skills/passive-recon/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/serejaris/cyber/blob/main/skills/passive-recon/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when doing strictly-passive reconnaissance of prospect domains WITHOUT written authorization \u2014 lead-generation / prospecting batches, perimeter check-ups. Triggers on passive recon, \u0440\u0430\u0437\u0432\u0435\u0434\u043a\u0430, \u043f\u0435\u0440\u0438\u043c\u0435\u0442\u0440-\u0447\u0435\u043a, perimeter check, prospecting, \u043f\u0440\u043e\u0441\u043f\u0435\u043a\u0442\u0438\u043d\u0433, enhanced pass, CT logs, subdomain enum, DMARC check, SPF check, email auth check, batch recon, \u0432\u043e\u043b\u043d\u0430, wave. NOT for authorized active testing \u2014 that is `web-pentest`."
+}

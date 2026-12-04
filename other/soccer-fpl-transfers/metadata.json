@@ -1,0 +1,37 @@
+{
+  "name": "soccer-fpl-transfers",
+  "repo": "sports-data-hq/sportsdatahq-skills",
+  "path": "plugins/soccer-data/skills/soccer-fpl-transfers/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/sports-data-hq/sportsdatahq-skills",
+  "dir_name": "soccer-fpl-transfers",
+  "downloaded_at": "2026-12-04T01:37:42.383393Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: data=2, planning=2",
+    "score": 2,
+    "runner_up": "planning",
+    "runner_up_score": 2,
+    "signals": [
+      "data",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "sports-data-hq",
+  "source_url": "https://github.com/sports-data-hq/sportsdatahq-skills/blob/main/plugins/soccer-data/skills/soccer-fpl-transfers/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/sports-data-hq/sportsdatahq-skills/blob/main/plugins/soccer-data/skills/soccer-fpl-transfers/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when someone plays Fantasy Premier League and is planning transfers: 'who do I bring in', 'should I take a hit', 'sell him or hold', 'best forwards for the next five gameweeks', 'fixture run for Arsenal', 'who is nailed on for minutes', 'wildcard draft', 'which defense has the best fixtures', 'free transfer or save it', 'replace my injured midfielder'. Rates the user's squad and candidates by expected points over the next gameweeks from minutes, our xG, fixture strength from team goals for and against, and anytime-scorer prices. Also for bare follow-ups with no names: load this skill first, then ask for what is missing, rather than answering from memory. Not for the captain pick (see soccer-fpl-captain), a match preview (see soccer-match-preview), prop research or other fantasy games. Prices and ownership must be pasted."
+}

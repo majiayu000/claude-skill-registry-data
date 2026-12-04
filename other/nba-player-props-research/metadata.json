@@ -1,0 +1,37 @@
+{
+  "name": "nba-player-props-research",
+  "repo": "sports-data-hq/sportsdatahq-skills",
+  "path": "plugins/nba-data/skills/nba-player-props-research/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/sports-data-hq/sportsdatahq-skills",
+  "dir_name": "nba-player-props-research",
+  "downloaded_at": "2026-12-04T01:37:44.037420Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: context-management=2, data=2",
+    "score": 2,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "context",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "sports-data-hq",
+  "source_url": "https://github.com/sports-data-hq/sportsdatahq-skills/blob/main/plugins/nba-data/skills/nba-player-props-research/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/sports-data-hq/sportsdatahq-skills/blob/main/plugins/nba-data/skills/nba-player-props-research/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when the user asks about NBA or WNBA player prop lines or how a player did against his line, in fan or analyst wording: 'Sengun rebounds line', 'Curry threes over?', 'what is Tatum's PRA', 'Brunson assists number', 'who has the best line on Ant', 'has he cleared 25 lately', 'did his points line move', 'prop history for Wemby'. Use this whenever a player is mentioned with a stat line. Load it for short fragments and follow-ups too, even with no name given, instead of answering from memory or going straight to the raw tools. Shows lines by sportsbook, the player's record against his line with sample size and minutes context, movement and no-margin probability. Never says which side to take. Not for game previews (see nba-game-preview), minutes when a player sits (see nba-minutes-usage-redistribution), football props (see nfl-player-props-research) or building a model."
+}

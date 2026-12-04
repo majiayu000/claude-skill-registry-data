@@ -1,0 +1,37 @@
+{
+  "name": "claude-code-subagent-model-routing",
+  "repo": "mestrecs/skills",
+  "path": "skills/claude-code-subagent-model-routing/SKILL.md",
+  "github_branch": "main",
+  "category": "quality",
+  "source": "github.com/mestrecs/skills",
+  "dir_name": "claude-code-subagent-model-routing",
+  "downloaded_at": "2026-12-04T00:05:53.590810Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "quality",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for quality: review, validate",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "review",
+      "validate"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "mestrecs",
+  "source_url": "https://github.com/mestrecs/skills/blob/main/skills/claude-code-subagent-model-routing/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/mestrecs/skills/blob/main/skills/claude-code-subagent-model-routing/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Routes Claude Code subagents to the cheapest model and effort level that fit the job, enforced by a PreToolUse hook on Agent and Task calls. Requires a JOB declaration on general subagents (Haiku for search, asked model at medium effort for judgment), rejects reading-verb excuses, defaults Explore to Haiku, gates Opus on ATTEMPT 3 and stops after 3 failed attempts, keeps named agents' models while setting default effort, and supports an optional lean helper agent. Use when Claude Code subagents run on Claude and you want hook-enforced Haiku/Sonnet/Opus cost routing, retry escalation, or lean helper swapping."
+}

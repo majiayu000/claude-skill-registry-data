@@ -1,0 +1,37 @@
+{
+  "name": "parallel-worktree-pr-merge-end-to-end",
+  "repo": "mestrecs/skills",
+  "path": "skills/parallel-worktree-pr-merge-end-to-end/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/mestrecs/skills",
+  "dir_name": "parallel-worktree-pr-merge-end-to-end",
+  "downloaded_at": "2026-12-04T00:05:54.929386Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-ml=2, bash=2",
+    "score": 2,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "ai",
+      "model"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "mestrecs",
+  "source_url": "https://github.com/mestrecs/skills/blob/main/skills/parallel-worktree-pr-merge-end-to-end/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/mestrecs/skills/blob/main/skills/parallel-worktree-pr-merge-end-to-end/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Takes each of several AI coding chats from first edit to merged, deployed and cleaned up on one shared git repository without them overwriting each other, using a worktree per chat, a test queue, pull requests, review by a different model and a one-at-a-time merge. Use when several chats, agents or people edit the same repo at once, when changes collide or one chat overwrites another's work, when asked to open a PR and merge it safely, when a change needs cross-model review (Claude Code, Codex, Gemini CLI), or when worktrees and branches pile up after merges."
+}

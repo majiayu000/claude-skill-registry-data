@@ -1,0 +1,39 @@
+{
+  "name": "figure-drawer-opencode",
+  "repo": "prasadtalasila/chitragupta",
+  "path": ".opencode/skills/figure-drawer-opencode/SKILL.md",
+  "github_branch": "main",
+  "category": "writing",
+  "source": "github.com/prasadtalasila/chitragupta",
+  "dir_name": "figure-drawer-opencode",
+  "downloaded_at": "2026-12-04T00:53:25.627584Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "writing",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for writing: writing, writer, copy",
+    "score": 3,
+    "runner_up": "communication",
+    "runner_up_score": 1,
+    "signals": [
+      "writing",
+      "writer",
+      "copy"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:list"
+    }
+  },
+  "author": "prasadtalasila",
+  "source_url": "https://github.com/prasadtalasila/chitragupta/blob/main/.opencode/skills/figure-drawer-opencode/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/prasadtalasila/chitragupta/blob/main/.opencode/skills/figure-drawer-opencode/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Draws one figure for a draft in content/drafts/ -- a TikZ picture in figures/<name>.tex and its ASCII twin in figures/<name>.txt -- from the house scaffolds in assets/tikz/, then compiles and reviews it. Handed off to by survey-writer-opencode, tutorial-writer-opencode, textbook-chapter-writer-opencode and thesis-chapter-writer-opencode once they have decided a figure is warranted, and by draft-reviser-opencode to redraw or fix one. Also triggers directly when the user asks to draw, add, redraw or fix a figure or diagram in an existing draft. Owns how a figure is drawn, never whether a genre wants one. Never presents a draft -- it returns to the skill that called it, which gates and renders. Never puts a citekey in a figure file."
+}
