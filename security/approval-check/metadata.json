@@ -1,0 +1,42 @@
+{
+  "name": "approval-check",
+  "description": "Requires Python 3 and HTTPS to api.getchord.xyz; optional free CHORD_API_KEY; metered per call after a monthly free allowance. Lists which contracts can spend a wallet's tokens right now (token allowances and NFT approve-for-all), grouped by risk with the dollars each can take today; BNB Chain by default, other EVM chains on request. After the user's yes it prints unsigned revoke calls for the user's own wallet to sign. Never signs or sends.",
+  "repo": "tuantqse90/chordsi",
+  "path": "skills/approval-check",
+  "github_branch": "main",
+  "github_commit_sha": "23567599492b892750adc2c58624f6586bc2a3d0",
+  "assets_verified_at": "2026-12-05T06:56:10.354333Z",
+  "category": "security",
+  "tags": [
+    "crypto",
+    "onchain",
+    "wallet-security",
+    "token-approvals",
+    "revoke",
+    "evm"
+  ],
+  "stars": 0,
+  "source": "Community Skills",
+  "dir_name": "approval-check",
+  "archive_mode": "directory",
+  "bundled_files": [
+    "LICENSE",
+    "scripts/approval_check.py",
+    "scripts/chord_api.py"
+  ],
+  "license_source_paths": {
+    "LICENSE": "LICENSE"
+  },
+  "bundled_file_blobs": {
+    "LICENSE": "0eb221746191f99fa5787581489ea0ccf126f10b",
+    "scripts/approval_check.py": "1ce921b5eac73159d6a6fb0575a5b1f8ce07948e",
+    "scripts/chord_api.py": "e98c1fef65b9b2bf8e5735cb48c54aff283efc9c"
+  },
+  "author": "Chord",
+  "source_url": "https://github.com/tuantqse90/chordsi/blob/23567599492b892750adc2c58624f6586bc2a3d0/skills/approval-check/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright (c) 2026 Chord",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible"
+}

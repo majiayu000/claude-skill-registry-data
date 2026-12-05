@@ -1,0 +1,42 @@
+{
+  "name": "scam-check",
+  "description": "Requires Python 3 and HTTPS to api.getchord.xyz; optional free CHORD_API_KEY; metered per call after a monthly free allowance. Checks an address before sending to it (poisoned look-alikes, scam, theft and sanctions flags, token contracts) or a link before opening it (look-alike domains, phishing lists, domain age); the link is never opened. Read only; never signs or sends.",
+  "repo": "tuantqse90/chordsi",
+  "path": "skills/scam-check",
+  "github_branch": "main",
+  "github_commit_sha": "23567599492b892750adc2c58624f6586bc2a3d0",
+  "assets_verified_at": "2026-12-05T06:56:10.371194Z",
+  "category": "security",
+  "tags": [
+    "crypto",
+    "onchain",
+    "wallet-security",
+    "phishing",
+    "address-poisoning",
+    "evm"
+  ],
+  "stars": 0,
+  "source": "Community Skills",
+  "dir_name": "scam-check",
+  "archive_mode": "directory",
+  "bundled_files": [
+    "LICENSE",
+    "scripts/chord_api.py",
+    "scripts/scam_check.py"
+  ],
+  "license_source_paths": {
+    "LICENSE": "LICENSE"
+  },
+  "bundled_file_blobs": {
+    "LICENSE": "0eb221746191f99fa5787581489ea0ccf126f10b",
+    "scripts/chord_api.py": "e98c1fef65b9b2bf8e5735cb48c54aff283efc9c",
+    "scripts/scam_check.py": "ea3ae485aec216fd960257d2bde5ffe80eb6f14e"
+  },
+  "author": "Chord",
+  "source_url": "https://github.com/tuantqse90/chordsi/blob/23567599492b892750adc2c58624f6586bc2a3d0/skills/scam-check/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright (c) 2026 Chord",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible"
+}
