@@ -1,0 +1,37 @@
+{
+  "name": "abm-lookalike-targeting",
+  "repo": "Firmable/firmable-mcp-gtm-skills",
+  "path": "plugins/firmable-prospecting/skills/abm-lookalike-targeting/SKILL.md",
+  "github_branch": "main",
+  "category": "workflow",
+  "source": "github.com/Firmable/firmable-mcp-gtm-skills",
+  "dir_name": "abm-lookalike-targeting",
+  "downloaded_at": "2026-12-06T11:48:47.260026Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "workflow",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for workflow: workflow, pipeline",
+    "score": 2,
+    "runner_up": "communication",
+    "runner_up_score": 1,
+    "signals": [
+      "workflow",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Firmable",
+  "source_url": "https://github.com/Firmable/firmable-mcp-gtm-skills/blob/main/plugins/firmable-prospecting/skills/abm-lookalike-targeting/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Firmable/firmable-mcp-gtm-skills/blob/main/plugins/firmable-prospecting/skills/abm-lookalike-targeting/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Build a tiered ABM target list by taking the top closed-won accounts from whichever CRM is connected (HubSpot, Salesforce, Pipedrive, MS Dynamics 365 Sales), finding lookalike companies in Firmable, scoring them for fit, and excluding existing customers. CRM-agnostic: detects the connected CRM rather than assuming HubSpot. Use this skill whenever the user asks to build an ABM list, find similar companies to our best customers, expand pipeline using lookalikes, build a Q3 (or any quarter) target list, or anything along the lines of \"find companies like our top accounts\" or \"who should we be targeting next\". Trigger on phrases like \"ABM target list\", \"lookalike accounts\", \"find companies similar to our customers\", \"net-new target list\", or \"tiered target list\"."
+}

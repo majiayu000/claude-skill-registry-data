@@ -1,0 +1,38 @@
+{
+  "name": "crestapps-core-a2a",
+  "repo": "CrestApps/CrestApps.AgentSkills",
+  "path": "plugins/crestapps-core/skills/crestapps-core-a2a/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/CrestApps/CrestApps.AgentSkills",
+  "dir_name": "crestapps-core-a2a",
+  "downloaded_at": "2026-12-06T11:30:14.644298Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, framework, build",
+    "score": 3,
+    "runner_up": "agent",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "framework",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "CrestApps",
+  "source_url": "https://github.com/CrestApps/CrestApps.AgentSkills/blob/main/plugins/crestapps-core/skills/crestapps-core-a2a/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/CrestApps/CrestApps.AgentSkills/blob/main/plugins/crestapps-core/skills/crestapps-core-a2a/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Skill for Agent-to-Agent (A2A) protocol support in CrestApps.Core on the A2A 1.0 SDK. Covers AddA2AClient and AddCoreAIA2AClient with Entity Framework Core or YesSql connection stores, A2AConnection and A2AConnectionMetadata authentication, AIProfileA2AMetadata, the agent card cache and A2AToolRegistryProvider, the listAvailableAgents, findAgentForTask and findToolsForTask tools, building an A2A host with IAgentHandler, A2AServer, ITaskStore and MapA2A, A2A 1.0 agent cards with supportedInterfaces published at /.well-known/agent-card.json, A2AHostOptions authentication and ExposeAgentsAsSkill, system agents exposed through the host, and upgrading from the 0.3 SDK."
+}

@@ -1,0 +1,38 @@
+{
+  "name": "crestapps-core-ag-ui",
+  "repo": "CrestApps/CrestApps.AgentSkills",
+  "path": "plugins/crestapps-core/skills/crestapps-core-ag-ui/SKILL.md",
+  "github_branch": "main",
+  "category": "design",
+  "source": "github.com/CrestApps/CrestApps.AgentSkills",
+  "dir_name": "crestapps-core-ag-ui",
+  "downloaded_at": "2026-12-06T11:30:16.714247Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "design",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for design: ui, css, frontend",
+    "score": 3,
+    "runner_up": "ai-llm",
+    "runner_up_score": 2,
+    "signals": [
+      "ui",
+      "css",
+      "frontend"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "CrestApps",
+  "source_url": "https://github.com/CrestApps/CrestApps.AgentSkills/blob/main/plugins/crestapps-core/skills/crestapps-core-ag-ui/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/CrestApps/CrestApps.AgentSkills/blob/main/plugins/crestapps-core/skills/crestapps-core-ag-ui/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Skill for running the CrestApps.Core 2.0 AI chat as an AG-UI agent. Covers the CrestApps.Core.AI.AGUI package (AGUIRunEventWriter, AGUIRunRequest, AGUIJson), AIChatHubCore.RunAgent over SignalR and MapAGUIChat with Server-Sent Events, the RunAgentInput members and streamed events, tool approvals with RequireApproval or an approval tool kind, ApprovalRequiredAIFunction, interrupts and resume, approvals inside agents, page context with crestAppsAGUI.registerContextProvider, shared state with registerStateProvider and update_shared_state, frontend tools, stored tool calls (ChatTurnToolActivity), runs that continue on the next page, AGUIChatOptions.DisconnectedRunTimeout, the protocol and sendPageContext chat options, and the AICompletionContextKeys and ChatResponseHandlerContext members. Use it when showing tool calls in the chat, asking a person before a tool runs, sharing page state with the agent, connecting CopilotKit or another AG-UI client, or troubleshooting approvals and continued runs."
+}

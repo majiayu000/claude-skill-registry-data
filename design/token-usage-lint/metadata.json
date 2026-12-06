@@ -1,0 +1,39 @@
+{
+  "name": "token-usage-lint",
+  "repo": "5throck/co-hr",
+  "path": "skills/token-usage-lint/SKILL.md",
+  "github_branch": "main",
+  "category": "design",
+  "source": "github.com/5throck/co-hr",
+  "dir_name": "token-usage-lint",
+  "downloaded_at": "2026-12-06T10:56:36.044605Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "design",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for design: design, ui, ux, css",
+    "score": 4,
+    "runner_up": "bash",
+    "runner_up_score": 3,
+    "signals": [
+      "design",
+      "ui",
+      "ux",
+      "css"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "5throck",
+  "source_url": "https://github.com/5throck/co-hr/blob/main/skills/token-usage-lint/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/5throck/co-hr/blob/main/skills/token-usage-lint/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Lint procedure that scans project UI code for hardcoded design values (raw hex colors, rgb()/hsl() literals, raw px spacing) that bypass the tokens.json SSOT. Use when: reviewing generated UI code, auditing for hardcoded design values, or checking design token compliance in playground demos and handoff artifacts."
+}

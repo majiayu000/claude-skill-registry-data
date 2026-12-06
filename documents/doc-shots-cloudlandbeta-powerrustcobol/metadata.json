@@ -1,0 +1,39 @@
+{
+  "name": "doc-shots",
+  "repo": "CloudLandBeta/PowerRustCOBOL",
+  "path": ".claude/skills/doc-shots/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/CloudLandBeta/PowerRustCOBOL",
+  "dir_name": "doc-shots-cloudlandbeta-powerrustcobol",
+  "downloaded_at": "2026-12-06T11:27:07.200481Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for documents: doc, docs, markdown, documentation",
+    "score": 4,
+    "runner_up": "design",
+    "runner_up_score": 2,
+    "signals": [
+      "doc",
+      "docs",
+      "markdown",
+      "documentation"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "CloudLandBeta",
+  "source_url": "https://github.com/CloudLandBeta/PowerRustCOBOL/blob/main/.claude/skills/doc-shots/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/CloudLandBeta/PowerRustCOBOL/blob/main/.claude/skills/doc-shots/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Capture and insert screenshots into PowerRustCOBOL's English documentation. Fills \"\ud83d\udcf7 Screenshot needed\" placeholders and refreshes images invalidated by UI changes. Use when the user runs /doc-shots or when /docsync flags screenshots."
+}

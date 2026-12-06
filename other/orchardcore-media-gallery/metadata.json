@@ -1,0 +1,37 @@
+{
+  "name": "orchardcore-media-gallery",
+  "repo": "CrestApps/CrestApps.AgentSkills",
+  "path": "plugins/orchardcore/skills/orchardcore-media-gallery/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/CrestApps/CrestApps.AgentSkills",
+  "dir_name": "orchardcore-media-gallery",
+  "downloaded_at": "2026-12-06T11:30:19.411751Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: api=2, design=2",
+    "score": 2,
+    "runner_up": "design",
+    "runner_up_score": 2,
+    "signals": [
+      "api",
+      "endpoint"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "CrestApps",
+  "source_url": "https://github.com/CrestApps/CrestApps.AgentSkills/blob/main/plugins/orchardcore/skills/orchardcore-media-gallery/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/CrestApps/CrestApps.AgentSkills/blob/main/plugins/orchardcore/skills/orchardcore-media-gallery/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Skill for the Orchard Core 4 Vue 3 Media Gallery and the api/media Media API. Covers gallery features, list and grid views, DisableThumbnails, upload size and extension limits in pickers, MediaApiSettings AuthenticationScheme Cookie or Bearer, antiforgery, the MediaApiPkce, MediaApiStandalone and MediaApiStandaloneLocalhost recipes, the media_gallery OpenID client, standalone gallery config.json, OrchardCore.Media.Tus resumable uploads, ITusTempStore for Azure Blob and Amazon S3, OrchardCore.Media.SignalR real-time updates with the OrchardCore.SignalR, OrchardCore.SignalR.Redis and OrchardCore.SignalR.Azure backplanes, the /hubs/media hub, multi-instance media deployments, and migrating custom code from the removed Media AdminController AJAX endpoints. Use this skill when requests mention the Orchard Core Media Library admin UI, Media API endpoints, media upload from JavaScript, TUS uploads, media SignalR, ManageMediaApiSettings, or scaling the Media Library across instances."
+}

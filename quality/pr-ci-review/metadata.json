@@ -1,0 +1,37 @@
+{
+  "name": "pr-ci-review",
+  "repo": "AlexisBalayre/claude-code-config",
+  "path": "plugins/review/skills/pr-ci-review/SKILL.md",
+  "github_branch": "main",
+  "category": "quality",
+  "source": "github.com/AlexisBalayre/claude-code-config",
+  "dir_name": "pr-ci-review",
+  "downloaded_at": "2026-12-06T11:05:11.384167Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "quality",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for quality: lint, review",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "lint",
+      "review"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "AlexisBalayre",
+  "source_url": "https://github.com/AlexisBalayre/claude-code-config/blob/main/plugins/review/skills/pr-ci-review/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/AlexisBalayre/claude-code-config/blob/main/plugins/review/skills/pr-ci-review/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "The paid multi-agent review CI runs on every PR. Use only from the CI workflow, whose preflight resolves the lines it reads; never by hand."
+}

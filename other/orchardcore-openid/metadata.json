@@ -1,0 +1,37 @@
+{
+  "name": "orchardcore-openid",
+  "repo": "CrestApps/CrestApps.AgentSkills",
+  "path": "plugins/orchardcore/skills/orchardcore-openid/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/CrestApps/CrestApps.AgentSkills",
+  "dir_name": "orchardcore-openid",
+  "downloaded_at": "2026-12-06T11:30:09.739779Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: api=2, integration=2",
+    "score": 2,
+    "runner_up": "integration",
+    "runner_up_score": 2,
+    "signals": [
+      "api",
+      "endpoint"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "CrestApps",
+  "source_url": "https://github.com/CrestApps/CrestApps.AgentSkills/blob/main/plugins/orchardcore/skills/orchardcore-openid/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/CrestApps/CrestApps.AgentSkills/blob/main/plugins/orchardcore/skills/orchardcore-openid/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Skill for configuring and managing OpenID Connect in Orchard Core. Covers the authorization server, token validation, client integration and management features, the OpenIdServerSettings, OpenIdApplication, OpenIdScope, OpenIdValidationSettings and OpenIdClientSettings recipe steps, authorization code with PKCE, client credentials, refresh tokens, pushed authorization requests, RequireEndSessionConfirmation, userinfo claims, securing APIs with the Api scheme, token endpoint rate limiting, signing and encryption keys from the Secrets module with OrchardCore.OpenId.Secrets, and OpenIdPermissions. Use this skill when requests mention Orchard Core OpenID Connect, OAuth 2.0, OpenIddict, token endpoint, bearer tokens, PKCE, logout confirmation, external OIDC login, or related setup or troubleshooting work. Strong matches include OrchardCore.OpenId, OrchardCore.OpenId.Server, OrchardCore.OpenId.Validation, IOpenIdServerService, IOpenIdApplicationManager, and OpenIdPermissions."
+}

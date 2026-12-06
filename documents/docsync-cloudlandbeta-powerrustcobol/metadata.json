@@ -1,0 +1,40 @@
+{
+  "name": "docsync",
+  "repo": "CloudLandBeta/PowerRustCOBOL",
+  "path": ".claude/skills/docsync/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/CloudLandBeta/PowerRustCOBOL",
+  "dir_name": "docsync-cloudlandbeta-powerrustcobol",
+  "downloaded_at": "2026-12-06T11:27:06.357411Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for documents: doc, docs, pdf, docx, documentation",
+    "score": 5,
+    "runner_up": "language",
+    "runner_up_score": 2,
+    "signals": [
+      "doc",
+      "docs",
+      "pdf",
+      "docx",
+      "documentation"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "CloudLandBeta",
+  "source_url": "https://github.com/CloudLandBeta/PowerRustCOBOL/blob/main/.claude/skills/docsync/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/CloudLandBeta/PowerRustCOBOL/blob/main/.claude/skills/docsync/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Documentation phase for PowerRustCOBOL. Keep the docs in sync with the code using the code\u2194document registry, so a code change updates only the documents/sections that describe it. Use when the user runs /docsync, after /implement, or whenever code changed and docs may be stale. (Not a document-format tool \u2014 see anthropic-skills:docx/pdf for those.)"
+}

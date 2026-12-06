@@ -1,0 +1,37 @@
+{
+  "name": "orchardcore-caching",
+  "repo": "CrestApps/CrestApps.AgentSkills",
+  "path": "plugins/orchardcore/skills/orchardcore-caching/SKILL.md",
+  "github_branch": "main",
+  "category": "data",
+  "source": "github.com/CrestApps/CrestApps.AgentSkills",
+  "dir_name": "orchardcore-caching",
+  "downloaded_at": "2026-12-06T11:30:11.112974Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "data",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for data: data, pipeline",
+    "score": 2,
+    "runner_up": "ai-llm",
+    "runner_up_score": 1,
+    "signals": [
+      "data",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "CrestApps",
+  "source_url": "https://github.com/CrestApps/CrestApps.AgentSkills/blob/main/plugins/orchardcore/skills/orchardcore-caching/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/CrestApps/CrestApps.AgentSkills/blob/main/plugins/orchardcore/skills/orchardcore-caching/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Skill for configuring and managing caching in Orchard Core. Covers response compression (OrchardCore.ResponseCompression), dynamic cache, shape caching, cache tag helpers, ISignal-based invalidation, ITagCache, IDynamicCacheService, IDistributedCache with the OrchardCore.Redis.Cache feature and the OrchardCore Redis configuration section, cache profiles and Cache-Control headers, caching content items with JConvert, and CacheContext dependencies. Use this skill when requests mention Orchard Core Caching, Enabling Caching Features, Response Compression, Dynamic Cache (Shape-Level Caching), Shape Cache Tag Helper (Razor), Liquid Cache Block, distributed cache, or closely related Orchard Core implementation or troubleshooting work. Strong matches include OrchardCore.ResponseCompression, OrchardCore.DynamicCache, OrchardCore.Redis, OrchardCore.Environment.Cache, OrchardCore.ContentManagement."
+}

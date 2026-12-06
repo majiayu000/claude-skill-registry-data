@@ -1,0 +1,38 @@
+{
+  "name": "handbook",
+  "repo": "5throck/co-hr",
+  "path": ".claude/skills/handbook/SKILL.md",
+  "github_branch": "main",
+  "category": "quality",
+  "source": "github.com/5throck/co-hr",
+  "dir_name": "handbook-5throck-co-hr-3",
+  "downloaded_at": "2026-12-06T10:56:36.351376Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "quality",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for quality: lint, review, validate",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "lint",
+      "review",
+      "validate"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "5throck",
+  "source_url": "https://github.com/5throck/co-hr/blob/main/.claude/skills/handbook/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/5throck/co-hr/blob/main/.claude/skills/handbook/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Document Production Workflow \u2014 generates searchable, themed handbooks as static sites (GitHub Pages). Three modes: standalone handbook, lecture companion (reads a slide pipeline's slide_deck.md \u2014 co-deck integration), full course site. Responds to \"make handbook\", \"create handbook\", \"build course site\", \"companion handbook\" (triggered by Korean phrases too). H-Stage pipeline (H-0 through H-7) for creation. M-Stage maintenance mode (M-1 through M-5) upgrades existing handbooks: upstream sync, chapter add/rename/renumber, schedule consistency. Fielded references (intro-to-ai-harness, multi-agent-harness-handbook) ship four languages (ko canonical + en/ja/es). Korean-language authoring characteristics (register, spacing, proofreading pass, check interplay) are first-class \u2014 see references/KOREAN_LANGUAGE.md. Independent from slide pipelines. Promoted from co-deck to common (2026-08-30) \u2014 usable by any variant."
+}

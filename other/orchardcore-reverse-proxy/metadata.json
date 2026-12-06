@@ -1,0 +1,37 @@
+{
+  "name": "orchardcore-reverse-proxy",
+  "repo": "CrestApps/CrestApps.AgentSkills",
+  "path": "plugins/orchardcore/skills/orchardcore-reverse-proxy/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/CrestApps/CrestApps.AgentSkills",
+  "dir_name": "orchardcore-reverse-proxy",
+  "downloaded_at": "2026-12-06T11:30:18.671633Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, product=2",
+    "score": 2,
+    "runner_up": "product",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "CrestApps",
+  "source_url": "https://github.com/CrestApps/CrestApps.AgentSkills/blob/main/plugins/orchardcore/skills/orchardcore-reverse-proxy/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/CrestApps/CrestApps.AgentSkills/blob/main/plugins/orchardcore/skills/orchardcore-reverse-proxy/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Skill for configuring reverse proxy support in Orchard Core. Covers the forwarded headers middleware (X-Forwarded-For, X-Forwarded-Proto, X-Forwarded-Host, X-Forwarded-Prefix), ReverseProxySettings in the admin UI and the settings recipe step, the OrchardCore ReverseProxy configuration section with ConfigureReverseProxySettings, KnownProxies and KnownNetworks, multi-tenant configuration, deployment, and the effect on HTTPS redirection, rate limiting and OpenID URLs. Use this skill when requests mention Orchard Core Reverse Proxy, forwarded headers, load balancers, nginx, Azure Front Door, client IP behind a proxy, ReverseProxySettings, or closely related Orchard Core implementation, setup, extension, or troubleshooting work. Strong matches include work with OrchardCore.ReverseProxy, ConfigureReverseProxySettings, ForwardedHeadersOptions, ManageReverseProxySettings, OrchardCoreBuilder, and appsettings.json."
+}

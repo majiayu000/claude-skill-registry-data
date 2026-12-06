@@ -1,0 +1,38 @@
+{
+  "name": "aea-replication-run",
+  "repo": "AEADataEditor/replication-template",
+  "path": ".claude/skills/aea-replication-run/SKILL.md",
+  "github_branch": "master",
+  "category": "workflow",
+  "source": "github.com/AEADataEditor/replication-template",
+  "dir_name": "aea-replication-run",
+  "downloaded_at": "2026-12-06T10:57:19.733709Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "workflow",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for workflow: workflow, automation, pipeline",
+    "score": 3,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "workflow",
+      "automation",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "AEADataEditor",
+  "source_url": "https://github.com/AEADataEditor/replication-template/blob/master/.claude/skills/aea-replication-run/SKILL.md",
+  "license": "BSD-3-Clause",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/AEADataEditor/replication-template/blob/master/.claude/skills/aea-replication-run/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when actually RUNNING an author's replication package during an AEA Data Editor review \u2014 running the deposit's own master file or building one where none exists, locating and wiring up restricted-access data, executing the code under containerized Stata (or R, MATLAB, Python), iterating on failures, verifying the reported numbers against the manuscript, and writing the results into REPLICATION.md's Findings/Replication steps/Classification sections. Triggers on \"run the replication package\", \"run the author's code\", \"does this deposit run\", \"the code failed at X\", \"verify the numbers\", \"check the tables against the paper\", \"build a master.do\", \"where is the restricted data\", \"resume the replication\", or being handed an aearep-NNNN repo whose REPLICATION.md is not yet filled in. This is the stage BEFORE the report is finalized \u2014 hand off to aea-report-finalize once Findings and Classification reflect what actually happened."
+}

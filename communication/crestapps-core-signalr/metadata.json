@@ -1,0 +1,37 @@
+{
+  "name": "crestapps-core-signalr",
+  "repo": "CrestApps/CrestApps.AgentSkills",
+  "path": "plugins/crestapps-core/skills/crestapps-core-signalr/SKILL.md",
+  "github_branch": "main",
+  "category": "communication",
+  "source": "github.com/CrestApps/CrestApps.AgentSkills",
+  "dir_name": "crestapps-core-signalr",
+  "downloaded_at": "2026-12-06T11:30:19.534629Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "communication",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for communication: communication, chat",
+    "score": 2,
+    "runner_up": "ai-llm",
+    "runner_up_score": 1,
+    "signals": [
+      "communication",
+      "chat"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "CrestApps",
+  "source_url": "https://github.com/CrestApps/CrestApps.AgentSkills/blob/main/plugins/crestapps-core/skills/crestapps-core-signalr/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/CrestApps/CrestApps.AgentSkills/blob/main/plugins/crestapps-core/skills/crestapps-core-signalr/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Skill for SignalR in CrestApps.Core 2.0. Covers AddSignalR on the AI suite builder and AddCoreSignalR with a tenant path prefix and the store-committer hub filter, the global hub defaults it sets (camelCase JSON, eight parallel invocations per client, a stream buffer of 64) that realtime WebRTC signaling depends on, per-hub chat options with ConfigureCrestAppsChatHubOptions, HubRouteManager path and URL generation, mapping hubs in minimal hosting, connection-level and per-invocation authorization for AIChatHubCore and ChatInteractionHubBase, access tokens for headless clients, reading the caller through Context.User and IUserAccessor, pinning the browser SignalR client with an integrity hash, and Redis or Azure SignalR scale-out. Use it when mapping CrestApps chat hubs, generating hub URLs for JavaScript clients, securing hubs, or troubleshooting stalled realtime handshakes, queued hub calls, or cross-tenant hub URLs."
+}

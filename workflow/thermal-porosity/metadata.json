@@ -1,0 +1,38 @@
+{
+  "name": "thermal-porosity",
+  "repo": "BaratiLab/mechanical-engineering-skills",
+  "path": "skills/thermal-porosity/SKILL.md",
+  "github_branch": "main",
+  "category": "workflow",
+  "source": "github.com/BaratiLab/mechanical-engineering-skills",
+  "dir_name": "thermal-porosity",
+  "downloaded_at": "2026-12-06T11:16:39.170360Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "workflow",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for workflow: workflow, process, pipeline",
+    "score": 3,
+    "runner_up": "ai-ml",
+    "runner_up_score": 2,
+    "signals": [
+      "workflow",
+      "process",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "BaratiLab",
+  "source_url": "https://github.com/BaratiLab/mechanical-engineering-skills/blob/main/skills/thermal-porosity/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/BaratiLab/mechanical-engineering-skills/blob/main/skills/thermal-porosity/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Predict layer-wise porosity in laser powder bed fusion from in-situ thermal (pyrometry) image sequences \u2014 empty-frame filtering, CT pore alignment and ESD thresholds, pore-count regression and 16x16 porosity localization with interpretable thermal-history baselines and the paper's CNN / video-transformer models, scored by RMSE, R\u00b2 and IoU. Based on ThermoPore (Barati Farimani Lab with Sandia). Use for in-situ monitoring data, porosity digital twins, CT-to-thermal correlation, or part-qualification studies."
+}

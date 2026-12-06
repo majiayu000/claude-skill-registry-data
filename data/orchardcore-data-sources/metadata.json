@@ -1,0 +1,37 @@
+{
+  "name": "orchardcore-data-sources",
+  "repo": "CrestApps/CrestApps.AgentSkills",
+  "path": "plugins/orchardcore/skills/orchardcore-data-sources/SKILL.md",
+  "github_branch": "main",
+  "category": "data",
+  "source": "github.com/CrestApps/CrestApps.AgentSkills",
+  "dir_name": "orchardcore-data-sources",
+  "downloaded_at": "2026-12-06T11:30:17.666192Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "data",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for data: data, pipeline",
+    "score": 2,
+    "runner_up": "business",
+    "runner_up_score": 1,
+    "signals": [
+      "data",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "CrestApps",
+  "source_url": "https://github.com/CrestApps/CrestApps.AgentSkills/blob/main/plugins/orchardcore/skills/orchardcore-data-sources/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/CrestApps/CrestApps.AgentSkills/blob/main/plugins/orchardcore/skills/orchardcore-data-sources/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Skill for the data layer of the Orchard Core Data Pipelines Core feature (OrchardCore.DataPipelines.Core). Covers data sources, data sets, schemas and field types, reading with the access of a user, the built-in Contents, Users and Queries data sources, ContentDataSourceOptions for reading more parts and fields, reading from code with IDataSourceManager, the CSV, Excel, JSON and JSON Lines file formats and IDataWorkbookFormat, the DataSorter, DataDistinct, DataAggregator and DataJoin data operations, IDataTimeZoneResolver, custom data sources with RecordDataSource, RecordDataSet, IDataSource and AddDataSource, confirming what was read with ConsumerId and OnSucceeded, aggregating in the data source with IDataAggregateSource and IAggregateRecordDataSet, and custom file formats with AddDataFileFormat. Use this skill for Orchard Core data sources, exposing module data to data pipelines or reports, a custom data source or file format, or change feeds."
+}

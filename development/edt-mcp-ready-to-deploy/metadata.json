@@ -1,0 +1,38 @@
+{
+  "name": "edt-mcp-ready-to-deploy",
+  "repo": "DitriXNew/EDT-MCP",
+  "path": ".claude/skills/edt-mcp-ready-to-deploy/SKILL.md",
+  "github_branch": "master",
+  "category": "development",
+  "source": "github.com/DitriXNew/EDT-MCP",
+  "dir_name": "edt-mcp-ready-to-deploy",
+  "downloaded_at": "2026-12-06T11:37:16.446990Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build, compile",
+    "score": 3,
+    "runner_up": "documents",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build",
+      "compile"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "DitriXNew",
+  "source_url": "https://github.com/DitriXNew/EDT-MCP/blob/master/.claude/skills/edt-mcp-ready-to-deploy/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/DitriXNew/EDT-MCP/blob/master/.claude/skills/edt-mcp-ready-to-deploy/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "The final \"definition of done\" / ready-to-deploy checklist for EDT-MCP \u2014 the ordered gate to run when a piece of work is finished, before declaring it done or merging. Covers code hygiene, tests written, build+unit, README, live redeploy, golden, full e2e, protocol conformance, and a clean git tree. Use when wrapping up a change, verifying everything still works, or before a commit/merge."
+}

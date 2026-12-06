@@ -1,0 +1,37 @@
+{
+  "name": "orchardcore-startup-code",
+  "repo": "CrestApps/CrestApps.AgentSkills",
+  "path": "plugins/orchardcore/skills/orchardcore-startup-code/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/CrestApps/CrestApps.AgentSkills",
+  "dir_name": "orchardcore-startup-code",
+  "downloaded_at": "2026-12-06T11:30:17.547053Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build",
+    "score": 2,
+    "runner_up": "ai-llm",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "CrestApps",
+  "source_url": "https://github.com/CrestApps/CrestApps.AgentSkills/blob/main/plugins/orchardcore/skills/orchardcore-startup-code/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/CrestApps/CrestApps.AgentSkills/blob/main/plugins/orchardcore/skills/orchardcore-startup-code/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Skill for running initialization code on tenant startup in Orchard Core. Covers IModularTenantEvents and ModularTenantEvents, the ActivatingAsync, ActivatedAsync, TerminatingAsync, TerminatedAsync and RemovingAsync hooks, tenant lazy-loading and the BackgroundService ShellWarmup setting, uninitialized tenant checks, preloading data for synchronous access, RequiredStartup components, and module initialization best practices. Use this skill when requests mention Orchard Core Startup Code, Run Code on Tenant Startup, Registering a Startup Task, Seeding Default Data on Tenant Start, warming up tenants, or closely related Orchard Core implementation or troubleshooting work. Strong matches include OrchardCore.Modules, IModularTenantEvents, ModularTenantEvents, ShellSettings, IsUninitialized, ShellScope, IContentManager, ILogger."
+}

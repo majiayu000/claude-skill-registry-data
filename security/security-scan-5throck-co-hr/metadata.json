@@ -1,0 +1,39 @@
+{
+  "name": "security-scan",
+  "repo": "5throck/co-hr",
+  "path": "skills/security-scan/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/5throck/co-hr",
+  "dir_name": "security-scan-5throck-co-hr",
+  "downloaded_at": "2026-12-06T10:56:33.589131Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: security, auth, vulnerability, audit",
+    "score": 4,
+    "runner_up": "workflow",
+    "runner_up_score": 3,
+    "signals": [
+      "security",
+      "auth",
+      "vulnerability",
+      "audit"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "5throck",
+  "source_url": "https://github.com/5throck/co-hr/blob/main/skills/security-scan/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/5throck/co-hr/blob/main/skills/security-scan/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Runs static analysis, secret detection (via gitleaks), dependency vulnerability auditing (via bun audit), and auth-surface auditing (unauthenticated signup endpoints) across the workspace."
+}

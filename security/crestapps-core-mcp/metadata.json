@@ -1,0 +1,38 @@
+{
+  "name": "crestapps-core-mcp",
+  "repo": "CrestApps/CrestApps.AgentSkills",
+  "path": "plugins/crestapps-core/skills/crestapps-core-mcp/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/CrestApps/CrestApps.AgentSkills",
+  "dir_name": "crestapps-core-mcp",
+  "downloaded_at": "2026-12-06T11:30:14.038446Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: security, auth, crypto",
+    "score": 3,
+    "runner_up": "ai-llm",
+    "runner_up_score": 2,
+    "signals": [
+      "security",
+      "auth",
+      "crypto"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "CrestApps",
+  "source_url": "https://github.com/CrestApps/CrestApps.AgentSkills/blob/main/plugins/crestapps-core/skills/crestapps-core-mcp/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/CrestApps/CrestApps.AgentSkills/blob/main/plugins/crestapps-core/skills/crestapps-core-mcp/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Skill for CrestApps.Core Model Context Protocol support in any ASP.NET Core host. Covers AddMcpClient and AddCoreAIMcpClient with SSE and StdIO transports, the OAuth2 token service with IOAuth2MtlsHandlerFactory, McpConnection stores and custom IMcpClientTransportProvider, AddMcpServer with the MCP C# SDK, WithCrestAppsHandlers, MapMcp and HttpServerSessionMode, McpServerOptions authentication, opt-in tool exposure with ExposeAllTools and Tools (destructive, security and approval tools, kind annotations, aliases), agents as MCP tools with ExposeAllAgents and Agents, rich tool results through McpToolResultMapper, IAIToolContentProvider and IMcpToolContentProvider, catalog prompts and resources, custom resource types with AddCoreAIMcpResourceType and McpResourceTypeHandlerBase, knowledge figure resources, and upgrading 1.x MCP hosts."
+}

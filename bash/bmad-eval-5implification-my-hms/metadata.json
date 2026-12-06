@@ -1,0 +1,38 @@
+{
+  "name": "bmad-eval",
+  "repo": "5imPliFication/my_hms",
+  "path": ".claude/skills/bmad-eval/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/5imPliFication/my_hms",
+  "dir_name": "bmad-eval-5implification-my-hms",
+  "downloaded_at": "2026-12-06T10:56:21.508874Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: script, cli",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "5imPliFication",
+  "source_url": "https://github.com/5imPliFication/my_hms/blob/main/.claude/skills/bmad-eval/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/5imPliFication/my_hms/blob/main/.claude/skills/bmad-eval/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Runs the evals of a BMad skill through the agent harness the user works in and reports what they show: baseline against the bare model, variant against a stripped or prior version, quality against a rubric, trigger accuracy of the description with an optional optimization loop, and a trigger matrix of which installed skill each request loads. Use when the user asks to evaluate, benchmark, test the triggers of, grade, or compare versions of a skill, or to check installed skills for overlapping descriptions, or when the bmad-toolsmith skill asks for an eval of a skill it built.",
+  "content_fingerprint": "7b467a620799cfc94bb91c3dc3dea86a55e96cdacb98b48dcaa82bc04c3d2853"
+}

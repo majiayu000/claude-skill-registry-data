@@ -1,0 +1,38 @@
+{
+  "name": "equation-discovery",
+  "repo": "BaratiLab/mechanical-engineering-skills",
+  "path": "skills/equation-discovery/SKILL.md",
+  "github_branch": "main",
+  "category": "performance",
+  "source": "github.com/BaratiLab/mechanical-engineering-skills",
+  "dir_name": "equation-discovery",
+  "downloaded_at": "2026-12-06T11:16:40.191414Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "performance",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for performance: optimize, speed, benchmark",
+    "score": 3,
+    "runner_up": "ai-llm",
+    "runner_up_score": 2,
+    "signals": [
+      "optimize",
+      "speed",
+      "benchmark"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "BaratiLab",
+  "source_url": "https://github.com/BaratiLab/mechanical-engineering-skills/blob/main/skills/equation-discovery/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/BaratiLab/mechanical-engineering-skills/blob/main/skills/equation-discovery/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Discover interpretable equations from engineering or scientific data with the LLM-SR loop \u2014 you propose physically motivated equation skeletons as Python functions with free constants, the script fits the constants (BFGS, multi-start, sandboxed), scores train / in-domain / out-of-domain NMSE, keeps an experience buffer and builds the next prompt from the best programs; Pareto front of complexity vs error and polynomial baselines included. Based on LLM-SR (ICLR 2025 Oral) and LLM-SRBench (ICML 2025), Barati Farimani Lab with Reddy group. Use for constitutive laws, empirical correlations, process models, or \"find an equation that fits this data and extrapolates\"."
+}

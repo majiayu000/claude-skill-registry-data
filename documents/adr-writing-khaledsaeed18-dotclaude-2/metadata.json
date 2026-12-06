@@ -1,0 +1,38 @@
+{
+  "name": "adr-writing",
+  "repo": "KhaledSaeed18/dotclaude",
+  "path": ".claude-plugin/plugins/docs/skills/adr-writing/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/KhaledSaeed18/dotclaude",
+  "dir_name": "adr-writing-khaledsaeed18-dotclaude-2",
+  "downloaded_at": "2026-12-06T12:20:30.568697Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: docs, markdown, documentation",
+    "score": 3,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "docs",
+      "markdown",
+      "documentation"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "KhaledSaeed18",
+  "source_url": "https://github.com/KhaledSaeed18/dotclaude/blob/main/.claude-plugin/plugins/docs/skills/adr-writing/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/KhaledSaeed18/dotclaude/blob/main/.claude-plugin/plugins/docs/skills/adr-writing/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Write Architecture Decision Records that a future engineer can act on: a numbered, immutable record with the context that forced the decision, the options weighed with real trade-offs, the decision in one sentence, and the consequences including what becomes harder. Covers when a decision deserves an ADR, how to supersede one, and how to keep an index. Use when a design choice has cross-cutting or long-lived effects, when reviewers keep asking why, or when onboarding depends on decisions nobody wrote down."
+}

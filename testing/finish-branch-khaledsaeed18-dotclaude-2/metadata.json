@@ -1,0 +1,37 @@
+{
+  "name": "finish-branch",
+  "repo": "KhaledSaeed18/dotclaude",
+  "path": ".claude-plugin/plugins/git/skills/finish-branch/SKILL.md",
+  "github_branch": "main",
+  "category": "testing",
+  "source": "github.com/KhaledSaeed18/dotclaude",
+  "dir_name": "finish-branch-khaledsaeed18-dotclaude-2",
+  "downloaded_at": "2026-12-06T12:20:30.658537Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "testing",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for testing: test, pytest",
+    "score": 2,
+    "runner_up": "bash",
+    "runner_up_score": 1,
+    "signals": [
+      "test",
+      "pytest"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "KhaledSaeed18",
+  "source_url": "https://github.com/KhaledSaeed18/dotclaude/blob/main/.claude-plugin/plugins/git/skills/finish-branch/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/KhaledSaeed18/dotclaude/blob/main/.claude-plugin/plugins/git/skills/finish-branch/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Wrap up a completed development branch by verifying tests pass, detecting the workspace state, then presenting clear merge / PR / keep / discard options and executing the chosen one safely, including correct worktree and branch cleanup. Use when implementation is done, tests should be green, and you need to integrate or put away the work."
+}

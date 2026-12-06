@@ -1,0 +1,38 @@
+{
+  "name": "hunt-saml",
+  "repo": "Kyurotto/pulse_studio",
+  "path": ".gemini/skills/hunt-saml/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/Kyurotto/pulse_studio",
+  "dir_name": "hunt-saml-kyurotto-pulse-studio",
+  "downloaded_at": "2026-12-06T12:22:36.668303Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: data=2, workflow=2",
+    "score": 2,
+    "runner_up": "workflow",
+    "runner_up_score": 2,
+    "signals": [
+      "data",
+      "database"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Kyurotto",
+  "source_url": "https://github.com/Kyurotto/pulse_studio/blob/main/.gemini/skills/hunt-saml/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Kyurotto/pulse_studio/blob/main/.gemini/skills/hunt-saml/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Hunt SAML / SSO attacks. Patterns: XML Signature Wrapping (XSW) — modify Assertion while keeping Signature valid by relocating signed element, comment injection in NameID (admin@target.com<!--evil-->@attacker.com → some parsers see admin@target.com), signature stripping (remove Signature element entirely, server should reject but doesn't), key confusion (signed by attacker's IdP, accepted by SP), audience-restriction not validated, replay attack (same Assertion accepted twice within validity window). Tools: SAML Raider Burp extension, samlmagic, manual XML manipulation. Detection: any /saml endpoint, /Shibboleth.sso, /sso/saml/, Microsoft ADFS endpoints. Validate: account takeover via altered NameID, admin role injection via altered AttributeStatement. Use when hunting SSO flows, when SAML AssertionConsumerService is reachable, when chaining IdP-trust to SP-impersonation.",
+  "content_fingerprint": "4fe1a3cf804b257b2e38dd13c81e809d948cb8986f8c27a4cb349a98ccf459fc"
+}

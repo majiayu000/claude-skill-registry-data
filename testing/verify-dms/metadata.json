@@ -1,0 +1,38 @@
+{
+  "name": "verify-dms",
+  "repo": "AntelopeJS/dms",
+  "path": ".agents/skills/verify-dms/SKILL.md",
+  "github_branch": "main",
+  "category": "testing",
+  "source": "github.com/AntelopeJS/dms",
+  "dir_name": "verify-dms",
+  "downloaded_at": "2026-12-06T11:09:00.178439Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "testing",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for testing: test, integration, e2e",
+    "score": 3,
+    "runner_up": "design",
+    "runner_up_score": 2,
+    "signals": [
+      "test",
+      "integration",
+      "e2e"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "AntelopeJS",
+  "source_url": "https://github.com/AntelopeJS/dms/blob/main/.agents/skills/verify-dms/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/AntelopeJS/dms/blob/main/.agents/skills/verify-dms/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "How to check a change in the dms workspace (@antelopejs/dms, @antelopejs/interface-dms, @antelopejs/interface-dms-builder, the Vue layer, the e2e suite) before you push it, scoped to what you touched. The command for each kind of change, the tools, the services, the worker cap, and what CI and the merge queue run instead of you. Use after you edit code, tests, configs, workflows or docs here, before you commit or push."
+}

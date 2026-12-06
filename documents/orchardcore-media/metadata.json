@@ -1,0 +1,38 @@
+{
+  "name": "orchardcore-media",
+  "repo": "CrestApps/CrestApps.AgentSkills",
+  "path": "plugins/orchardcore/skills/orchardcore-media/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/CrestApps/CrestApps.AgentSkills",
+  "dir_name": "orchardcore-media",
+  "downloaded_at": "2026-12-06T11:30:09.371860Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: pdf, pptx, docx",
+    "score": 3,
+    "runner_up": "design",
+    "runner_up_score": 2,
+    "signals": [
+      "pdf",
+      "pptx",
+      "docx"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "CrestApps",
+  "source_url": "https://github.com/CrestApps/CrestApps.AgentSkills/blob/main/plugins/orchardcore/skills/orchardcore-media/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/CrestApps/CrestApps.AgentSkills/blob/main/plugins/orchardcore/skills/orchardcore-media/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Skill for managing media in Orchard Core. Covers the OrchardCore Media configuration section, MediaOptions, allowed and restricted file extensions, UploadRestrictedMedia, tenant-contained AssetsPath, temporary upload storage, on-demand image resizing with the NetVips engine, custom IImageProcessingEngine and IResizedImageCache, media profiles, Liquid filters, Razor helpers and tag helpers, MediaField editors (Standard, Gallery, Attached), Secure Media, MediaPermissions, the media and MediaProfiles recipe steps, move-attached-media-fields, media indexing, media events, and upgrading from ImageSharp and OrchardCore.Media.ImageSharpV3. Use this skill when requests mention Orchard Core Media, media library configuration, image resizing, resize_url, asset_url, media profiles, MediaField, Secure Media, media permissions, IMediaEventHandler, IMediaCreatingEventHandler, MediaPermittedStorageContext, or closely related Orchard Core implementation, setup, extension, or troubleshooting work."
+}

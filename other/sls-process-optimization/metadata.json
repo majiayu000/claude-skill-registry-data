@@ -1,0 +1,37 @@
+{
+  "name": "sls-process-optimization",
+  "repo": "BaratiLab/mechanical-engineering-skills",
+  "path": "skills/sls-process-optimization/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/BaratiLab/mechanical-engineering-skills",
+  "dir_name": "sls-process-optimization",
+  "downloaded_at": "2026-12-06T11:16:41.938479Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: agent=2, bash=2",
+    "score": 2,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "agent",
+      "agentic"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "BaratiLab",
+  "source_url": "https://github.com/BaratiLab/mechanical-engineering-skills/blob/main/skills/sls-process-optimization/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/BaratiLab/mechanical-engineering-skills/blob/main/skills/sls-process-optimization/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Optimize polymer selective laser sintering (SLS) process parameters batch by batch \u2014 keep a build history, reduce ASTM D638 tensile and D790 flexural test data, compare against the material datasheet, and propose the next batch's fill energy density, hotspot overlap and surface temperature with a bounded Bayesian suggester, the agent explaining each change. Based on the Barati Farimani Lab's agentic SLS work (PA12 GF, PA11, PA12 blends on an SLS4All Inova). Use for SLS parameter development, new powders, or learning from ASTM results."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "stress-field-surrogate",
+  "repo": "BaratiLab/mechanical-engineering-skills",
+  "path": "skills/stress-field-surrogate/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/BaratiLab/mechanical-engineering-skills",
+  "dir_name": "stress-field-surrogate",
+  "downloaded_at": "2026-12-06T11:16:41.465555Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-ml=2, bash=2",
+    "score": 2,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "model",
+      "training"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "BaratiLab",
+  "source_url": "https://github.com/BaratiLab/mechanical-engineering-skills/blob/main/skills/stress-field-surrogate/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/BaratiLab/mechanical-engineering-skills/blob/main/skills/stress-field-surrogate/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Predict full 2D von Mises stress fields from geometry, supports and loads in milliseconds for design iteration \u2014 StressD-style conditional diffusion (normalised field + scale network) or a direct regression baseline, a built-in plane-stress Q4 FEM generator for training data (checked against beam theory), and validation on unseen geometries with MAE, MSE and peak-stress error. Based on StressD (Barati Farimani Lab). Use when FEA is too slow inside a design loop, for generative/topology design screening, or to build an FEA surrogate for a part family."
+}

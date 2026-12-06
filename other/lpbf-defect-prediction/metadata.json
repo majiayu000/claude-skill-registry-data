@@ -1,0 +1,37 @@
+{
+  "name": "lpbf-defect-prediction",
+  "repo": "BaratiLab/mechanical-engineering-skills",
+  "path": "skills/lpbf-defect-prediction/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/BaratiLab/mechanical-engineering-skills",
+  "dir_name": "lpbf-defect-prediction",
+  "downloaded_at": "2026-12-06T11:16:41.262632Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, workflow=2",
+    "score": 2,
+    "runner_up": "workflow",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "BaratiLab",
+  "source_url": "https://github.com/BaratiLab/mechanical-engineering-skills/blob/main/skills/lpbf-defect-prediction/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/BaratiLab/mechanical-engineering-skills/blob/main/skills/lpbf-defect-prediction/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Predict laser powder bed fusion (L-PBF) defect regimes \u2014 keyholing, lack of fusion, balling, or none \u2014 from process parameters (material, laser power, scan speed, beam diameter, hatch spacing, layer thickness), check measured melt-pool dimensions against the standard defect criteria, and draw power\u2013velocity process maps with a recommended window. Based on AdditiveLLM (Barati Farimani Lab) and the MeltpoolNet dataset. Use for metal AM parameter selection, \"will these settings keyhole?\", process windows, or porosity troubleshooting."
+}

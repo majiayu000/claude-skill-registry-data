@@ -1,0 +1,37 @@
+{
+  "name": "orchardcore-resources",
+  "repo": "CrestApps/CrestApps.AgentSkills",
+  "path": "plugins/orchardcore/skills/orchardcore-resources/SKILL.md",
+  "github_branch": "main",
+  "category": "design",
+  "source": "github.com/CrestApps/CrestApps.AgentSkills",
+  "dir_name": "orchardcore-resources",
+  "downloaded_at": "2026-12-06T11:30:13.516064Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "design",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for design: ui, css",
+    "score": 2,
+    "runner_up": "ai-llm",
+    "runner_up_score": 1,
+    "signals": [
+      "ui",
+      "css"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "CrestApps",
+  "source_url": "https://github.com/CrestApps/CrestApps.AgentSkills/blob/main/plugins/orchardcore/skills/orchardcore-resources/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/CrestApps/CrestApps.AgentSkills/blob/main/plugins/orchardcore/skills/orchardcore-resources/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Skill for managing CSS and JavaScript resources in Orchard Core. Covers resource manifest registration, built-in named resources (jQuery, bootstrap, bootstrap-select, font-awesome, vuejs 3, the obsolete vue-multiselect, vue-draggable, Sortable, codemirror, monaco, list-management), CDN settings, the OrchardCore Resources configuration section, script and style tag helpers, Liquid resource tags, dependencies and versions, inline scripts and styles, meta and link tags, IResourceManager from code, and upgrading from Orchard Core 3 (jQuery no longer pulled in by admin scripts, Vue 2 resources removed, bootstrap-select styles not included by TheAdmin). Use this skill when requests mention Orchard Core Resources, Registering a Resource Manifest, Built-in Named Resources, resource tag helpers, Liquid resource tags, missing jQuery after upgrading, or troubleshooting. Strong matches include OrchardCore.Resources, ResourceManagementOptions, ResourceManifest, IResourceManager, RequireSettings."
+}

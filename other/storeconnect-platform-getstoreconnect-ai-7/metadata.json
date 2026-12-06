@@ -1,0 +1,37 @@
+{
+  "name": "storeconnect-platform",
+  "repo": "GetStoreConnect/ai",
+  "path": "providers/copilot/storeconnect/skills/storeconnect-platform/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/GetStoreConnect/ai",
+  "dir_name": "storeconnect-platform-getstoreconnect-ai-7",
+  "downloaded_at": "2026-12-06T11:54:33.554783Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: design=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "design",
+      "css"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "GetStoreConnect",
+  "source_url": "https://github.com/GetStoreConnect/ai/blob/main/providers/copilot/storeconnect/skills/storeconnect-platform/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/GetStoreConnect/ai/blob/main/providers/copilot/storeconnect/skills/storeconnect-platform/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Entry point for all StoreConnect work \u2014 the Salesforce-native commerce, POS, CMS, and website platform. Covers deciding whether a request belongs in Salesforce records or the website, finding the standard feature before building anything custom, asynchronous synchronization, connecting StoreConnect tools for a store, the tool-preference order, the human-approval gate on publishing, what only Salesforce tooling can do, canonical documentation, and which of the twelve specialist StoreConnect skills to load next. Load first whenever a request involves StoreConnect, a StoreConnect store, storefront, Liquid theme, product catalog, checkout, point of sale, or an `s_c__` Salesforce object, and before acting on a store outcome such as a sale, discount, promo code, member pricing, free shipping, an old URL that must reach a new one, or limiting who sees a page or product."
+}

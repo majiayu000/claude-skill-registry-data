@@ -1,0 +1,38 @@
+{
+  "name": "guider",
+  "repo": "AdrianSilvadoNascimento/guider",
+  "path": "skill-src/guider/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/AdrianSilvadoNascimento/guider",
+  "dir_name": "guider",
+  "downloaded_at": "2026-12-06T11:01:32.048638Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: security, auth, audit",
+    "score": 3,
+    "runner_up": "api",
+    "runner_up_score": 2,
+    "signals": [
+      "security",
+      "auth",
+      "audit"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "AdrianSilvadoNascimento",
+  "source_url": "https://github.com/AdrianSilvadoNascimento/guider/blob/main/skill-src/guider/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/AdrianSilvadoNascimento/guider/blob/main/skill-src/guider/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Establishes and enforces engineering conventions, quality gates and architectural guardrails, onboarding via `/guider init`. Use whenever the user wants to set up or apply project standards: naming, linters/formatters, pre-commit and agent hooks, secret scanning, CI gates, application security (IDOR, injection, sessions, races and locks), data integrity (RLS, transactions, idempotency), dependency release quarantine, observability, SEO, frontend tooling, a code graph for impact analysis, enums over string literals, bounded contexts, state machines, fast/full tests, DRY, and OpenAPI docs generated from code. Also trigger on \"set conventions\", \"harden this repo\", \"audit against standards\", \"security audit\", \"apply the audit fixes\", \"document the API\"; on `/guider init`, `/guider audit`, `/guider fix`, or `/guider spec`; on requests to generate or slim down AGENTS.md / CLAUDE.md / ARCHITECTURE.md / APPLICATION.md / BACKLOG.md; or when asked to follow the project's standards while coding."
+}

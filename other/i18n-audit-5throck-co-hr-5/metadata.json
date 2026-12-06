@@ -1,0 +1,37 @@
+{
+  "name": "i18n-audit",
+  "repo": "5throck/co-hr",
+  "path": ".hermes/skills/i18n-audit/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/5throck/co-hr",
+  "dir_name": "i18n-audit-5throck-co-hr-5",
+  "downloaded_at": "2026-12-06T10:56:40.399102Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: language=2, quality=2",
+    "score": 2,
+    "runner_up": "quality",
+    "runner_up_score": 2,
+    "signals": [
+      "translation",
+      "i18n"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "5throck",
+  "source_url": "https://github.com/5throck/co-hr/blob/main/.hermes/skills/i18n-audit/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/5throck/co-hr/blob/main/.hermes/skills/i18n-audit/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Locale parity and glossary audit: master-locale translation-key parity across all locale files, glossary adherence, and drift reporting with a parity certificate on success. Use when: adding or removing translation keys, syncing locales/*.json with a master locale, auditing glossary coverage, or certifying locale parity before a release."
+}

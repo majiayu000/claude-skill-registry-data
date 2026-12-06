@@ -1,0 +1,37 @@
+{
+  "name": "lpbf-superres",
+  "repo": "BaratiLab/mechanical-engineering-skills",
+  "path": "skills/lpbf-superres/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/BaratiLab/mechanical-engineering-skills",
+  "dir_name": "lpbf-superres",
+  "downloaded_at": "2026-12-06T11:16:38.911663Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, data=2",
+    "score": 2,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "BaratiLab",
+  "source_url": "https://github.com/BaratiLab/mechanical-engineering-skills/blob/main/skills/lpbf-superres/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/BaratiLab/mechanical-engineering-skills/blob/main/skills/lpbf-superres/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Turn low-cost webcam images of an L-PBF build plate into high-resolution layer images \u2014 register webcam and scientific-camera views with part-centre homographies and deformation maps, build patch datasets with leakage-safe splits, train a conditional diffusion model (or CNN baseline), and score with PSNR, SSIM, MAE, wavelet texture distance, part IoU and edge roughness (Ra, Rq). Based on the Barati Farimani Lab / Sandia diffusion super-resolution paper. Use for layer-wise optical monitoring, camera upgrades on a budget, or recovering surface roughness from layer images."
+}

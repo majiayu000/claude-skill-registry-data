@@ -1,0 +1,38 @@
+{
+  "name": "tech-docs",
+  "repo": "DevAM-Tools/CopilotAIWorkflow",
+  "path": ".claude/skills/tech-docs/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/DevAM-Tools/CopilotAIWorkflow",
+  "dir_name": "tech-docs-devam-tools-copilotaiworkflow",
+  "downloaded_at": "2026-12-06T11:35:12.677046Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: doc, docs, documentation",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 1,
+    "signals": [
+      "doc",
+      "docs",
+      "documentation"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "DevAM-Tools",
+  "source_url": "https://github.com/DevAM-Tools/CopilotAIWorkflow/blob/main/.claude/skills/tech-docs/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/DevAM-Tools/CopilotAIWorkflow/blob/main/.claude/skills/tech-docs/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Documentation standard (doc set, reading tiers, doc comments, Related/Sync, Impact search, Sync check). Load whenever code, comments, or docs are in scope."
+}

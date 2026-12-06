@@ -1,0 +1,37 @@
+{
+  "name": "k-krx",
+  "repo": "5throck/co-hr",
+  "path": ".claude/skills/k-krx/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/5throck/co-hr",
+  "dir_name": "k-krx-5throck-co-hr-3",
+  "downloaded_at": "2026-12-06T10:56:33.027046Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: api=2, context-management=2",
+    "score": 2,
+    "runner_up": "context-management",
+    "runner_up_score": 2,
+    "signals": [
+      "api",
+      "openapi"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "5throck",
+  "source_url": "https://github.com/5throck/co-hr/blob/main/.claude/skills/k-krx/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/5throck/co-hr/blob/main/.claude/skills/k-krx/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Queries the KRX (Korea Exchange, `\ud55c\uad6d\uac70\ub798\uc18c`) Data Marketplace OPEN API for Korean exchange market data \u2014 KOSPI/KOSDAQ/KONEX stock daily trading, stock master (\uc885\ubaa9\uae30\ubcf8\uc815\ubcf4) data, ETF/ETN/ELW quotes, index series, bonds, derivatives, commodities, and ESG products. Covers service discovery across the 7-category / 31-service catalog, authentication, request formatting, and error handling. Requires KRX_API_KEY environment variable (issued via openapi.krx.co.kr with administrator approval; no public demo key)."
+}

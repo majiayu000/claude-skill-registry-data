@@ -1,0 +1,40 @@
+{
+  "name": "libfuzzer",
+  "repo": "Arlyncito/senkaimon-reborn",
+  "path": ".agents_backup/skills/libfuzzer/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/Arlyncito/senkaimon-reborn",
+  "dir_name": "libfuzzer-arlyncito-senkaimon-reborn",
+  "downloaded_at": "2026-12-06T11:11:16.456385Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for development: code, build, compile, debug",
+    "score": 4,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "build",
+      "compile",
+      "debug"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Arlyncito",
+  "source_url": "https://github.com/Arlyncito/senkaimon-reborn/blob/main/.agents_backup/skills/libfuzzer/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Arlyncito/senkaimon-reborn/blob/main/.agents_backup/skills/libfuzzer/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Sets up and runs libFuzzer, the coverage-guided fuzzer built into LLVM, on C/C++ code that compiles with Clang. Covers harness structure, -fsanitize=fuzzer builds, corpus and dictionary management, sanitizer integration, and campaign triage. Use when writing or debugging an LLVMFuzzerTestOneInput harness, starting fuzzing on a C/C++ library, choosing between libFuzzer and AFL++, or working out why a libFuzzer run finds nothing.",
+  "content_fingerprint": "db950e09a67991b0c9f9438cee97ed24d2992e31519f778775d05e9550b2103b"
+}

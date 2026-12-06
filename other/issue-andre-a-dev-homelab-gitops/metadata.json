@@ -1,0 +1,37 @@
+{
+  "name": "issue",
+  "repo": "Andre-A-Dev/homelab-gitops",
+  "path": ".claude/skills/issue/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/Andre-A-Dev/homelab-gitops",
+  "dir_name": "issue-andre-a-dev-homelab-gitops",
+  "downloaded_at": "2026-12-06T11:07:19.117443Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Andre-A-Dev",
+  "source_url": "https://github.com/Andre-A-Dev/homelab-gitops/blob/main/.claude/skills/issue/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Andre-A-Dev/homelab-gitops/blob/main/.claude/skills/issue/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Work the homelab backlog on the Gitea board. Without an argument, review the board (due dates, drift, stale cards) and propose what comes next; with an issue, check its real state and implement it; other text finds the issue first; \"next\" walks the In progress and Next columns with the user and resumes or starts one issue; \"add\" files a new issue, \"done\" closes one after a verified deploy, \"import\" turns the findings of a review note into issues."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "decision-record",
+  "repo": "5throck/co-hr",
+  "path": "skills/decision-record/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/5throck/co-hr",
+  "dir_name": "decision-record",
+  "downloaded_at": "2026-12-06T10:56:35.754676Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: documents=2, quality=2",
+    "score": 2,
+    "runner_up": "quality",
+    "runner_up_score": 2,
+    "signals": [
+      "docs",
+      "documentation"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "5throck",
+  "source_url": "https://github.com/5throck/co-hr/blob/main/skills/decision-record/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/5throck/co-hr/blob/main/skills/decision-record/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Decision record format for gate-moment rulings \u2014 Design Gate Row 0 determinations, escalations, and go/no-go calls captured as durable docs/decisions/DEC-YYYYMMDD-NN.md files with rule and evidence citations. Use when: a gate ruling must be written down as a DEC file, an escalation was resolved, or a go/no-go decision was reached (ADR-0061). Owns the DEC file format only; claim-to-source rows are the evidence-ledger skill."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "evidence-ledger",
+  "repo": "5throck/co-hr",
+  "path": "skills/evidence-ledger/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/5throck/co-hr",
+  "dir_name": "evidence-ledger",
+  "downloaded_at": "2026-12-06T10:56:35.308221Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: docs, documentation",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "docs",
+      "documentation"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "5throck",
+  "source_url": "https://github.com/5throck/co-hr/blob/main/skills/evidence-ledger/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/5throck/co-hr/blob/main/skills/evidence-ledger/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Fixed-column evidence ledger that traces every claim a decision depends on to a source, a reference, and a verification state. Use when: building or updating an evidence or citation ledger, adding or superseding a ledger row, or resolving a decision record's evidence_refs to ledger rows (ADR-0061). Owns the claim-to-source rows only; the ruling itself is the decision-record skill."
+}

@@ -1,0 +1,38 @@
+{
+  "name": "taint-trace",
+  "repo": "Arlyncito/senkaimon-reborn",
+  "path": ".agents_backup/skills/taint-trace/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/Arlyncito/senkaimon-reborn",
+  "dir_name": "taint-trace-arlyncito-senkaimon-reborn",
+  "downloaded_at": "2026-12-06T11:11:20.429663Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: analysis=2, bash=2",
+    "score": 2,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "analysis",
+      "analyze"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Arlyncito",
+  "source_url": "https://github.com/Arlyncito/senkaimon-reborn/blob/main/.agents_backup/skills/taint-trace/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Arlyncito/senkaimon-reborn/blob/main/.agents_backup/skills/taint-trace/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Improves taint-analysis coverage and precision by using Trailmark graphs to repair native source, sink, sanitizer, propagation, and type models, then runs an existing taint analyzer. Use when analysis misses flows, cannot resolve framework bindings, or produces false positives from imprecise models.",
+  "content_fingerprint": "abb84195d8514ae58829f6207cd76f9e656b2c90153ff59b09f2845d590ce4fd"
+}

@@ -1,0 +1,39 @@
+{
+  "name": "orchardcore-indexing",
+  "repo": "CrestApps/CrestApps.AgentSkills",
+  "path": "plugins/orchardcore/skills/orchardcore-indexing/SKILL.md",
+  "github_branch": "main",
+  "category": "data",
+  "source": "github.com/CrestApps/CrestApps.AgentSkills",
+  "dir_name": "orchardcore-indexing",
+  "downloaded_at": "2026-12-06T11:30:12.484998Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "data",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for data: data, analytics, database, pipeline",
+    "score": 4,
+    "runner_up": "devops",
+    "runner_up_score": 3,
+    "signals": [
+      "data",
+      "analytics",
+      "database",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "CrestApps",
+  "source_url": "https://github.com/CrestApps/CrestApps.AgentSkills/blob/main/plugins/orchardcore/skills/orchardcore-indexing/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/CrestApps/CrestApps.AgentSkills/blob/main/plugins/orchardcore/skills/orchardcore-indexing/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Skill for the Orchard Core indexing infrastructure. Covers how content items reach an index (immediate deferred indexing and the task log processed by the Indexing Worker), content part, field and document index handler contracts, DocumentIndex value types and DocumentIndexOptions, IIndexProfileManager for managing index profiles from code, custom indexing sources and provider keyed services, recipe and deployment steps for index management, obsolete provider-specific steps, reset and rebuild, IndexingPermissions and dynamic per-index permissions, and the indexing UI. Use this skill when requests mention Orchard Core Indexing, index profiles, Content Index Metadata, index handlers, or related troubleshooting. Strong matches include OrchardCore.Indexing, OrchardCore.Indexing.Worker, CreateOrUpdateIndexProfile, ResetIndex, RebuildIndex, IIndexManager, IDocumentIndexManager, IIndexNameProvider, IIndexProfileManager, ContentPartIndexHandler, ContentFieldIndexHandler, IndexingPermissions."
+}

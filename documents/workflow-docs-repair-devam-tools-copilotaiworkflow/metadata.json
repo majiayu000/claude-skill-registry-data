@@ -1,0 +1,37 @@
+{
+  "name": "workflow-docs-repair",
+  "repo": "DevAM-Tools/CopilotAIWorkflow",
+  "path": ".claude/skills/workflow-docs-repair/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/DevAM-Tools/CopilotAIWorkflow",
+  "dir_name": "workflow-docs-repair-devam-tools-copilotaiworkflow",
+  "downloaded_at": "2026-12-06T11:35:15.790610Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: doc, docs",
+    "score": 2,
+    "runner_up": "context-management",
+    "runner_up_score": 1,
+    "signals": [
+      "doc",
+      "docs"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "DevAM-Tools",
+  "source_url": "https://github.com/DevAM-Tools/CopilotAIWorkflow/blob/main/.claude/skills/workflow-docs-repair/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/DevAM-Tools/CopilotAIWorkflow/blob/main/.claude/skills/workflow-docs-repair/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Realign existing project docs and comments with code via a resumable docs-repair/ ledger and DRIFT cards. Use on /docs-repair or doc drift."
+}

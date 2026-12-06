@@ -1,0 +1,37 @@
+{
+  "name": "storeconnect-controllers",
+  "repo": "GetStoreConnect/ai",
+  "path": "providers/copilot/storeconnect/skills/storeconnect-controllers/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/GetStoreConnect/ai",
+  "dir_name": "storeconnect-controllers-getstoreconnect-ai-8",
+  "downloaded_at": "2026-12-06T11:54:36.197021Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: marketing=2, productivity=2",
+    "score": 2,
+    "runner_up": "productivity",
+    "runner_up_score": 2,
+    "signals": [
+      "content",
+      "brand"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "GetStoreConnect",
+  "source_url": "https://github.com/GetStoreConnect/ai/blob/main/providers/copilot/storeconnect/skills/storeconnect-controllers/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/GetStoreConnect/ai/blob/main/providers/copilot/storeconnect/skills/storeconnect-controllers/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Run server-side logic around a StoreConnect page request using Liquid controller templates \u2014 the before/after/final phases, the registered controller/action key rule, action tags (params, variables, redirect, respond, update, action, api), form-submission interception, and the safety rules for controller-driven writes. Use when storefront behavior must run on the server without Apex \u2014 access gating and redirects, capturing extra form fields, cart automation, injecting data for the render, or calling an external service during a render."
+}

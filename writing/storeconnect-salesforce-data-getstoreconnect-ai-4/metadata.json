@@ -1,0 +1,38 @@
+{
+  "name": "storeconnect-salesforce-data",
+  "repo": "GetStoreConnect/ai",
+  "path": "providers/cursor/storeconnect/skills/storeconnect-salesforce-data/SKILL.md",
+  "github_branch": "main",
+  "category": "writing",
+  "source": "github.com/GetStoreConnect/ai",
+  "dir_name": "storeconnect-salesforce-data-getstoreconnect-ai-4",
+  "downloaded_at": "2026-12-06T11:54:37.757037Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "writing",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for writing: writing, copy, article",
+    "score": 3,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "writing",
+      "copy",
+      "article"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "GetStoreConnect",
+  "source_url": "https://github.com/GetStoreConnect/ai/blob/main/providers/cursor/storeconnect/skills/storeconnect-salesforce-data/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/GetStoreConnect/ai/blob/main/providers/cursor/storeconnect/skills/storeconnect-salesforce-data/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Create, query, relate, and delete StoreConnect Salesforce records - stores, pages, content blocks, menus, articles, categories, themes, junction objects, Custom Data Mappings, offers (discounts, promotions, shipping rates), and merchant custom objects. Covers exact s_c__* object and field API names, required creation order, delete and cascade semantics, store scoping, and how a Salesforce field or custom object becomes visible to Liquid. Use when a task needs a record created or changed in Salesforce rather than in a theme file, when a Liquid template needs a custom Salesforce field or object it cannot currently see, or when you need a verified s_c__* API name."
+}

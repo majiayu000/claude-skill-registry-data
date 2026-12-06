@@ -1,0 +1,37 @@
+{
+  "name": "lattice-inverse-design",
+  "repo": "BaratiLab/mechanical-engineering-skills",
+  "path": "skills/lattice-inverse-design/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/BaratiLab/mechanical-engineering-skills",
+  "dir_name": "lattice-inverse-design",
+  "downloaded_at": "2026-12-06T11:16:41.368866Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-ml=2, bash=2",
+    "score": 2,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "model",
+      "training"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "BaratiLab",
+  "source_url": "https://github.com/BaratiLab/mechanical-engineering-skills/blob/main/skills/lattice-inverse-design/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/BaratiLab/mechanical-engineering-skills/blob/main/skills/lattice-inverse-design/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Design 3D-printable lattice unit cells for a target stiffness \u2014 TPMS and hybrid-TPMS implicit cells, printability checks (one connected solid, no sealed cavities, periodic), voxel homogenisation of the full 6x6 stiffness (checked against exact solutions), parametric inverse search, a GLU3D-style stiffness-conditioned 3D diffusion model with surrogate guidance, and watertight tiled STL export. Based on GLU3D (Barati Farimani Lab). Use when someone needs a lightweight infill, core, or architected material with given E/G (isotropic or anisotropic), wants to compare TPMS against strut lattices, or wants to train a generative lattice model on their own cells."
+}

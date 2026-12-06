@@ -1,0 +1,38 @@
+{
+  "name": "verify-completion",
+  "repo": "KhaledSaeed18/dotclaude",
+  "path": "skills/engineering/verify-completion/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/KhaledSaeed18/dotclaude",
+  "dir_name": "verify-completion",
+  "downloaded_at": "2026-12-06T12:20:27.243563Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build, compile",
+    "score": 3,
+    "runner_up": "testing",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build",
+      "compile"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "KhaledSaeed18",
+  "source_url": "https://github.com/KhaledSaeed18/dotclaude/blob/main/skills/engineering/verify-completion/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/KhaledSaeed18/dotclaude/blob/main/skills/engineering/verify-completion/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Gate every \"it works / it's fixed / tests pass / done\" claim behind fresh evidence. Run the actual verifying command, read its output, and only then state the result. Use before committing, opening a PR, marking a task complete, handing off to or trusting a subagent, or otherwise asserting that work succeeded."
+}

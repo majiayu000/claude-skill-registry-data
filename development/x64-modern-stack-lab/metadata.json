@@ -1,0 +1,40 @@
+{
+  "name": "x64-modern-stack-lab",
+  "repo": "ITlusions/ITL.Claude.PluginMarketplace",
+  "path": "plugins/security-labs-plugin/skills/x64-modern-stack-lab/SKILL.md",
+  "github_branch": "master",
+  "category": "development",
+  "source": "github.com/ITlusions/ITL.Claude.PluginMarketplace",
+  "dir_name": "x64-modern-stack-lab",
+  "downloaded_at": "2026-12-06T12:02:57.725443Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for development: code, build, software, compile",
+    "score": 4,
+    "runner_up": "product",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build",
+      "software",
+      "compile"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "ITlusions",
+  "source_url": "https://github.com/ITlusions/ITL.Claude.PluginMarketplace/blob/master/plugins/security-labs-plugin/skills/x64-modern-stack-lab/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/ITlusions/ITL.Claude.PluginMarketplace/blob/master/plugins/security-labs-plugin/skills/x64-modern-stack-lab/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Progressive lab track for stack overflows on a modern x86-64 Linux stack - checksec triage, 64-bit ret2win, NX with ret2libc, stack canaries, PIE and ASLR with an info leak, and awareness of CET/shadow stacks and hardening. Use when the user wants to practise or understand how stack exploitation works against 2026 default mitigations, asks about checksec, pwntools, RIP control on x86-64, pop rdi gadgets, canary leaks, PIE bypass concepts, or follows up on the x86-ret2win-lab skill. Educational and CTF use on self-built lab binaries only.",
+  "content_fingerprint": "db18d53845b9b4cec2c2e55f62f21b751308282d4e1e4b4f6285cfc77bac04eb"
+}

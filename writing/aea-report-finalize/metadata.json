@@ -1,0 +1,37 @@
+{
+  "name": "aea-report-finalize",
+  "repo": "AEADataEditor/replication-template",
+  "path": ".claude/skills/aea-report-finalize/SKILL.md",
+  "github_branch": "master",
+  "category": "writing",
+  "source": "github.com/AEADataEditor/replication-template",
+  "dir_name": "aea-report-finalize",
+  "downloaded_at": "2026-12-06T10:57:20.092171Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "writing",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for writing: writing, copy",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "writing",
+      "copy"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "AEADataEditor",
+  "source_url": "https://github.com/AEADataEditor/replication-template/blob/master/.claude/skills/aea-report-finalize/SKILL.md",
+  "license": "BSD-3-Clause",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/AEADataEditor/replication-template/blob/master/.claude/skills/aea-report-finalize/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when finishing an AEA Data Editor replication review \u2014 REPLICATION.md in an aearep-NNNN repo is filled out except SUMMARY and it's time to consolidate tags, verify the RA's findings, and draft the summary before the editor approves. Triggers on \"finalize this report\", \"write the summary\", \"run the editor pass\", \"run aea-parse-tags\", \"prepare this for approval\", or being asked to review/finish a REPLICATION.md."
+}

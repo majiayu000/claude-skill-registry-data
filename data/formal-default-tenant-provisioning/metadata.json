@@ -1,0 +1,38 @@
+{
+  "name": "formal-default-tenant-provisioning",
+  "repo": "AntelopeJS/dms",
+  "path": ".agents/skills/formal-default-tenant-provisioning/SKILL.md",
+  "github_branch": "main",
+  "category": "data",
+  "source": "github.com/AntelopeJS/dms",
+  "dir_name": "formal-default-tenant-provisioning",
+  "downloaded_at": "2026-12-06T11:09:01.928976Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "data",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for data: data, analytics, database",
+    "score": 3,
+    "runner_up": "devops",
+    "runner_up_score": 2,
+    "signals": [
+      "data",
+      "analytics",
+      "database"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "AntelopeJS",
+  "source_url": "https://github.com/AntelopeJS/dms/blob/main/.agents/skills/formal-default-tenant-provisioning/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/AntelopeJS/dms/blob/main/.agents/skills/formal-default-tenant-provisioning/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "TLA+ model of the `default` tenant's first-boot provisioning across replicas of @antelopejs/dms (the insert race on the tenant row, the `provisioningPending` marker and the renewed lease that elects one holder to run ProvisionTenant), checked with TLC. Use when a change touches a file in its coverage record, or when a change to the default tenant's creation, its provisioning lease or the TENANT_BEING_PROVISIONED contract needs proof that two replicas on one new database still end with one complete tenant."
+}

@@ -1,0 +1,38 @@
+{
+  "name": "doc-audit",
+  "repo": "CloudLandBeta/PowerRustCOBOL",
+  "path": ".claude/skills/doc-audit/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/CloudLandBeta/PowerRustCOBOL",
+  "dir_name": "doc-audit-cloudlandbeta-powerrustcobol",
+  "downloaded_at": "2026-12-06T11:27:07.324523Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: doc, docs, documentation",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "doc",
+      "docs",
+      "documentation"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "CloudLandBeta",
+  "source_url": "https://github.com/CloudLandBeta/PowerRustCOBOL/blob/main/.claude/skills/doc-audit/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/CloudLandBeta/PowerRustCOBOL/blob/main/.claude/skills/doc-audit/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Verify that PowerRustCOBOL's documentation matches the code \u2014 every \"supported\" claim traced to a runtime path, every \"not supported\" claim re-checked against what has since landed, every sample run, every number re-measured. Use when auditing a document, before publishing or translating one, when a claim looks doubtful, or whenever asked whether the docs reflect what is actually implemented. The claim-driven counterpart to /docsync, which is change-driven."
+}

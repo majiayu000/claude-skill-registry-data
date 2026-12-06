@@ -1,0 +1,38 @@
+{
+  "name": "orchardcore-seo",
+  "repo": "CrestApps/CrestApps.AgentSkills",
+  "path": "plugins/orchardcore/skills/orchardcore-seo/SKILL.md",
+  "github_branch": "main",
+  "category": "marketing",
+  "source": "github.com/CrestApps/CrestApps.AgentSkills",
+  "dir_name": "orchardcore-seo",
+  "downloaded_at": "2026-12-06T11:30:07.254937Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "marketing",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for marketing: seo, content, social",
+    "score": 3,
+    "runner_up": "ai-llm",
+    "runner_up_score": 1,
+    "signals": [
+      "seo",
+      "content",
+      "social"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "CrestApps",
+  "source_url": "https://github.com/CrestApps/CrestApps.AgentSkills/blob/main/plugins/orchardcore/skills/orchardcore-seo/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/CrestApps/CrestApps.AgentSkills/blob/main/plugins/orchardcore/skills/orchardcore-seo/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Skill for configuring SEO in Orchard Core. Covers SeoMetaPart for meta tags and social sharing, SeoMetaPartSettings, SeoAspect fallbacks, SocialMetaSettings site defaults, canonical URLs, absolute and CDN social image URLs, robots.txt with RobotsSettings and IRobotsProvider, the ManageSeoSettings permission, JSON-LD structured data, page titles, and SEO-friendly URL patterns, plus how sitemaps fit in. Use this skill when requests mention Orchard Core SEO, SeoMetaPart, meta descriptions, Open Graph, Twitter cards, Google schema, canonical URLs, robots.txt, or closely related Orchard Core implementation, setup, extension, or troubleshooting work. Strong matches include OrchardCore.Seo, OrchardCore.Seo.Models, SeoPermissions, SeoAspect, RobotsSettings, IRobotsProvider, OrchardCore.Sitemaps, and OrchardCore.Autoroute, plus migrations, recipes, and examples."
+}

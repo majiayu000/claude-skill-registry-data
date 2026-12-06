@@ -1,0 +1,38 @@
+{
+  "name": "project-review",
+  "repo": "5throck/co-hr",
+  "path": "skills/project-review/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/5throck/co-hr",
+  "dir_name": "project-review-5throck-co-hr",
+  "downloaded_at": "2026-12-06T10:56:34.424098Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: forensics=3, quality=3",
+    "score": 3,
+    "runner_up": "quality",
+    "runner_up_score": 3,
+    "signals": [
+      "incident",
+      "evidence",
+      "triage"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "5throck",
+  "source_url": "https://github.com/5throck/co-hr/blob/main/skills/project-review/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/5throck/co-hr/blob/main/skills/project-review/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Performs a comprehensive review of the current project: machine validator baseline first, then parallel specialist agents (scope-triageable: full / scoped / baseline-only). Auto-detects project type and agent roster, produces a prioritized, class-tagged findings report persisted to docs/reports/, and wires outcomes to the ticket backlog (deferred items, validator-hardening loop). Use when: user requests a full project review (\"/project-review\" or \"do a full project review\"); PM detects structural changes (3+ agent files modified, phase schema changes, workspace-schema.json modified, new variant added); QA escalation from auditor (audit.ts ERROR >= 3 or security Critical finding)."
+}

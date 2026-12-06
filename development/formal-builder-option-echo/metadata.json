@@ -1,0 +1,37 @@
+{
+  "name": "formal-builder-option-echo",
+  "repo": "AntelopeJS/dms",
+  "path": ".agents/skills/formal-builder-option-echo/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/AntelopeJS/dms",
+  "dir_name": "formal-builder-option-echo",
+  "downloaded_at": "2026-12-06T11:09:01.575323Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "AntelopeJS",
+  "source_url": "https://github.com/AntelopeJS/dms/blob/main/.agents/skills/formal-builder-option-echo/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/AntelopeJS/dms/blob/main/.agents/skills/formal-builder-option-echo/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Round-trip property check of the builder options of a page, a block and a category (GetPageStructure, ConfigurePage, SetPageBlocks, ConfigureCategory, ListCategories), generated with fast-check over the ways an author writes an option. Use when a change touches a file in its coverage record, or when a change to how the builder reads or writes page, category or block options needs proof that echoing what it read leaves the source as written."
+}

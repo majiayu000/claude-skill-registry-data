@@ -1,0 +1,37 @@
+{
+  "name": "orchardcore-workflows",
+  "repo": "CrestApps/CrestApps.AgentSkills",
+  "path": "plugins/orchardcore/skills/orchardcore-workflows/SKILL.md",
+  "github_branch": "main",
+  "category": "productivity",
+  "source": "github.com/CrestApps/CrestApps.AgentSkills",
+  "dir_name": "orchardcore-workflows",
+  "downloaded_at": "2026-12-06T11:30:14.159287Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "productivity",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for productivity: workflow, task",
+    "score": 2,
+    "runner_up": "bash",
+    "runner_up_score": 1,
+    "signals": [
+      "workflow",
+      "task"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "CrestApps",
+  "source_url": "https://github.com/CrestApps/CrestApps.AgentSkills/blob/main/plugins/orchardcore/skills/orchardcore-workflows/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/CrestApps/CrestApps.AgentSkills/blob/main/plugins/orchardcore/skills/orchardcore-workflows/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Skill for authoring Orchard Core 4.0 workflows and custom workflow activities. Covers the workflow designer, drafts, publishing and versions, typed variables and activity outputs, per-expression syntaxes (Literal, Liquid, JavaScript), branching, workflows as activities, real-time updates, the execution journal and retries, available data, script errors and execution limits, the WorkflowType recipe step, correlation and TriggerEventAsync, custom task and event activities, display drivers and the WorkflowExpressionEditor shape, permissions, trimming, and upgrading from 3.x or earlier 4.0 previews. Use this skill when requests mention Orchard Core Workflows, WorkflowType, workflow activities, the workflow designer, or workflow instances. Strong matches include IWorkflowManager, WorkflowExecutionContext, IWorkflowExpressionManager, WorkflowExpression, TaskActivity, EventActivity, ActivityDisplayDriver, AddActivity, IWorkflowTypeVersionStore, and WorkflowsPermissions."
+}

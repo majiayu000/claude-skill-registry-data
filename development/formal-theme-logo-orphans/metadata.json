@@ -1,0 +1,37 @@
+{
+  "name": "formal-theme-logo-orphans",
+  "repo": "AntelopeJS/dms",
+  "path": ".agents/skills/formal-theme-logo-orphans/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/AntelopeJS/dms",
+  "dir_name": "formal-theme-logo-orphans",
+  "downloaded_at": "2026-12-06T11:09:01.279371Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "AntelopeJS",
+  "source_url": "https://github.com/AntelopeJS/dms/blob/main/.agents/skills/formal-theme-logo-orphans/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/AntelopeJS/dms/blob/main/.agents/skills/formal-theme-logo-orphans/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Property check of the orphan cleanup of the builder theme save (SetTheme, orphanedAssets, reachableStrings, builtFileNames), generated with fast-check over the ways an app config can spell a logo path. Use when a change touches a file in its coverage record, or when a change to how the builder reads or deletes logo files needs proof that a save never deletes a file the app config can still produce."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "container-updates",
+  "repo": "Andre-A-Dev/homelab-gitops",
+  "path": ".claude/skills/container-updates/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/Andre-A-Dev/homelab-gitops",
+  "dir_name": "container-updates",
+  "downloaded_at": "2026-12-06T11:07:19.905182Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, data=2",
+    "score": 2,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Andre-A-Dev",
+  "source_url": "https://github.com/Andre-A-Dev/homelab-gitops/blob/main/.claude/skills/container-updates/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Andre-A-Dev/homelab-gitops/blob/main/.claude/skills/container-updates/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Review pending container image updates on Mnemosyne (digest updates, new tags beyond the pin, class C rebuilds), resolve old and new versions, read the release notes and produce an ordered update plan; afterwards verify the result. Read-only; the user runs the commands."
+}

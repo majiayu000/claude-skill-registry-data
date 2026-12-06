@@ -1,0 +1,37 @@
+{
+  "name": "aea-multi-agent-report-review",
+  "repo": "AEADataEditor/replication-template-development",
+  "path": ".claude/skills/aea-multi-agent-report-review/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/AEADataEditor/replication-template-development",
+  "dir_name": "aea-multi-agent-report-review-aeadataeditor-replication-template",
+  "downloaded_at": "2026-12-06T10:57:25.994540Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, orchestration=2",
+    "score": 2,
+    "runner_up": "orchestration",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "AEADataEditor",
+  "source_url": "https://github.com/AEADataEditor/replication-template-development/blob/master/.claude/skills/aea-multi-agent-report-review/SKILL.md",
+  "license": "BSD-3-Clause",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/AEADataEditor/replication-template-development/blob/master/.claude/skills/aea-multi-agent-report-review/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Orchestrates the AEA Data Editor finishing pass (aea-report-finalize) across several aearep-NNNN repos at once from their parent directory \u2014 readiness-gates each repo, dispatches one unattended background worker per ready repo, logs per-agent token usage, saves each worker's report, writes the decisions it could not make to a local AGENTS-FOLLOWUP.md per repo (updated after every answer) so the editor can resolve them interactively, there or in a per-repo session. Use this whenever the session is in a directory holding multiple aearep-* repos and the user wants to finalize, review, or \"run the editor pass\" on more than one of them \u2014 e.g. \"run aea-report-finalize on all these folders\", \"finalize these reports in parallel\", \"batch editor pass\", \"do the finishing pass on every aearep repo here\", \"review all pending replication reports\", even if they don't say \"parallel\" or \"agents\". For a single repo, use aea-report-finalize directly instead."
+}

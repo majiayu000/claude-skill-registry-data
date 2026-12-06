@@ -1,0 +1,38 @@
+{
+  "name": "orchardcore-security",
+  "repo": "CrestApps/CrestApps.AgentSkills",
+  "path": "plugins/orchardcore/skills/orchardcore-security/SKILL.md",
+  "github_branch": "main",
+  "category": "api",
+  "source": "github.com/CrestApps/CrestApps.AgentSkills",
+  "dir_name": "orchardcore-security",
+  "downloaded_at": "2026-12-06T11:30:12.635641Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "api",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for api: api, endpoint, openapi",
+    "score": 3,
+    "runner_up": "security",
+    "runner_up_score": 2,
+    "signals": [
+      "api",
+      "endpoint",
+      "openapi"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "CrestApps",
+  "source_url": "https://github.com/CrestApps/CrestApps.AgentSkills/blob/main/plugins/orchardcore/skills/orchardcore-security/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/CrestApps/CrestApps.AgentSkills/blob/main/plugins/orchardcore/skills/orchardcore-security/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Skill for configuring security and authorization in Orchard Core. Covers declaring permissions with LocalizationSource descriptions, PermissionTemplate dynamic permissions, permission providers and stereotypes, IAuthorizationService checks, content authorization handlers, security headers through SecuritySettings and the OrchardCore Security configuration section, the Api authentication scheme, RFC 9457 Problem Details API error responses, anti-forgery, and the 4.0 removal of obsolete permission members. Use this skill when requests mention Orchard Core Security, permissions, authorization, security headers, CSP, Permissions-Policy, the Api authentication scheme, Problem Details, 401 or 403 API responses, or closely related Orchard Core implementation or troubleshooting work. Strong matches include OrchardCore.Security, IPermissionProvider, Permission, PermissionTemplate, PermissionStereotype, LocalizationSource, ConfigureSecuritySettings, and OrchardCoreConstants.AuthenticationSchemes.Api."
+}
