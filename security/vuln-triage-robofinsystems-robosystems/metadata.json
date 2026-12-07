@@ -1,0 +1,38 @@
+{
+  "name": "vuln-triage",
+  "repo": "RoboFinSystems/robosystems",
+  "path": ".claude/skills/vuln-triage/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/RoboFinSystems/robosystems",
+  "dir_name": "vuln-triage-robofinsystems-robosystems",
+  "downloaded_at": "2026-12-07T07:21:39.411085Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: security, vulnerability, audit",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "security",
+      "vulnerability",
+      "audit"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "RoboFinSystems",
+  "source_url": "https://github.com/RoboFinSystems/robosystems/blob/main/.claude/skills/vuln-triage/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/RoboFinSystems/robosystems/blob/main/.claude/skills/vuln-triage/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Triage the vulnerability queue across the GitHub org and Vanta: Dependabot and code-scanning alerts, plus Vanta's vulnerability list and failing vulnerability-management tests (which carry the AWS Inspector host and container findings). Each item ends fixed, riding an open PR, waiting on the monthly AMI roll, or dismissed or deactivated with a reason, inside the Vanta SLA. Use for \"vuln triage\", \"dependabot alerts\", \"code scanning alerts\", \"security alerts\", \"what's due in Vanta\", \"vanta vulnerabilities\", or monthly."
+}

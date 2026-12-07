@@ -1,0 +1,37 @@
+{
+  "name": "guidance-retrospective",
+  "repo": "PathableAI-org/Pre-ETS",
+  "path": ".agents/skills/guidance-retrospective/SKILL.md",
+  "github_branch": "main",
+  "category": "productivity",
+  "source": "github.com/PathableAI-org/Pre-ETS",
+  "dir_name": "guidance-retrospective",
+  "downloaded_at": "2026-12-07T07:13:45.289388Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "productivity",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for productivity: task, memory",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "task",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "PathableAI-org",
+  "source_url": "https://github.com/PathableAI-org/Pre-ETS/blob/main/.agents/skills/guidance-retrospective/SKILL.md",
+  "license": "Unlicense",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/PathableAI-org/Pre-ETS/blob/main/.agents/skills/guidance-retrospective/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Read the Evidence sections of merged pull requests, Copilot and human review comments, and drift issues from recently merged Pre-ETS pull requests, find defect causes that recur across tasks, and file verified proposals to change the owning guidance as GitHub issues labelled guidance. Read-only on the repository. Use for the scheduled guidance retrospective or when a person asks for one."
+}

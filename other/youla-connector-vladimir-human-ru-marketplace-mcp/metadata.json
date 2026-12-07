@@ -1,0 +1,37 @@
+{
+  "name": "youla-connector",
+  "repo": "Vladimir-Human/ru-marketplace-mcp",
+  "path": "dsh/skills/youla-connector/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/Vladimir-Human/ru-marketplace-mcp",
+  "dir_name": "youla-connector-vladimir-human-ru-marketplace-mcp",
+  "downloaded_at": "2026-12-07T07:51:25.968384Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: api=2, productivity=2",
+    "score": 2,
+    "runner_up": "productivity",
+    "runner_up_score": 2,
+    "signals": [
+      "api",
+      "endpoint"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Vladimir-Human",
+  "source_url": "https://github.com/Vladimir-Human/ru-marketplace-mcp/blob/main/dsh/skills/youla-connector/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Vladimir-Human/ru-marketplace-mcp/blob/main/dsh/skills/youla-connector/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use this skill when the operator needs Youla.ru Russian classifieds data \u2014 search used or private listings, check item condition and active status on listing cards, or inspect delivery and safe-deal availability. Trigger on Russian queries like \"\u043d\u0430\u0439\u0434\u0438 \u043d\u0430 \u044e\u043b\u0435\", \"\u043e\u0431\u044a\u044f\u0432\u043b\u0435\u043d\u0438\u044f \u044e\u043b\u0430\", \"\u0446\u0435\u043d\u0430 \u043d\u0430 \u044e\u043b\u0435\", \"\u0431/\u0443 \u043d\u0430 \u044e\u043b\u0435\", or English mentions of Youla. Runs over anonymous HTTP with no browser or credentials required. Skip for non-Youla tasks."
+}

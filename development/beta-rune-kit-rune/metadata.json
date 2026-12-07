@@ -1,0 +1,37 @@
+{
+  "name": "beta",
+  "repo": "Rune-kit/rune",
+  "path": "compiler/__tests__/fixtures/golden/skills/beta/SKILL.md",
+  "github_branch": "master",
+  "category": "development",
+  "source": "github.com/Rune-kit/rune",
+  "dir_name": "beta-rune-kit-rune",
+  "downloaded_at": "2026-12-07T07:22:42.976416Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: build, compile",
+    "score": 2,
+    "runner_up": "ai-ml",
+    "runner_up_score": 1,
+    "signals": [
+      "build",
+      "compile"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Rune-kit",
+  "source_url": "https://github.com/Rune-kit/rune/blob/master/compiler/__tests__/fixtures/golden/skills/beta/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Rune-kit/rune/blob/master/compiler/__tests__/fixtures/golden/skills/beta/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Fixture skill beta. Listens for the alpha signal and links back to rune:alpha, so the golden build test covers reciprocal connection handling."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "index-refresh",
+  "repo": "MuratAkkus0/paperclip",
+  "path": "packages/plugins/plugin-llm-wiki/skills/index-refresh/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/MuratAkkus0/paperclip",
+  "dir_name": "index-refresh-muratakkus0-paperclip",
+  "downloaded_at": "2026-12-07T07:01:28.831447Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: productivity=2, quality=2",
+    "score": 2,
+    "runner_up": "quality",
+    "runner_up_score": 2,
+    "signals": [
+      "workflow",
+      "task"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "MuratAkkus0",
+  "source_url": "https://github.com/MuratAkkus0/paperclip/blob/main/packages/plugins/plugin-llm-wiki/skills/index-refresh/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/MuratAkkus0/paperclip/blob/main/packages/plugins/plugin-llm-wiki/skills/index-refresh/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when an LLM Wiki operation issue requests an index refresh. Rebuild `wiki/index.md` from the actual wiki tree, reconcile missing/deleted entries, and log counts without editing page bodies."
+}

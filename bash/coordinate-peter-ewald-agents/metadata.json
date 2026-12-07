@@ -1,0 +1,39 @@
+{
+  "name": "coordinate",
+  "repo": "Peter-Ewald/agents",
+  "path": ".claude/skills/coordinate/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/Peter-Ewald/agents",
+  "dir_name": "coordinate-peter-ewald-agents",
+  "downloaded_at": "2026-12-07T07:14:19.292904Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, shell, script",
+    "score": 3,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "bash",
+      "shell",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Peter-Ewald",
+  "source_url": "https://github.com/Peter-Ewald/agents/blob/main/.claude/skills/coordinate/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Peter-Ewald/agents/blob/main/.claude/skills/coordinate/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Runs the coordinator, the one long-lived session that starts approved batch waves from the coordination board in the background, relays their questions to the user, wakes parked waves and keeps plan statuses true, across all repos. Use when the user says \"coordinate\", \"start the coordinator\", \"run the ready waves\", or asks what the waves are doing.",
+  "content_fingerprint": "cfbb8fc2f6589f62b6fc1b6375025e700101e83cd4b82f892ec79ce8c09e4e18"
+}

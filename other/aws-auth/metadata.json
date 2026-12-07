@@ -1,0 +1,37 @@
+{
+  "name": "aws-auth",
+  "repo": "SDF-01/GloriousAgentSkills",
+  "path": "packs/domains/aws/skills/aws-auth/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/SDF-01/GloriousAgentSkills",
+  "dir_name": "aws-auth",
+  "downloaded_at": "2026-12-07T07:23:39.616912Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: context-management=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "context",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "SDF-01",
+  "source_url": "https://github.com/SDF-01/GloriousAgentSkills/blob/main/packs/domains/aws/skills/aws-auth/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/SDF-01/GloriousAgentSkills/blob/main/packs/domains/aws/skills/aws-auth/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Adds user authentication to web and mobile apps with Amazon Cognito (user pools and identity pools) and the AWS Amplify client auth libraries. Covers sign-up/sign-in flows and the login page (Cognito-hosted UI / managed login), MFA, password policies, OAuth 2.0 / OIDC flows (auth-code + PKCE, client credentials), social/SAML federation, tokens (ID/access/refresh, rotation, revocation, storage), Cognito Lambda triggers, identity pools (temp AWS creds), and gating API Gateway (or ALB) routes to signed-in users via Cognito/JWT authorizers. Applies when adding a login or sign-up page, configuring a user pool or app client, choosing user pool vs identity pool, wiring social/SAML, refreshing tokens, requiring sign-in on an API Gateway or ALB, or debugging redirect_uri/token/MFA/CORS/federation errors. Does NOT cover Amplify Gen2 backend definitions (defineAuth, npx ampx \u2192 aws-amplify), IAM/STS/Identity Center (\u2192 aws-iam), or API Gateway/Lambda resource config beyond the authorizer (\u2192 aws-serverless)."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "skill-archive",
+  "repo": "MAHDTech/agent-skills",
+  "path": "skills/authoring/skill-archive/SKILL.md",
+  "github_branch": "master",
+  "category": "bash",
+  "source": "github.com/MAHDTech/agent-skills",
+  "dir_name": "skill-archive",
+  "downloaded_at": "2026-12-07T06:48:17.824224Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, shell",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "bash",
+      "shell"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "MAHDTech",
+  "source_url": "https://github.com/MAHDTech/agent-skills/blob/master/skills/authoring/skill-archive/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/MAHDTech/agent-skills/blob/master/skills/authoring/skill-archive/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Retire a custom skill by archiving its files, preserving history, updating inbound references, and regenerating the catalog. Use only when the user explicitly requests archiving a skill."
+}

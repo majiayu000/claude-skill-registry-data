@@ -1,0 +1,38 @@
+{
+  "name": "add-rule",
+  "repo": "a-pavithraa/springboot-skills-marketplace",
+  "path": "plugins/springboot-architecture/skills/spring-boot-team-harness/assets/project-skills/add-rule/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/a-pavithraa/springboot-skills-marketplace",
+  "dir_name": "add-rule",
+  "downloaded_at": "2026-12-07T08:02:44.458539Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build, compile",
+    "score": 3,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build",
+      "compile"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "a-pavithraa",
+  "source_url": "https://github.com/a-pavithraa/springboot-skills-marketplace/blob/main/plugins/springboot-architecture/skills/spring-boot-team-harness/assets/project-skills/add-rule/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/a-pavithraa/springboot-skills-marketplace/blob/main/plugins/springboot-architecture/skills/spring-boot-team-harness/assets/project-skills/add-rule/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Turns a rule this project's code must keep (only one module may read a database, only one service may create an access proof, no controller may call a lookup that trusts its input) into an ArchUnit test the build enforces and the harness protects. Use when the user states such a rule, when a review finds a break of one, when a decision record says \"always\" or \"never\" about code, or when the user asks to find the rules the code relies on but nothing enforces."
+}

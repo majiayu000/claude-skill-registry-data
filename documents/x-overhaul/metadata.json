@@ -1,0 +1,38 @@
+{
+  "name": "x-overhaul",
+  "repo": "NBnet/btm",
+  "path": ".agents/skills/x-overhaul/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/NBnet/btm",
+  "dir_name": "x-overhaul",
+  "downloaded_at": "2026-12-07T07:01:58.168509Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: docs, markdown, documentation",
+    "score": 3,
+    "runner_up": "context-management",
+    "runner_up_score": 2,
+    "signals": [
+      "docs",
+      "markdown",
+      "documentation"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "NBnet",
+  "source_url": "https://github.com/NBnet/btm/blob/main/.agents/skills/x-overhaul/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/NBnet/btm/blob/main/.agents/skills/x-overhaul/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Run the documentation-reconcile, review, fix, and commit pipeline over one scope under a single ledger. Use only when the user explicitly invokes $x-overhaul; empty scope selects the latest commit and all selects the whole repository."
+}

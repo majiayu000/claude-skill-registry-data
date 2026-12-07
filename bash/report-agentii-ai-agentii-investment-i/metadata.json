@@ -1,0 +1,38 @@
+{
+  "name": "report",
+  "repo": "agentii-ai/agentii-investment-intelligence",
+  "path": "plugins/vertical-plugins/scenarios/skills/agentii/report/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/agentii-ai/agentii-investment-intelligence",
+  "dir_name": "report-agentii-ai-agentii-investment-i",
+  "downloaded_at": "2026-12-07T08:10:58.782825Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, script, cli",
+    "score": 3,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "bash",
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "agentii-ai",
+  "source_url": "https://github.com/agentii-ai/agentii-investment-intelligence/blob/main/plugins/vertical-plugins/scenarios/skills/agentii/report/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/agentii-ai/agentii-investment-intelligence/blob/main/plugins/vertical-plugins/scenarios/skills/agentii/report/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Professional report and deck generation (spec 072). The skill owns the LLM steps \u2014 outline, body, front matter \u2014 and calls the deterministic CLI (pack, validate, assemble, render, measure) for the rest. Produces a US-Letter portrait report and/or a 16:9 McKinsey-grade landscape deck from the same thesis evidence, following one of four report types (thematic, tracker, takeaways, market_share). `agentii.synthesize` is a deprecated alias for one release; `agentii.deck` is a thin alias for `--format deck`."
+}

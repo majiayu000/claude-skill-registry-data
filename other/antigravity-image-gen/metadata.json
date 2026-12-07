@@ -1,0 +1,37 @@
+{
+  "name": "antigravity-image-gen",
+  "repo": "MacHu-GWU/cookiecutter_pywf_kb_site_demo-project",
+  "path": ".agents/skills/antigravity-image-gen/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/MacHu-GWU/cookiecutter_pywf_kb_site_demo-project",
+  "dir_name": "antigravity-image-gen",
+  "downloaded_at": "2026-12-07T06:49:58.547952Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-llm=2, bash=2",
+    "score": 2,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "llm",
+      "prompt"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "MacHu-GWU",
+  "source_url": "https://github.com/MacHu-GWU/cookiecutter_pywf_kb_site_demo-project/blob/main/.agents/skills/antigravity-image-gen/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/MacHu-GWU/cookiecutter_pywf_kb_site_demo-project/blob/main/.agents/skills/antigravity-image-gen/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Quota-safe, context-isolated workflow for generating and iteratively editing images in Antigravity via the image-generator (Nano Banana 2 / gemini-3.1-flash-image) subagent. Enforces Model:'flash', one-shot no-self-retry calls, mandatory disk staging of every prompt and generated image under tmp/image-gen/, ImagePaths-based local refinement vs. full-prompt redraws, and main-session multimodal context isolation. Load whenever generating or editing any image."
+}

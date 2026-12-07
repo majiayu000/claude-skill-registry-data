@@ -1,0 +1,37 @@
+{
+  "name": "gh-takeover",
+  "repo": "MAHDTech/agent-skills",
+  "path": "skills/github/gh-takeover/SKILL.md",
+  "github_branch": "master",
+  "category": "security",
+  "source": "github.com/MAHDTech/agent-skills",
+  "dir_name": "gh-takeover",
+  "downloaded_at": "2026-12-07T06:48:08.571884Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: auth, audit",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "auth",
+      "audit"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "MAHDTech",
+  "source_url": "https://github.com/MAHDTech/agent-skills/blob/master/skills/github/gh-takeover/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/MAHDTech/agent-skills/blob/master/skills/github/gh-takeover/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Adopt and finish an inherited pull request, branch, or agent handoff while preserving contributor credit. Use only when the user explicitly asks to take over existing work."
+}

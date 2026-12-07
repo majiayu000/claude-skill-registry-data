@@ -1,0 +1,37 @@
+{
+  "name": "funpay-connector",
+  "repo": "Vladimir-Human/ru-marketplace-mcp",
+  "path": "skills/funpay-connector/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/Vladimir-Human/ru-marketplace-mcp",
+  "dir_name": "funpay-connector",
+  "downloaded_at": "2026-12-07T07:51:23.420977Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: gaming=2, productivity=2",
+    "score": 2,
+    "runner_up": "productivity",
+    "runner_up_score": 2,
+    "signals": [
+      "game",
+      "gaming"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Vladimir-Human",
+  "source_url": "https://github.com/Vladimir-Human/ru-marketplace-mcp/blob/main/skills/funpay-connector/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Vladimir-Human/ru-marketplace-mcp/blob/main/skills/funpay-connector/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use this skill when the operator needs FunPay.com digital and gaming C2C listings \u2014 game keys, gifts, subscriptions, accounts, offline activations or per-unit game currency. Trigger on \"funpay\", \"\u0444\u0430\u043d\u043f\u0435\u0439\", \"\u0444\u0430\u043d\u043f\u044d\u0439\", \"\u043a\u043b\u044e\u0447\u0438 \u043d\u0430 \u0444\u0430\u043d\u043f\u0435\u0439\", \"\u0446\u0435\u043d\u0430 \u043d\u0430 funpay\". Runs over anonymous HTTPS with no browser or credentials required. Skip for non-FunPay tasks."
+}

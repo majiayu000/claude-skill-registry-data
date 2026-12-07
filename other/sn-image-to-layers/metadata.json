@@ -1,0 +1,37 @@
+{
+  "name": "sn-image-to-layers",
+  "repo": "OpenSenseNova/SenseNova-Skills",
+  "path": "skills/sn-image-to-layers/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/OpenSenseNova/SenseNova-Skills",
+  "dir_name": "sn-image-to-layers",
+  "downloaded_at": "2026-12-07T07:10:02.864080Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, planning=2",
+    "score": 2,
+    "runner_up": "planning",
+    "runner_up_score": 2,
+    "signals": [
+      "shell",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "OpenSenseNova",
+  "source_url": "https://github.com/OpenSenseNova/SenseNova-Skills/blob/main/skills/sn-image-to-layers/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/OpenSenseNova/SenseNova-Skills/blob/main/skills/sn-image-to-layers/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when the user wants to split one image (poster, screenshot, single-page design) into independently editable layers, or needs occluded content rebuilt for later editing. Produces per-layer assets and a composite preview; an editable PPTX is an optional export delivered only when asked. Can also execute a layer plan the user already has. Uses only the host's own model and image tools, never an external API."
+}

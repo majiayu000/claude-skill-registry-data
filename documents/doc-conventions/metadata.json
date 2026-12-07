@@ -1,0 +1,41 @@
+{
+  "name": "doc-conventions",
+  "repo": "Peter-Ewald/agents",
+  "path": ".claude/skills/doc-conventions/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/Peter-Ewald/agents",
+  "dir_name": "doc-conventions",
+  "downloaded_at": "2026-12-07T07:14:19.793700Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for documents: doc, docs, word, markdown, documentation",
+    "score": 5,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "doc",
+      "docs",
+      "word",
+      "markdown",
+      "documentation"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Peter-Ewald",
+  "source_url": "https://github.com/Peter-Ewald/agents/blob/main/.claude/skills/doc-conventions/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Peter-Ewald/agents/blob/main/.claude/skills/doc-conventions/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Documentation conventions for this user's repos — terminology, glossary placement, README structure, and markdown/mermaid rendering rules. Auto-loads whenever a markdown file is being read or edited.",
+  "content_fingerprint": "5fdd97909f965b17590b60dc717b55c4b6d0c425bc6d452e0e45772ebac50d77"
+}

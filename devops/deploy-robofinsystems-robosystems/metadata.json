@@ -1,0 +1,38 @@
+{
+  "name": "deploy",
+  "repo": "RoboFinSystems/robosystems",
+  "path": ".claude/skills/deploy/SKILL.md",
+  "github_branch": "main",
+  "category": "devops",
+  "source": "github.com/RoboFinSystems/robosystems",
+  "dir_name": "deploy-robofinsystems-robosystems",
+  "downloaded_at": "2026-12-07T07:21:38.417352Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "devops",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for devops: deploy, infra, infrastructure",
+    "score": 3,
+    "runner_up": "design",
+    "runner_up_score": 2,
+    "signals": [
+      "deploy",
+      "infra",
+      "infrastructure"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "RoboFinSystems",
+  "source_url": "https://github.com/RoboFinSystems/robosystems/blob/main/.claude/skills/deploy/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/RoboFinSystems/robosystems/blob/main/.claude/skills/deploy/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Monitor a deployment run: pinpoint why it failed, drive a re-run to green, and verify health. Deploys run through GitHub Actions; this watches and diagnoses them. Started only by the user, because a re-run repeats a deploy's side effects."
+}

@@ -1,0 +1,38 @@
+{
+  "name": "devenv",
+  "repo": "MAHDTech/agent-skills",
+  "path": "skills/tooling/devenv/SKILL.md",
+  "github_branch": "master",
+  "category": "bash",
+  "source": "github.com/MAHDTech/agent-skills",
+  "dir_name": "devenv",
+  "downloaded_at": "2026-12-07T06:48:01.992050Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, shell, script",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "shell",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "MAHDTech",
+  "source_url": "https://github.com/MAHDTech/agent-skills/blob/master/skills/tooling/devenv/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/MAHDTech/agent-skills/blob/master/skills/tooling/devenv/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Manage shells, dependencies, SecretSpec, hooks, and tests in devenv projects. Use when a repository has devenv.nix or devenv.yaml, or when running devenv commands."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "gh-create-issue",
+  "repo": "MAHDTech/agent-skills",
+  "path": "skills/github/gh-create-issue/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/MAHDTech/agent-skills",
+  "dir_name": "gh-create-issue",
+  "downloaded_at": "2026-12-07T06:48:15.694079Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "MAHDTech",
+  "source_url": "https://github.com/MAHDTech/agent-skills/blob/master/skills/github/gh-create-issue/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/MAHDTech/agent-skills/blob/master/skills/github/gh-create-issue/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Create a structured GitHub issue from the current conversation with gh CLI. Use when asked to file an issue that preserves the problem, discussion, constraints, and agreed implementation plan."
+}

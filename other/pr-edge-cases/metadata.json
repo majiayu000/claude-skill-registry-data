@@ -1,0 +1,37 @@
+{
+  "name": "pr-edge-cases",
+  "repo": "MAHDTech/agent-skills",
+  "path": "skills/review/pr-edge-cases/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/MAHDTech/agent-skills",
+  "dir_name": "pr-edge-cases",
+  "downloaded_at": "2026-12-07T06:48:11.994074Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: context-management=2, data=2",
+    "score": 2,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "context",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "MAHDTech",
+  "source_url": "https://github.com/MAHDTech/agent-skills/blob/master/skills/review/pr-edge-cases/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/MAHDTech/agent-skills/blob/master/skills/review/pr-edge-cases/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Probe branch changes, uncommitted work, or specified files for logic errors, missing tests, boundary cases, races, and integration failures. Use to identify what could break before a merge, with file-line findings."
+}

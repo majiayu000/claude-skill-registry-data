@@ -1,0 +1,37 @@
+{
+  "name": "lemanapro-connector",
+  "repo": "Vladimir-Human/ru-marketplace-mcp",
+  "path": "dsh/skills/lemanapro-connector/SKILL.md",
+  "github_branch": "main",
+  "category": "quality",
+  "source": "github.com/Vladimir-Human/ru-marketplace-mcp",
+  "dir_name": "lemanapro-connector-vladimir-human-ru-marketplace-mcp",
+  "downloaded_at": "2026-12-07T07:51:31.090067Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "quality",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for quality: review, validate",
+    "score": 2,
+    "runner_up": "bash",
+    "runner_up_score": 1,
+    "signals": [
+      "review",
+      "validate"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Vladimir-Human",
+  "source_url": "https://github.com/Vladimir-Human/ru-marketplace-mcp/blob/main/dsh/skills/lemanapro-connector/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Vladimir-Human/ru-marketplace-mcp/blob/main/dsh/skills/lemanapro-connector/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use this skill when the operator needs DIY, building materials, tools, flooring, or renovation prices and specs from Lemana PRO (ex-Leroy Merlin, lemanapro.ru). Trigger on \"\u043b\u0435\u043c\u0430\u043d\u0430 \u043f\u0440\u043e\", \"\u043b\u0435\u0440\u0443\u0430\", \"lemanapro\", \"leroy merlin\", \"\u0446\u0435\u043d\u0430 \u0432 \u043b\u0435\u043c\u0430\u043d\u0430 \u043f\u0440\u043e\". Always needs the operator's Chrome over CDP (QRATOR). Skip for non-DIY categories."
+}

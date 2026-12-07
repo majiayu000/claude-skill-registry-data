@@ -1,0 +1,39 @@
+{
+  "name": "blog-intake",
+  "repo": "MacHu-GWU/cookiecutter_pywf_kb_site_demo-project",
+  "path": ".agents/skills/blog-intake/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/MacHu-GWU/cookiecutter_pywf_kb_site_demo-project",
+  "dir_name": "blog-intake",
+  "downloaded_at": "2026-12-07T06:49:55.285399Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for documents: doc, pdf, word, markdown",
+    "score": 4,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "doc",
+      "pdf",
+      "word",
+      "markdown"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "MacHu-GWU",
+  "source_url": "https://github.com/MacHu-GWU/cookiecutter_pywf_kb_site_demo-project/blob/main/.agents/skills/blog-intake/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/MacHu-GWU/cookiecutter_pywf_kb_site_demo-project/blob/main/.agents/skills/blog-intake/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Collect source material for a knowledge base document: fetch web articles, PDFs, YouTube or other video subtitles, or files and text the author drops in, and save each as a Markdown file with metadata under the document's resources/ (excluded from the site build). Use when the author gives a URL or file and says \u6536\u8fdb\u6765, intake, \u5b58\u4e00\u4e0b\u8fd9\u4e2a\u7d20\u6750, \u628a\u8fd9\u4e2a\u89c6\u9891/\u6587\u7ae0\u4e0b\u8f7d\u4e0b\u6765, for a knowledge base document."
+}

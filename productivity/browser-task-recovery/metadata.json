@@ -1,0 +1,38 @@
+{
+  "name": "browser-task-recovery",
+  "repo": "LydiaTools/browser-agent-blueprint",
+  "path": "skills/browser-task-recovery/SKILL.md",
+  "github_branch": "main",
+  "category": "productivity",
+  "source": "github.com/LydiaTools/browser-agent-blueprint",
+  "dir_name": "browser-task-recovery",
+  "downloaded_at": "2026-12-07T06:47:29.485245Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "productivity",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for productivity: workflow, task, memory",
+    "score": 3,
+    "runner_up": "integration",
+    "runner_up_score": 2,
+    "signals": [
+      "workflow",
+      "task",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "LydiaTools",
+  "source_url": "https://github.com/LydiaTools/browser-agent-blueprint/blob/main/skills/browser-task-recovery/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/LydiaTools/browser-agent-blueprint/blob/main/skills/browser-task-recovery/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Resume interrupted browser tasks and reconcile uncertain form or content submissions with saved-state readback, bounded retries and checkpoints. Use when a browser write times out, its outcome is unclear, or a paused task must continue without replaying completed work."
+}

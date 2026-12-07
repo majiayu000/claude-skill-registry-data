@@ -1,0 +1,38 @@
+{
+  "name": "x-commit",
+  "repo": "TTstack/TTstack",
+  "path": ".agents/skills/x-commit/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/TTstack/TTstack",
+  "dir_name": "x-commit-ttstack-ttstack",
+  "downloaded_at": "2026-12-07T07:36:42.285812Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: documents=3, quality=3",
+    "score": 3,
+    "runner_up": "quality",
+    "runner_up_score": 3,
+    "signals": [
+      "docs",
+      "markdown",
+      "documentation"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "TTstack",
+  "source_url": "https://github.com/TTstack/TTstack/blob/master/.agents/skills/x-commit/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/TTstack/TTstack/blob/master/.agents/skills/x-commit/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Validate intended worktree changes and create atomic local commits. Use only when the user explicitly invokes $x-commit."
+}

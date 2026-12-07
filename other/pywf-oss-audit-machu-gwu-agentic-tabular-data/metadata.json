@@ -1,0 +1,37 @@
+{
+  "name": "pywf-oss-audit",
+  "repo": "MacHu-GWU/agentic_tabular_data_onboarding_demo-project",
+  "path": ".claude/skills/pywf-oss-audit/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/MacHu-GWU/agentic_tabular_data_onboarding_demo-project",
+  "dir_name": "pywf-oss-audit-machu-gwu-agentic-tabular-data",
+  "downloaded_at": "2026-12-07T06:49:47.611357Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, documents=2",
+    "score": 2,
+    "runner_up": "documents",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "MacHu-GWU",
+  "source_url": "https://github.com/MacHu-GWU/agentic_tabular_data_onboarding_demo-project/blob/main/.claude/skills/pywf-oss-audit/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/MacHu-GWU/agentic_tabular_data_onboarding_demo-project/blob/main/.claude/skills/pywf-oss-audit/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Audit a pywf open-source Python library against the template conventions (Python versions, dependencies, lint, code style, public API, test layout, docs, changelog) and report each deviation with the skill that fixes it, changing no source file. Use when the user asks to check, audit, or review a repo, or to bring an older repo up to the current template."
+}

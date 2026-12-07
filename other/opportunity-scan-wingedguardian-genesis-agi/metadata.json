@@ -1,0 +1,37 @@
+{
+  "name": "opportunity-scan",
+  "repo": "WingedGuardian/GENesis-AGI",
+  "path": ".claude/skills/opportunity-scan/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/WingedGuardian/GENesis-AGI",
+  "dir_name": "opportunity-scan-wingedguardian-genesis-agi",
+  "downloaded_at": "2026-12-07T07:55:13.887933Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, documents=2",
+    "score": 2,
+    "runner_up": "documents",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "WingedGuardian",
+  "source_url": "https://github.com/WingedGuardian/GENesis-AGI/blob/main/.claude/skills/opportunity-scan/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/WingedGuardian/GENesis-AGI/blob/main/.claude/skills/opportunity-scan/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Scan how you actually work with your coding agent and surface what to encode next. Point it at ONE run's artifacts to find what would have prevented a specific failure (the reactive loop \u2014 'that went wrong, what should change in the AI layer?'), or at a window of session logs to find recurring patterns worth building (the proactive scan). Agent-agnostic. Outputs a shape-only HTML report. Use to evolve your system from real usage."
+}

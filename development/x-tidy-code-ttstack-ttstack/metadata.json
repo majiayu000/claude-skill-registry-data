@@ -1,0 +1,38 @@
+{
+  "name": "x-tidy-code",
+  "repo": "TTstack/TTstack",
+  "path": ".agents/skills/x-tidy-code/SKILL.md",
+  "github_branch": "master",
+  "category": "development",
+  "source": "github.com/TTstack/TTstack",
+  "dir_name": "x-tidy-code-ttstack-ttstack",
+  "downloaded_at": "2026-12-07T07:36:43.269921Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build, refactor",
+    "score": 3,
+    "runner_up": "documents",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build",
+      "refactor"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "TTstack",
+  "source_url": "https://github.com/TTstack/TTstack/blob/master/.agents/skills/x-tidy-code/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/TTstack/TTstack/blob/master/.agents/skills/x-tidy-code/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Find duplicated and redundant code, extract it to the shared layer that already owns it, and simplify the result without changing behavior. Use only when the user explicitly invokes $x-tidy-code."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "kns-connector",
+  "repo": "Vladimir-Human/ru-marketplace-mcp",
+  "path": "dsh/skills/kns-connector/SKILL.md",
+  "github_branch": "main",
+  "category": "workflow",
+  "source": "github.com/Vladimir-Human/ru-marketplace-mcp",
+  "dir_name": "kns-connector-vladimir-human-ru-marketplace-mcp",
+  "downloaded_at": "2026-12-07T07:51:24.141774Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "workflow",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for workflow: workflow, process",
+    "score": 2,
+    "runner_up": "ai-ml",
+    "runner_up_score": 1,
+    "signals": [
+      "workflow",
+      "process"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Vladimir-Human",
+  "source_url": "https://github.com/Vladimir-Human/ru-marketplace-mcp/blob/main/dsh/skills/kns-connector/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Vladimir-Human/ru-marketplace-mcp/blob/main/dsh/skills/kns-connector/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use this skill when the operator needs prices, stock or product details from KNS (kns.ru), a Moscow PC hardware and office equipment discounter. Trigger on Russian queries like \"\u0446\u0435\u043d\u0430 \u0432 KNS\", \"\u043d\u0430\u0439\u0434\u0438 \u043d\u0430 kns.ru\", \"\u043a\u043e\u043c\u043f\u043b\u0435\u043a\u0442\u0443\u044e\u0449\u0438\u0435 \u0432 \u041a\u041d\u0421\", \"\u043f\u0440\u043e\u0446\u0435\u0441\u0441\u043e\u0440 \u0432 KNS\", or English equivalents for KNS hardware pricing. Skip for general consumer goods outside PC and office electronics."
+}

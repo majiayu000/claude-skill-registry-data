@@ -1,0 +1,37 @@
+{
+  "name": "pr",
+  "repo": "Oscar-97/VIVA-Benchmark-Data-Analysis",
+  "path": ".claude/skills/pr/SKILL.md",
+  "github_branch": "main",
+  "category": "quality",
+  "source": "github.com/Oscar-97/VIVA-Benchmark-Data-Analysis",
+  "dir_name": "pr-oscar-97-viva-benchmark-data-",
+  "downloaded_at": "2026-12-07T07:11:10.050127Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "quality",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for quality: lint, review",
+    "score": 2,
+    "runner_up": "ai-ml",
+    "runner_up_score": 1,
+    "signals": [
+      "lint",
+      "review"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Oscar-97",
+  "source_url": "https://github.com/Oscar-97/VIVA-Benchmark-Data-Analysis/blob/main/.claude/skills/pr/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Oscar-97/VIVA-Benchmark-Data-Analysis/blob/main/.claude/skills/pr/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Run the checks, push the current branch and open a draft pull request against main using the repo's PR template. Use only when the user asks to open a PR."
+}

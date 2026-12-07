@@ -1,0 +1,36 @@
+{
+  "name": "dixy-connector",
+  "repo": "Vladimir-Human/ru-marketplace-mcp",
+  "path": "skills/dixy-connector/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/Vladimir-Human/ru-marketplace-mcp",
+  "dir_name": "dixy-connector",
+  "downloaded_at": "2026-12-07T07:51:21.408956Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "top category bash scored 1, below minimum score 2",
+    "score": 1,
+    "runner_up": "data",
+    "runner_up_score": 1,
+    "signals": [
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Vladimir-Human",
+  "source_url": "https://github.com/Vladimir-Human/ru-marketplace-mcp/blob/main/skills/dixy-connector/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Vladimir-Human/ru-marketplace-mcp/blob/main/skills/dixy-connector/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use this skill when the operator needs Dixy (dixy.ru) grocery catalog data \u2014 search or product cards. Trigger on \"\u0434\u0438\u043a\u0441\u0438\", \"dixy\", \"dixy.ru\", \"\u0434\u0438\u043a\u0441\u0438 \u0446\u0435\u043d\u044b\", \"\u0434\u0438\u043a\u0441\u0438 \u043f\u0440\u043e\u0434\u0443\u043a\u0442\u044b\". Always needs the operator's Chrome over CDP (Qrator). Skip for non-Dixy tasks."
+}
