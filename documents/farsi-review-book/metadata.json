@@ -1,0 +1,38 @@
+{
+  "name": "farsi-review-book",
+  "repo": "elinsoft-ltd/ReadTheStupidText",
+  "path": ".claude/skills/farsi-review-book/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/elinsoft-ltd/ReadTheStupidText",
+  "dir_name": "farsi-review-book",
+  "downloaded_at": "2026-12-08T11:26:39.179304Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: doc, docs, word",
+    "score": 3,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "doc",
+      "docs",
+      "word"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "elinsoft-ltd",
+  "source_url": "https://github.com/elinsoft-ltd/ReadTheStupidText/blob/main/.claude/skills/farsi-review-book/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/elinsoft-ltd/ReadTheStupidText/blob/main/.claude/skills/farsi-review-book/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Run the Farsi pronunciation review for one Dino Reader book (Slice 154) - build its review page with every word the user already answered in earlier books prefilled, offer spoken alternatives for sound words the piper-fa voice drops, re-record on request, and when the user says done, write the book's hidden \"how to read\" table, bump, build and merge. Use when the user says \"next Farsi book\", \"review <book> in Farsi\", \"done\" on a Farsi review page, or works on Slice 154. Run it through the `farsi-review` agent, never from the main thread."
+}

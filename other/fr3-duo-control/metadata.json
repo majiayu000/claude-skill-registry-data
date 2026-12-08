@@ -1,0 +1,37 @@
+{
+  "name": "fr3-duo-control",
+  "repo": "eust-w/open-robotics-plugin",
+  "path": "skills/fr3-duo-control/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/eust-w/open-robotics-plugin",
+  "dir_name": "fr3-duo-control",
+  "downloaded_at": "2026-12-08T11:32:48.047863Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, productivity=2",
+    "score": 2,
+    "runner_up": "productivity",
+    "runner_up_score": 2,
+    "signals": [
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "eust-w",
+  "source_url": "https://github.com/eust-w/open-robotics-plugin/blob/main/skills/fr3-duo-control/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/eust-w/open-robotics-plugin/blob/main/skills/fr3-duo-control/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Franka Duo robot only (Franka Research 3 / FR3 Duo dual-arm cell with Robotiq 2F-85 grippers, ZED Mini and RealSense D405 cameras). Brings up, homes, and controls it via pylibfranka on hardware or in MuJoCo sim. Use only when the user names Franka Duo, FR3 Duo, or fr3_duo."
+}

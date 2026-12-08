@@ -1,0 +1,38 @@
+{
+  "name": "mujoco-playground-rl",
+  "repo": "eust-w/open-robotics-plugin",
+  "path": "skills/mujoco-playground-rl/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/eust-w/open-robotics-plugin",
+  "dir_name": "mujoco-playground-rl",
+  "downloaded_at": "2026-12-08T11:32:50.178117Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=3, development=3",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 3,
+    "signals": [
+      "bash",
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "eust-w",
+  "source_url": "https://github.com/eust-w/open-robotics-plugin/blob/main/skills/mujoco-playground-rl/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/eust-w/open-robotics-plugin/blob/main/skills/mujoco-playground-rl/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Authors, inspects in Studio, audits, trains, monitors in TensorBoard, and deploys GPU-accelerated locomotion, dexterous, and vision RL tasks on MuJoCo Playground and Menagerie robots with PyTorch/Warp reaf-sim flat_scene and RSL-RL. Use when creating a MuJoCo Playground RL environment, tuning visual domain randomization, diagnosing RSL-RL TensorBoard curves, or deploying RL checkpoints. Don't use for non-RL controllers (use mujoco-playground) or non-MuJoCo RL."
+}

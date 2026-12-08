@@ -1,0 +1,37 @@
+{
+  "name": "walker-pose-keypoints",
+  "repo": "carla-simulator/carla-agentic-tools",
+  "path": "skills/python-api/walker-pose-keypoints/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/carla-simulator/carla-agentic-tools",
+  "dir_name": "walker-pose-keypoints",
+  "downloaded_at": "2026-12-08T10:46:49.732187Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "carla-simulator",
+  "source_url": "https://github.com/carla-simulator/carla-agentic-tools/blob/main/skills/python-api/walker-pose-keypoints/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/carla-simulator/carla-agentic-tools/blob/main/skills/python-api/walker-pose-keypoints/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Reads a pedestrian's skeleton on a running CARLA server \u2014 every bone's name and world or actor-relative transform \u2014 and projects it into a camera as 2D keypoints, writing one JSON per frame (bone, world position, pixel, in-image flag) and an annotated PNG with the skeleton drawn on it, for pose-estimation datasets; also draws the skeleton in the world, and poses a walker by hand (set_bones, blend between the pose and the animation, freeze the current animation frame, release back to the animation). Use when the user asks for \"pedestrian keypoints\", \"2D skeleton annotations\", \"human pose ground truth\", \"list the walker's bones\", \"make the pedestrian raise its arms\", or \"freeze the pedestrian mid-stride\"."
+}

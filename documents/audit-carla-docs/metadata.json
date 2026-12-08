@@ -1,0 +1,39 @@
+{
+  "name": "audit-carla-docs",
+  "repo": "carla-simulator/carla-agentic-tools",
+  "path": "skills/docs/audit-carla-docs/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/carla-simulator/carla-agentic-tools",
+  "dir_name": "audit-carla-docs",
+  "downloaded_at": "2026-12-08T10:46:45.936355Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for documents: doc, docs, markdown, documentation",
+    "score": 4,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "doc",
+      "docs",
+      "markdown",
+      "documentation"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "carla-simulator",
+  "source_url": "https://github.com/carla-simulator/carla-agentic-tools/blob/main/skills/docs/audit-carla-docs/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/carla-simulator/carla-agentic-tools/blob/main/skills/docs/audit-carla-docs/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Finds undocumented and rotting documentation in a CARLA checkout \u2014 unreleased features, Python bindings missing from the API reference, documented API that no longer exists, sensors and catalogue actors missing from their reference pages, broken links, and pages unreachable from the nav. Static only, no build or server. Use when the user asks to \"audit the docs\", \"find undocumented features\", \"what needs documenting\", or is preparing a release or a new default branch."
+}

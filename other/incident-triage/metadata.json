@@ -1,0 +1,37 @@
+{
+  "name": "incident-triage",
+  "repo": "arnadu/magi_v3",
+  "path": "packages/skills/incident-triage/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/arnadu/magi_v3",
+  "dir_name": "incident-triage",
+  "downloaded_at": "2026-12-08T10:22:32.825872Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-llm=2, forensics=2",
+    "score": 2,
+    "runner_up": "forensics",
+    "runner_up_score": 2,
+    "signals": [
+      "llm",
+      "prompt"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "arnadu",
+  "source_url": "https://github.com/arnadu/magi_v3/blob/main/packages/skills/incident-triage/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/arnadu/magi_v3/blob/main/packages/skills/incident-triage/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "How to investigate each category of system-generated anomaly (limit\nbreaches, agent crashes/timeouts, LLM errors, failed background jobs,\nfailed scheduled deliveries, unclean restarts, mission resume failures,\nand the resource-oversight categories \u2014 disk, spend, machine upgrades,\nOOM) \u2014 what to check first, and which action tier it falls into. Shared by\nthe mission copilot and the control-plane copilot; each has a different\nvantage point on the same categories, noted per section below."
+}

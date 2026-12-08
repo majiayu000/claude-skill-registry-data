@@ -1,0 +1,37 @@
+{
+  "name": "build-carla-ue58-docker",
+  "repo": "carla-simulator/carla-agentic-tools",
+  "path": "skills/ue58/build-carla-ue58-docker/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/carla-simulator/carla-agentic-tools",
+  "dir_name": "build-carla-ue58-docker",
+  "downloaded_at": "2026-12-08T10:46:47.610768Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "carla-simulator",
+  "source_url": "https://github.com/carla-simulator/carla-agentic-tools/blob/main/skills/ue58/build-carla-ue58-docker/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/carla-simulator/carla-agentic-tools/blob/main/skills/ue58/build-carla-ue58-docker/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Builds and runs CARLA UE 5.8 in Docker \u2014 the release image from a Linux package (folder or Carla-*-Linux-Shipping.tar.gz) run headless with the NVIDIA runtime or CDI, its matching Python wheel copied out to the host, several servers on separate ports or GPUs; and the development image from Util/Docker (build.sh, run.sh --dev) that builds CARLA inside an Ubuntu 22.04 container with the engine and checkout bind-mounted. Use when the user asks to \"run CARLA in Docker\", \"build the CARLA docker image\", \"containerise the server\", \"run CARLA headless on a server/cluster\", \"use the dev container\" or \"build CARLA in Docker\"."
+}

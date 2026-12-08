@@ -1,0 +1,37 @@
+{
+  "name": "alert-triage",
+  "repo": "arnadu/magi_v3",
+  "path": "config/teams/magi-dev/skills/alert-triage/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/arnadu/magi_v3",
+  "dir_name": "alert-triage",
+  "downloaded_at": "2026-12-08T10:22:36.974220Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: dev, code",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "dev",
+      "code"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "arnadu",
+  "source_url": "https://github.com/arnadu/magi_v3/blob/main/config/teams/magi-dev/skills/alert-triage/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/arnadu/magi_v3/blob/main/config/teams/magi-dev/skills/alert-triage/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Triage the repository's open code-scanning alerts and re-review the watched guards through the review pipeline, then verify what survived and record it; Dependabot alerts are set against the lockfile by code. Covers scheduling the hourly job, steering its order, reading a run, verifying findings, and watching the pipeline's own errors. For the agents allowed to read security alerts."
+}

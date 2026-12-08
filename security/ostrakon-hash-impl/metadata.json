@@ -1,0 +1,38 @@
+{
+  "name": "ostrakon-hash-impl",
+  "repo": "barum/ostrakon",
+  "path": ".claude/skills/ostrakon-hash-impl/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/barum/ostrakon",
+  "dir_name": "ostrakon-hash-impl",
+  "downloaded_at": "2026-12-08T10:31:09.941302Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: auth, crypto, audit",
+    "score": 3,
+    "runner_up": "ai-ml",
+    "runner_up_score": 1,
+    "signals": [
+      "auth",
+      "crypto",
+      "audit"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "barum",
+  "source_url": "https://github.com/barum/ostrakon/blob/main/.claude/skills/ostrakon-hash-impl/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/barum/ostrakon/blob/main/.claude/skills/ostrakon-hash-impl/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "This skill should be used when the user wants to \"add an OstrakonHash feature\", \"port OstrakonHash across languages\", \"change the OstrakonHash wire format\", \"add a new OstrakonHash variant\", \"update OstrakonHash encoders/decoders\", \"regenerate OstrakonHash benchmarks\", \"fix an OstrakonHash cross-language mismatch\", \"audit OstrakonHash invariants\", \"modify SHAKE-256 handling in OstrakonHash\", or any request that touches the OstrakonHash 73-byte layout, SHAKE-256 digest behavior, variant byte 0x03, Base64URL/Crockford encodings, or the polyglot reference implementations under ostrakon-hash/."
+}

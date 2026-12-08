@@ -1,0 +1,38 @@
+{
+  "name": "session-finder",
+  "repo": "dvwinck/capybara-toolbox",
+  "path": "plugins/session-finder/skills/session-finder/SKILL.md",
+  "github_branch": "master",
+  "category": "bash",
+  "source": "github.com/dvwinck/capybara-toolbox",
+  "dir_name": "session-finder-dvwinck-capybara-toolbox",
+  "downloaded_at": "2026-12-08T11:23:12.899204Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, shell, script",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "shell",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "dvwinck",
+  "source_url": "https://github.com/dvwinck/capybara-toolbox/blob/master/plugins/session-finder/skills/session-finder/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/dvwinck/capybara-toolbox/blob/master/plugins/session-finder/skills/session-finder/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Finds a past Claude Code session, in any project, by words from its conversation and an approximate date, and gives the command that resumes it; also installs the session-finder terminal browser. Local transcripts only, no network. Use when the user asks which session talked about something or touched something, for example \"acha a sessao onde falamos de X\", \"qual sessao mexeu no CPI semana passada\", \"em que sessao eu fiz a migracao de integracoes\", \"find the session where we discussed X\", \"which session changed the CPI last week\", \"install the session browser\". Triggers - /session-finder or /session-finder:session-finder."
+}

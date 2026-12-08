@@ -1,0 +1,38 @@
+{
+  "name": "firecrawl",
+  "repo": "esoteria-hq/atlas",
+  "path": "skills/firecrawl/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/esoteria-hq/atlas",
+  "dir_name": "firecrawl-esoteria-hq-atlas",
+  "downloaded_at": "2026-12-08T11:31:53.674759Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=3, security=3",
+    "score": 3,
+    "runner_up": "security",
+    "runner_up_score": 3,
+    "signals": [
+      "dev",
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "esoteria-hq",
+  "source_url": "https://github.com/esoteria-hq/atlas/blob/main/skills/firecrawl/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/esoteria-hq/atlas/blob/main/skills/firecrawl/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Scrape, crawl, map, download or interact with web pages via the Firecrawl CLI, when the user asks for Firecrawl's command-line tool by name. Atlas can't run the CLI yet: research a site through the connected Firecrawl API (the using-firecrawl skill) and search the web with Atlas's own tools. Do NOT trigger for local file operations, git commands, deployments, or code editing tasks."
+}

@@ -1,0 +1,38 @@
+{
+  "name": "iteration",
+  "repo": "eust-w/open-robotics-plugin",
+  "path": "skills/iteration/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/eust-w/open-robotics-plugin",
+  "dir_name": "iteration",
+  "downloaded_at": "2026-12-08T11:32:45.822964Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, software, debug",
+    "score": 3,
+    "runner_up": "productivity",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "software",
+      "debug"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "eust-w",
+  "source_url": "https://github.com/eust-w/open-robotics-plugin/blob/main/skills/iteration/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/eust-w/open-robotics-plugin/blob/main/skills/iteration/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Staged execution and video-based debugging workflow for physical or MuJoCo simulated robots: splitting a robot manipulation task into stages, testing each stage with one script, reviewing rollout videos, and verifying physical completion after release and settle. Use only when writing code that makes a physical or simulated robot act and move. Don't use for non-robotics software engineering, UI/WebGL testing, or general scripting."
+}

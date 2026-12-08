@@ -1,0 +1,37 @@
+{
+  "name": "short-seller-report-triage",
+  "repo": "firecrawl/skills",
+  "path": "skills/alexandria/short-seller-report-triage/SKILL.md",
+  "github_branch": "main",
+  "category": "forensics",
+  "source": "github.com/firecrawl/skills",
+  "dir_name": "short-seller-report-triage",
+  "downloaded_at": "2026-12-08T11:40:04.910753Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "forensics",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for forensics: evidence, triage",
+    "score": 2,
+    "runner_up": "ai-llm",
+    "runner_up_score": 1,
+    "signals": [
+      "evidence",
+      "triage"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "firecrawl",
+  "source_url": "https://github.com/firecrawl/skills/blob/main/skills/alexandria/short-seller-report-triage/SKILL.md",
+  "license": "ISC",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/firecrawl/skills/blob/main/skills/alexandria/short-seller-report-triage/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when a short seller publishes a report on a stock you own or cover and you need a view before the next open. Breaks the report into checkable claims and tests each against filings, insider trades, federal dockets and the reported numbers, producing a claim-by-claim scorecard and the questions to put to management."
+}

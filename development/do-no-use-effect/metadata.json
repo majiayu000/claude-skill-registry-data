@@ -1,0 +1,40 @@
+{
+  "name": "do-no-use-effect",
+  "repo": "edheltzel/Do-Skills",
+  "path": "skills/project/frontend/do-no-use-effect/SKILL.md",
+  "github_branch": "master",
+  "category": "development",
+  "source": "github.com/edheltzel/Do-Skills",
+  "dir_name": "do-no-use-effect",
+  "downloaded_at": "2026-12-08T11:25:50.120460Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for development: code, framework, build, refactor",
+    "score": 4,
+    "runner_up": "design",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "framework",
+      "build",
+      "refactor"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "edheltzel",
+  "source_url": "https://github.com/edheltzel/Do-Skills/blob/master/skills/project/frontend/do-no-use-effect/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/edheltzel/Do-Skills/blob/master/skills/project/frontend/do-no-use-effect/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Prevent unnecessary React `useEffect` usage by steering code toward derived state, event handlers, memoization, `key`-based resets, `useSyncExternalStore`, and framework or query-library data APIs. Use when writing or reviewing React/Next.js components, refactoring effect-heavy code, or when a change introduces `useEffect`, `useLayoutEffect`, or dependency-array churn. Triggers on: \"avoid useEffect\", \"remove useEffect\", \"you might not need an effect\", \"effect dependencies\", \"derived state\", \"React side effects\".",
+  "content_fingerprint": "39206ffbe2ef96647a59d6d230a5abf835e0df44f60fdbf61dbb27a405bc6348"
+}

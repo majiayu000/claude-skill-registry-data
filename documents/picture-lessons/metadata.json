@@ -1,0 +1,37 @@
+{
+  "name": "picture-lessons",
+  "repo": "elinsoft-ltd/ReadTheStupidText",
+  "path": ".claude/skills/picture-lessons/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/elinsoft-ltd/ReadTheStupidText",
+  "dir_name": "picture-lessons",
+  "downloaded_at": "2026-12-08T11:26:38.377395Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: docs, word",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "docs",
+      "word"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "elinsoft-ltd",
+  "source_url": "https://github.com/elinsoft-ltd/ReadTheStupidText/blob/main/.claude/skills/picture-lessons/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/elinsoft-ltd/ReadTheStupidText/blob/main/.claude/skills/picture-lessons/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Every two weeks, learn from Gemini's picture mistakes in the Dino picture log - read every new picture try, group the failures by kind, pair each kind with the prompt wording that later passed, rewrite gemini-lessons.md and fix the illustrator's prompt templates and check list where the fix is clear, ship it as a docs PR that merges on its own, and leave a short note on a board card. Run by the scheduled task from tools/dino/picture-lessons/install-task.ps1 through the picture-lessons agent, or by hand on \"run the picture lessons\", \"what did Gemini get wrong\", \"update the Gemini lessons\". Slice 497."
+}

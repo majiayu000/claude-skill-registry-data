@@ -1,0 +1,38 @@
+{
+  "name": "ostrakon-seal-impl",
+  "repo": "barum/ostrakon",
+  "path": ".claude/skills/ostrakon-seal-impl/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/barum/ostrakon",
+  "dir_name": "ostrakon-seal-impl",
+  "downloaded_at": "2026-12-08T10:31:10.174854Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: security, auth, audit",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "security",
+      "auth",
+      "audit"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "barum",
+  "source_url": "https://github.com/barum/ostrakon/blob/main/.claude/skills/ostrakon-seal-impl/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/barum/ostrakon/blob/main/.claude/skills/ostrakon-seal-impl/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "This skill should be used when the user wants to \"add an OstrakonSeal feature\", \"port OstrakonSeal across languages\", \"change the OstrakonSeal wire format\", \"add an OstrakonSeal suite\", \"modify ML-KEM-1024 binding\", \"port the hybrid suite 0x06 to a new language\", \"update OstrakonSeal encoders/decoders\", \"regenerate OstrakonSeal benchmarks\", \"fix an OstrakonSeal cross-language mismatch\", \"audit OstrakonSeal invariants\", \"add an AEAD construction to OstrakonSeal\", \"add a seal encrypt vector\", \"touch the seal encrypt judge\", \"run the constant-time evidence\", \"work on the OstrakonSeal v2 draft\", \"review the side-channel disclaimer\", or any request that touches the OstrakonSeal 16-byte header, variant byte 0x04, suite bytes (0x01 / 0x02 / 0x06), ML-KEM-1024 + AES-256-GCM + UtC commit construction, X25519 hybrid combiner, the decapsulator contract, the encrypt op and judge, tools/ct/memcheck.sh, SPEC-v2.md, or polyglot reference implementations under ostrakon-seal/."
+}

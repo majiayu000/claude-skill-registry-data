@@ -1,0 +1,38 @@
+{
+  "name": "invertedai-traffic",
+  "repo": "carla-simulator/carla-agentic-tools",
+  "path": "skills/python-api/invertedai-traffic/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/carla-simulator/carla-agentic-tools",
+  "dir_name": "invertedai-traffic",
+  "downloaded_at": "2026-12-08T10:46:48.209174Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, shell, script",
+    "score": 3,
+    "runner_up": "ai-ml",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "shell",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "carla-simulator",
+  "source_url": "https://github.com/carla-simulator/carla-agentic-tools/blob/main/skills/python-api/invertedai-traffic/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/carla-simulator/carla-agentic-tools/blob/main/skills/python-api/invertedai-traffic/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Populates a running CARLA server with Inverted AI traffic \u2014 NPC vehicles driven by Inverted AI's learned, real-data driving model over its API instead of the rule-based Traffic Manager. Sets up the API key in a git-ignored .env and the SDK in its own venv, verifies the key, runs a compact co-simulation loop (N cars around a point, traffic lights synced by position, optional CARLA recording), or the full shipped invertedai_traffic.py example (walkers, IAI log and birdview GIF). Use when the user asks for \"Inverted AI\", \"IAI\", \"realistic/learned/human-like traffic\", \"NPCs driven by Inverted AI\", or to compare TM traffic with Inverted AI."
+}

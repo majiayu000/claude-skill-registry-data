@@ -1,0 +1,37 @@
+{
+  "name": "install-carla-content-pack",
+  "repo": "carla-simulator/carla-agentic-tools",
+  "path": "skills/ue58/install-carla-content-pack/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/carla-simulator/carla-agentic-tools",
+  "dir_name": "install-carla-content-pack",
+  "downloaded_at": "2026-12-08T10:46:49.160950Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "carla-simulator",
+  "source_url": "https://github.com/carla-simulator/carla-agentic-tools/blob/main/skills/ue58/install-carla-content-pack/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/carla-simulator/carla-agentic-tools/blob/main/skills/ue58/install-carla-content-pack/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Installs a CARLA content pack tarball into a CARLA UE 5.8 package (CarlaUnreal/Packs/), after checking that it fits that package \u2014 base release, engine, other installed packs that ship the same town, disk \u2014 and lists, replaces or removes installed packs. Also covers loading packs from outside the package with -carla-packs and CARLA_PACKS. Use when the user asks to \"install a content pack\", \"add this pack to CARLA\", \"carla-pack install\", \"which packs are installed\", \"remove/update a pack\", or a pack's maps or blueprints do not appear after installing."
+}

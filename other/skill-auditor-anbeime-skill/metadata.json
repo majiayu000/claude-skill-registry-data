@@ -1,0 +1,39 @@
+{
+  "name": "skill-auditor",
+  "repo": "anbeime/skill",
+  "path": "skills/skill-auditor/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/anbeime/skill",
+  "dir_name": "skill-auditor-anbeime-skill",
+  "downloaded_at": "2026-12-08T10:15:18.620730Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-llm=2, security=2",
+    "score": 2,
+    "runner_up": "security",
+    "runner_up_score": 2,
+    "signals": [
+      "llm",
+      "prompt"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:list"
+    }
+  },
+  "author": "anbeime",
+  "source_url": "https://github.com/anbeime/skill/blob/main/skills/skill-auditor/SKILL.md",
+  "license": "CC-BY-NC-4.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/anbeime/skill/blob/main/skills/skill-auditor/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "给智能体做治理：扫描 Agent/Skill 资产库，四阶段清点、相似度去重、许可证与溯源质检、红黄蓝分级整改，输出带真实证据的体检报告与整改清单。纯本地静态分析、零外部 LLM 调用。",
+  "content_fingerprint": "93b29ba8d00836aba2165b38b9c97b554f306faf086e4f882707a43195261a47"
+}

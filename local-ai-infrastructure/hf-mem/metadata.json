@@ -1,0 +1,38 @@
+{
+  "name": "hf-mem",
+  "repo": "beginwithu/agent-skills",
+  "path": "skills/hf-mem/SKILL.md",
+  "github_branch": "main",
+  "category": "local-ai-infrastructure",
+  "source": "github.com/beginwithu/agent-skills",
+  "dir_name": "hf-mem",
+  "downloaded_at": "2026-12-08T10:32:00.260561Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "local-ai-infrastructure",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for local-ai-infrastructure: llama-cpp, gguf, vllm",
+    "score": 3,
+    "runner_up": "context-management",
+    "runner_up_score": 2,
+    "signals": [
+      "llama-cpp",
+      "gguf",
+      "vllm"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "beginwithu",
+  "source_url": "https://github.com/beginwithu/agent-skills/blob/main/skills/hf-mem/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/beginwithu/agent-skills/blob/main/skills/hf-mem/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Estimate the GPU memory needed to run a Hugging Face model (weights, KV cache and inference overhead) and whether it fits on given GPUs, without downloading it. Use when asked how much VRAM a model needs, whether it fits on a GPU, the longest context that fits, or which GGUF quantization to pick."
+}

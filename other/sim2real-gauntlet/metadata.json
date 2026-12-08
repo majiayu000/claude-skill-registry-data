@@ -1,0 +1,37 @@
+{
+  "name": "sim2real-gauntlet",
+  "repo": "eust-w/open-robotics-plugin",
+  "path": "skills/sim2real-gauntlet/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/eust-w/open-robotics-plugin",
+  "dir_name": "sim2real-gauntlet",
+  "downloaded_at": "2026-12-08T11:32:49.201367Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-ml=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "model",
+      "training"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "eust-w",
+  "source_url": "https://github.com/eust-w/open-robotics-plugin/blob/main/skills/sim2real-gauntlet/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/eust-w/open-robotics-plugin/blob/main/skills/sim2real-gauntlet/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Verifies a robot manipulation controller in MuJoCo simulation (robosim_gauntlet) across perturbation tiers T0-T4 with .mcap logging, physical safety grading, and paired Common Random Numbers before real-robot deployment. Use only when verifying, hill-climbing, or debugging a MuJoCo robot manipulation controller, auditing a task scene/goal predicate, or forking a failed episode. Don't use for RL training (use mujoco-playground-rl) or non-robotics tasks."
+}

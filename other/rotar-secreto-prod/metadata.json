@@ -1,0 +1,37 @@
+{
+  "name": "rotar-secreto-prod",
+  "repo": "bryan-basg/samd-starter-kit",
+  "path": ".claude/skills/rotar-secreto-prod/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/bryan-basg/samd-starter-kit",
+  "dir_name": "rotar-secreto-prod",
+  "downloaded_at": "2026-12-08T10:41:15.186805Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: api=2, bash=2",
+    "score": 2,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "api",
+      "endpoint"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "bryan-basg",
+  "source_url": "https://github.com/bryan-basg/samd-starter-kit/blob/main/.claude/skills/rotar-secreto-prod/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/bryan-basg/samd-starter-kit/blob/main/.claude/skills/rotar-secreto-prod/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Rota un secreto/llave en producci\u00f3n ({{CLOUD_STACK}} \u2192 consumidor \u2192 redeploy \u2192 verificar); para una llave de cifrado de datos sensibles incluye promover la llave nueva y re-cifrar el backlog. \u00dasala cuando el usuario pida rotar, renovar o \"cambiar\" un secreto/API key/llave de cifrado que ya vive en el gestor de secretos de producci\u00f3n, cuando un secreto qued\u00f3 expuesto en una salida de agente o log, o cuando toque endurecer un cron/scheduler que hoy usa un secreto compartido en texto plano."
+}

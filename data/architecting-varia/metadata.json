@@ -1,0 +1,40 @@
+{
+  "name": "architecting-varia",
+  "repo": "fenago/varia",
+  "path": ".claude/skills/architecting-varia/SKILL.md",
+  "github_branch": "main",
+  "category": "data",
+  "source": "github.com/fenago/varia",
+  "dir_name": "architecting-varia",
+  "downloaded_at": "2026-12-08T11:38:33.653615Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "data",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for data: data, analytics, database, pipeline",
+    "score": 4,
+    "runner_up": "ai-llm",
+    "runner_up_score": 3,
+    "signals": [
+      "data",
+      "analytics",
+      "database",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "fenago",
+  "source_url": "https://github.com/fenago/varia/blob/main/.claude/skills/architecting-varia/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/fenago/varia/blob/main/.claude/skills/architecting-varia/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Explains VARIA's architecture as built (static browser app with thin Netlify Edge Functions holding the site's keys, one localStorage workspace, demo vs live mode) and the target three layers (Assessment Engine via Canvas LTI 1.3, AI Services, Data Pipeline), with build-vs-buy rules, phasing and when a small backend is justified. Use for architecture questions, tech-stack or hosting choices, Canvas or server proposals, scaling, or any change that would touch the browser-only decision.",
+  "content_fingerprint": "4eb80af1be6bb427f7a460332ad4e46958e7386932c970c99269bc6914b90ef5"
+}

@@ -1,0 +1,40 @@
+{
+  "name": "apify-api-to-server-actor",
+  "repo": "apify/agent-skills",
+  "path": "skills/apify-api-to-server-actor/SKILL.md",
+  "github_branch": "main",
+  "category": "api",
+  "source": "github.com/apify/agent-skills",
+  "dir_name": "apify-api-to-server-actor",
+  "downloaded_at": "2026-12-08T10:19:32.993457Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "api",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for api: api, sdk, endpoint, openapi",
+    "score": 4,
+    "runner_up": "bash",
+    "runner_up_score": 3,
+    "signals": [
+      "api",
+      "sdk",
+      "endpoint",
+      "openapi"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "apify",
+  "source_url": "https://github.com/apify/agent-skills/blob/main/skills/apify-api-to-server-actor/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/apify/agent-skills/blob/main/skills/apify-api-to-server-actor/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Turn an existing HTTP API into an Apify Server Actor that works as a thin, pay-per-call wrapper around it, so a company can sell its API on Apify Store as a distribution channel. Reads the API's endpoints (OpenAPI spec or docs) and its pricing page, maps the upstream price of each call to Apify pay-per-event events, and produces a tested Actor project with per-request charging, endpoint schema, README, pricing file and a launch plan. Use whenever someone wants to wrap, proxy, resell, list or publish a third-party or partner API (REST, SaaS, data or AI API) as an Apify Actor, Server Actor or Standby Actor, asks how to price API calls with Actor events or match an API's pricing on Apify, or wants to bring a partner's product to Apify Store, even if they do not say \"Server Actor\". Not for scrapers or other Actors (use apify-actor-development), and not for wrapping an MCP server (use the ts-mcp-proxy or python-mcp-proxy template).",
+  "content_fingerprint": "0b77baedaea09d0190d4e85f065a9dd58543aba4035a64bb6c55855938dc888b"
+}

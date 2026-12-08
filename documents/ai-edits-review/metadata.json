@@ -1,0 +1,38 @@
+{
+  "name": "ai-edits-review",
+  "repo": "frapplive/Frapp",
+  "path": ".claude/skills/ai-edits-review/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/frapplive/Frapp",
+  "dir_name": "ai-edits-review",
+  "downloaded_at": "2026-12-08T11:43:45.716463Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: doc, docs, word",
+    "score": 3,
+    "runner_up": "ai-llm",
+    "runner_up_score": 2,
+    "signals": [
+      "doc",
+      "docs",
+      "word"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "frapplive",
+  "source_url": "https://github.com/frapplive/Frapp/blob/main/.claude/skills/ai-edits-review/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/frapplive/Frapp/blob/main/.claude/skills/ai-edits-review/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Run the AI edits review phase of the weekly Board Sweep: read what people changed, kept and dismissed in Frapp Intelligence's suggestions over the last week (the ai_suggestion_changes record on staging and production, codes only), find the suggestions Frapp keeps getting wrong, and file or refresh one issue per pattern with the eval case and prompt fix it needs. Use when the Board Sweep reaches this phase, or when asked how Frapp is learning from people's edits."
+}

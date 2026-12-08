@@ -1,0 +1,37 @@
+{
+  "name": "create-carla-content-pack",
+  "repo": "carla-simulator/carla-agentic-tools",
+  "path": "skills/ue58/create-carla-content-pack/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/carla-simulator/carla-agentic-tools",
+  "dir_name": "create-carla-content-pack",
+  "downloaded_at": "2026-12-08T10:46:48.978473Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "carla-simulator",
+  "source_url": "https://github.com/carla-simulator/carla-agentic-tools/blob/main/skills/ue58/create-carla-content-pack/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/carla-simulator/carla-agentic-tools/blob/main/skills/ue58/create-carla-content-pack/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Builds a CARLA content pack on a UE 5.8 ue58-dev source build \u2014 a tarball of maps, props, vehicles, walkers or blueprints cooked as DLC against one CARLA package, which installs into that package without repackaging it. Covers packs of existing towns the package leaves out (carla-pack create), packs of your own content (init, author or import FBX meshes into the pack, add catalogs and sidecars, build), choosing the right base release, and checking the tarball before shipping it. Use when the user asks to \"make a content pack\", \"pack these towns\", \"build a pack with my props/vehicles/map\", \"carla-pack create/build\", \"ship extra maps for a CARLA package\", or a pack build fails."
+}

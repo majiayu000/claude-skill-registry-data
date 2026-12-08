@@ -1,0 +1,37 @@
+{
+  "name": "ostrakon-conformance",
+  "repo": "barum/ostrakon",
+  "path": ".claude/skills/ostrakon-conformance/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/barum/ostrakon",
+  "dir_name": "ostrakon-conformance",
+  "downloaded_at": "2026-12-08T10:31:10.708299Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, productivity=2",
+    "score": 2,
+    "runner_up": "productivity",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "debug"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "barum",
+  "source_url": "https://github.com/barum/ostrakon/blob/main/.claude/skills/ostrakon-conformance/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/barum/ostrakon/blob/main/.claude/skills/ostrakon-conformance/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "This skill should be used when the user wants to \"run the conformance harness\", \"regenerate KAT vectors\", \"add a new conformance test\", \"debug a cross-language mismatch\", \"fix a failing conformance runner\", \"skip a language in conformance\", \"update conformance for a new variant\", \"add a hybrid_*.json vector\", \"flip a language to hybrid-supported\", \"add a seal encrypt record\", \"pin an upstream (ACVP / Wycheproof) vector\", \"run the canaries\", or any task that touches tools/conformance/, the per-language runners, or the JSON KAT vectors under ostrakon-id/conformance/vectors/, ostrakon-hash/conformance/vectors/, and ostrakon-seal/conformance/vectors/."
+}

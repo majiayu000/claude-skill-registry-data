@@ -1,0 +1,38 @@
+{
+  "name": "warm-scout",
+  "repo": "broomva/skills",
+  "path": "skills/publishing/warm-scout/SKILL.md",
+  "github_branch": "main",
+  "category": "quality",
+  "source": "github.com/broomva/skills",
+  "dir_name": "warm-scout",
+  "downloaded_at": "2026-12-08T10:40:21.922795Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "quality",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for quality: quality, lint, review",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "quality",
+      "lint",
+      "review"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "broomva",
+  "source_url": "https://github.com/broomva/skills/blob/main/skills/publishing/warm-scout/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/broomva/skills/blob/main/skills/publishing/warm-scout/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Human-paced multi-platform account warming, style scouting, comment-mining, and /checkit compounding loop driven through Interceptor in an isolated background window. Replaces prose-only warming rules with a tested deterministic gate (`scripts/warm_scout.py`, exit 0 allow / 1 refuse / 2 error) that enforces an flock-serialized mutex lock, verified account identity, exact-item owner approval receipts for active writes, transactional graduated daily caps, qualifying passive-watch floor, anti-slop/anti-promo/humanizer comment linting with concrete observed evidence, unsearched `feed_purity` telemetry per platform and surface, 20-168h comment visibility canaries, and PII-stripped demand-signal handoffs into `content-flow` and the knowledge graph (`kg`). USE WHEN: warming a creator account on YouTube/Instagram/TikTok, running a scheduled warming + style-scouting tick, checking feed niche purity or comment canaries, extracting anonymized comment-mined episode ideas, or running the weekly compounding synthesis across skills, Maestro flows, and KG entities. NOT FOR: publishing/uploading videos or DMs (use `reel-loop` / `content-flow` `cf-release` with byte-bound owner approval), neutral outlier scraping for `reels.tsv` (use `cf-scout.sense` in a non-publishing session), or Moltbook/X loops (use `social-intelligence`)."
+}

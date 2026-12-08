@@ -1,0 +1,37 @@
+{
+  "name": "code-review",
+  "repo": "arnadu/magi_v3",
+  "path": "config/teams/magi-dev/skills/code-review/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/arnadu/magi_v3",
+  "dir_name": "code-review-arnadu-magi-v3",
+  "downloaded_at": "2026-12-08T10:22:36.204771Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, quality=2",
+    "score": 2,
+    "runner_up": "quality",
+    "runner_up_score": 2,
+    "signals": [
+      "dev",
+      "code"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "arnadu",
+  "source_url": "https://github.com/arnadu/magi_v3/blob/main/config/teams/magi-dev/skills/code-review/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/arnadu/magi_v3/blob/main/config/teams/magi-dev/skills/code-review/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Per-change review of the commits since your cursor \u2014 confirm CI was green, then judge what tools can't (correctness, failure handling, design, data-model integrity, tests, operability, performance) against the quality model, with labelled, refuted findings and a hand-off block."
+}

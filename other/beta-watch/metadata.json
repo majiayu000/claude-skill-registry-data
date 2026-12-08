@@ -1,0 +1,38 @@
+{
+  "name": "beta-watch",
+  "repo": "frapplive/Frapp",
+  "path": ".claude/skills/beta-watch/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/frapplive/Frapp",
+  "dir_name": "beta-watch",
+  "downloaded_at": "2026-12-08T11:43:42.542424Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: data=3, platform=3",
+    "score": 3,
+    "runner_up": "platform",
+    "runner_up_score": 3,
+    "signals": [
+      "data",
+      "sql",
+      "database"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "frapplive",
+  "source_url": "https://github.com/frapplive/Frapp/blob/main/.claude/skills/beta-watch/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/frapplive/Frapp/blob/main/.claude/skills/beta-watch/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Run the Beta Watch routine (1 of 3): once a day, read what beta testers and production hit since the last run (Sentry production and staging issues, TestFlight feedback and crashes, Google Play crashes and ANRs, store reviews, the team's own Development channel in Frapp, slow database queries, and repeated per-item requests), file or update one GitHub issue per real problem or team idea, and tell the owner only when something new needs him. Use when the scheduled \"Beta Watch\" routine fires, or when asked for a beta-health, crash-and-feedback or development-channel sweep."
+}

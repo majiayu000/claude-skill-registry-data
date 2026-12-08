@@ -1,0 +1,39 @@
+{
+  "name": "migracion-manual-db",
+  "repo": "bryan-basg/samd-starter-kit",
+  "path": ".claude/skills/migracion-manual-db/SKILL.md",
+  "github_branch": "main",
+  "category": "data",
+  "source": "github.com/bryan-basg/samd-starter-kit",
+  "dir_name": "migracion-manual-db",
+  "downloaded_at": "2026-12-08T10:41:15.353006Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "data",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for data: data, sql, database, pipeline",
+    "score": 4,
+    "runner_up": "devops",
+    "runner_up_score": 2,
+    "signals": [
+      "data",
+      "sql",
+      "database",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "bryan-basg",
+  "source_url": "https://github.com/bryan-basg/samd-starter-kit/blob/main/.claude/skills/migracion-manual-db/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/bryan-basg/samd-starter-kit/blob/main/.claude/skills/migracion-manual-db/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Aplica una migraci\u00f3n de esquema MANUAL contra la base de datos de producci\u00f3n desde local (t\u00fanel/proxy al motor gestionado + driver s\u00edncrono + comando de migraci\u00f3n). \u00dasala cuando haya que correr un paso de migraci\u00f3n diferido, una recuperaci\u00f3n, o una rotaci\u00f3n de claves/re-cifrado de datos sensibles fuera del deploy autom\u00e1tico \u2014 nunca como reemplazo del flujo normal de migraci\u00f3n en el pipeline."
+}

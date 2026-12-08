@@ -1,0 +1,38 @@
+{
+  "name": "encore-v1-run",
+  "repo": "encoredev/skills-v1",
+  "path": "encore/run/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/encoredev/skills-v1",
+  "dir_name": "run-encoredev-skills-v1",
+  "downloaded_at": "2026-12-08T11:28:19.062519Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: data=3, development=3",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 3,
+    "signals": [
+      "data",
+      "sql",
+      "database"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "encoredev",
+  "source_url": "https://github.com/encoredev/skills-v1/blob/main/encore/run/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/encoredev/skills-v1/blob/main/encore/run/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Encore v1 - Run an Encore.ts or Encore.go app locally. Covers `encore check` to start the app, call endpoints, and stop it in one command, running `encore run` in the background so it doesn't block the shell, the local development dashboard, and fixing startup errors."
+}

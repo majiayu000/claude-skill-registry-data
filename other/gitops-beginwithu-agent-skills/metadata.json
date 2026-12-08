@@ -1,0 +1,38 @@
+{
+  "name": "gitops",
+  "repo": "beginwithu/agent-skills",
+  "path": "skills/gitops/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/beginwithu/agent-skills",
+  "dir_name": "gitops-beginwithu-agent-skills",
+  "downloaded_at": "2026-12-08T10:31:56.951731Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=3, devops=3",
+    "score": 3,
+    "runner_up": "devops",
+    "runner_up_score": 3,
+    "signals": [
+      "dev",
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "beginwithu",
+  "source_url": "https://github.com/beginwithu/agent-skills/blob/main/skills/gitops/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/beginwithu/agent-skills/blob/main/skills/gitops/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Establishes Git as the single source of truth for deployed state, with a pull-based controller reconciling the cluster to match a repo instead of humans or pipelines pushing changes via kubectl or helm. Use this whenever the user designs a deployment repo layout, asks how environments should be promoted, debates config repo vs app repo, wants rollback to mean \"revert a commit,\" or decides what belongs in Git versus a secret store. For the controller itself use `argocd-operations`; for canary mechanics use `progressive-delivery`; for building images use `ci-pipelines`."
+}

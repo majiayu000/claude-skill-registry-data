@@ -1,0 +1,37 @@
+{
+  "name": "blender-by-parts",
+  "repo": "cth9191/blender-to-web",
+  "path": "skills/blender-by-parts/SKILL.md",
+  "github_branch": "master",
+  "category": "quality",
+  "source": "github.com/cth9191/blender-to-web",
+  "dir_name": "blender-by-parts",
+  "downloaded_at": "2026-12-08T11:03:10.054553Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "quality",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for quality: quality, review",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "quality",
+      "review"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "cth9191",
+  "source_url": "https://github.com/cth9191/blender-to-web/blob/master/skills/blender-by-parts/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/cth9191/blender-to-web/blob/master/skills/blender-by-parts/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Build a detailed 3D object in headless Blender from a file of numbers, with a team of agents - a lead that never models, one builder per section each owning one Python file, fresh inspectors who check the numbers, and fresh blind judges who compare the result with a reference. Covers the concept gallery, flat views, the parts file, the look pass, the build, the assembly check, blind judging and rendering final frames on rented GPUs. Use when someone wants Claude to model something substantial in Blender (a machine, a product, a vehicle, a prop), wants a film or turntable of it, or says \"build this in Blender\", \"model this with agents\", or names this skill. Not for a quick single object (just script it) and not for taking a finished model to a web page (that is blender-to-web)."
+}

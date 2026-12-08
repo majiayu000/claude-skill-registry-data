@@ -1,0 +1,38 @@
+{
+  "name": "ffmpeg",
+  "repo": "beginwithu/agent-skills",
+  "path": "skills/ffmpeg/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/beginwithu/agent-skills",
+  "dir_name": "ffmpeg-beginwithu-agent-skills",
+  "downloaded_at": "2026-12-08T10:31:58.081449Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: productivity=3, quality=3",
+    "score": 3,
+    "runner_up": "quality",
+    "runner_up_score": 3,
+    "signals": [
+      "workflow",
+      "task",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "beginwithu",
+  "source_url": "https://github.com/beginwithu/agent-skills/blob/main/skills/ffmpeg/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/beginwithu/agent-skills/blob/main/skills/ffmpeg/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "FFmpeg command recipes and flag reference for when the deliverable is command text, not a media file - a one-liner to paste into a terminal, a CI/Makefile/shell script snippet, a review of an existing ffmpeg command, or an explanation of encoding flags (CRF, preset, faststart, hvc1, hardware acceleration). Covers conversion, trimming, resizing, audio mixing, subtitles/overlays, slideshows, thumbnails, encoding tuning. When an actual output file must be produced and the ffmpeg-skill skill is installed, use ffmpeg-skill instead: it probes the input, runs typed tools and verifies the result."
+}

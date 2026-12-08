@@ -1,0 +1,39 @@
+{
+  "name": "live-verification",
+  "repo": "frapplive/Frapp",
+  "path": ".claude/skills/live-verification/SKILL.md",
+  "github_branch": "main",
+  "category": "devops",
+  "source": "github.com/frapplive/Frapp",
+  "dir_name": "live-verification",
+  "downloaded_at": "2026-12-08T11:43:45.957230Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "devops",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for devops: ci, deploy, infra, infrastructure",
+    "score": 4,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "ci",
+      "deploy",
+      "infra",
+      "infrastructure"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "frapplive",
+  "source_url": "https://github.com/frapplive/Frapp/blob/main/.claude/skills/live-verification/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/frapplive/Frapp/blob/main/.claude/skills/live-verification/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Verify a change against the deployed staging environment \u2014 the live web dashboard, landing site, API, and hosted Supabase \u2014 instead of only the local stack. Use when a claim needs the real deployment to settle it: live Realtime/Presence, RLS as GoTrue actually enforces it, a staging-only regression, or \"is staging actually serving the new build\". Staging web and landing custom domains are Vercel Authentication-gated (#1951), so they are not a walkthrough target yet. Also read it before pointing Playwright, `curl`, or a Supabase client at any `frapp.live` or `supabase.co` host from a sandbox."
+}

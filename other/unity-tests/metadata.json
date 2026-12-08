@@ -1,0 +1,37 @@
+{
+  "name": "unity-tests",
+  "repo": "anilas5235/Infinitile",
+  "path": ".claude/skills/unity-tests/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/anilas5235/Infinitile",
+  "dir_name": "unity-tests",
+  "downloaded_at": "2026-12-08T10:17:05.758849Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: gaming=2, performance=2",
+    "score": 2,
+    "runner_up": "performance",
+    "runner_up_score": 2,
+    "signals": [
+      "game",
+      "unity"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "anilas5235",
+  "source_url": "https://github.com/anilas5235/Infinitile/blob/master/.claude/skills/unity-tests/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/anilas5235/Infinitile/blob/master/.claude/skills/unity-tests/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Load before you run, wait for or judge Unity tests in this project. That covers EditMode and PlayMode runs through `unity cmd test run`, picking the right test tier for a PR, reading TestResults.xml and Editor.log, known noise such as \"Found N leak(s)\" and Burst-off failures, and coverage runs in batch mode. Also load it when a test run hangs the pipeline, reports 0 tests or reports the previous run."
+}

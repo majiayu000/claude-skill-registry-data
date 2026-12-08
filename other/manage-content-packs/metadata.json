@@ -1,0 +1,37 @@
+{
+  "name": "manage-content-packs",
+  "repo": "carla-simulator/carla-agentic-tools",
+  "path": "skills/python-api/manage-content-packs/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/carla-simulator/carla-agentic-tools",
+  "dir_name": "manage-content-packs",
+  "downloaded_at": "2026-12-08T10:46:49.344736Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "carla-simulator",
+  "source_url": "https://github.com/carla-simulator/carla-agentic-tools/blob/main/skills/python-api/manage-content-packs/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/carla-simulator/carla-agentic-tools/blob/main/skills/python-api/manage-content-packs/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Lists, mounts and unmounts CARLA content packs on a running UE 5.8 server through the Python API (get_content_packs, mount_content_pack, unmount_content_pack), shows which maps and blueprints a pack adds, and finds out why a pack is missing when a Shipping server logs nothing. Use when the user asks \"which packs are loaded\", \"mount this pack without restarting\", \"unmount a pack\", \"why is my pack/map/blueprint not showing up\", or wants a pack's town or vehicles on a server that is already running."
+}

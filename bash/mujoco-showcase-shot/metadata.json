@@ -1,0 +1,38 @@
+{
+  "name": "mujoco-showcase-shot",
+  "repo": "eust-w/open-robotics-plugin",
+  "path": "skills/mujoco-showcase-shot/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/eust-w/open-robotics-plugin",
+  "dir_name": "mujoco-showcase-shot",
+  "downloaded_at": "2026-12-08T11:32:50.389795Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, shell, script",
+    "score": 3,
+    "runner_up": "ai-ml",
+    "runner_up_score": 1,
+    "signals": [
+      "bash",
+      "shell",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "eust-w",
+  "source_url": "https://github.com/eust-w/open-robotics-plugin/blob/main/skills/mujoco-showcase-shot/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/eust-w/open-robotics-plugin/blob/main/skills/mujoco-showcase-shot/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Renders a studio-lit 360-degree turntable showcase video (.mp4) and keyframe sheet for a MuJoCo asset (MJCF model.xml, .mjz, or mjSpec/MjModel) using MuJoCo's Filament PBR renderer (mjrf), sweeping articulated joints, pulsing collision geoms, and drawing a HUD overlay. Use only when rendering a showcase turntable video for a MuJoCo MJCF, .mjz, mjSpec, or MjModel asset. Don't use for non-MuJoCo turntable, Filament, OpenGL, or CAD renders."
+}

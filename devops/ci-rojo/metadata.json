@@ -1,0 +1,37 @@
+{
+  "name": "ci-rojo",
+  "repo": "bryan-basg/samd-starter-kit",
+  "path": ".claude/skills/ci-rojo/SKILL.md",
+  "github_branch": "main",
+  "category": "devops",
+  "source": "github.com/bryan-basg/samd-starter-kit",
+  "dir_name": "ci-rojo",
+  "downloaded_at": "2026-12-08T10:41:11.317830Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "devops",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for devops: ci, infra",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "ci",
+      "infra"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "bryan-basg",
+  "source_url": "https://github.com/bryan-basg/samd-starter-kit/blob/main/.claude/skills/ci-rojo/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/bryan-basg/samd-starter-kit/blob/main/.claude/skills/ci-rojo/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Diagn\u00f3stico de un workflow de CI en rojo \u2014 logs frescos, reproducir barato en local, distinguir fallo ambiental vs de c\u00f3digo; reset del runner self-hosted si aplica. \u00dasala cuando un workflow de GitHub Actions (o CI equivalente) falla y hay que decidir si es una regresi\u00f3n real de c\u00f3digo o un problema ambiental antes de tocar nada."
+}

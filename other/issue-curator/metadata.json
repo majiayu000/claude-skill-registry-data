@@ -1,0 +1,37 @@
+{
+  "name": "issue-curator",
+  "repo": "frapplive/Frapp",
+  "path": ".claude/skills/issue-curator/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/frapplive/Frapp",
+  "dir_name": "issue-curator",
+  "downloaded_at": "2026-12-08T11:43:44.649877Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, devops=2",
+    "score": 2,
+    "runner_up": "devops",
+    "runner_up_score": 2,
+    "signals": [
+      "dev",
+      "code"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "frapplive",
+  "source_url": "https://github.com/frapplive/Frapp/blob/main/.claude/skills/issue-curator/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/frapplive/Frapp/blob/main/.claude/skills/issue-curator/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Run the curation phase of the weekly Board Sweep routine \u2014 maintain the `suggestion` GitHub issues the agents own (close what's provably done, mark stale, dedup, refresh, split), then discover a few high-value new issues and file them into the `triage` inbox with an Agent brief. Use when the Board Sweep reaches this phase, or when asked to curate or groom the suggestion backlog."
+}

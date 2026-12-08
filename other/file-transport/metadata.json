@@ -1,0 +1,37 @@
+{
+  "name": "file-transport",
+  "repo": "drayline/rootnode-skills",
+  "path": "plugins/rootnode-code/skills/file-transport/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/drayline/rootnode-skills",
+  "dir_name": "file-transport",
+  "downloaded_at": "2026-12-08T11:20:08.419277Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: analysis=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "analysis",
+      "analyze"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "drayline",
+  "source_url": "https://github.com/drayline/rootnode-skills/blob/main/plugins/rootnode-code/skills/file-transport/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/drayline/rootnode-skills/blob/main/plugins/rootnode-code/skills/file-transport/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Moves files between a chat session and a machine chat cannot read (a workstation, a local repo, a Claude Code session) as verified zips. Three legs: a pull zip built by one operator command that chat writes, a bundle chat builds with repo paths and a digest manifest, and a transport pack a Claude Code session builds at its end. Every file is checked by LF-normalized SHA-256. Use when chat needs repo files it cannot read, when delivering changed files or a run prompt to a repo, when reviewing a Claude Code session's output, or when setting up a repo's pack tool and manifest gates. Trigger on \"pull zip,\" \"pull command,\" \"bundle zip,\" \"transport pack,\" \"send me the files from the repo,\" \"package these files for Claude Code,\" \"check this zip.\" Do NOT use when a connector, linked device or attached repository can read the files directly, for writing the session handoff itself (use session-handoff), for designing the Claude Code prompt or environment (use cc-design), or for auditing a repo (use repo-hygiene)."
+}

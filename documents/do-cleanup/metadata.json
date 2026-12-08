@@ -1,0 +1,38 @@
+{
+  "name": "do-cleanup",
+  "repo": "edheltzel/Do-Skills",
+  "path": "skills/global/operations/do-cleanup/SKILL.md",
+  "github_branch": "master",
+  "category": "documents",
+  "source": "github.com/edheltzel/Do-Skills",
+  "dir_name": "do-cleanup",
+  "downloaded_at": "2026-12-08T11:25:41.968321Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: docs, word",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "docs",
+      "word"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "edheltzel",
+  "source_url": "https://github.com/edheltzel/Do-Skills/blob/master/skills/global/operations/do-cleanup/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/edheltzel/Do-Skills/blob/master/skills/global/operations/do-cleanup/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Tidy a project's working records against what has actually landed, keeping only the last five regroup check-ins per scope and trashing the older ones. Also closes todo.txt tasks that have proof, archives finished plans and superseded handoffs, and lists merged worktrees and branches. Use when the user says cleanup, clean up, tidy up, sync todos, or archive old plans. Dry run first; moves files into archive/ folders. NOT FOR a status check (`do-regroup`, if installed) or writing a handoff (`do-handoff`, if installed).",
+  "content_fingerprint": "72a62a9b85a01b28eccea655fa28ed0790d79c61262c48f6bda2958075709fbf"
+}

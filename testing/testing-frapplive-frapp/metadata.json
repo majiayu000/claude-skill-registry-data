@@ -1,0 +1,40 @@
+{
+  "name": "testing",
+  "repo": "frapplive/Frapp",
+  "path": ".claude/skills/testing/SKILL.md",
+  "github_branch": "main",
+  "category": "testing",
+  "source": "github.com/frapplive/Frapp",
+  "dir_name": "testing-frapplive-frapp",
+  "downloaded_at": "2026-12-08T11:43:41.636667Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "testing",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for testing: test, jest, integration, e2e, playwright",
+    "score": 5,
+    "runner_up": "development",
+    "runner_up_score": 3,
+    "signals": [
+      "test",
+      "jest",
+      "integration",
+      "e2e",
+      "playwright"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "frapplive",
+  "source_url": "https://github.com/frapplive/Frapp/blob/main/.claude/skills/testing/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/frapplive/Frapp/blob/main/.claude/skills/testing/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Run tests, verify code changes, and keep local checks in parity with CI. Use when running or writing tests (unit, E2E, Playwright), editing `*.spec.ts` files or CI workflow config, verifying changes before a push, or setting up the test environment \u2014 lint and unit tests need only `npm install`; integration/manual testing needs Docker + Supabase."
+}

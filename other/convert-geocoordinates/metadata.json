@@ -1,0 +1,37 @@
+{
+  "name": "convert-geocoordinates",
+  "repo": "carla-simulator/carla-agentic-tools",
+  "path": "skills/python-api/convert-geocoordinates/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/carla-simulator/carla-agentic-tools",
+  "dir_name": "convert-geocoordinates",
+  "downloaded_at": "2026-12-08T10:46:49.922204Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "carla-simulator",
+  "source_url": "https://github.com/carla-simulator/carla-agentic-tools/blob/main/skills/python-api/convert-geocoordinates/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/carla-simulator/carla-agentic-tools/blob/main/skills/python-api/convert-geocoordinates/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Converts between CARLA locations (X, Y, Z in metres) and geographic coordinates (latitude, longitude, altitude) on a running CARLA server, through the map's own OpenDRIVE projection or a PROJ string you give \u2014 single points, an actor's position, or a CSV of points, each checked by a round trip; reads the map's georeference and projection; and snaps a lat/lon to the nearest driving lane to tell a point on the road from one off the map. Use when the user asks \"where is this lat/lon in CARLA\", \"what are the GPS coordinates of the ego\", \"convert these GNSS points to the map\", \"which projection does this map use\", or a GNSS reading does not land where expected."
+}

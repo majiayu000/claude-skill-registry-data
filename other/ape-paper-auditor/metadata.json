@@ -1,0 +1,37 @@
+{
+  "name": "ape-paper-auditor",
+  "repo": "arpitbbhayani/ape-skills",
+  "path": "ape-paper-auditor/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/arpitbbhayani/ape-skills",
+  "dir_name": "ape-paper-auditor",
+  "downloaded_at": "2026-12-08T10:22:52.514275Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: data=2, productivity=2",
+    "score": 2,
+    "runner_up": "productivity",
+    "runner_up_score": 2,
+    "signals": [
+      "data",
+      "database"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "arpitbbhayani",
+  "source_url": "https://github.com/arpitbbhayani/ape-skills/blob/master/ape-paper-auditor/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/arpitbbhayani/ape-skills/blob/master/ape-paper-auditor/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Audits a systems or data-management research paper as a conference reviewer would \u2014 built for database venues (VLDB/PVLDB, SIGMOD, ICDE, CIDR and their workshops) and adaptable to adjacent systems/CS venues (OSDI, SOSP, EuroSys, NSDI, MLSys) \u2014 and predicts whether it gets accepted, with evidence-backed reasons for and against. Checks venue rules and desk-reject risks, novelty against verified prior work, evaluation rigor, soundness, presentation and reproducibility, and, when code is available, traces headline numbers to their source. Trigger on \"ape paper auditor\", \"/ape-paper-auditor\", \"ape vldb\", \"is this paper VLDB worthy\", \"would this get into SIGMOD/VLDB/ICDE/OSDI/SOSP\", \"review my paper\", \"audit this paper before submission\", or any request to judge a systems or data-management paper's acceptance chances. Not for writing or rewriting the paper (it audits, it does not edit). Requires the `reference/` directory next to this file."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "show-traffic-signs",
+  "repo": "carla-simulator/carla-agentic-tools",
+  "path": "skills/python-api/show-traffic-signs/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/carla-simulator/carla-agentic-tools",
+  "dir_name": "show-traffic-signs",
+  "downloaded_at": "2026-12-08T10:46:48.008424Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, script",
+    "score": 2,
+    "runner_up": "api",
+    "runner_up_score": 1,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "carla-simulator",
+  "source_url": "https://github.com/carla-simulator/carla-agentic-tools/blob/main/skills/python-api/show-traffic-signs/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/carla-simulator/carla-agentic-tools/blob/main/skills/python-api/show-traffic-signs/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Lists and draws the traffic signs of the loaded CARLA map \u2014 speed limits, stops, yields and unknown signs, optionally the traffic lights too \u2014 outlining each sign's trigger volume (the box a vehicle must enter to be affected) and drawing a line from that box to the sign itself, with a label, as a debug overlay. Filter by kind or by distance to a point. Use when the user asks to \"show the speed limits\", \"show the traffic signs\", \"where do the stop signs apply\", \"draw the sign trigger boxes\", or \"which sign affects this lane\"."
+}

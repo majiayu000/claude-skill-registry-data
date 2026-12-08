@@ -1,0 +1,38 @@
+{
+  "name": "security-findings",
+  "repo": "bamlab/flashlight",
+  "path": ".claude/skills/security-findings/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/bamlab/flashlight",
+  "dir_name": "security-findings-bamlab-flashlight",
+  "downloaded_at": "2026-12-08T10:30:49.627965Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: security, vulnerability, audit",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "security",
+      "vulnerability",
+      "audit"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "bamlab",
+  "source_url": "https://github.com/bamlab/flashlight/blob/main/.claude/skills/security-findings/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/bamlab/flashlight/blob/main/.claude/skills/security-findings/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Route a security, secret or GDPR finding to the right private place instead of a public issue. Use whenever you have found a vulnerability, leaked secret, personal-data exposure or GDPR gap \u2014 from an audit, a review, or while working on something else."
+}

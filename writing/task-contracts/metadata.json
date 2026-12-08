@@ -1,0 +1,37 @@
+{
+  "name": "task-contracts",
+  "repo": "arpitg1304/robotics-agent-skills",
+  "path": "skills/task-contracts/SKILL.md",
+  "github_branch": "main",
+  "category": "writing",
+  "source": "github.com/arpitg1304/robotics-agent-skills",
+  "dir_name": "task-contracts",
+  "downloaded_at": "2026-12-08T10:22:58.458935Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "writing",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for writing: writing, copy",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "writing",
+      "copy"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "arpitg1304",
+  "source_url": "https://github.com/arpitg1304/robotics-agent-skills/blob/main/skills/task-contracts/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/arpitg1304/robotics-agent-skills/blob/main/skills/task-contracts/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "How to define what success means for a robot task before writing the program: goal relations, the verifier that judges each trial (and that the program cannot influence), unknown as a legitimate outcome, budgets, resets, and which trials are for development and which are held out. Use this skill whenever a robot task is requested or changes (\"pick up the red block\", \"stack these\", \"sort by colour\", \"make it wave\", \"put the tube in the rack\"), before writing a robot program, when someone asks \"did it work?\" about a robot run, when a run's success was judged by the program itself or by eye, and when designing an evaluation or benchmark for a robot. Pair with trial-evaluation for how many trials and how to report them."
+}

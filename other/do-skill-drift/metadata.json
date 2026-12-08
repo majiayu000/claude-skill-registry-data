@@ -1,0 +1,37 @@
+{
+  "name": "do-skill-drift",
+  "repo": "edheltzel/Do-Skills",
+  "path": "skills/global/operations/do-skill-drift/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/edheltzel/Do-Skills",
+  "dir_name": "do-skill-drift",
+  "downloaded_at": "2026-12-08T11:25:48.104171Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "top category agent scored 1, below minimum score 2",
+    "score": 1,
+    "runner_up": "bash",
+    "runner_up_score": 1,
+    "signals": [
+      "agent"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "edheltzel",
+  "source_url": "https://github.com/edheltzel/Do-Skills/blob/master/skills/global/operations/do-skill-drift/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/edheltzel/Do-Skills/blob/master/skills/global/operations/do-skill-drift/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Resolve skill drift that gap sync or gap status reports: tell a stale but untouched copy from a real local edit, restore the stale ones, and route real edits back to their source repo. USE WHEN gap sync exits 1 on drift, gap status shows drift=N, a skill copy 'differs from the managed' one, or installed skills look out of date. NOT FOR moving pins or updating components (never pin), or authoring skills (use do-skill-craft).",
+  "content_fingerprint": "110acd271a6a0afa73130a4d2478d5af694f1280fab37ada60c9f9450f36a41b"
+}

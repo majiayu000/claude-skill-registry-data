@@ -1,0 +1,38 @@
+{
+  "name": "evaluating-llm-output",
+  "repo": "fenago/varia",
+  "path": ".claude/skills/evaluating-llm-output/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/fenago/varia",
+  "dir_name": "evaluating-llm-output",
+  "downloaded_at": "2026-12-08T11:38:35.899365Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-llm=2, planning=2",
+    "score": 2,
+    "runner_up": "planning",
+    "runner_up_score": 2,
+    "signals": [
+      "llm",
+      "prompt"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "fenago",
+  "source_url": "https://github.com/fenago/varia/blob/main/.claude/skills/evaluating-llm-output/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/fenago/varia/blob/main/.claude/skills/evaluating-llm-output/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Evaluates VARIA's model output with its LLM judge and computed metrics: judge prompt and 5-sample self-consistency with median aggregation, (x-1)/4 normalisation, TF-IDF cosine, 4-gram Jaccard, Flesch sigma, the P3 proxy and joint score J, calibration against human raters, the pre-registered cross-family judge panel, and vitest regression tests. Use when changing the judge, a metric, a threshold or metric version, when judge scores look suspicious, or when planning validation of the integrity checks.",
+  "content_fingerprint": "2e6b7e70d8c626477cdc667f133f41b43ce9be621b70d70c1b3dfaab3c6b41ae"
+}

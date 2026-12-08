@@ -1,0 +1,37 @@
+{
+  "name": "mujoco-studio-sidecar",
+  "repo": "eust-w/open-robotics-plugin",
+  "path": "skills/mujoco-studio-sidecar/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/eust-w/open-robotics-plugin",
+  "dir_name": "mujoco-studio-sidecar",
+  "downloaded_at": "2026-12-08T11:32:50.590122Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: dev, build",
+    "score": 2,
+    "runner_up": "ai-ml",
+    "runner_up_score": 1,
+    "signals": [
+      "dev",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "eust-w",
+  "source_url": "https://github.com/eust-w/open-robotics-plugin/blob/main/skills/mujoco-studio-sidecar/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/eust-w/open-robotics-plugin/blob/main/skills/mujoco-studio-sidecar/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Runs the MuJoCo Studio Web sidecar (studiod daemon) to stream a live, hot-reloading MuJoCo simulation into the Antigravity aux pane. Use only when MuJoCo or mujoco_studio is used to launch studiod, scaffold a Studio workspace (messages.py, sim_plugin.py, viewer_plugin.py, scene.xml), check /_studio/status, or read captured SimHistory frames; load with mujoco-studio. Don't use for non-MuJoCo simulations or web viewers."
+}

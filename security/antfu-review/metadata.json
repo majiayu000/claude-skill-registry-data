@@ -1,0 +1,38 @@
+{
+  "name": "antfu-review",
+  "repo": "antfu/skills",
+  "path": "skills/antfu-review/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/antfu/skills",
+  "dir_name": "antfu-review",
+  "downloaded_at": "2026-12-08T10:18:08.285961Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: security, auth, crypto",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "security",
+      "auth",
+      "crypto"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "antfu",
+  "source_url": "https://github.com/antfu/skills/blob/main/skills/antfu-review/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/antfu/skills/blob/main/skills/antfu-review/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Review single or batched GitHub PRs in isolated worktrees - close spam or malicious PRs, approve first-time contributor CI, resolve merge conflicts, review high-level maintenance surface strictly, push clear fixes and simplifications, normalize the PR title, raise open questions to the user instead of commenting, and add a bot:reviewed label when ready. Use when asked to review PRs or process the PR queue."
+}

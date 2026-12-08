@@ -1,0 +1,37 @@
+{
+  "name": "apply-textures",
+  "repo": "carla-simulator/carla-agentic-tools",
+  "path": "skills/python-api/apply-textures/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/carla-simulator/carla-agentic-tools",
+  "dir_name": "apply-textures",
+  "downloaded_at": "2026-12-08T10:46:46.712117Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "carla-simulator",
+  "source_url": "https://github.com/carla-simulator/carla-agentic-tools/blob/main/skills/python-api/apply-textures/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/carla-simulator/carla-agentic-tools/blob/main/skills/python-api/apply-textures/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Replaces the textures of map objects (buildings, props, roads) on a running CARLA server through texture streaming \u2014 lists the object names the texture calls accept, pushes an image as the diffuse, normal, packed AO/roughness/metallic/emissive or emissive map of one object, a list, or every object whose name matches, or paints them a flat colour \u2014 and verifies the change by rendering the object with a temporary camera before and after and reporting the share of pixels that changed. Use when the user asks to \"change the texture of a building\", \"repaint this facade\", \"put my image on that wall\", \"make the apartment red\", \"randomise building textures for domain randomisation\", or \"which objects can I retexture\"."
+}

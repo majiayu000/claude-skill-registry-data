@@ -1,0 +1,38 @@
+{
+  "name": "no-prose",
+  "repo": "arjitj2/open-pstack",
+  "path": "plugins/pstack/skills/no-prose/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/arjitj2/open-pstack",
+  "dir_name": "no-prose",
+  "downloaded_at": "2026-12-08T10:22:13.687613Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: security, auth, audit",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "security",
+      "auth",
+      "audit"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "arjitj2",
+  "source_url": "https://github.com/arjitj2/open-pstack/blob/main/plugins/pstack/skills/no-prose/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/arjitj2/open-pstack/blob/main/plugins/pstack/skills/no-prose/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Audit unstructured agent-facing prose, replace enforceable rules with code, types, lints, and tests, and prune remaining text by blinded ablation. Use for /no-prose."
+}

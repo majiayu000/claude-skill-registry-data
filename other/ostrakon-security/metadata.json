@@ -1,0 +1,37 @@
+{
+  "name": "ostrakon-security",
+  "repo": "barum/ostrakon",
+  "path": ".claude/skills/ostrakon-security/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/barum/ostrakon",
+  "dir_name": "ostrakon-security",
+  "downloaded_at": "2026-12-08T10:31:09.716871Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-ml=2, security=2",
+    "score": 2,
+    "runner_up": "security",
+    "runner_up_score": 2,
+    "signals": [
+      "ml",
+      "model"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "barum",
+  "source_url": "https://github.com/barum/ostrakon/blob/main/.claude/skills/ostrakon-security/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/barum/ostrakon/blob/main/.claude/skills/ostrakon-security/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "This skill should be used when the user wants to \"do a security review\", \"audit ostrakon for vulnerabilities\", \"check CSPRNG usage\", \"review variant byte handling\", \"audit HLC drift handling\", \"check for timing side-channels\", \"review supply-chain dependencies\", \"review FFI boundaries\", \"audit Crockford decode for malleability\", \"assess post-quantum claims\", \"audit OstrakonSeal\", \"review the UtC commitment construction\", \"audit the hybrid suite 0x06\", \"review ML-KEM-1024 library choices\", \"audit OstrakonMark tag comparisons\", \"check the constant-time evidence\", \"run the canaries\", or any security-focused review, threat-model question, or hardening request that spans OstrakonID, OstrakonHash, OstrakonSeal and/or OstrakonMark in the ostrakon monorepo."
+}

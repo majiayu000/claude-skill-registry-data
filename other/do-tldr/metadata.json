@@ -1,0 +1,38 @@
+{
+  "name": "do-tldr",
+  "repo": "edheltzel/Do-Skills",
+  "path": "skills/global/operations/do-tldr/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/edheltzel/Do-Skills",
+  "dir_name": "do-tldr",
+  "downloaded_at": "2026-12-08T11:25:38.923116Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: documents=2, productivity=2",
+    "score": 2,
+    "runner_up": "productivity",
+    "runner_up_score": 2,
+    "signals": [
+      "docs",
+      "word"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "edheltzel",
+  "source_url": "https://github.com/edheltzel/Do-Skills/blob/master/skills/global/operations/do-tldr/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/edheltzel/Do-Skills/blob/master/skills/global/operations/do-tldr/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Report a finished task as its result, not its transcript. Or tell the user what happened since their last message. Read this skill before your final report on a task that changed files, made an artifact, or ran a check. Examples are a build, a workflow, a background agent, an implement or verify run, or a release. Use it also when the user asks what happened since their last message, or to catch up on this session. Use it when the user says visually, show me visually, walk me through it visually, give me some examples, draw it, diagram it, or picture. NOT FOR cross-project status (`do-regroup`, if installed) or a file for the next agent (`do-handoff`, if installed).",
+  "content_fingerprint": "251e0ccf22f731da32ec829d3ff3c6ac8af989a0baab8dc6f710c024a9312049"
+}

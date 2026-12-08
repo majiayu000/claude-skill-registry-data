@@ -1,0 +1,37 @@
+{
+  "name": "mujoco-audit",
+  "repo": "eust-w/open-robotics-plugin",
+  "path": "skills/mujoco-audit/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/eust-w/open-robotics-plugin",
+  "dir_name": "mujoco-audit",
+  "downloaded_at": "2026-12-08T11:32:46.441693Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, context-management=2",
+    "score": 2,
+    "runner_up": "context-management",
+    "runner_up_score": 2,
+    "signals": [
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "eust-w",
+  "source_url": "https://github.com/eust-w/open-robotics-plugin/blob/main/skills/mujoco-audit/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/eust-w/open-robotics-plugin/blob/main/skills/mujoco-audit/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Audits, validates, and remediates MuJoCo 3D assets (MJCF model.xml, .mjz archives, or mjSpec models) using the 7-point static/PBR/mesh hygiene checker (--static_only), the 10-scenario physical test suite (audit_scenarios.py with --scenarios and --thresholds_json), and Before-vs-After comparison sheets. Use only when the user explicitly names MuJoCo, MJCF, .mjz, or mjSpec to audit, validate, or fix a MuJoCo asset. Don't use for non-MuJoCo 3D mesh/CAD/USD linters."
+}
