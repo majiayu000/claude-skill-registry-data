@@ -1,0 +1,37 @@
+{
+  "name": "apm-usage",
+  "repo": "h3y6e/agent-skills",
+  "path": ".vendor/skills/mizchi-apm-usage/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/h3y6e/agent-skills",
+  "dir_name": "mizchi-apm-usage",
+  "downloaded_at": "2026-12-09T10:21:46.821717Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: script, cli",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "h3y6e",
+  "source_url": "https://github.com/h3y6e/agent-skills/blob/main/.vendor/skills/mizchi-apm-usage/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/h3y6e/agent-skills/blob/main/.vendor/skills/mizchi-apm-usage/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Reference for APM manifests, installation, targeted updates, deployment paths and lockfiles. Invoke when the user explicitly asks about APM or apm.yml, or an unfamiliar APM command/error needs exact CLI details. Do not automatically invoke for every project that happens to have installed skills."
+}

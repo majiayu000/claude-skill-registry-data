@@ -1,0 +1,37 @@
+{
+  "name": "job-prep",
+  "repo": "kevin-2023-code/job-agent",
+  "path": "plugins/claude/skills/job-prep/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/kevin-2023-code/job-agent",
+  "dir_name": "job-prep-kevin-2023-code-job-agent-2",
+  "downloaded_at": "2026-12-09T11:10:32.016624Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: data=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "data",
+      "sql"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "kevin-2023-code",
+  "source_url": "https://github.com/kevin-2023-code/job-agent/blob/main/plugins/claude/skills/job-prep/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/kevin-2023-code/job-agent/blob/main/plugins/claude/skills/job-prep/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Prepare the candidate for a specific interview. Connected, pulls the company's real interview record from TrueInterview (process, rounds, topic mix, recently reported questions with practice links), a prioritized practice plan from their own weak spots, and interview write-ups; local, works from their knowledge/ folder and the web. Builds a day-by-day plan to the date, maps their stories to likely behavioral questions, and runs mock rounds with honest feedback. Use for \"I have an interview with\u2026\", \"prep me for the onsite\", \"mock me\", \"what will they ask?\"."
+}

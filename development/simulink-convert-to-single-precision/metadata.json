@@ -1,0 +1,38 @@
+{
+  "name": "simulink-convert-to-single-precision",
+  "repo": "matlab/simulink-agentic-toolkit",
+  "path": "skills-catalog/code-generation/simulink-convert-to-single-precision/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/matlab/simulink-agentic-toolkit",
+  "dir_name": "simulink-convert-to-single-precision",
+  "downloaded_at": "2026-12-09T11:44:49.162153Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, compile",
+    "score": 2,
+    "runner_up": "ai-ml",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "compile"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "matlab",
+  "source_url": "https://github.com/matlab/simulink-agentic-toolkit/blob/main/skills-catalog/code-generation/simulink-convert-to-single-precision/SKILL.md",
+  "license": "https://www.mathworks.com/content/dam/mathworks/license/pmrl/license.md",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/matlab/simulink-agentic-toolkit/blob/main/skills-catalog/code-generation/simulink-convert-to-single-precision/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "unknown",
+  "description": "Converts a double-precision Simulink system or subsystem to single precision using DataTypeWorkflow.Single (Fixed-Point Designer). The single conversion replaces all user-specified double-precision data types, as well as output data types that compile to double precision, with single-precision data types. Use this skill when converting Simulink systems to single precision, reducing memory usage of a Simulink system, optimizing for embedded targets. Do NOT use for standalone MATLAB .m code single conversion.",
+  "content_fingerprint": "c4910fc9eb0cc04b55f177419c92662ed7dcba0f3b4430c4b5339d06d2eee391"
+}

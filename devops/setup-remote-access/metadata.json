@@ -1,0 +1,39 @@
+{
+  "name": "setup-remote-access",
+  "repo": "kruianer/appbaua",
+  "path": ".claude/skills/setup-remote-access/SKILL.md",
+  "github_branch": "main",
+  "category": "devops",
+  "source": "github.com/kruianer/appbaua",
+  "dir_name": "setup-remote-access",
+  "downloaded_at": "2026-12-09T11:18:15.047520Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "devops",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for devops: devops, docker, deploy",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "devops",
+      "docker",
+      "deploy"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "kruianer",
+  "source_url": "https://github.com/kruianer/appbaua/blob/main/.claude/skills/setup-remote-access/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/kruianer/appbaua/blob/main/.claude/skills/setup-remote-access/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Legt fuer THIS project fest, wie die Umgebungen von aussen erreichbar sind — Web-Zugang der App ueber einen Cloudflare-Tunnel (dev und prod, ohne offenen Port am Router) und SSH-Zugang zum Host ueber Cloudflare Access, damit Betreiber und KI-Assistent auch ausserhalb des lokalen Netzes am Server arbeiten koennen. Schreibt die Vorgaben in delivery/devops.md und, wo Arbeit noetig ist, ein Requirement nach delivery/requirements/ready/. Nutze diesen Skill, wenn der Nutzer den Fernzugriff auf eine App oder ihren Server einrichten oder aendern will (z.B. \"die App soll von aussen erreichbar sein\", \"Cloudflare Tunnel einrichten\", \"SSH von unterwegs\", \"Zero Trust\", \"ich brauche Remote-Zugriff auf den Beelink\").",
+  "content_fingerprint": "cda253125c5484abdba2a0075fed1b7f42d2cc3f4f96f61668204d9254aeb1f0"
+}

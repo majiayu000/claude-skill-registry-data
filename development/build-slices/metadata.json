@@ -1,0 +1,38 @@
+{
+  "name": "build-slices",
+  "repo": "ghalex/skills",
+  "path": "build-slices/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/ghalex/skills",
+  "dir_name": "build-slices",
+  "downloaded_at": "2026-12-09T10:13:16.405203Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "ghalex",
+  "source_url": "https://github.com/ghalex/skills/blob/main/build-slices/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/ghalex/skills/blob/main/build-slices/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Build an issue or a plan slice by slice on one branch, one agent per slice, one after the other, with this session as the manager; then open one PR and have a last agent on Opus review it with the pr-review skill. Use when the user says \"/build-slices 235\", \"build it in slices\", \"an agent per slice, you are the manager\", \"do all slices on one branch then PR and review\", or names an issue and asks for agents one by one and a PR review at the end.",
+  "content_fingerprint": "cc533c2febbb368c24c2944de23e9e4879bbf5df4126f2a170a754ee7c5729f5"
+}

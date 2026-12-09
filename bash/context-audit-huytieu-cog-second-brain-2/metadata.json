@@ -1,0 +1,38 @@
+{
+  "name": "context-audit",
+  "repo": "huytieu/COG-second-brain",
+  "path": ".claude/skills/context-audit/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/huytieu/COG-second-brain",
+  "dir_name": "context-audit-huytieu-cog-second-brain-2",
+  "downloaded_at": "2026-12-09T10:36:26.362871Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, script, cli",
+    "score": 3,
+    "runner_up": "context-management",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "huytieu",
+  "source_url": "https://github.com/huytieu/COG-second-brain/blob/main/.claude/skills/context-audit/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/huytieu/COG-second-brain/blob/main/.claude/skills/context-audit/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Report-only audit of the always-loaded context (CLAUDE.md, AGENTS.md, GEMINI.md, .cursorrules, skill descriptions). Use when sessions feel slow or sloppy, after adding skills or rules, or monthly. Finds duplicate rules, stale lines, sections that should become skills, and skills with no when-to-use description, ranked by tokens saved."
+}

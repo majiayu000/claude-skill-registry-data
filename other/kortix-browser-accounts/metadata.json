@@ -1,0 +1,37 @@
+{
+  "name": "kortix-browser-accounts",
+  "repo": "kortix-ai/CompanyOS",
+  "path": "packages/starter/templates/managed/skills/kortix-browser-accounts/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/kortix-ai/CompanyOS",
+  "dir_name": "kortix-browser-accounts",
+  "downloaded_at": "2026-12-09T11:16:15.616817Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "top category agent scored 1, below minimum score 2",
+    "score": 1,
+    "runner_up": "bash",
+    "runner_up_score": 1,
+    "signals": [
+      "agent"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "kortix-ai",
+  "source_url": "https://github.com/kortix-ai/CompanyOS/blob/main/packages/starter/templates/managed/skills/kortix-browser-accounts/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/kortix-ai/CompanyOS/blob/main/packages/starter/templates/managed/skills/kortix-browser-accounts/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "The Agent browser, which the person watches live. A page needs no read of this skill: `agent-browser open <url>`, then `agent-browser snapshot -i` to act (`click @eN`, `fill @eN \"<text>\"`) or `agent-browser get text <css>` to read, chained with `&&` (each command costs a turn), ending with `&& kortix connectors call kortix-browser close`. When the person says open, visit, click, fill, submit, buy, book, sign in or screenshot, use it even for a text answer; any other read of a public page is scrape_webpage. A sign-in code, a captcha (unless `kortix connectors call kortix-browser status` shows captcha auto: the browser solves it; run `kortix connectors call kortix-browser wait_captcha` before the submit) or a payment confirmation needs no read either: `kortix connectors call kortix-browser request_human '{\"reason\":\"<one line>\"}'`, then end your turn. Load it only to add a Browser account for a site that needs the person's own sign-in (create_account), for a site that still blocks the browser, a page on this computer (localhost), or `Auto-launch failed: Plugin 'kortix'`.",
+  "content_fingerprint": "a5ba1c94c77a83520616d58e73d43ac68ca9ebc78dc9b210e0704fcf02b30436"
+}

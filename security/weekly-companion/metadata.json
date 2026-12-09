@@ -1,0 +1,37 @@
+{
+  "name": "weekly-companion",
+  "repo": "joedaws/agent-techniques",
+  "path": "skills/weekly-companion/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/joedaws/agent-techniques",
+  "dir_name": "weekly-companion",
+  "downloaded_at": "2026-12-09T10:57:34.375420Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: auth, audit",
+    "score": 2,
+    "runner_up": "bash",
+    "runner_up_score": 1,
+    "signals": [
+      "auth",
+      "audit"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "joedaws",
+  "source_url": "https://github.com/joedaws/agent-techniques/blob/main/skills/weekly-companion/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/joedaws/agent-techniques/blob/main/skills/weekly-companion/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use in a long-running (one week) personal session driven from a phone \u2014 capture voice-to-text messages verbatim, turn them into work/life todos and an effort log, persist everything to the private data repo after every message, and answer \"what are my priorities\" with a ranked work + life list. Trigger when the user says \"start my week\", \"capture\", \"priorities\", \"what did I do\", \"end the week\", \"/weekly-companion\", or sends a rambling dictated note in a repo that has a weeks/ directory."
+}

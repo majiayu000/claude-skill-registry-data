@@ -1,0 +1,38 @@
+{
+  "name": "simulink-simulate-model",
+  "repo": "matlab/simulink-agentic-toolkit",
+  "path": "skills-catalog/model-based-design-core/simulink-simulate-model/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/matlab/simulink-agentic-toolkit",
+  "dir_name": "simulink-simulate-model",
+  "downloaded_at": "2026-12-09T11:44:47.808352Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: design=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "design",
+      "component"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "matlab",
+  "source_url": "https://github.com/matlab/simulink-agentic-toolkit/blob/main/skills-catalog/model-based-design-core/simulink-simulate-model/SKILL.md",
+  "license": "https://www.mathworks.com/content/dam/mathworks/license/pmrl/license.md",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/matlab/simulink-agentic-toolkit/blob/main/skills-catalog/model-based-design-core/simulink-simulate-model/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "unknown",
+  "description": "Configures Simulink simulations non-destructively using SimulationInput objects — parameter overrides without modifying the model, batch sweeps via parsim, custom input signals via Dataset, and simulation data retrieval via logsout. Use when running sim()/parsim() with setVariable, setBlockParameter, setExternalInput, or when performing parameter sweeps and multi-run analysis. Not needed for one-shot simulations without configuration.",
+  "content_fingerprint": "3f3df7333b8f40ee487c97b9ca844f0a115adff5ce94fe9715b1610e4de5a7a2"
+}

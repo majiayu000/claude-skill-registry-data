@@ -1,0 +1,37 @@
+{
+  "name": "shipping",
+  "repo": "h3y6e/agent-skills",
+  "path": "skills/shipping/SKILL.md",
+  "github_branch": "main",
+  "category": "quality",
+  "source": "github.com/h3y6e/agent-skills",
+  "dir_name": "shipping",
+  "downloaded_at": "2026-12-09T10:21:30.365600Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "quality",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for quality: lint, review",
+    "score": 2,
+    "runner_up": "creative",
+    "runner_up_score": 1,
+    "signals": [
+      "lint",
+      "review"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "h3y6e",
+  "source_url": "https://github.com/h3y6e/agent-skills/blob/main/skills/shipping/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/h3y6e/agent-skills/blob/main/skills/shipping/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Ships code changes from branch to merge \u2014 branch, commit, push, PR, checks, merge. Use whenever asked to `commit`, `push`, `pr`/`ship`/`open a PR`/`merge this`, or manage branches, and whenever about to make code changes in a git repo, to confirm the branch is right before implementation starts \u2014 even if the user only described the change and never said the word \"git\"."
+}

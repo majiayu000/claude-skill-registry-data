@@ -1,0 +1,40 @@
+{
+  "name": "functional",
+  "repo": "jmuziransa/farmer-360",
+  "path": ".claude/skills/functional/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/jmuziransa/farmer-360",
+  "dir_name": "functional-jmuziransa-farmer-360",
+  "downloaded_at": "2026-12-09T10:57:06.707552Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for development: code, programming, build, debug, refactor",
+    "score": 5,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "programming",
+      "build",
+      "debug",
+      "refactor"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jmuziransa",
+  "source_url": "https://github.com/jmuziransa/farmer-360/blob/main/.claude/skills/functional/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jmuziransa/farmer-360/blob/main/.claude/skills/functional/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Functional programming patterns with immutable data. Use when writing logic, data transformations, or encountering mutation bugs \u2014 including any feature request that builds, merges, filters, sorts, prices or otherwise reshapes records, lists, carts, orders or invoices, even when it never mentions immutability; load it alongside tdd for such changes, not instead of it. Covers immutability violations catalog, pure functions, composition, early returns, and options objects. Also use when composing Effect programs or reviewing Effect runtime boundaries in a project that already uses Effect. Do NOT over-apply heavy FP abstractions (monads, fp-ts) unless the project requires them."
+}

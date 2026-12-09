@@ -1,0 +1,37 @@
+{
+  "name": "sql-lint",
+  "repo": "h3y6e/agent-skills",
+  "path": ".vendor/skills/mizchi-sql-lint/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/h3y6e/agent-skills",
+  "dir_name": "mizchi-sql-lint",
+  "downloaded_at": "2026-12-09T10:21:44.659594Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "h3y6e",
+  "source_url": "https://github.com/h3y6e/agent-skills/blob/main/.vendor/skills/mizchi-sql-lint/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/h3y6e/agent-skills/blob/main/.vendor/skills/mizchi-sql-lint/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Static lint for sqlc-style SQL catalogs. Catches duplicate query names, missing semicolons, SELECT *, double-wildcard LIKE, and other cheap-but-easy-to-miss mistakes. Optional sqlfluff integration for full style coverage."
+}

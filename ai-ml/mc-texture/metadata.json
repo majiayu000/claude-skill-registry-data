@@ -1,0 +1,38 @@
+{
+  "name": "mc-texture",
+  "repo": "guguzea/MC-AI-Coding-Assistant-Tool",
+  "path": "common_skill/mc-texture/SKILL.md",
+  "github_branch": "main",
+  "category": "ai-ml",
+  "source": "github.com/guguzea/MC-AI-Coding-Assistant-Tool",
+  "dir_name": "mc-texture",
+  "downloaded_at": "2026-12-09T10:20:18.379847Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "ai-ml",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for ai-ml: ai, model",
+    "score": 2,
+    "runner_up": "ai-llm",
+    "runner_up_score": 1,
+    "signals": [
+      "ai",
+      "model"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "guguzea",
+  "source_url": "https://github.com/guguzea/MC-AI-Coding-Assistant-Tool/blob/main/common_skill/mc-texture/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/guguzea/MC-AI-Coding-Assistant-Tool/blob/main/common_skill/mc-texture/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "像素纹理、纹理动画与特效。与 pixel-art-upstream（junyudev/pixel-art，MIT，已收录）配套使用——32px 以上或画人物/立绘时同时读它。当用户要画、改或修方块纹理、物品图标、GUI 贴图、粒子贴图、烟花/爆炸/烟雾特效，或要做 .png.mcmeta 纹理动画时激活：先问清用户的风格要求，用户没说再按 MC 惯例（16×16、可平铺、材质符合游戏内逻辑，如铜的四级锈蚀）；照「平涂剪影→打光→内部细节→描边→五官」分层画，渲染后按 1× 原尺寸核对并至少迭代 3 轮，动画用参数和公式生成每帧。模型 JSON 走 mc-model，目录与 pack.mcmeta 走 mc-resourcepack。不适用于游戏内渲染效果调试与 GeckoLib 几何动画。",
+  "content_fingerprint": "bc46b7bfed258f88c717d3dcbd98a132b484c7f13a8bb175aa73450c3e6dd488"
+}

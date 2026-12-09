@@ -1,0 +1,36 @@
+{
+  "name": "job-run",
+  "repo": "kevin-2023-code/job-agent",
+  "path": "plugins/codex/skills/job-run/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/kevin-2023-code/job-agent",
+  "dir_name": "job-run-kevin-2023-code-job-agent",
+  "downloaded_at": "2026-12-09T11:10:29.399507Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "top category agent scored 1, below minimum score 2",
+    "score": 1,
+    "runner_up": "bash",
+    "runner_up_score": 1,
+    "signals": [
+      "agent"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "kevin-2023-code",
+  "source_url": "https://github.com/kevin-2023-code/job-agent/blob/main/plugins/codex/skills/job-run/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/kevin-2023-code/job-agent/blob/main/plugins/codex/skills/job-run/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Run the candidate's job search end to end, the way they set it up: find new roles, pick the ones that fit, put picks on their to-apply list or apply to them on the company site with the right r\u00e9sum\u00e9, log every application and every role it couldn't do, stop at their daily cap, and send a short summary. Follows their mode (finds and applies / picks for approval / only the roles they add), who sends (their agent or them), minimum match score and applications per day, read fresh from their TrueInterview account each run (or profile.yml locally). Use for \"run my job search\", a scheduled daily run, \"work my list\", or \"apply to the roles on my list\"."
+}

@@ -1,0 +1,39 @@
+{
+  "name": "debug-voice",
+  "repo": "h3y6e/agent-skills",
+  "path": ".vendor/skills/cursor-debug-voice/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/h3y6e/agent-skills",
+  "dir_name": "cursor-debug-voice",
+  "downloaded_at": "2026-12-09T10:21:53.897318Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: dev, code, framework, debug",
+    "score": 4,
+    "runner_up": "workflow",
+    "runner_up_score": 3,
+    "signals": [
+      "dev",
+      "code",
+      "framework",
+      "debug"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "h3y6e",
+  "source_url": "https://github.com/h3y6e/agent-skills/blob/main/.vendor/skills/cursor-debug-voice/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/h3y6e/agent-skills/blob/main/.vendor/skills/cursor-debug-voice/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when the user runs /debug-voice, says voice mode has flaws, asks to see or capture what happened in a Grok realtime voice session, or a voice integration has no debug logging yet. Proposes a plan, then installs a dev-only log pipeline (client logger \u2192 local NDJSON) in the app's own language and conventions, then runs the fix loop: match the user's report to log signatures, fix one thing, re-test."
+}

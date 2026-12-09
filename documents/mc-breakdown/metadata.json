@@ -1,0 +1,38 @@
+{
+  "name": "mc-breakdown",
+  "repo": "guguzea/MC-AI-Coding-Assistant-Tool",
+  "path": "common_skill/mc-breakdown/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/guguzea/MC-AI-Coding-Assistant-Tool",
+  "dir_name": "mc-breakdown",
+  "downloaded_at": "2026-12-09T10:20:19.453491Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: docs, markdown",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "docs",
+      "markdown"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "guguzea",
+  "source_url": "https://github.com/guguzea/MC-AI-Coding-Assistant-Tool/blob/main/common_skill/mc-breakdown/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/guguzea/MC-AI-Coding-Assistant-Tool/blob/main/common_skill/mc-breakdown/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "任务拆解。当 mc-spec 或 mc-grill 共识清单已有拍板内容、用户说「拆成可执行的步骤 / 排个开发顺序 / 先做哪个 / 这功能切成几块」，或要开始一个多部件大功能（一批方块/物品/机制/维度）时激活：把规格拆成一串独立竖切片，每片声明依赖、最低验收层级（L0–L7）与对应开发工作流模板，首片用曳光弹打通最小可玩链路，产出 docs/breakdown-<主题>.md。只出清单不代实施，执行顺序由用户拍板。需求还没定先走 mc-grill / mc-spec，不拆猜测。",
+  "content_fingerprint": "cdad9d3093a176d902c5c2c5cff4965b51b37364eb5716faf6158ec51a76387f"
+}

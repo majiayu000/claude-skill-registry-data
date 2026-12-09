@@ -1,0 +1,37 @@
+{
+  "name": "task-creator",
+  "repo": "jmuziransa/farmer-360",
+  "path": ".claude/skills/task-creator/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/jmuziransa/farmer-360",
+  "dir_name": "task-creator",
+  "downloaded_at": "2026-12-09T10:57:12.119413Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: documents=2, productivity=2",
+    "score": 2,
+    "runner_up": "productivity",
+    "runner_up_score": 2,
+    "signals": [
+      "docs",
+      "markdown"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jmuziransa",
+  "source_url": "https://github.com/jmuziransa/farmer-360/blob/main/.claude/skills/task-creator/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jmuziransa/farmer-360/blob/main/.claude/skills/task-creator/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Break down features, bug fixes, or implementation plans into granular, single-session coding task checklists saved as Markdown task files (TASK-NN-*.md) with step-by-step execution checklists, acceptance criteria, session estimates, and status tags. Works fully standalone (inspecting the codebase directly) or links milestones from existing plan files. Use this skill whenever the user asks to create tasks, split work into steps, make a checklist, or prepare implementation work \u2014 even casually (\"turn this into tasks\", \"what do I do first\", \"break this down for me\"). Filters available MCP servers and skills down to only what each task needs and never attaches irrelevant tools."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "gh-fix-ci",
+  "repo": "h3y6e/agent-skills",
+  "path": ".vendor/skills/mizchi-gh-fix-ci/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/h3y6e/agent-skills",
+  "dir_name": "mizchi-gh-fix-ci",
+  "downloaded_at": "2026-12-09T10:21:47.066391Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, productivity=2",
+    "score": 2,
+    "runner_up": "productivity",
+    "runner_up_score": 2,
+    "signals": [
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "h3y6e",
+  "source_url": "https://github.com/h3y6e/agent-skills/blob/main/.vendor/skills/mizchi-gh-fix-ci/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/h3y6e/agent-skills/blob/main/.vendor/skills/mizchi-gh-fix-ci/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when GitHub Actions PR checks are failing on a pull request and need to be diagnosed or fixed. Inspects checks / logs via `gh`, drafts a fix plan, and implements only after explicit approval. Trigger on red checks, failing workflow runs, `pr is failing CI` reports \u2014 even if the user does not name a specific check. Out of scope: external CI (e.g. Buildkite) \u2014 report only the details URL."
+}

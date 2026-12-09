@@ -1,0 +1,38 @@
+{
+  "name": "ci-debugging",
+  "repo": "jmuziransa/farmer-360",
+  "path": ".claude/skills/ci-debugging/SKILL.md",
+  "github_branch": "main",
+  "category": "devops",
+  "source": "github.com/jmuziransa/farmer-360",
+  "dir_name": "ci-debugging",
+  "downloaded_at": "2026-12-09T10:57:11.915611Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "devops",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for devops: ci, cd, deploy",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "ci",
+      "cd",
+      "deploy"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jmuziransa",
+  "source_url": "https://github.com/jmuziransa/farmer-360/blob/main/.claude/skills/ci-debugging/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jmuziransa/farmer-360/blob/main/.claude/skills/ci-debugging/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Systematic CI/CD failure diagnosis using hypothesis-first investigation, local reproduction, and environment delta analysis. Use when a CI pipeline, GitHub Actions workflow, or build job fails; when tests pass locally but fail in CI; when diagnosing flaky tests, timeouts, or red pipelines; or when the user says \"CI is failing\", \"the build is broken\", or \"works on my machine\"."
+}

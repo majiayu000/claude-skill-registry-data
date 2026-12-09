@@ -1,0 +1,37 @@
+{
+  "name": "find-gaps",
+  "repo": "jmuziransa/farmer-360",
+  "path": ".claude/skills/find-gaps/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/jmuziransa/farmer-360",
+  "dir_name": "find-gaps",
+  "downloaded_at": "2026-12-09T10:57:04.315954Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: creative=2, design=2",
+    "score": 2,
+    "runner_up": "design",
+    "runner_up_score": 2,
+    "signals": [
+      "story",
+      "writing"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jmuziransa",
+  "source_url": "https://github.com/jmuziransa/farmer-360/blob/main/.claude/skills/find-gaps/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jmuziransa/farmer-360/blob/main/.claude/skills/find-gaps/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Adversarially review an existing written artifact \u2014 stories, plans, acceptance criteria, specs, or design mocks \u2014 to surface missing states, unhandled edge cases, unstated assumptions, unverifiable criteria, and slices still too broad or horizontal. Works interactively, one question at a time, writing each answer back into the artifact as a new acceptance criterion, plan update, or mock-state spec. Use when an artifact needs tightening before planning or coding (\"what's missing?\", \"poke holes in this\", \"tighten this up\"). Requires an artifact to inspect \u2014 for a fuzzy decision tree with no artifact yet, use specification or an installed grill-me skill; for splitting oversized work, see story-splitting."
+}

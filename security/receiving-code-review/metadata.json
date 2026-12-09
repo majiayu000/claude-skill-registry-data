@@ -1,0 +1,37 @@
+{
+  "name": "receiving-code-review",
+  "repo": "h3y6e/agent-skills",
+  "path": "skills/receiving-code-review/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/h3y6e/agent-skills",
+  "dir_name": "receiving-code-review",
+  "downloaded_at": "2026-12-09T10:21:41.400375Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: security, auth",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "security",
+      "auth"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "h3y6e",
+  "source_url": "https://github.com/h3y6e/agent-skills/blob/main/skills/receiving-code-review/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/h3y6e/agent-skills/blob/main/skills/receiving-code-review/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Turns review feedback into per-item verdicts backed by evidence from the codebase, before any fix is written. Use when review comments are in hand \u2014 fetched from a pull request, pasted into the conversation, or left by an automated reviewer such as Copilot code review, CodeRabbit, or another agent \u2014 and before acting on any of them, including when asked to just apply them, and when a suggestion looks unclear, wrong, or larger than the problem it solves."
+}

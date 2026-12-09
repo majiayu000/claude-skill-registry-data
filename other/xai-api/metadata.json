@@ -1,0 +1,38 @@
+{
+  "name": "xai-api",
+  "repo": "jmuziransa/farmer-360",
+  "path": ".grok/skills/xai-api/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/jmuziransa/farmer-360",
+  "dir_name": "xai-api",
+  "downloaded_at": "2026-12-09T10:56:57.308418Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-llm=3, api=3",
+    "score": 3,
+    "runner_up": "api",
+    "runner_up_score": 3,
+    "signals": [
+      "ai",
+      "llm",
+      "prompt"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jmuziransa",
+  "source_url": "https://github.com/jmuziransa/farmer-360/blob/main/.grok/skills/xai-api/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jmuziransa/farmer-360/blob/main/.grok/skills/xai-api/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Call the xAI API (Grok) from this app's server code using the injected XAI_API_KEY: chat/LLM features, image and video generation (Imagine), and voice (text-to-speech). Use when the app needs any \"AI\" / \"assistant\" / \"chatbot\" / \"Grok\" functionality, runtime image/video generation, or speech. Triggers on \"AI\", \"LLM\", \"chatbot\", \"assistant\", \"Grok\", \"xAI\", \"generate text\", \"summarize\", \"generate image\", \"AI video\", \"voice\", \"text to speech\", \"TTS\", \"OpenAI\" (use xAI instead)."
+}

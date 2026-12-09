@@ -1,0 +1,39 @@
+{
+  "name": "setup-doc-site",
+  "repo": "kruianer/appbaua",
+  "path": ".claude/skills/setup-doc-site/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/kruianer/appbaua",
+  "dir_name": "setup-doc-site",
+  "downloaded_at": "2026-12-09T11:18:14.155093Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: doc, docs, markdown",
+    "score": 3,
+    "runner_up": "design",
+    "runner_up_score": 2,
+    "signals": [
+      "doc",
+      "docs",
+      "markdown"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "kruianer",
+  "source_url": "https://github.com/kruianer/appbaua/blob/main/.claude/skills/setup-doc-site/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/kruianer/appbaua/blob/main/.claude/skills/setup-doc-site/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Legt fuer THIS project die Grundvorgaben fuer die vom Worker gepflegte Doku-Website fest (Doku-Task, req-016) — den Ort der Design-Vorlage (HTML/CSS + Handover-Markdown) und die Deploy-Ziele fuer dev und prod (die andere Hosts sein koennen als die App selbst, z.B. dev auf Beelink, prod bei einem Webhoster). Schreibt delivery/doc-site.md und verlinkt sie aus CLAUDE.md, damit der Doku-Task sie bei jedem Lauf beruecksichtigt. Nutze diesen Skill, wenn der Nutzer festlegen oder aendern will, wie und wohin die Benutzer-Doku gebaut und deployt wird (z.B. \"leg die Doku-Ziele fest\", \"wo liegt die Design-Vorlage\", \"die Doku soll auf Host X deployen\").",
+  "content_fingerprint": "53e32c8c6af2162dd572f262d8b8d33823f120218341caca2b451b1bce299041"
+}

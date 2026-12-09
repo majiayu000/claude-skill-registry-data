@@ -1,0 +1,39 @@
+{
+  "name": "docs-to-book",
+  "repo": "lili-luo/aicoding-cookbook",
+  "path": "skills/claude code/docs-to-book/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/lili-luo/aicoding-cookbook",
+  "dir_name": "docs-to-book",
+  "downloaded_at": "2026-12-09T11:27:17.545521Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: docs, markdown, documentation",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "docs",
+      "markdown",
+      "documentation"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "lili-luo",
+  "source_url": "https://github.com/lili-luo/aicoding-cookbook/blob/main/skills/claude code/docs-to-book/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/lili-luo/aicoding-cookbook/blob/main/skills/claude code/docs-to-book/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "把任意项目消化重构为一本结构化、带阅读路线的离线\"网站书\"，帮助接手者按认知逻辑快速吃透项目。输入可以是散乱文档（docs/ 里成堆的 markdown），也可以在文档缺失或过时时由 agent 探查代码库反推梳理；产出零依赖、双击即开的静态多页站点（侧边栏导航、上下页、全文搜索、深浅色、Mermaid 图）。只要用户想\"把文档做成网站/做成书\"、\"文档太多太乱想重整\"、\"重构/结构化项目文档\"、\"接手项目想快速读懂\"、\"做个项目导览/知识库/文档站\"、\"项目没文档帮我从代码梳理\"，即使没有明说要\"网站\"或\"书\"，都应使用本 skill。Also use when the user asks to turn project docs into a readable website or handbook, restructure messy documentation, build an onboarding guide for a codebase, or make sense of an undocumented project from its source code.",
+  "content_fingerprint": "1ee4018fca83f3ebcf2fbdb64d110424fef8a9e63f7abc1ea227d2df875d36bf"
+}

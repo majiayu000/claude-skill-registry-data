@@ -1,0 +1,38 @@
+{
+  "name": "agent-fleet-coordinator",
+  "repo": "jamditis/claude-skills-journalism",
+  "path": "newsroom-agent-ops/skills/agent-fleet-coordinator/SKILL.md",
+  "github_branch": "master",
+  "category": "communication",
+  "source": "github.com/jamditis/claude-skills-journalism",
+  "dir_name": "agent-fleet-coordinator",
+  "downloaded_at": "2026-12-09T10:50:01.149419Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "communication",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for communication: messaging, email, chat",
+    "score": 3,
+    "runner_up": "ai-llm",
+    "runner_up_score": 2,
+    "signals": [
+      "messaging",
+      "email",
+      "chat"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jamditis",
+  "source_url": "https://github.com/jamditis/claude-skills-journalism/blob/master/newsroom-agent-ops/skills/agent-fleet-coordinator/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jamditis/claude-skills-journalism/blob/master/newsroom-agent-ops/skills/agent-fleet-coordinator/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use to run one coordinator over many AI coding workers on several machines, with outside finish lines, written task files, cross-model review, event-driven waits, failure classes, and drag fixes."
+}

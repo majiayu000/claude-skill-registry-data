@@ -1,0 +1,37 @@
+{
+  "name": "capshelf-perf-harness",
+  "repo": "genged/capshelf",
+  "path": ".claude/skills/capshelf-perf-harness/SKILL.md",
+  "github_branch": "main",
+  "category": "performance",
+  "source": "github.com/genged/capshelf",
+  "dir_name": "capshelf-perf-harness",
+  "downloaded_at": "2026-12-09T10:11:27.303249Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "performance",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for performance: performance, latency",
+    "score": 2,
+    "runner_up": "data",
+    "runner_up_score": 1,
+    "signals": [
+      "performance",
+      "latency"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "genged",
+  "source_url": "https://github.com/genged/capshelf/blob/main/.claude/skills/capshelf-perf-harness/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/genged/capshelf/blob/main/.claude/skills/capshelf-perf-harness/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Measure capshelf latency and Git process counts, and prove that two capshelf binaries give the same results. Use for any change that moves a Git read, batches reads, or changes startup, and to compare a branch with a release."
+}

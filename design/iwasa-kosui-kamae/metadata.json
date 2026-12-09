@@ -1,0 +1,38 @@
+{
+  "name": "kamae",
+  "repo": "h3y6e/agent-skills",
+  "path": ".vendor/skills/iwasa-kosui-kamae/SKILL.md",
+  "github_branch": "main",
+  "category": "design",
+  "source": "github.com/h3y6e/agent-skills",
+  "dir_name": "iwasa-kosui-kamae",
+  "downloaded_at": "2026-12-09T10:21:52.960691Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "design",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for design: design, frontend, component",
+    "score": 3,
+    "runner_up": "business",
+    "runner_up_score": 2,
+    "signals": [
+      "design",
+      "frontend",
+      "component"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "h3y6e",
+  "source_url": "https://github.com/h3y6e/agent-skills/blob/main/.vendor/skills/iwasa-kosui-kamae/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/h3y6e/agent-skills/blob/main/.vendor/skills/iwasa-kosui-kamae/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Kamae (\u69cb\u3048) \u2014 robust server-side TypeScript design. Functional domain modeling with\ndiscriminated unions, pure state transitions, Result types, schema-validated boundaries,\nand PII protection.\n\nTRIGGER when: writing TypeScript domain models, use cases, repositories, state transitions,\nerror handling, boundary validation, or PII handling on the server side; designing types\nfor business logic; implementing entity/value-object semantics in TS.\nSKIP: frontend React/Vue components, browser code, build tooling, code generation scripts,\npure infrastructure-as-code; code unrelated to domain logic."
+}

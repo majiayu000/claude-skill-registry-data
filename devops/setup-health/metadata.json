@@ -1,0 +1,38 @@
+{
+  "name": "setup-health",
+  "repo": "kruianer/appbaua",
+  "path": ".claude/skills/setup-health/SKILL.md",
+  "github_branch": "main",
+  "category": "devops",
+  "source": "github.com/kruianer/appbaua",
+  "dir_name": "setup-health",
+  "downloaded_at": "2026-12-09T11:18:13.504048Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "devops",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for devops: devops, deploy",
+    "score": 2,
+    "runner_up": "testing",
+    "runner_up_score": 1,
+    "signals": [
+      "devops",
+      "deploy"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "kruianer",
+  "source_url": "https://github.com/kruianer/appbaua/blob/main/.claude/skills/setup-health/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/kruianer/appbaua/blob/main/.claude/skills/setup-health/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Legt fuer THIS project fest, woran man erkennt, dass die App wirklich funktioniert — nicht nur, dass ihre Container laufen. Klaert Datenbank, oeffentliche Erreichbarkeit, Datenfluss (z.B. Zigbee-Sensoren) und KI-Anbieter, und schreibt daraus delivery/health.md. Diese Datei liest der appbaua-Worker bei der Zustandsuebersicht (req-032); ohne sie wird die App nur oberflaechlich geprueft. Nutze diesen Skill, wenn der Nutzer festlegen oder aendern will, wie die Gesundheit dieser App ueberwacht wird (z.B. \"Health-Checks einrichten\", \"woran merkt man dass die App laeuft\", \"Monitoring fuer diese App\", \"health.md anlegen\").",
+  "content_fingerprint": "922f0fb312c6cf16eb42b9960d8ab8b439a920b9c18510f55730a082970a5eda"
+}

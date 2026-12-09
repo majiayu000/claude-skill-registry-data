@@ -1,0 +1,38 @@
+{
+  "name": "job-setup",
+  "repo": "kevin-2023-code/job-agent",
+  "path": "plugins/copilot/skills/job-setup/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/kevin-2023-code/job-agent",
+  "dir_name": "job-setup-kevin-2023-code-job-agent-4",
+  "downloaded_at": "2026-12-09T11:10:35.208784Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: docs, pdf, word",
+    "score": 3,
+    "runner_up": "communication",
+    "runner_up_score": 2,
+    "signals": [
+      "docs",
+      "pdf",
+      "word"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "kevin-2023-code",
+  "source_url": "https://github.com/kevin-2023-code/job-agent/blob/main/plugins/copilot/skills/job-setup/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/kevin-2023-code/job-agent/blob/main/plugins/copilot/skills/job-setup/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "First-run onboarding for job-agent, right after install. Signs the candidate in to TrueInterview (the default; no question asked), then configures their account in one pass: imports the r\u00e9sum\u00e9, saves the job search (roles, level, places, work mode, salary), every application-form answer (work authorization, sponsorship, address, links, start date, notice, salary, self-ID handling, cover-letter and tailoring preferences) and their goals and deal-breakers as notes, so the first application form is already answered. Also drafts STAR stories and the companies to watch. Local workspace only if they say they want their own data. Use for \"set me up\", \"start\", a first r\u00e9sum\u00e9, or whenever the account has no r\u00e9sum\u00e9 or job search yet."
+}

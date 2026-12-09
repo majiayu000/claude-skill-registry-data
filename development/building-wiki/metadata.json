@@ -1,0 +1,38 @@
+{
+  "name": "building-wiki",
+  "repo": "h3y6e/agent-skills",
+  "path": "skills/building-wiki/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/h3y6e/agent-skills",
+  "dir_name": "building-wiki",
+  "downloaded_at": "2026-12-09T10:21:30.797308Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build, compile",
+    "score": 3,
+    "runner_up": "security",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build",
+      "compile"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "h3y6e",
+  "source_url": "https://github.com/h3y6e/agent-skills/blob/main/skills/building-wiki/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/h3y6e/agent-skills/blob/main/skills/building-wiki/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Bootstraps and operates a wiki \u2014 cited pages compiled from sources by an agent, plus a short `AGENTS.md` schema for one domain. Use when asked to set up a knowledge base or wiki, to write or audit its schema, or to ingest a source into an existing one, answer a question from it, lint it, or refresh it after a source changed."
+}

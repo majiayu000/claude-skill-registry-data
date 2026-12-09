@@ -1,0 +1,40 @@
+{
+  "name": "wizard",
+  "repo": "kzarzycki/agent-skills",
+  "path": ".claude/skills/wizard/SKILL.md",
+  "github_branch": "main",
+  "category": "devops",
+  "source": "github.com/kzarzycki/agent-skills",
+  "dir_name": "wizard-kzarzycki-agent-skills",
+  "downloaded_at": "2026-12-09T11:20:20.310531Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "devops",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for devops: ci, docker, infra, infrastructure",
+    "score": 4,
+    "runner_up": "bash",
+    "runner_up_score": 3,
+    "signals": [
+      "ci",
+      "docker",
+      "infra",
+      "infrastructure"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "kzarzycki",
+  "source_url": "https://github.com/kzarzycki/agent-skills/blob/main/.claude/skills/wizard/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/kzarzycki/agent-skills/blob/main/.claude/skills/wizard/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Generate an interactive bash wizard that walks a human through steps only they can perform, such as provisioning infrastructure, setting up credentials or CI secrets, clicking through an unfamiliar third-party dashboard, or running a one-off migration or cutover. Not for steps the agent can perform itself.",
+  "content_fingerprint": "837629d60c11a4d17714ea49b734ed3b1f4fdf1b62619f2fa698c14142b56a08"
+}

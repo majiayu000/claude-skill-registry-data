@@ -1,0 +1,37 @@
+{
+  "name": "video2dsprite",
+  "repo": "jmuziransa/farmer-360",
+  "path": ".grok/skills/video2dsprite/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/jmuziransa/farmer-360",
+  "dir_name": "video2dsprite",
+  "downloaded_at": "2026-12-09T10:57:08.885748Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, generation=2",
+    "score": 2,
+    "runner_up": "generation",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jmuziransa",
+  "source_url": "https://github.com/jmuziransa/farmer-360/blob/main/.grok/skills/video2dsprite/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jmuziransa/farmer-360/blob/main/.grok/skills/video2dsprite/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Grok Build only. Turn a 2D character still into denser animation sprites via imagine_text_to_image base \u2192 imagine_image_to_video (6s/10s run-in-place) \u2192 ffmpeg frames \u2192 magenta chroma-key \u2192 dense sampled strips/grids/GIFs. Use when the user wants video-to-sprite, smoother run/walk cycles, or denser intermediate poses. Prefer generate2dsprite for crisp production pixel sheets. Triggers on \"video to sprite\", \"imagine_image_to_video sprite\", \"dense walk cycle\", \"smooth run animation from video\"."
+}

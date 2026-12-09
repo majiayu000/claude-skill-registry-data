@@ -1,0 +1,37 @@
+{
+  "name": "rea-bridge-triage",
+  "repo": "keicodex/rea-bridge",
+  "path": "skills/rea-bridge-triage/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/keicodex/rea-bridge",
+  "dir_name": "rea-bridge-triage",
+  "downloaded_at": "2026-12-09T11:09:39.550783Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: forensics=2, productivity=2",
+    "score": 2,
+    "runner_up": "productivity",
+    "runner_up_score": 2,
+    "signals": [
+      "evidence",
+      "triage"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "keicodex",
+  "source_url": "https://github.com/keicodex/rea-bridge/blob/main/skills/rea-bridge-triage/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/keicodex/rea-bridge/blob/main/skills/rea-bridge-triage/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when starting work on a new target service, before building any bridge \u2014 classify its surfaces and auth, estimate quota and value, and return a GO / NO-GO / PARK verdict within a 30-minute recon budget."
+}

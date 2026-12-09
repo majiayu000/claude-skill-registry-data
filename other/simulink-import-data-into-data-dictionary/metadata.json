@@ -1,0 +1,38 @@
+{
+  "name": "simulink-import-data-into-data-dictionary",
+  "repo": "matlab/simulink-agentic-toolkit",
+  "path": "skills-catalog/simulink-modeling/simulink-import-data-into-data-dictionary/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/matlab/simulink-agentic-toolkit",
+  "dir_name": "simulink-import-data-into-data-dictionary",
+  "downloaded_at": "2026-12-09T11:44:50.664918Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: design=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "design",
+      "component"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "matlab",
+  "source_url": "https://github.com/matlab/simulink-agentic-toolkit/blob/main/skills-catalog/simulink-modeling/simulink-import-data-into-data-dictionary/SKILL.md",
+  "license": "https://www.mathworks.com/content/dam/mathworks/license/pmrl/license.md",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/matlab/simulink-agentic-toolkit/blob/main/skills-catalog/simulink-modeling/simulink-import-data-into-data-dictionary/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "unknown",
+  "description": "Import data from JSON, Excel, CSV, or XML files, or other text files whose structure the user describes, into a Simulink Data Dictionary (SLDD), routing entries to Design Data or Architecture Data, and optionally attach the imported dictionary to a model. Helps choose code generation settings for dictionary entries: storage classes (Design Data), DataScope/HeaderFile (Architecture Data types), or MappedTo/Identifier (Architecture Data constants). Use when the user wants to import parameters, signals, buses, lookup tables, types, interfaces, constants, or variant objects into an SLDD, needs storage class, DataScope, or MappedTo guidance for dictionary entries, or mentions data dictionary import, architecture data, variant data, or calibration data management. Not for code mappings on a model's elements, authoring System Composer architecture models, attaching an existing dictionary or adding it to a project (simulink-manage-project), or restructuring existing dictionaries.",
+  "content_fingerprint": "8444c12a1497f125d322f015810b87c821fe4bad0bef0a39eef4b423b34ef205"
+}

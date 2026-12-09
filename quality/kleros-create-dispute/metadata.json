@@ -1,0 +1,38 @@
+{
+  "name": "kleros-create-dispute",
+  "repo": "internet-court/internet-court-skill",
+  "path": "vendored/kleros/kleros-create-dispute/SKILL.md",
+  "github_branch": "main",
+  "category": "quality",
+  "source": "github.com/internet-court/internet-court-skill",
+  "dir_name": "kleros-create-dispute",
+  "downloaded_at": "2026-12-09T10:45:47.640828Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "quality",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for quality: review, validate",
+    "score": 2,
+    "runner_up": "data",
+    "runner_up_score": 1,
+    "signals": [
+      "review",
+      "validate"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "internet-court",
+  "source_url": "https://github.com/internet-court/internet-court-skill/blob/main/vendored/kleros/kleros-create-dispute/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/internet-court/internet-court-skill/blob/main/vendored/kleros/kleros-create-dispute/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Creates a standalone Kleros V2 dispute (arbitration case) through the deployed DisputeResolver on Arbitrum One or Arbitrum Sepolia, then prepares evidence for it, via a bundled helper that validates, prices and prepares (never signs) the transactions the user's wallet sends. Use when the user wants to open, draft, price, rehearse on testnet, or submit a new Kleros dispute with ruling options and a policy, take a case to Kleros, file evidence on a case created this way, or recover a dispute ID from a creation transaction. Also use on DisputeResolver, createDisputeForTemplate, arbitrationCost or dispute template, even if Kleros V2 is not named. Do NOT use for Kleros V1 disputes on Gnosis or Sepolia (use kleros-v1-create-dispute), appeals, juror voting, Curate registries, escrow disputes, or evidence on disputes created by other arbitrables; route file uploads to kleros-ipfs-upload and Curate to kleros-curate.",
+  "content_fingerprint": "52d2eef3bcdab15c187662e1e80a88065a2c6c0f49b76ad5d3b7b9140f74aedd"
+}
