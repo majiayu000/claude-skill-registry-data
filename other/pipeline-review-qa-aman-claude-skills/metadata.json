@@ -1,0 +1,37 @@
+{
+  "name": "pipeline-review",
+  "repo": "qa-aman/claude-skills",
+  "path": "skills/by-role/sales/pipeline-review/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/qa-aman/claude-skills",
+  "dir_name": "pipeline-review-qa-aman-claude-skills",
+  "downloaded_at": "2026-12-10T14:17:10.729885Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: data=2, workflow=2",
+    "score": 2,
+    "runner_up": "workflow",
+    "runner_up_score": 2,
+    "signals": [
+      "data",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "qa-aman",
+  "source_url": "https://github.com/qa-aman/claude-skills/blob/main/skills/by-role/sales/pipeline-review/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/qa-aman/claude-skills/blob/main/skills/by-role/sales/pipeline-review/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Review a list of open deals (a pasted table or CRM export) and return stage hygiene, evidence for each stage, a forecast category per deal (commit, best case, pipeline), slipped and stalled deals, coverage against target, and the three deals to act on this week. Use when the user says \"review my pipeline\", \"pipeline review\", \"pipeline hygiene\", \"what should I forecast\", \"is my forecast real\", \"which deals are stalled\", \"pipeline coverage\", \"clean up my CRM\", \"commit vs best case\", \"prep for forecast call\", \"what deals should I work this week\", or pastes a deal table and asks what to do. Never invents deal values, dates or probabilities. For one deal in depth, see deal-qualification. For handling a specific objection, see objection-handling. For an account-level strategy, see account-plan."
+}

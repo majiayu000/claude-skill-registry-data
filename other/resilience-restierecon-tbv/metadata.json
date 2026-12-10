@@ -1,0 +1,37 @@
+{
+  "name": "resilience",
+  "repo": "restierecon/tbv",
+  "path": "features/enterprise-skills/skills/resilience/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/restierecon/tbv",
+  "dir_name": "resilience-restierecon-tbv",
+  "downloaded_at": "2026-12-10T14:27:04.279173Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: api=2, data=2",
+    "score": 2,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "api",
+      "sdk"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "restierecon",
+  "source_url": "https://github.com/restierecon/tbv/blob/main/features/enterprise-skills/skills/resilience/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/restierecon/tbv/blob/main/features/enterprise-skills/skills/resilience/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Make code survive a slow, failing or flaky dependency with the least code. Covers a timeout on every outbound call, bounded retries with backoff only where repeating is safe, idempotency keys on retried writes, and a decided answer for when the dependency is down. Use whenever a change adds or touches a call to another system (HTTP API, database, queue, cache, subprocess, third-party SDK), when a consumer handles messages that can arrive twice, when a slice's criteria say what happens when a dependency fails, or when an incident traced back to a hung or retried call."
+}

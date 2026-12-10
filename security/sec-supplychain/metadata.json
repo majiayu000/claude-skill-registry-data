@@ -1,0 +1,39 @@
+{
+  "name": "sec-supplychain",
+  "repo": "open201miles/skills",
+  "path": "skills/dev/sec-supplychain/SKILL.md",
+  "github_branch": "master",
+  "category": "security",
+  "source": "github.com/open201miles/skills",
+  "dir_name": "sec-supplychain",
+  "downloaded_at": "2026-12-10T13:59:15.670358Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: security, auth, audit",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "security",
+      "auth",
+      "audit"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:list"
+    }
+  },
+  "author": "open201miles",
+  "source_url": "https://github.com/open201miles/skills/blob/master/skills/dev/sec-supplychain/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/open201miles/skills/blob/master/skills/dev/sec-supplychain/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Verwenden, wenn fremde Skills, Plugins, MCP-Server oder Pakete vor der Installation auf b\u00f6sartigen Code und Supply-Chain-Risiken gepr\u00fcft werden sollen (z. B. 'Fremd-Plugin pr\u00fcfen', 'ist dieses GitHub-Repo/MCP sicher', 'Supply-Chain-Audit', /sec-supplychain). Isoliert fremden Code in einem Staging-Ordner und pr\u00fcft ihn mit Musterscannern vor der Freigabe. NICHT verwenden f\u00fcr das Scannen eigener interner Repositories (daf\u00fcr sec-scan)."
+}

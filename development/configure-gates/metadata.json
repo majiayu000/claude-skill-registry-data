@@ -1,0 +1,38 @@
+{
+  "name": "configure-gates",
+  "repo": "restierecon/tbv",
+  "path": "features/gate-setup/skills/configure-gates/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/restierecon/tbv",
+  "dir_name": "configure-gates",
+  "downloaded_at": "2026-12-10T14:27:03.761883Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: dev, code, build",
+    "score": 3,
+    "runner_up": "quality",
+    "runner_up_score": 2,
+    "signals": [
+      "dev",
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "restierecon",
+  "source_url": "https://github.com/restierecon/tbv/blob/main/features/gate-setup/skills/configure-gates/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/restierecon/tbv/blob/main/features/gate-setup/skills/configure-gates/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when gate.sh prints \"SKIP (no gate.<step> in tbv/project.md)\", at /init-codebase, after a tooling slice merges or a human installs a tool the gate needed, or when a human asks to set up or review the gate commands. Detects the stack, writes every gate line the repo already supports, proves each one on main, and routes the rest \u2014 missing project tooling through /grill as a slice, machine tools and judgment calls to the human. Never keeps a line it hasn't seen pass on main, never changes a line a human set."
+}

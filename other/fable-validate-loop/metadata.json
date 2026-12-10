@@ -1,0 +1,37 @@
+{
+  "name": "fable-validate-loop",
+  "repo": "richkuo/rk-skills",
+  "path": "skills/fable-validate-loop/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/richkuo/rk-skills",
+  "dir_name": "fable-validate-loop",
+  "downloaded_at": "2026-12-10T14:28:58.514479Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: planning=2, quality=2",
+    "score": 2,
+    "runner_up": "quality",
+    "runner_up_score": 2,
+    "signals": [
+      "planning",
+      "plan"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "richkuo",
+  "source_url": "https://github.com/richkuo/rk-skills/blob/main/skills/fable-validate-loop/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/richkuo/rk-skills/blob/main/skills/fable-validate-loop/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Validates a GitHub issue with fable-validate, posts a Fable 5.2 plan when the score gate, a safety flag, or a `plan first` stamp calls for one, then hands off to work-on-issue-loop to reach a reviewed pull request (PR). Stops when validation rejects the issue. Use for \"fable-validate-loop\", \"fable validate and work on #N\", or \"fully automate issue #N with fable\"."
+}

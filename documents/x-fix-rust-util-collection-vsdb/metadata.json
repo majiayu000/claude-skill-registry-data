@@ -1,0 +1,38 @@
+{
+  "name": "x-fix",
+  "repo": "rust-util-collections/vsdb",
+  "path": ".agents/skills/x-fix/SKILL.md",
+  "github_branch": "master",
+  "category": "documents",
+  "source": "github.com/rust-util-collections/vsdb",
+  "dir_name": "x-fix-rust-util-collection-vsdb",
+  "downloaded_at": "2026-12-10T14:34:29.858796Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: docs, markdown, documentation",
+    "score": 3,
+    "runner_up": "forensics",
+    "runner_up_score": 2,
+    "signals": [
+      "docs",
+      "markdown",
+      "documentation"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "rust-util-collections",
+  "source_url": "https://github.com/rust-util-collections/vsdb/blob/master/.agents/skills/x-fix/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/rust-util-collections/vsdb/blob/master/.agents/skills/x-fix/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Resolve selected review findings or open audit entries, one root cause per validated local commit. Use only when the user explicitly invokes $x-fix."
+}

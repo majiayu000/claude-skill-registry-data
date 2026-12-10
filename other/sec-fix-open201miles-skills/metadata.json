@@ -1,0 +1,38 @@
+{
+  "name": "sec-fix",
+  "repo": "open201miles/skills",
+  "path": "skills/dev/sec-fix/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/open201miles/skills",
+  "dir_name": "sec-fix-open201miles-skills",
+  "downloaded_at": "2026-12-10T13:59:07.014795Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, forensics=2",
+    "score": 2,
+    "runner_up": "forensics",
+    "runner_up_score": 2,
+    "signals": [
+      "dev",
+      "refactor"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:list"
+    }
+  },
+  "author": "open201miles",
+  "source_url": "https://github.com/open201miles/skills/blob/master/skills/dev/sec-fix/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/open201miles/skills/blob/master/skills/dev/sec-fix/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Verwenden, wenn f\u00fcr einen best\u00e4tigten Sicherheitsfund ein minimaler, isolierter Patch erstellt werden soll (z. B. 'Sicherheitsl\u00fccke beheben', 'Patch f\u00fcr SEC-... erstellen', 'Schwachstelle schlie\u00dfen', /sec-fix). Erstellt minimale Diff-Patches in einer Scratch-Kopie ohne direktes Anwenden, Committen oder Pushen. NICHT verwenden f\u00fcr gew\u00f6hnliche funktionale Bugfixes (daf\u00fcr bugfix-protocol) oder Patch-Verifikation (daf\u00fcr sec-verify-fix)."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "verdict",
+  "repo": "relai-ai/agent-eval-loop",
+  "path": "skills/verdict/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/relai-ai/agent-eval-loop",
+  "dir_name": "verdict",
+  "downloaded_at": "2026-12-10T14:26:26.869473Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "relai-ai",
+  "source_url": "https://github.com/relai-ai/agent-eval-loop/blob/main/skills/verdict/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/relai-ai/agent-eval-loop/blob/main/skills/verdict/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Decide which coding agent, model or setup a team should use on its own repository, from two or more options, with a confidence for each difference and the cost and time trade-off. Builds tasks from the team's real work with the coding-evals skill when there are not enough. Use coding-evals to build evals, measure one agent, or compare without a decision."
+}

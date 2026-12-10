@@ -1,0 +1,37 @@
+{
+  "name": "wayfinder-development",
+  "repo": "plin-code/laravelday-runner-hexagonal-example",
+  "path": ".agents/skills/wayfinder-development/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/plin-code/laravelday-runner-hexagonal-example",
+  "dir_name": "wayfinder-development-plin-code-laravelday-runner-he-5",
+  "downloaded_at": "2026-12-10T14:09:45.764675Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: design=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "frontend",
+      "component"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "plin-code",
+  "source_url": "https://github.com/plin-code/laravelday-runner-hexagonal-example/blob/main/.agents/skills/wayfinder-development/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/plin-code/laravelday-runner-hexagonal-example/blob/main/.agents/skills/wayfinder-development/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use this skill for Laravel Wayfinder which auto-generates typed functions for Laravel controllers and routes. ALWAYS use this skill when frontend code needs to call backend routes or controller actions. Trigger when: connecting any React/Vue/Svelte/Inertia frontend to Laravel controllers, routes, building end-to-end features with both frontend and backend, wiring up forms or links to backend endpoints, fixing route-related TypeScript errors, importing from @/actions or @/routes, or running wayfinder:generate. Use Wayfinder route functions instead of hardcoded URLs. Covers: wayfinder() vite plugin, .url()/.get()/.post()/.form(), query params, route model binding, tree-shaking. Do not use for backend-only tasks"
+}

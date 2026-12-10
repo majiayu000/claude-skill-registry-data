@@ -1,0 +1,40 @@
+{
+  "name": "building-soc-playbook-for-ransomware",
+  "repo": "rani5467/cyberai",
+  "path": "backend/app/skills/building-soc-playbook-for-ransomware/SKILL.md",
+  "github_branch": "main",
+  "category": "forensics",
+  "source": "github.com/rani5467/cyberai",
+  "dir_name": "building-soc-playbook-for-ransomware-rani5467-cyberai",
+  "downloaded_at": "2026-12-10T14:21:43.341892Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "forensics",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for forensics: forensic, forensics, incident, triage",
+    "score": 4,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "forensic",
+      "forensics",
+      "incident",
+      "triage"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:list"
+    }
+  },
+  "author": "rani5467",
+  "source_url": "https://github.com/rani5467/cyberai/blob/main/backend/app/skills/building-soc-playbook-for-ransomware/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/rani5467/cyberai/blob/main/backend/app/skills/building-soc-playbook-for-ransomware/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Builds a structured SOC incident response playbook for ransomware attacks covering detection, containment, eradication, and recovery phases with specific SIEM queries, isolation procedures, and decision trees. Use when SOC teams need formalized response procedures for ransomware incidents aligned to NIST SP 800-61 and MITRE ATT&CK ransomware techniques."
+}

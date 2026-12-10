@@ -1,0 +1,37 @@
+{
+  "name": "goal-monitor",
+  "repo": "naimkatiman/continuous-improvement",
+  "path": "plugins/continuous-improvement/skills/goal-monitor/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/naimkatiman/continuous-improvement",
+  "dir_name": "goal-monitor",
+  "downloaded_at": "2026-12-10T13:40:12.598000Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, documents=2",
+    "score": 2,
+    "runner_up": "documents",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "refactor"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "naimkatiman",
+  "source_url": "https://github.com/naimkatiman/continuous-improvement/blob/main/plugins/continuous-improvement/skills/goal-monitor/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/naimkatiman/continuous-improvement/blob/main/plugins/continuous-improvement/skills/goal-monitor/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Scores recent tool activity against the Goal section of task_plan.md and reports ON GOAL, DRIFT or NO DATA, so the agent steers back or updates the goal on purpose. Use when a long stretch of work or edits may have strayed from the plan, and before a checkpoint or handoff. Not for a session with no written goal. Run it with the ci_goal_check tool or /goal-check. A hook, hooks/goal-drift-stop.mjs, runs the same check when a turn ends: it warns by default and re-prompts the agent only when CLAUDE_GOAL_DRIFT_GATE=block. Guidance for Law 2 (Plan Is Sacred)."
+}

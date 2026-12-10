@@ -1,0 +1,37 @@
+{
+  "name": "simplicity-review",
+  "repo": "naimkatiman/continuous-improvement",
+  "path": "plugins/continuous-improvement/skills/simplicity-review/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/naimkatiman/continuous-improvement",
+  "dir_name": "simplicity-review",
+  "downloaded_at": "2026-12-10T13:40:13.369217Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, performance=2",
+    "score": 2,
+    "runner_up": "performance",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "naimkatiman",
+  "source_url": "https://github.com/naimkatiman/continuous-improvement/blob/main/plugins/continuous-improvement/skills/simplicity-review/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/naimkatiman/continuous-improvement/blob/main/plugins/continuous-improvement/skills/simplicity-review/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Finds over-engineered or bloated code (a wrapper a standard library covers) and, in apply mode, tidies it one change at a time, rerunning the existing tests unmodified after each change and undoing any change that fails. Review mode reports TRIM findings or GO and edits nothing. Use when a feature works and its tests pass but the code is heavier than it should be, or a diff is larger than the task. Not for failing tests, behaviour changes, performance tuning, or code about to be replaced. Guidance for Law 4 (Verify Before Reporting)."
+}

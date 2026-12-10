@@ -1,0 +1,39 @@
+{
+  "name": "deploy-readiness",
+  "repo": "restierecon/tbv",
+  "path": "features/enterprise-skills/skills/deploy-readiness/SKILL.md",
+  "github_branch": "main",
+  "category": "devops",
+  "source": "github.com/restierecon/tbv",
+  "dir_name": "deploy-readiness",
+  "downloaded_at": "2026-12-10T14:27:04.919567Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "devops",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for devops: ci, docker, kubernetes, deploy",
+    "score": 4,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "ci",
+      "docker",
+      "kubernetes",
+      "deploy"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "restierecon",
+  "source_url": "https://github.com/restierecon/tbv/blob/main/features/enterprise-skills/skills/deploy-readiness/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/restierecon/tbv/blob/main/features/enterprise-skills/skills/deploy-readiness/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Make a service start, run and stop safely wherever it is deployed, with the least code. Covers config read and checked at startup, secrets kept out of code, images and logs, health and readiness checks, graceful shutdown on SIGTERM, and a container that runs as it should. Use whenever a change adds or reads a config value or secret, adds a server, worker or scheduled job, touches startup or shutdown, a Dockerfile, a deploy manifest or CI deploy step, or when a deploy failed, hung or dropped requests."
+}

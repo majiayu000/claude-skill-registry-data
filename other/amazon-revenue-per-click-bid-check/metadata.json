@@ -1,0 +1,37 @@
+{
+  "name": "amazon-revenue-per-click-bid-check",
+  "repo": "nospicyplease/amazon-ppc-advanced-skills",
+  "path": "amazon-revenue-per-click-bid-check/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/nospicyplease/amazon-ppc-advanced-skills",
+  "dir_name": "amazon-revenue-per-click-bid-check",
+  "downloaded_at": "2026-12-10T13:49:39.475631Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: forensics=2, marketing=2",
+    "score": 2,
+    "runner_up": "marketing",
+    "runner_up_score": 2,
+    "signals": [
+      "evidence",
+      "triage"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "nospicyplease",
+  "source_url": "https://github.com/nospicyplease/amazon-ppc-advanced-skills/blob/main/amazon-revenue-per-click-bid-check/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/nospicyplease/amazon-ppc-advanced-skills/blob/main/amazon-revenue-per-click-bid-check/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Check Amazon Ads keyword and product-target bids against what each click earns. Computes revenue per click (sales / clicks), the affordable CPC at target ACoS (revenue per click x target ACoS), and the break-even CPC, then flags targets paying more per click than they earn and proven targets bid well below what they can afford. Use when an operator asks whether bids are too high or too low, wants bids set from revenue per click (RPC bidding), or asks why ACoS is high on specific keywords. Produces approval-gated bid_decrease, bid_increase, hold, and investigate rows with step caps, sample thresholds, protected roles, and 3, 7, and 14-day monitoring. Works from targeting or keyword reports with clicks, spend, orders, sales, and current bid; lowers confidence when margin, price history, bidding strategy, or placement data is missing."
+}

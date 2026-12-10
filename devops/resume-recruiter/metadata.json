@@ -1,0 +1,38 @@
+{
+  "name": "resume-recruiter",
+  "repo": "milad-ahmd/agent-skills",
+  "path": "skills/resume-recruiter/SKILL.md",
+  "github_branch": "main",
+  "category": "devops",
+  "source": "github.com/milad-ahmd/agent-skills",
+  "dir_name": "resume-recruiter",
+  "downloaded_at": "2026-12-10T13:29:57.335311Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "devops",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for devops: ci, cd, kubernetes",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "ci",
+      "cd",
+      "kubernetes"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "milad-ahmd",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/main/skills/resume-recruiter/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/milad-ahmd/agent-skills/blob/main/skills/resume-recruiter/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Finds the keywords and skills a resume lacks for a target role by ranking terms from current job postings against it. Use when the user asks which keywords, tools or in-demand skills recruiters search for that their CV is missing."
+}

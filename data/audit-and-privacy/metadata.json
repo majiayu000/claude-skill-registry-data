@@ -1,0 +1,38 @@
+{
+  "name": "audit-and-privacy",
+  "repo": "restierecon/tbv",
+  "path": "features/enterprise-skills/skills/audit-and-privacy/SKILL.md",
+  "github_branch": "main",
+  "category": "data",
+  "source": "github.com/restierecon/tbv",
+  "dir_name": "audit-and-privacy",
+  "downloaded_at": "2026-12-10T14:27:05.050576Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "data",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for data: data, analytics, database",
+    "score": 3,
+    "runner_up": "product",
+    "runner_up_score": 2,
+    "signals": [
+      "data",
+      "analytics",
+      "database"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "restierecon",
+  "source_url": "https://github.com/restierecon/tbv/blob/main/features/enterprise-skills/skills/audit-and-privacy/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/restierecon/tbv/blob/main/features/enterprise-skills/skills/audit-and-privacy/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Handle personal data and sensitive actions the way an enterprise customer or auditor expects, with the least code. Covers knowing which fields hold personal data and why, collecting less, an append-only audit trail of who did what, a delete-my-data path that reaches every copy, and retention that actually deletes. Use whenever a change stores, exports or deletes personal data (name, email, phone, address, IP, payment, health or ID data), adds an admin or permission action, carries the sensitive-data hazard, or when someone asks for an audit log, GDPR or SOC 2 work, account deletion or data retention."
+}

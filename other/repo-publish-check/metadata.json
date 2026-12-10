@@ -1,0 +1,38 @@
+{
+  "name": "repo-publish-check",
+  "repo": "open201miles/skills",
+  "path": "skills/dev/repo-publish-check/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/open201miles/skills",
+  "dir_name": "repo-publish-check",
+  "downloaded_at": "2026-12-10T13:59:20.444538Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, security=2",
+    "score": 2,
+    "runner_up": "security",
+    "runner_up_score": 2,
+    "signals": [
+      "dev",
+      "code"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:list"
+    }
+  },
+  "author": "open201miles",
+  "source_url": "https://github.com/open201miles/skills/blob/master/skills/dev/repo-publish-check/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/open201miles/skills/blob/master/skills/dev/repo-publish-check/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Verwenden, wenn ein Git-Repository vor dem Ver\u00f6ffentlichen oder einem Release neutral auditiert werden soll (z. B. 'Repo vor Ver\u00f6ffentlichung pr\u00fcfen', 'Release-Check durchf\u00fchren', 'Pre-Publish Audit', /repo-publish-check). Kontrolliert Privacy, Secrets, Lizenzen, Drittanbieter-Code, Dokumentation und Gates ohne automatischen Push. NICHT verwenden f\u00fcr das eigentliche Pushen oder Ver\u00f6ffentlichen auf GitHub (daf\u00fcr dev/github-repo-care)."
+}

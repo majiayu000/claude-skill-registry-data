@@ -1,0 +1,37 @@
+{
+  "name": "draft-changelog",
+  "repo": "openndx/openndx-core",
+  "path": ".claude/skills/draft-changelog/SKILL.md",
+  "github_branch": "main",
+  "category": "productivity",
+  "source": "github.com/openndx/openndx-core",
+  "dir_name": "draft-changelog",
+  "downloaded_at": "2026-12-10T14:00:03.652937Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "productivity",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for productivity: workflow, task",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "workflow",
+      "task"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "openndx",
+  "source_url": "https://github.com/openndx/openndx-core/blob/main/.claude/skills/draft-changelog/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/openndx/openndx-core/blob/main/.claude/skills/draft-changelog/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Draft the CHANGELOG.md section for the next OpenNDX release (vX.Y.Z), written for the people who deploy and run OpenNDX and the members and integrators who call its APIs and CLI \u2014 upgrade steps first, then what was added, changed and fixed \u2014 from the pull requests merged since the last release, their \"Deployment Notes\", and the changes to schema.sql, configuration, the OpenAPI specs, the consumer GraphQL schema, ThunderID's bootstrap and the Helm chart. Use it whenever someone is preparing a release or asks for release notes, a changelog entry, what changed since the last release, or what deployers need to know for the next version, even if they don't say \"changelog\". It edits CHANGELOG.md and version.txt only; it never tags, pushes, merges or publishes."
+}

@@ -1,0 +1,31 @@
+---
+name: create-architecture
+description: 'DEPRECATED — consolidated into architecture create intent - this skill will be removed in v7 in favor of `architecture`.'
+triggers: ["create-architecture", "/create-architecture"]
+---
+
+# DEPRECATED — forwards to architecture (create intent)
+
+This skill was consolidated into `architecture`. It is retained as a thin compatibility shim so existing invocations by name and override files under the project's `custom/` directory keep working. New work should invoke `architecture` directly — it detects create / update / validate intent from the conversation.
+
+## On Activation
+
+1. Resolve customization: `python3 {metodoloji-root}/hooks/engine/resolve_customization.py --skill {skill-root} --project-root {project-root} --key workflow` — use your harness-native shell tool with the command as given (no extra wrapper params). This picks up any `create-architecture.toml` and `create-architecture.user.toml` overrides in the project's `custom/` directory for the legacy fields (`activation_steps_prepend`, `activation_steps_append`, `persistent_facts`, `on_complete`).
+
+2. Run one targeted config read — `python3 {metodoloji-root}/hooks/scripts/resolve_config.py --project-root {project-root} --key core.user_name --key core.communication_language` — and resolve `{user_name}` and `{communication_language}` from it (never a module dump).
+
+3. Emit a deprecation notice to the user in `{communication_language}`:
+
+   > Notice: `create-architecture` is deprecated and will be removed in a future release. It now forwards to `architecture` with create intent. To silence this notice and access the full new customization surface (`spine_template`, `spine_output_path`, `run_folder_pattern`, `doc_standards`, `external_sources`, `external_handoffs`, `finalize_reviewers`), migrate `custom/create-architecture.toml` to `custom/architecture.toml` and invoke `architecture` directly next time. Customization fields that were in this version still remain in the new version and will be respected if present in `custom/architecture.toml`, but the new version also supports additional fields that you can take advantage of by migrating.
+
+4. Invoke `architecture` with the following context. Pass these as the activating context so `architecture` honors them instead of resolving its own customization from scratch:
+
+   - **Intent:** `create` — skip `architecture`'s usual intent detection step.
+   - **Pre-resolved legacy customization** — use these in place of resolving from `architecture`'s own `customize.toml` for the four legacy fields. For everything else (`spine_template`, `spine_output_path`, `run_folder_pattern`, `doc_standards`, `external_sources`, `external_handoffs`, `finalize_reviewers`), use `architecture`'s own defaults and overrides as normal:
+     - `activation_steps_prepend` = the resolved value from step 1
+     - `activation_steps_append` = the resolved value from step 1
+     - `persistent_facts` = the resolved value from step 1
+     - `on_complete` = the resolved value from step 1
+   - **Original user input:** forward whatever the user said when invoking this skill verbatim.
+
+   `architecture` takes the workflow from here. Do not execute any further steps in this shim.

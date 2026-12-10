@@ -1,0 +1,38 @@
+{
+  "name": "audit",
+  "repo": "naimkatiman/continuous-improvement",
+  "path": "plugins/continuous-improvement/skills/audit/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/naimkatiman/continuous-improvement",
+  "dir_name": "audit-naimkatiman-continuous-improveme-2",
+  "downloaded_at": "2026-12-10T13:40:11.407040Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build, debug",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build",
+      "debug"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "naimkatiman",
+  "source_url": "https://github.com/naimkatiman/continuous-improvement/blob/main/plugins/continuous-improvement/skills/audit/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/naimkatiman/continuous-improvement/blob/main/plugins/continuous-improvement/skills/audit/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Review a code change and report only bugs proven against the code: pin the diff, read every changed file and log it in a coverage ledger, run one find pass per defect class, then confirm each finding at the cited lines. Use when asked to review a branch or pull request (PR) for broken code before it merges, or to audit commits that already merged. Reports only, unless the user asks for fixes. Not for checking your own work in progress, style or design feedback, or debugging a known failure. Guidance for Law 4 (Verify Before Reporting)."
+}

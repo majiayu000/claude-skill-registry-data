@@ -1,0 +1,38 @@
+{
+  "name": "explain-pr",
+  "repo": "me2resh/apexyard",
+  "path": ".claude/skills/explain-pr/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/me2resh/apexyard",
+  "dir_name": "explain-pr",
+  "downloaded_at": "2026-12-10T13:24:34.579205Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, framework, build",
+    "score": 3,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "framework",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "me2resh",
+  "source_url": "https://github.com/me2resh/apexyard/blob/main/.claude/skills/explain-pr/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/me2resh/apexyard/blob/main/.claude/skills/explain-pr/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Walk through a PR: what changed, why, risks, and agent decisions. Read-only; never writes markers or merges. Optional comprehension quiz."
+}

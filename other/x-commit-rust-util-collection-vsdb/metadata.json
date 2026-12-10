@@ -1,0 +1,38 @@
+{
+  "name": "x-commit",
+  "repo": "rust-util-collections/vsdb",
+  "path": ".agents/skills/x-commit/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/rust-util-collections/vsdb",
+  "dir_name": "x-commit-rust-util-collection-vsdb",
+  "downloaded_at": "2026-12-10T14:34:30.120585Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: documents=3, quality=3",
+    "score": 3,
+    "runner_up": "quality",
+    "runner_up_score": 3,
+    "signals": [
+      "docs",
+      "markdown",
+      "documentation"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "rust-util-collections",
+  "source_url": "https://github.com/rust-util-collections/vsdb/blob/master/.agents/skills/x-commit/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/rust-util-collections/vsdb/blob/master/.agents/skills/x-commit/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Validate intended worktree changes and create atomic local commits. Use only when the user explicitly invokes $x-commit."
+}

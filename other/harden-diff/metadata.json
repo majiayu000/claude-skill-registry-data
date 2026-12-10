@@ -1,0 +1,38 @@
+{
+  "name": "harden-diff",
+  "repo": "restierecon/tbv",
+  "path": "features/engineering-library/skills/harden-diff/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/restierecon/tbv",
+  "dir_name": "harden-diff",
+  "downloaded_at": "2026-12-10T14:27:04.672993Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=3, security=3",
+    "score": 3,
+    "runner_up": "security",
+    "runner_up_score": 3,
+    "signals": [
+      "code",
+      "framework",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "restierecon",
+  "source_url": "https://github.com/restierecon/tbv/blob/main/features/engineering-library/skills/harden-diff/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/restierecon/tbv/blob/main/features/engineering-library/skills/harden-diff/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Builder's hardening pass over a slice that crosses a trust boundary \u2014 run when the brief's STANDING names harden-diff, which the Director does for every slice with auditor_triggers. Walks each trigger the slice carries (auth, sessions, data-access, user-input, file-uploads, secrets, dependencies, external-calls, llm-tools), fixes the gaps in the lines the slice adds, and proves each fix with a test named for the threat. The auditor stays the gate; this pass makes its findings rarer."
+}

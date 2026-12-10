@@ -1,0 +1,37 @@
+{
+  "name": "fable-advisor",
+  "repo": "richkuo/rk-skills",
+  "path": "skills/fable-advisor/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/richkuo/rk-skills",
+  "dir_name": "fable-advisor",
+  "downloaded_at": "2026-12-10T14:28:55.944858Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: data=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "data",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "richkuo",
+  "source_url": "https://github.com/richkuo/rk-skills/blob/main/skills/fable-advisor/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/richkuo/rk-skills/blob/main/skills/fable-advisor/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Executes a task on the current session model under a persistent Fable 5.2 advisor. A read-only Fable 5.2 subagent writes the plan and answers checkpoint consults, and a separate fresh Fable 5.2 reviewer gives a binding pre-commit verdict. Accepts a GitHub issue or a prose task. Use for \"/fable-advisor\", \"fable-advisor\" with a task or issue, or \"execute this with a fable advisor\"."
+}

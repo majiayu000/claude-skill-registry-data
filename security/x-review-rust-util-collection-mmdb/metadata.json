@@ -1,0 +1,37 @@
+{
+  "name": "x-review",
+  "repo": "rust-util-collections/mmdb",
+  "path": ".agents/skills/x-review/SKILL.md",
+  "github_branch": "master",
+  "category": "security",
+  "source": "github.com/rust-util-collections/mmdb",
+  "dir_name": "x-review-rust-util-collection-mmdb",
+  "downloaded_at": "2026-12-10T14:34:23.809348Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: auth, audit",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "auth",
+      "audit"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "rust-util-collections",
+  "source_url": "https://github.com/rust-util-collections/mmdb/blob/master/.agents/skills/x-review/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/rust-util-collections/mmdb/blob/master/.agents/skills/x-review/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Inspect a selected Git scope, report evidence-backed defects, reconcile docs/audit.md and report its decisions. Use only when the user explicitly invokes $x-review."
+}

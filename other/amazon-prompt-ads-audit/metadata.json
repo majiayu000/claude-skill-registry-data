@@ -1,0 +1,37 @@
+{
+  "name": "amazon-prompt-ads-audit",
+  "repo": "nospicyplease/amazon-ppc-advanced-skills",
+  "path": "amazon-prompt-ads-audit/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/nospicyplease/amazon-ppc-advanced-skills",
+  "dir_name": "amazon-prompt-ads-audit",
+  "downloaded_at": "2026-12-10T13:49:38.786450Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-llm=2, marketing=2",
+    "score": 2,
+    "runner_up": "marketing",
+    "runner_up_score": 2,
+    "signals": [
+      "ai",
+      "prompt"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "nospicyplease",
+  "source_url": "https://github.com/nospicyplease/amazon-ppc-advanced-skills/blob/main/amazon-prompt-ads-audit/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/nospicyplease/amazon-ppc-advanced-skills/blob/main/amazon-prompt-ads-audit/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Audit what Amazon's AI shopping prompt ads (Sponsored Products and Sponsored Brands prompts, auto-enrolled and billed per click in the US since 25 March 2026) cost and return, from the Prompts report and the campaign report. Use when an operator asks what prompt clicks cost, whether prompts are worth it, why spend rose with no setup change, or which prompts to pause. Produces per-campaign prompt spend share, prompt versus rest-of-campaign revenue per click, and approval-gated pause_prompt, keep, hold, and investigate rows with sample thresholds, zero-order gates, protected roles, and 3, 7, and 14-day monitoring. Returns NEEDS_DATA when the Prompts report or a matching campaign row is missing, and never adds prompt spend on top of campaign spend."
+}

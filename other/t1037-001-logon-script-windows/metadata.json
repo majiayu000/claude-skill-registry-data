@@ -1,0 +1,37 @@
+{
+  "name": "T1037.001_logon-script-windows",
+  "repo": "sebastian93921/ARTIFEX",
+  "path": "skills/cyberstrike/references/mitre_attack/TA0003_persistence/T1037.001_logon-script-windows/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/sebastian93921/ARTIFEX",
+  "dir_name": "t1037-001-logon-script-windows",
+  "downloaded_at": "2026-12-10T14:53:49.856704Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "top category bash scored 1, below minimum score 2",
+    "score": 1,
+    "runner_up": "development",
+    "runner_up_score": 1,
+    "signals": [
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:list"
+    }
+  },
+  "author": "sebastian93921",
+  "source_url": "https://github.com/sebastian93921/ARTIFEX/blob/main/skills/cyberstrike/references/mitre_attack/TA0003_persistence/T1037.001_logon-script-windows/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/sebastian93921/ARTIFEX/blob/main/skills/cyberstrike/references/mitre_attack/TA0003_persistence/T1037.001_logon-script-windows/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Adversaries may use Windows logon scripts automatically executed at logon initialization to establish persistence."
+}

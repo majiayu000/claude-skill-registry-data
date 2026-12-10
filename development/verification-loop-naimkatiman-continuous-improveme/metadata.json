@@ -1,0 +1,39 @@
+{
+  "name": "verification-loop",
+  "repo": "naimkatiman/continuous-improvement",
+  "path": "plugins/continuous-improvement/skills/verification-loop/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/naimkatiman/continuous-improvement",
+  "dir_name": "verification-loop-naimkatiman-continuous-improveme",
+  "downloaded_at": "2026-12-10T13:40:13.225651Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build, debug, refactor",
+    "score": 4,
+    "runner_up": "security",
+    "runner_up_score": 3,
+    "signals": [
+      "code",
+      "build",
+      "debug",
+      "refactor"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "naimkatiman",
+  "source_url": "https://github.com/naimkatiman/continuous-improvement/blob/main/plugins/continuous-improvement/skills/verification-loop/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/naimkatiman/continuous-improvement/blob/main/plugins/continuous-improvement/skills/verification-loop/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Has the agent resolve the project's own build, typecheck, lint and test commands, run them, scan the diff for leaked secrets (API keys) and debug leftovers, review the diff, prove the stated goal landed, then print a PASS/FAIL report. Use when a feature, fix or refactor is finished and before opening a PR. Not for a security review. Guidance for Law 4 (Verify Before Reporting): the agent runs it because it read it. The one hook behind it is hooks/typecheck-stop.mjs, off by default."
+}

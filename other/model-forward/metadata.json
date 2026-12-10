@@ -1,0 +1,37 @@
+{
+  "name": "model-forward",
+  "repo": "naimkatiman/continuous-improvement",
+  "path": "plugins/continuous-improvement/skills/model-forward/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/naimkatiman/continuous-improvement",
+  "dir_name": "model-forward",
+  "downloaded_at": "2026-12-10T13:40:12.735034Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: generation=2, planning=2",
+    "score": 2,
+    "runner_up": "planning",
+    "runner_up_score": 2,
+    "signals": [
+      "generation",
+      "scaffold"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "naimkatiman",
+  "source_url": "https://github.com/naimkatiman/continuous-improvement/blob/main/plugins/continuous-improvement/skills/model-forward/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/naimkatiman/continuous-improvement/blob/main/plugins/continuous-improvement/skills/model-forward/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "A stance for deciding how much scaffolding to keep: prefer what the host agent has built in over a custom skill or hook that duplicates it, confirm the current model still has a weakness before adding a workaround for it, and propose retiring a stale guardrail to the user instead of removing it yourself. Use when deciding whether a skill, hook or wrapper is still needed, or when a skill's instructions conflict with harness docs or current practice. Not a license to skip verification or any other law. Guidance for all 7 Laws."
+}

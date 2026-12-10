@@ -1,0 +1,39 @@
+{
+  "name": "hunting-for-dcom-lateral-movement",
+  "repo": "rani5467/cyberai",
+  "path": "backend/app/skills/hunting-for-dcom-lateral-movement/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/rani5467/cyberai",
+  "dir_name": "hunting-for-dcom-lateral-movement-rani5467-cyberai",
+  "downloaded_at": "2026-12-10T14:22:12.603775Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: security, auth, audit",
+    "score": 3,
+    "runner_up": "workflow",
+    "runner_up_score": 2,
+    "signals": [
+      "security",
+      "auth",
+      "audit"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:list"
+    }
+  },
+  "author": "rani5467",
+  "source_url": "https://github.com/rani5467/cyberai/blob/main/backend/app/skills/hunting-for-dcom-lateral-movement/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/rani5467/cyberai/blob/main/backend/app/skills/hunting-for-dcom-lateral-movement/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Hunt for DCOM-based lateral movement by detecting abuse of MMC20.Application, ShellBrowserWindow, and ShellWindows COM objects through Sysmon Event ID 1 (process creation) and Event ID 3 (network connection) correlation, WMI event analysis, RPC endpoint mapper traffic on port 135, and DCOM-specific parent-child process relationships."
+}

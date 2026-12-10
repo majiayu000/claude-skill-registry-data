@@ -1,0 +1,37 @@
+{
+  "name": "eval",
+  "repo": "relai-ai/agent-eval-loop",
+  "path": "skills/eval/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/relai-ai/agent-eval-loop",
+  "dir_name": "eval-relai-ai-agent-eval-loop",
+  "downloaded_at": "2026-12-10T14:26:26.300429Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-llm=2, analysis=2",
+    "score": 2,
+    "runner_up": "analysis",
+    "runner_up_score": 2,
+    "signals": [
+      "ai",
+      "llm"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "relai-ai",
+  "source_url": "https://github.com/relai-ai/agent-eval-loop/blob/main/skills/eval/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/relai-ai/agent-eval-loop/blob/main/skills/eval/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Build and run evaluations for an AI agent or LLM application, including harnesses, tests from requirements, risks or failed runs, benchmarks, shared evaluators and judges. Also design scenarios, analyze coverage, repair tests, mock dependencies, or build agent-neutral tests of non-coding work such as assistants using mail or calendars. Measures the agent without changing it. Not for tasks that score a coding agent's code changes in a repository."
+}

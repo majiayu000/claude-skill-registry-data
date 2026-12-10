@@ -1,0 +1,38 @@
+{
+  "name": "detecting-aws-cloudtrail-anomalies",
+  "repo": "rani5467/cyberai",
+  "path": "backend/app/skills/detecting-aws-cloudtrail-anomalies/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/rani5467/cyberai",
+  "dir_name": "detecting-aws-cloudtrail-anomalies-rani5467-cyberai",
+  "downloaded_at": "2026-12-10T14:21:53.592786Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: security, auth",
+    "score": 2,
+    "runner_up": "analysis",
+    "runner_up_score": 1,
+    "signals": [
+      "security",
+      "auth"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:list"
+    }
+  },
+  "author": "rani5467",
+  "source_url": "https://github.com/rani5467/cyberai/blob/main/backend/app/skills/detecting-aws-cloudtrail-anomalies/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/rani5467/cyberai/blob/main/backend/app/skills/detecting-aws-cloudtrail-anomalies/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Detect unusual API call patterns in AWS CloudTrail logs using boto3, statistical baselining, and behavioral analysis to identify credential compromise, privilege escalation, and unauthorized resource access."
+}

@@ -1,0 +1,40 @@
+{
+  "name": "bugfix-protocol",
+  "repo": "open201miles/skills",
+  "path": "skills/dev/bugfix-protocol/SKILL.md",
+  "github_branch": "master",
+  "category": "development",
+  "source": "github.com/open201miles/skills",
+  "dir_name": "bugfix-protocol-open201miles-skills",
+  "downloaded_at": "2026-12-10T13:59:15.907173Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for development: dev, code, compile, debug",
+    "score": 4,
+    "runner_up": "ai-llm",
+    "runner_up_score": 1,
+    "signals": [
+      "dev",
+      "code",
+      "compile",
+      "debug"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:list"
+    }
+  },
+  "author": "open201miles",
+  "source_url": "https://github.com/open201miles/skills/blob/master/skills/dev/bugfix-protocol/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/open201miles/skills/blob/master/skills/dev/bugfix-protocol/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "F\u00fcr JEDEN Bug-Bericht und jede Debugging-Anfrage verwenden, bevor Code ge\u00e4ndert wird, auch wenn die Ursache offensichtlich scheint: falsche Ausgaben oder Summen ('Kunden zahlen zu viel', 'X liefert -1 statt 0'), Fehlermeldungen, Abst\u00fcrze, Exceptions, fehlschlagende Tests, Regressionen, 'debugge das', 'finde und behebe den Fehler', 'warum passiert ...', /bugfix. Arbeitet in sechs Phasen, statt die erste verd\u00e4chtige Zeile zu flicken: Schnellpr\u00fcfung, Diagnose, ein minimaler Test, der den Fehler reproduziert, ein Fix an der Ursache statt am Symptom, Verifikation und ein kurzer Bug-Bericht (Ursache, Fix, Verifikation), den der Nutzer pr\u00fcfen kann. Besonders wertvoll, wenn das Symptom weit von der Ursache auftritt, bei Regressionen und sporadischen Fehlern. NICHT verwenden f\u00fcr eine systematische Suche nach unbekannten Fehlern in einer ganzen Codebasis (bugsweep)."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "audit-accessibility",
+  "repo": "microsoft/power-platform-skills",
+  "path": "plugins/power-pages/skills/audit-accessibility/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/microsoft/power-platform-skills",
+  "dir_name": "audit-accessibility",
+  "downloaded_at": "2026-12-10T13:28:44.835778Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "microsoft",
+  "source_url": "https://github.com/microsoft/power-platform-skills/blob/main/plugins/power-pages/skills/audit-accessibility/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/microsoft/power-platform-skills/blob/main/plugins/power-pages/skills/audit-accessibility/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Audits a running or deployed Power Pages site for accessibility issues. Crawls the site, runs axe-core WCAG 2.2 A/AA rules on desktop and mobile layouts, checks keyboard focus, 320 px reflow, 200% text, reduced motion, and page titles, audits hidden UI such as menus, dialogs, and tabs, and can audit signed-in pages. Produces a prioritized report with WCAG mapping and optional source fixes. Use when the user wants to check, audit, or improve the accessibility (a11y, WCAG) of their site."
+}

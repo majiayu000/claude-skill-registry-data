@@ -1,0 +1,37 @@
+{
+  "name": "cold-outreach",
+  "repo": "qa-aman/claude-skills",
+  "path": "skills/by-role/sales/cold-outreach/SKILL.md",
+  "github_branch": "main",
+  "category": "product",
+  "source": "github.com/qa-aman/claude-skills",
+  "dir_name": "cold-outreach",
+  "downloaded_at": "2026-12-10T14:17:10.034423Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "product",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for product: product, feature",
+    "score": 2,
+    "runner_up": "communication",
+    "runner_up_score": 1,
+    "signals": [
+      "product",
+      "feature"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "qa-aman",
+  "source_url": "https://github.com/qa-aman/claude-skills/blob/main/skills/by-role/sales/cold-outreach/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/qa-aman/claude-skills/blob/main/skills/by-role/sales/cold-outreach/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Build a short multi-touch prospecting sequence (email, LinkedIn message, call opener) for a named account or persona, anchored on a real trigger and a problem the prospect plausibly owns, not on a product pitch. Use when the user says \"write cold outreach\", \"cold email\", \"prospecting sequence\", \"outbound cadence\", \"LinkedIn connection message\", \"cold call opener\", \"write a touch sequence\", \"first touch to this prospect\", \"how do I reach out to [account]\", \"outbound email that gets replies\", or pastes a prospect's name, role and a trigger event. Refuses to invent facts about the prospect; every personalised line traces to the input or becomes a [NEEDS INPUT] placeholder. For the first meeting after they reply, see discovery-call. For objections raised in replies, see objection-handling. For deciding whether a reply is a real opportunity, see deal-qualification."
+}

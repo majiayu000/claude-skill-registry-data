@@ -1,0 +1,38 @@
+{
+  "name": "hunting-for-data-staging-before-exfiltration",
+  "repo": "rani5467/cyberai",
+  "path": "backend/app/skills/hunting-for-data-staging-before-exfiltration/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/rani5467/cyberai",
+  "dir_name": "hunting-for-data-staging-before-exfiltration-rani5467-cyberai",
+  "downloaded_at": "2026-12-10T14:22:12.477513Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: analysis=2, data=2",
+    "score": 2,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "analysis",
+      "analyze"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:list"
+    }
+  },
+  "author": "rani5467",
+  "source_url": "https://github.com/rani5467/cyberai/blob/main/backend/app/skills/hunting-for-data-staging-before-exfiltration/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/rani5467/cyberai/blob/main/backend/app/skills/hunting-for-data-staging-before-exfiltration/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Detect data staging activity before exfiltration by monitoring for archive creation with 7-Zip/RAR, unusual temp folder access, large file consolidation, and staging directory patterns via EDR and process telemetry"
+}

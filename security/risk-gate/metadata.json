@@ -1,0 +1,38 @@
+{
+  "name": "risk-gate",
+  "repo": "restierecon/tbv",
+  "path": "features/risk-gate/skills/risk-gate/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/restierecon/tbv",
+  "dir_name": "risk-gate",
+  "downloaded_at": "2026-12-10T14:27:02.562857Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: security, auth, audit",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "security",
+      "auth",
+      "audit"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "restierecon",
+  "source_url": "https://github.com/restierecon/tbv/blob/main/features/risk-gate/skills/risk-gate/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/restierecon/tbv/blob/main/features/risk-gate/skills/risk-gate/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Scores every slice's change risk 0-100 before any builder starts, maps the class (low/moderate/elevated/high/critical) to the controls and autonomy it gets, and holds the slice at spawn and at merge until those controls are done. Use when drafting a slice's risk assessment (planner), recording or reassessing one (Director), acting on a SCOPE-EXPANSION, a `scope` gate FAIL or a risk-gate BLOCK, or asking a human for an approval."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "ai-code-census",
+  "repo": "milad-ahmd/agent-skills",
+  "path": "skills/ai-code-census/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/milad-ahmd/agent-skills",
+  "dir_name": "ai-code-census",
+  "downloaded_at": "2026-12-10T13:29:56.406189Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-ml=2, bash=2",
+    "score": 2,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "ai",
+      "model"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "milad-ahmd",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/main/skills/ai-code-census/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/milad-ahmd/agent-skills/blob/main/skills/ai-code-census/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Measures how much of a repo came from disclosed AI coding agents (Co-authored-by trailers, Copilot, Devin or Claude bot commits) via git blame, with a shareable card. Use when asked what share of the code is AI-assisted or AI-generated."
+}

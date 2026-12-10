@@ -1,0 +1,37 @@
+{
+  "name": "skill-distillation",
+  "repo": "naimkatiman/continuous-improvement",
+  "path": "plugins/continuous-improvement/skills/skill-distillation/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/naimkatiman/continuous-improvement",
+  "dir_name": "skill-distillation",
+  "downloaded_at": "2026-12-10T13:40:13.506468Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, productivity=2",
+    "score": 2,
+    "runner_up": "productivity",
+    "runner_up_score": 2,
+    "signals": [
+      "build",
+      "refactor"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "naimkatiman",
+  "source_url": "https://github.com/naimkatiman/continuous-improvement/blob/main/plugins/continuous-improvement/skills/skill-distillation/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/naimkatiman/continuous-improvement/blob/main/plugins/continuous-improvement/skills/skill-distillation/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Mines the observation log for tool-call patterns that ended in a passing check and recurred across sessions, then walks a ladder: list candidates (ci_distill_candidates), write a draft (ci_distill_propose), edit its body by hand, promote it to a reusable instinct at 0.5 (ci_distill_promote). Use when a multi-step task succeeded the same way a second or third time, or in a retrospective. Nothing is promoted until you do it. An optional hook, hooks/workflow-distill.mjs, prints a one-line reminder after a verified Workflow run when CLAUDE_WORKFLOW_DISTILL_NUDGE=on. Guidance for Law 7 (Learn From Every Session)."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "fable-orchestrate",
+  "repo": "richkuo/rk-skills",
+  "path": "skills/fable-orchestrate/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/richkuo/rk-skills",
+  "dir_name": "fable-orchestrate-richkuo-rk-skills",
+  "downloaded_at": "2026-12-10T14:28:57.798170Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, productivity=2",
+    "score": 2,
+    "runner_up": "productivity",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "richkuo",
+  "source_url": "https://github.com/richkuo/rk-skills/blob/main/skills/fable-orchestrate/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/richkuo/rk-skills/blob/main/skills/fable-orchestrate/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Decomposes a task under a Fable 5.2 orchestrator that delegates implementation to Sonnet 5.5 workers, reviews each result, merges the work into one branch, and takes a binding verdict from a fresh Fable reviewer. Use for \"/fable-orchestrate\", \"fable-orchestrate\" with a task, or \"orchestrate this with fable\"."
+}

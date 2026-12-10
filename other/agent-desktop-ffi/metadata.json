@@ -1,0 +1,38 @@
+{
+  "name": "agent-desktop-ffi",
+  "repo": "mxyhi/ok-skills",
+  "path": "agent-desktop-ffi/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/mxyhi/ok-skills",
+  "dir_name": "agent-desktop-ffi",
+  "downloaded_at": "2026-12-10T13:38:56.264768Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, workflow=2",
+    "score": 2,
+    "runner_up": "workflow",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:string"
+    }
+  },
+  "author": "mxyhi",
+  "source_url": "https://github.com/mxyhi/ok-skills/blob/main/agent-desktop-ffi/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/mxyhi/ok-skills/blob/main/agent-desktop-ffi/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "C-ABI bindings over agent-desktop's PlatformAdapter. Consumers (Python ctypes, Swift, Node ffi-napi, Go cgo, C++, Ruby fiddle) link libagent_desktop_ffi.{dylib,so,dll} and call `ad_*` functions directly instead of spawning the CLI binary per call. The canonical observe-act workflow is: ad_init \u2192 ad_adapter_create[_with_session] \u2192 ad_snapshot \u2192 read qualified refs (@s8f3k2p9:e5) \u2192 ad_execute_by_ref \u2192 ad_free_string \u2192 ad_adapter_destroy."
+}

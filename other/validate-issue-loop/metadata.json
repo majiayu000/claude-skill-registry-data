@@ -1,0 +1,37 @@
+{
+  "name": "validate-issue-loop",
+  "repo": "richkuo/rk-skills",
+  "path": "skills/validate-issue-loop/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/richkuo/rk-skills",
+  "dir_name": "validate-issue-loop",
+  "downloaded_at": "2026-12-10T14:28:58.751822Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, quality=2",
+    "score": 2,
+    "runner_up": "quality",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "richkuo",
+  "source_url": "https://github.com/richkuo/rk-skills/blob/main/skills/validate-issue-loop/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/richkuo/rk-skills/blob/main/skills/validate-issue-loop/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Validates a GitHub issue with validate-issue, applies its issue edits, then hands off to work-on-issue-loop with no plan stage to reach a reviewed pull request (PR). Stops when validation rejects the issue. Use for \"validate and work on this issue\", \"validate-issue-loop\", or \"fully automate issue #N\"."
+}

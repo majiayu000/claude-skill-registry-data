@@ -1,0 +1,37 @@
+{
+  "name": "propose-transaction",
+  "repo": "rmeissner/safe-coordination-skills",
+  "path": "skills/propose-transaction/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/rmeissner/safe-coordination-skills",
+  "dir_name": "propose-transaction",
+  "downloaded_at": "2026-12-10T14:29:54.164896Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "shell"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "rmeissner",
+  "source_url": "https://github.com/rmeissner/safe-coordination-skills/blob/main/skills/propose-transaction/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/rmeissner/safe-coordination-skills/blob/main/skills/propose-transaction/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Propose a Safe transaction in this repository. Builds the Transaction Builder bundle, writes the proposal, checks it on chain and opens the proposal PR. Use when asked to propose, prepare or create a bundle or transaction for a Safe, for example \"swap/move/transfer/supply funds from the Safe\". Never signs, approves, merges or executes anything."
+}

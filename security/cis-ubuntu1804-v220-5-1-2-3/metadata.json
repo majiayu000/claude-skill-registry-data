@@ -1,0 +1,38 @@
+{
+  "name": "cis-ubuntu1804-v220-5-1-2-3",
+  "repo": "sebastian93921/ARTIFEX",
+  "path": "skills/cyberstrike/references/CIS_benchmarks/Operating_Systems/Ubuntu/cis-ubuntu-linux-18-04-lts-benchmark-v2/cis-ubuntu1804-v220-5-1-2-3/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/sebastian93921/ARTIFEX",
+  "dir_name": "cis-ubuntu1804-v220-5-1-2-3",
+  "downloaded_at": "2026-12-10T14:43:27.742775Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: auth, audit",
+    "score": 2,
+    "runner_up": "analysis",
+    "runner_up_score": 1,
+    "signals": [
+      "auth",
+      "audit"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:list"
+    }
+  },
+  "author": "sebastian93921",
+  "source_url": "https://github.com/sebastian93921/ARTIFEX/blob/main/skills/cyberstrike/references/CIS_benchmarks/Operating_Systems/Ubuntu/cis-ubuntu-linux-18-04-lts-benchmark-v2/cis-ubuntu1804-v220-5-1-2-3/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/sebastian93921/ARTIFEX/blob/main/skills/cyberstrike/references/CIS_benchmarks/Operating_Systems/Ubuntu/cis-ubuntu-linux-18-04-lts-benchmark-v2/cis-ubuntu1804-v220-5-1-2-3/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Ensure journald is configured to send logs to rsyslog"
+}

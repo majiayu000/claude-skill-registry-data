@@ -1,0 +1,37 @@
+{
+  "name": "milestone-workflow",
+  "repo": "richkuo/rk-skills",
+  "path": "skills/milestone-workflow/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/richkuo/rk-skills",
+  "dir_name": "milestone-workflow",
+  "downloaded_at": "2026-12-10T14:28:58.127684Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, quality=2",
+    "score": 2,
+    "runner_up": "quality",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "richkuo",
+  "source_url": "https://github.com/richkuo/rk-skills/blob/main/skills/milestone-workflow/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/richkuo/rk-skills/blob/main/skills/milestone-workflow/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Implements a milestone of Execution-block-stamped GitHub issues through the milestone-pipeline workflow. It builds tracks, gets the run plan approved, runs to LGTM pull requests, merges them in-session, and releases when every issue merges. Stage 7 of the new-app-pipeline. Use for \"create the workflow for v0\", \"run v0 continuously\", or \"/milestone-workflow v0\"."
+}

@@ -1,0 +1,40 @@
+{
+  "name": "securing-github-actions-workflows",
+  "repo": "rani5467/cyberai",
+  "path": "backend/app/skills/securing-github-actions-workflows/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/rani5467/cyberai",
+  "dir_name": "securing-github-actions-workflows-rani5467-cyberai",
+  "downloaded_at": "2026-12-10T14:23:05.565708Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: security, auth, vulnerability, audit",
+    "score": 4,
+    "runner_up": "devops",
+    "runner_up_score": 3,
+    "signals": [
+      "security",
+      "auth",
+      "vulnerability",
+      "audit"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:list"
+    }
+  },
+  "author": "rani5467",
+  "source_url": "https://github.com/rani5467/cyberai/blob/main/backend/app/skills/securing-github-actions-workflows/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/rani5467/cyberai/blob/main/backend/app/skills/securing-github-actions-workflows/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "This skill covers hardening GitHub Actions workflows against supply chain attacks, credential theft, and privilege escalation. It addresses pinning actions to SHA digests, minimizing GITHUB_TOKEN permissions, protecting secrets from exfiltration, preventing script injection in workflow expressions, and implementing required reviewers for workflow changes."
+}

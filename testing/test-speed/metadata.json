@@ -1,0 +1,38 @@
+{
+  "name": "test-speed",
+  "repo": "restierecon/tbv",
+  "path": "features/gate/skills/test-speed/SKILL.md",
+  "github_branch": "main",
+  "category": "testing",
+  "source": "github.com/restierecon/tbv",
+  "dir_name": "test-speed",
+  "downloaded_at": "2026-12-10T14:27:07.020546Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "testing",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for testing: test, jest, pytest",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "test",
+      "jest",
+      "pytest"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "restierecon",
+  "source_url": "https://github.com/restierecon/tbv/blob/main/features/gate/skills/test-speed/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/restierecon/tbv/blob/main/features/gate/skills/test-speed/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when a project's test suite is slow \u2014 gate.sh prints a test line \"over gate.test.budget\", a human says the suite takes too long, or an adopted codebase arrives with a slow suite. Measures where the time goes, ranks the causes, and routes the fix through /grill as ordinary slices; builders on those slices load it too. Never deletes, skips or weakens a test to get under budget."
+}

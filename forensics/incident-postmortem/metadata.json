@@ -1,0 +1,38 @@
+{
+  "name": "incident-postmortem",
+  "repo": "msolecki/developer-os",
+  "path": "plugin/skills/incident-postmortem/SKILL.md",
+  "github_branch": "main",
+  "category": "forensics",
+  "source": "github.com/msolecki/developer-os",
+  "dir_name": "incident-postmortem",
+  "downloaded_at": "2026-12-10T13:38:02.996632Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "forensics",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for forensics: incident, evidence, triage",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "incident",
+      "evidence",
+      "triage"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "msolecki",
+  "source_url": "https://github.com/msolecki/developer-os/blob/main/plugin/skills/incident-postmortem/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/msolecki/developer-os/blob/main/plugin/skills/incident-postmortem/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Write a blameless postmortem of a resolved incident - timeline, impact, root cause, actions. Use when an incident is mitigated, for example \"write a postmortem\", \"post-incident review\"."
+}

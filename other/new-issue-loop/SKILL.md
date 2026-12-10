@@ -1,0 +1,53 @@
+---
+name: new-issue-loop
+description: Files a GitHub issue through new-issue, then hands it to validate-issue-loop, which drives it to a reviewed pull request (PR). Stops when new-issue finds a duplicate or the discussion has not converged on one issue. Use for "new-issue-loop", "create the issue and run it to completion", or "file this and fully automate it".
+---
+
+# new-issue-loop
+
+Chain new-issue → validate-issue-loop into one autonomous run with no human between steps: the loop feeds the issue it just filed into the validate-and-implement pipeline.
+
+**Do not skip filing a complete issue.** Every step of new-issue still runs (grounding, approach design, complexity score); only the "offer next steps and wait" step is replaced by the handoff.
+
+## Input
+
+Same as new-issue: an optional description of what the issue should cover; with no input, derive it from the current conversation. Optionally `owner/repo` when the issue belongs elsewhere.
+
+## Steps
+
+### 1. Run new-issue
+
+Invoke the `new-issue` skill (Skill tool, `skill: new-issue`) with the user's description (or conversation-derived scope). Let it run its full process. Capture the created issue from its report as the full reference `owner/repo#N`: the repository new-issue filed to (its `-R owner/repo`, else the current checkout per `gh repo view --json nameWithOwner -q .nameWithOwner`) and the new number.
+
+### 2. Stop gate — cases the loop can't safely continue
+
+| Condition | Action |
+|---|---|
+| new-issue found an existing open issue/PR already covering it (no issue filed) | **STOP.** Report the duplicate and new-issue's offer to update/comment instead; do not merge scopes yourself. |
+| The conversation held several distinct candidates | If one clearly converged, file it and **continue the chain with it**; the unfiled candidates go in the final report. If none clearly converged, **STOP** — report the candidates and ask which to file. Never bundle, never auto-file the extras. |
+| new-issue split the work and named unfiled follow-ups | Continue with the **core issue only**; relay the unfiled follow-ups in the final report. |
+
+Otherwise (one issue filed cleanly), continue.
+
+### 3. Hand off to validate-issue-loop
+
+Invoke the `validate-issue-loop` skill (Skill tool, `skill: validate-issue-loop`) with the step 1 `owner/repo#N` passed explicitly, always, whichever repository new-issue filed to. Its own scope gate (too large / infeasible / already-addressed) and its edit-landing stop still apply and may stop the run; the report relays such a stop as a stop.
+
+`validate-issue-loop` owns the `plan: yes` signal that new-issue reports: that chain never plans, and its report says when a plan was due. This skill adds no plan gate of its own.
+
+Run validation even though this session wrote the issue: validate-issue re-traces the claims against the code independently.
+
+### 4. Report
+
+Relay validate-issue-loop's final summary (PR URL, review cycles, verdict), prefixed with one line covering the front of the chain: issue number/URL filed, complexity score, and any unfiled follow-ups from step 2.
+
+**Cap the whole report at 55 words and 5 sentences, plain simple English in ASD-STE100** — apply the Response Style rules in CLAUDE.md/AGENTS.md, written for a reader with no context on this codebase.
+
+## Red Flags — STOP
+
+| Situation | Action |
+|---|---|
+| Tempted to skip new-issue's grounding/duplicate check to get to implementation faster | Never |
+| new-issue stopped on a duplicate | Stop and report per step 2; don't file anyway |
+| Tempted to hand off without an explicit issue reference | Always pass the step 1 `owner/repo#N` |
+| validate-issue-loop's scope gate stops the run | Report its disposition faithfully; don't override and implement anyway |

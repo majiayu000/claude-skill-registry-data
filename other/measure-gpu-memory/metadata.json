@@ -1,0 +1,38 @@
+{
+  "name": "measure-gpu-memory",
+  "repo": "onprem-ai/platform",
+  "path": "planes/control/backend/agent-skills/measure-gpu-memory/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/onprem-ai/platform",
+  "dir_name": "measure-gpu-memory",
+  "downloaded_at": "2026-12-10T13:58:06.026426Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-ml=2, performance=2",
+    "score": 2,
+    "runner_up": "performance",
+    "runner_up_score": 2,
+    "signals": [
+      "ai",
+      "model"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "onprem-ai",
+  "source_url": "https://github.com/onprem-ai/platform/blob/main/planes/control/backend/agent-skills/measure-gpu-memory/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/onprem-ai/platform/blob/main/planes/control/backend/agent-skills/measure-gpu-memory/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Measure the GPU memory a model really holds and set its two bookings: check the profile, make sure it states an engine booking, load it, benchmark it, read its peak memory and the engine's start-up log, work out the parts (weights, drafters, CUDA graphs, overhead, KV cache and its tokens), compare the peak with the hardware booking, and write runtime.engine_memory_booking_bytes_per_device and runtime.measured_gpu_memory_bytes_per_device. Use when the operator asks where a model's GPU memory goes, whether its booking is right, what its KV cache holds, or when the profile check hints that the measurement or the engine booking is missing, or warns about the engine's memory.",
+  "content_fingerprint": "615fe9184312785e0c6dfefda7b64f3ad38791e86505778c6aa43064ca0879d1"
+}

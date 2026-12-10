@@ -1,0 +1,38 @@
+{
+  "name": "T1055.005_thread-local-storage",
+  "repo": "sebastian93921/ARTIFEX",
+  "path": "skills/cyberstrike/references/mitre_attack/TA0005_defense-evasion/T1055.005_thread-local-storage/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/sebastian93921/ARTIFEX",
+  "dir_name": "t1055-005-thread-local-storage",
+  "downloaded_at": "2026-12-10T14:54:08.714793Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: context-management=2, security=2",
+    "score": 2,
+    "runner_up": "security",
+    "runner_up_score": 2,
+    "signals": [
+      "context",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:list"
+    }
+  },
+  "author": "sebastian93921",
+  "source_url": "https://github.com/sebastian93921/ARTIFEX/blob/main/skills/cyberstrike/references/mitre_attack/TA0005_defense-evasion/T1055.005_thread-local-storage/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/sebastian93921/ARTIFEX/blob/main/skills/cyberstrike/references/mitre_attack/TA0005_defense-evasion/T1055.005_thread-local-storage/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Adversaries may inject malicious code into processes via thread local storage (TLS) callbacks in order to evade process-based defenses as well as possibly elevate privileges."
+}

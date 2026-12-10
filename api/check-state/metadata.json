@@ -1,0 +1,38 @@
+{
+  "name": "check-state",
+  "repo": "onprem-ai/platform",
+  "path": "planes/control/backend/agent-skills/check-state/SKILL.md",
+  "github_branch": "main",
+  "category": "api",
+  "source": "github.com/onprem-ai/platform",
+  "dir_name": "check-state",
+  "downloaded_at": "2026-12-10T13:58:05.433010Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "api",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for api: api, endpoint",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "api",
+      "endpoint"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "onprem-ai",
+  "source_url": "https://github.com/onprem-ai/platform/blob/main/planes/control/backend/agent-skills/check-state/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/onprem-ai/platform/blob/main/planes/control/backend/agent-skills/check-state/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Answer \"what is the state of ...\" for the platform or one part of it: the control plane, inference nodes and their connections, GPUs, models and their replicas, downloads, the API gateway and its traffic, alerts, errors, certificates and software versions. Use when the operator asks for an overview, a health check, or the state of one part, before any change and when nothing is known to be broken yet.",
+  "content_fingerprint": "2bf5477597c5b81aed80c865b7c86e17e710a352f5dcbbc8c63d38cd13c2fccc"
+}

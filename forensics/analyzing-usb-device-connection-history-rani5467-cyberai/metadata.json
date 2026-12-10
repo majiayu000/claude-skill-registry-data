@@ -1,0 +1,40 @@
+{
+  "name": "analyzing-usb-device-connection-history",
+  "repo": "rani5467/cyberai",
+  "path": "backend/app/skills/analyzing-usb-device-connection-history/SKILL.md",
+  "github_branch": "main",
+  "category": "forensics",
+  "source": "github.com/rani5467/cyberai",
+  "dir_name": "analyzing-usb-device-connection-history-rani5467-cyberai",
+  "downloaded_at": "2026-12-10T14:21:37.669003Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "forensics",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for forensics: forensic, forensics, incident, evidence",
+    "score": 4,
+    "runner_up": "security",
+    "runner_up_score": 3,
+    "signals": [
+      "forensic",
+      "forensics",
+      "incident",
+      "evidence"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:list"
+    }
+  },
+  "author": "rani5467",
+  "source_url": "https://github.com/rani5467/cyberai/blob/main/backend/app/skills/analyzing-usb-device-connection-history/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/rani5467/cyberai/blob/main/backend/app/skills/analyzing-usb-device-connection-history/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Investigate USB device connection history from Windows registry, event logs, and setupapi logs to track removable media usage and potential data exfiltration."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "stale-worktree-branch-pr-cleanup",
+  "repo": "mestrecs/skills",
+  "path": "skills/stale-worktree-branch-pr-cleanup/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/mestrecs/skills",
+  "dir_name": "stale-worktree-branch-pr-cleanup",
+  "downloaded_at": "2026-12-10T13:25:46.389049Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, quality=2",
+    "score": 2,
+    "runner_up": "quality",
+    "runner_up_score": 2,
+    "signals": [
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "mestrecs",
+  "source_url": "https://github.com/mestrecs/skills/blob/main/skills/stale-worktree-branch-pr-cleanup/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/mestrecs/skills/blob/main/skills/stale-worktree-branch-pr-cleanup/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Sweep a Git repository for stale worktrees, leftover branches, merged branches piling up, and old PRs or MRs. Use for cleanup after parallel agents or a janitor pass. Preview safe removals, apply approved cleanup, and report orphan folders, stale PRs, lagging submodule pointers and deploy drift."
+}

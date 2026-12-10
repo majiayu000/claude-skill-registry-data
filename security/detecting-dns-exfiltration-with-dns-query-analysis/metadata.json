@@ -1,0 +1,38 @@
+{
+  "name": "detecting-dns-exfiltration-with-dns-query-analysis",
+  "repo": "rani5467/cyberai",
+  "path": "backend/app/skills/detecting-dns-exfiltration-with-dns-query-analysis/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/rani5467/cyberai",
+  "dir_name": "detecting-dns-exfiltration-with-dns-query-analysis",
+  "downloaded_at": "2026-12-10T14:21:57.056469Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: security, auth",
+    "score": 2,
+    "runner_up": "ai-ml",
+    "runner_up_score": 1,
+    "signals": [
+      "security",
+      "auth"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:list"
+    }
+  },
+  "author": "rani5467",
+  "source_url": "https://github.com/rani5467/cyberai/blob/main/backend/app/skills/detecting-dns-exfiltration-with-dns-query-analysis/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/rani5467/cyberai/blob/main/backend/app/skills/detecting-dns-exfiltration-with-dns-query-analysis/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Detect data exfiltration through DNS tunneling by analyzing query entropy, subdomain length, query volume, TXT record abuse, and response payload sizes using passive DNS monitoring."
+}

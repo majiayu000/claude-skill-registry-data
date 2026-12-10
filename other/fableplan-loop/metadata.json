@@ -1,0 +1,37 @@
+{
+  "name": "fableplan-loop",
+  "repo": "richkuo/rk-skills",
+  "path": "skills/fableplan-loop/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/richkuo/rk-skills",
+  "dir_name": "fableplan-loop",
+  "downloaded_at": "2026-12-10T14:28:56.608079Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, planning=2",
+    "score": 2,
+    "runner_up": "planning",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "richkuo",
+  "source_url": "https://github.com/richkuo/rk-skills/blob/main/skills/fableplan-loop/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/richkuo/rk-skills/blob/main/skills/fableplan-loop/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Plans a GitHub issue with Fable 5.2 through fableplan, with no validation stage, then hands off to work-on-issue-loop, which builds, opens a pull request (PR), and runs the review loop. Use for \"fableplan-loop\", \"fableplan #N and loop until approved\", or \"plan #N with fable then drive it to a reviewed PR\"."
+}

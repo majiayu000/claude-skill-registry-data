@@ -1,0 +1,37 @@
+{
+  "name": "coding-evals",
+  "repo": "relai-ai/agent-eval-loop",
+  "path": "skills/coding-evals/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/relai-ai/agent-eval-loop",
+  "dir_name": "coding-evals",
+  "downloaded_at": "2026-12-10T14:26:27.486930Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, productivity=2",
+    "score": 2,
+    "runner_up": "productivity",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "relai-ai",
+  "source_url": "https://github.com/relai-ai/agent-eval-loop/blob/main/skills/coding-evals/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/relai-ai/agent-eval-loop/blob/main/skills/coding-evals/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Build and run evals for the coding agent a team uses, including one developed here. Tasks come from real sessions, pull requests or git history, and checks score the code change the agent makes in a repository. Measure its baseline, or compare models, versions, setups or other coding agents; to decide which of several options to use, use the verdict skill. Not for an application agent's conversations, tool use or business workflows."
+}

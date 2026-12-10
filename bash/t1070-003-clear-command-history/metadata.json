@@ -1,0 +1,39 @@
+{
+  "name": "T1070.003_clear-command-history",
+  "repo": "sebastian93921/ARTIFEX",
+  "path": "skills/cyberstrike/references/mitre_attack/TA0005_defense-evasion/T1070.003_clear-command-history/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/sebastian93921/ARTIFEX",
+  "dir_name": "t1070-003-clear-command-history",
+  "downloaded_at": "2026-12-10T14:54:10.257519Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, shell, cli",
+    "score": 3,
+    "runner_up": "platform",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "shell",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:list"
+    }
+  },
+  "author": "sebastian93921",
+  "source_url": "https://github.com/sebastian93921/ARTIFEX/blob/main/skills/cyberstrike/references/mitre_attack/TA0005_defense-evasion/T1070.003_clear-command-history/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/sebastian93921/ARTIFEX/blob/main/skills/cyberstrike/references/mitre_attack/TA0005_defense-evasion/T1070.003_clear-command-history/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "In addition to clearing system logs, an adversary may clear the command history of a compromised account to conceal the actions undertaken during an intrusion."
+}

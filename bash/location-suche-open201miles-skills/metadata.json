@@ -1,0 +1,38 @@
+{
+  "name": "location-suche",
+  "repo": "open201miles/skills",
+  "path": "skills/assist/location-suche/SKILL.md",
+  "github_branch": "master",
+  "category": "bash",
+  "source": "github.com/open201miles/skills",
+  "dir_name": "location-suche-open201miles-skills",
+  "downloaded_at": "2026-12-10T13:59:18.613984Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, cli",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "bash",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:list"
+    }
+  },
+  "author": "open201miles",
+  "source_url": "https://github.com/open201miles/skills/blob/master/skills/assist/location-suche/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/open201miles/skills/blob/master/skills/assist/location-suche/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Verwenden, wenn Orte, Adressen, Restaurants oder Points of Interest (POI) \u00fcber OpenStreetMap gesucht werden sollen (z. B. 'Restaurant in der N\u00e4he suchen', 'Adresse geokodieren', 'POI in Stadt finden', /location-suche). Sucht standortbezogene POIs und Geokoordinaten via Nominatim und Overpass API ohne API-Key. NICHT verwenden f\u00fcr vollst\u00e4ndige Routen- und Fahrzeitberechnung von A nach B (daf\u00fcr assist/reiseroute)."
+}

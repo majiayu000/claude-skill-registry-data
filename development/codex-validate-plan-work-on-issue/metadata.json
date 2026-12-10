@@ -1,0 +1,38 @@
+{
+  "name": "codex-validate-plan-work-on-issue",
+  "repo": "richkuo/rk-skills",
+  "path": "skills/codex-validate-plan-work-on-issue/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/richkuo/rk-skills",
+  "dir_name": "codex-validate-plan-work-on-issue",
+  "downloaded_at": "2026-12-10T14:28:59.670135Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build, debug",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build",
+      "debug"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "richkuo",
+  "source_url": "https://github.com/richkuo/rk-skills/blob/main/skills/codex-validate-plan-work-on-issue/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/richkuo/rk-skills/blob/main/skills/codex-validate-plan-work-on-issue/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Runs one or more GitHub issues in parallel through a Codex CLI validate pass, a separate Codex CLI plan pass when the score or a safety flag calls for one, and a Claude subagent build that opens a pull request per issue. It merges nothing. Use for \"codex-validate-plan-work-on-issue\", \"validate with codex, plan with codex, then work on #A #B #C\", or \"do the next 3 issues in parallel the same way\"."
+}

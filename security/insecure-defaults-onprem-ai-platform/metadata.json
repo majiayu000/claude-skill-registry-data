@@ -1,0 +1,40 @@
+{
+  "name": "insecure-defaults",
+  "repo": "onprem-ai/platform",
+  "path": ".claude/skills/insecure-defaults/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/onprem-ai/platform",
+  "dir_name": "insecure-defaults-onprem-ai-platform",
+  "downloaded_at": "2026-12-10T13:58:04.719458Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for security: security, auth, crypto, audit",
+    "score": 4,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "security",
+      "auth",
+      "crypto",
+      "audit"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "onprem-ai",
+  "source_url": "https://github.com/onprem-ai/platform/blob/main/.claude/skills/insecure-defaults/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/onprem-ai/platform/blob/main/.claude/skills/insecure-defaults/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Audit a file, directory or the whole repository for insecure default configuration: fallback secrets, default credentials, fail-open security switches, weak crypto, permissive access, debug leakage. Each candidate is traced to the security decision it reaches before it is reported. Use when asked for an insecure-defaults or configuration security audit, before a release, or after changing secrets, auth or config handling.",
+  "content_fingerprint": "71c414dade9f43cef1b86b53ff22857f951297f82ea0e08dd8392c0f6ff76c3d"
+}

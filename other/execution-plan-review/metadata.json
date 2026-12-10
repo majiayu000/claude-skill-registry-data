@@ -1,0 +1,37 @@
+{
+  "name": "execution-plan-review",
+  "repo": "richkuo/rk-skills",
+  "path": "skills/execution-plan-review/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/richkuo/rk-skills",
+  "dir_name": "execution-plan-review",
+  "downloaded_at": "2026-12-10T14:28:59.089024Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, productivity=2",
+    "score": 2,
+    "runner_up": "productivity",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "richkuo",
+  "source_url": "https://github.com/richkuo/rk-skills/blob/main/skills/execution-plan-review/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/richkuo/rk-skills/blob/main/skills/execution-plan-review/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Renders the assignment table from the Execution blocks of a milestone's GitHub issues (order, model, effort, plan, plan effort), validates revisions, and writes them back. Stage 5 of the new-app-pipeline. Use for \"review the execution plan\", \"/execution-plan-review\", \"show me the model assignments\", or a revision such as \"11 should be medium\" or \"plan 17 at medium\"."
+}

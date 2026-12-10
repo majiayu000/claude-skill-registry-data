@@ -1,0 +1,38 @@
+{
+  "name": "T1003.008_etcpasswd-and-etcshadow",
+  "repo": "sebastian93921/ARTIFEX",
+  "path": "skills/cyberstrike/references/mitre_attack/TA0006_credential-access/T1003.008_etcpasswd-and-etcshadow/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/sebastian93921/ARTIFEX",
+  "dir_name": "t1003-008-etcpasswd-and-etcshadow",
+  "downloaded_at": "2026-12-10T14:54:28.182079Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, shell",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 1,
+    "signals": [
+      "bash",
+      "shell"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:list"
+    }
+  },
+  "author": "sebastian93921",
+  "source_url": "https://github.com/sebastian93921/ARTIFEX/blob/main/skills/cyberstrike/references/mitre_attack/TA0006_credential-access/T1003.008_etcpasswd-and-etcshadow/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/sebastian93921/ARTIFEX/blob/main/skills/cyberstrike/references/mitre_attack/TA0006_credential-access/T1003.008_etcpasswd-and-etcshadow/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Adversaries may attempt to dump the contents of <code>/etc/passwd</code> and <code>/etc/shadow</code> to enable offline password cracking."
+}

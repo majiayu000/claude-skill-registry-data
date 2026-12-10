@@ -1,0 +1,39 @@
+{
+  "name": "T1003.004_lsa-secrets",
+  "repo": "sebastian93921/ARTIFEX",
+  "path": "skills/cyberstrike/references/mitre_attack/TA0006_credential-access/T1003.004_lsa-secrets/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/sebastian93921/ARTIFEX",
+  "dir_name": "t1003-004-lsa-secrets",
+  "downloaded_at": "2026-12-10T14:54:27.694635Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: security, auth, pentest",
+    "score": 3,
+    "runner_up": "context-management",
+    "runner_up_score": 1,
+    "signals": [
+      "security",
+      "auth",
+      "pentest"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:list"
+    }
+  },
+  "author": "sebastian93921",
+  "source_url": "https://github.com/sebastian93921/ARTIFEX/blob/main/skills/cyberstrike/references/mitre_attack/TA0006_credential-access/T1003.004_lsa-secrets/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/sebastian93921/ARTIFEX/blob/main/skills/cyberstrike/references/mitre_attack/TA0006_credential-access/T1003.004_lsa-secrets/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Adversaries with SYSTEM access to a host may attempt to access Local Security Authority (LSA) secrets, which can contain a variety of different credential materials, such as credentials for service..."
+}

@@ -1,0 +1,38 @@
+{
+  "name": "crap-hotspots",
+  "repo": "restierecon/tbv",
+  "path": "features/crap/skills/crap-hotspots/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/restierecon/tbv",
+  "dir_name": "crap-hotspots",
+  "downloaded_at": "2026-12-10T14:27:02.253354Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build, refactor",
+    "score": 3,
+    "runner_up": "product",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build",
+      "refactor"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "restierecon",
+  "source_url": "https://github.com/restierecon/tbv/blob/main/features/crap/skills/crap-hotspots/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/restierecon/tbv/blob/main/features/crap/skills/crap-hotspots/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when CRAP scores show risky code outside a slice's diff \u2014 an architecture review with gate.crap set, /init-codebase on an existing codebase, or a human asking where the untested complexity is. Ranks functions by CRAP score from .gate/crap.log, classifies each hotspot, and routes the fix through /grill as ordinary slices; builders on those slices load it too. Never buys coverage with assertion-free tests or raises gate.crap.max to pass."
+}

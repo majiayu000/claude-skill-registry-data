@@ -1,0 +1,37 @@
+{
+  "name": "fix-pr-review-loop",
+  "repo": "richkuo/rk-skills",
+  "path": "skills/fix-pr-review-loop/SKILL.md",
+  "github_branch": "main",
+  "category": "quality",
+  "source": "github.com/richkuo/rk-skills",
+  "dir_name": "fix-pr-review-loop",
+  "downloaded_at": "2026-12-10T14:28:58.272969Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "quality",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for quality: review, validate",
+    "score": 2,
+    "runner_up": "ai-ml",
+    "runner_up_score": 1,
+    "signals": [
+      "review",
+      "validate"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "richkuo",
+  "source_url": "https://github.com/richkuo/rk-skills/blob/main/skills/fix-pr-review-loop/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/richkuo/rk-skills/blob/main/skills/fix-pr-review-loop/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Drives a pull request (PR) review to approval. It runs fix-pr-review, waits for the bot's re-review (@claude by default, @codex when selected), and repeats until an LGTM or an escalation. Takes an optional PR number or URL. Use for \"fix the PR review and loop until approved\", \"fix-pr-review-loop\", or \"keep addressing review comments until this PR is approved\"."
+}
