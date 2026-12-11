@@ -1,0 +1,38 @@
+{
+  "name": "contrarian-setup-gate",
+  "repo": "tradermonty/claude-trading-skills",
+  "path": "skills/contrarian-setup-gate/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/tradermonty/claude-trading-skills",
+  "dir_name": "contrarian-setup-gate",
+  "downloaded_at": "2026-12-11T14:34:25.514340Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=3, workflow=3",
+    "score": 3,
+    "runner_up": "workflow",
+    "runner_up_score": 3,
+    "signals": [
+      "bash",
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tradermonty",
+  "source_url": "https://github.com/tradermonty/claude-trading-skills/blob/main/skills/contrarian-setup-gate/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tradermonty/claude-trading-skills/blob/main/skills/contrarian-setup-gate/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Synthesize the three Jason Shapiro contrarian-pipeline verdicts (COT crowding, news-reaction failure, weekly price-action confirmation) into one actionable setup_status via a fail-closed precedence state machine. Pure, offline synthesis -- no network, no API keys, no computation beyond validation and precedence."
+}

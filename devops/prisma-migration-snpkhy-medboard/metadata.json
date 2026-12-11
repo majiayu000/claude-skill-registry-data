@@ -1,0 +1,40 @@
+{
+  "name": "prisma-migration",
+  "repo": "snpkhy/medboard",
+  "path": ".claude/skills/prisma-migration/SKILL.md",
+  "github_branch": "main",
+  "category": "devops",
+  "source": "github.com/snpkhy/medboard",
+  "dir_name": "prisma-migration-snpkhy-medboard",
+  "downloaded_at": "2026-12-11T14:07:43.828528Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "devops",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for devops: ci, deploy, infra, infrastructure",
+    "score": 4,
+    "runner_up": "data",
+    "runner_up_score": 3,
+    "signals": [
+      "ci",
+      "deploy",
+      "infra",
+      "infrastructure"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "snpkhy",
+  "source_url": "https://github.com/snpkhy/medboard/blob/main/.claude/skills/prisma-migration/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/snpkhy/medboard/blob/main/.claude/skills/prisma-migration/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Safely change the MedBoard database schema with Prisma: edit schema.prisma, create a dev migration, review the generated SQL, regenerate the client, and update mappers/entities. Use when asked to \"add a column/table/model\", \"change the DB schema\", \"add an enum value\", \"rename a field\", \"add an index\", or \"write a migration\" in apps/api.",
+  "content_fingerprint": "f12a7fec0d927d20562839b783f6aa02823390e9535e97c467a024dc158b4ce6"
+}

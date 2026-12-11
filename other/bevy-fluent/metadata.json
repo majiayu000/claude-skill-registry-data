@@ -1,0 +1,38 @@
+{
+  "name": "bevy-fluent",
+  "repo": "shinyobjectz/raea",
+  "path": "skills/bevy/pack/bevy-fluent/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/shinyobjectz/raea",
+  "dir_name": "bevy-fluent",
+  "downloaded_at": "2026-12-11T13:59:43.290111Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=3, language=3",
+    "score": 3,
+    "runner_up": "language",
+    "runner_up_score": 3,
+    "signals": [
+      "code",
+      "build",
+      "compile"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "shinyobjectz",
+  "source_url": "https://github.com/shinyobjectz/raea/blob/main/skills/bevy/pack/bevy-fluent/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/shinyobjectz/raea/blob/main/skills/bevy/pack/bevy-fluent/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when adding localization to a Bevy 0.20 app with `es-fluent-manager-bevy` 0.21, defining typed messages with `#[derive(EsFluent)]`, wrapping UI text in `FluentText<T>`, auto-registering locale updates with `#[derive(BevyFluentText)]`, or switching locales via `LocaleChangeMessage` / `LocaleChangedMessage`. Covers `I18nPlugin`, `RequestedLanguageId`, `ActiveLanguageId`, `i18n.toml` config, and hot-reload of `.ftl` assets."
+}

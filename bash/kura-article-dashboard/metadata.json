@@ -1,0 +1,38 @@
+{
+  "name": "kura-article-dashboard",
+  "repo": "yu0416ryfu-sys/kura-select",
+  "path": ".agents/skills/kura-article-dashboard/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/yu0416ryfu-sys/kura-select",
+  "dir_name": "kura-article-dashboard",
+  "downloaded_at": "2026-12-11T15:15:25.513312Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, script",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "yu0416ryfu-sys",
+  "source_url": "https://github.com/yu0416ryfu-sys/kura-select/blob/main/.agents/skills/kura-article-dashboard/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/yu0416ryfu-sys/kura-select/blob/main/.agents/skills/kura-article-dashboard/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "KuraSelect の記事別ダッシュボード（HTML）を月1回作るスキル。\n「月次のダッシュボードを出して」「記事一覧の HTML を更新して」「記事別の数字を一覧で見たい」などと頼まれた場合、\nまたは月次の定期実行から呼ばれた場合に使う。pnpm article-dashboard を実行して\nreports/dashboard/articles-<GSC確定日>.html を出力し、前月分と比べた要点を短く報告する。\n閲覧用の一覧なので施策の判定には使わない（判定は kura-weekly-access-review と baseline-*.json）。",
+  "content_fingerprint": "5eac208ad760c25fdbff2d7453b5854beab87a6547ede19d21011de3a9ef3678"
+}

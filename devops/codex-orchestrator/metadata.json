@@ -1,0 +1,41 @@
+{
+  "name": "codex-orchestrator",
+  "repo": "tdimino/minoan-starter-kit",
+  "path": "skills/integration-automation/codex-orchestrator/SKILL.md",
+  "github_branch": "main",
+  "category": "devops",
+  "source": "github.com/tdimino/minoan-starter-kit",
+  "dir_name": "codex-orchestrator",
+  "downloaded_at": "2026-12-11T14:20:49.162584Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "devops",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for devops: devops, ci, cd, deploy, infra, infrastructure",
+    "score": 6,
+    "runner_up": "development",
+    "runner_up_score": 4,
+    "signals": [
+      "devops",
+      "ci",
+      "cd",
+      "deploy",
+      "infra",
+      "infrastructure"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tdimino",
+  "source_url": "https://github.com/tdimino/minoan-starter-kit/blob/main/skills/integration-automation/codex-orchestrator/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tdimino/minoan-starter-kit/blob/main/skills/integration-automation/codex-orchestrator/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "This skill should be used to spawn specialized OpenAI Codex CLI subagents for code review, debugging, architecture analysis, security audits, refactoring, documentation, comparative evidence adjudication, and autonomous /goal runs. It adds each persona through process-local developer instructions while preserving the project's AGENTS.md chain, including during parallel launches. Supports GPT-6-Astra across low, medium, high, xhigh, max, and ultra reasoning with default or priority service tiers, plus GPT-5.6 and GPT-5.5 models. Triggers on 'delegate to Codex', 'Codex Astra', 'Astra subagent', 'Codex subagent', 'code review agent', 'security audit', 'refactor with Codex', 'goal run', 'autonomous goal', 'have Codex weigh this'."
+}

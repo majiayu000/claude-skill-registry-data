@@ -1,0 +1,37 @@
+{
+  "name": "audit",
+  "repo": "try-gaja/jet-hr-brain",
+  "path": ".claude/skills/audit/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/try-gaja/jet-hr-brain",
+  "dir_name": "audit-try-gaja-jet-hr-brain",
+  "downloaded_at": "2026-12-11T14:36:09.477290Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: context-management=2, data=2",
+    "score": 2,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "context",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "try-gaja",
+  "source_url": "https://github.com/try-gaja/jet-hr-brain/blob/main/.claude/skills/audit/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/try-gaja/jet-hr-brain/blob/main/.claude/skills/audit/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Read what the company's own systems hold, read only, in three variants resolved at stop 0. crm reads a HubSpot CRM through a read-only key: the scope proposed from its schema and confirmed, the records extracted into a snapshot outside the repository, then by script the data quality, the starting numbers, the cohort tables, the CRM analysis source, the KPI file and the audit report, every number recomputed by a fresh subagent. data-model reads how the CRM is built, fields, option sets, pipelines, stages, lifecycle stages, into the data model, the three record pages and the awareness stages. sends reads a mailbox export and the LinkedIn archive for the messages the team sent that got a reply, written as sent into our best emails and DMs. Not for: testing claims on closed deals (win-loss), any write to the CRM (sync, variant crm), entity pages (sync, variant entity), the LinkedIn contacts (list-build), a deal export with no key (ingest, then win-loss)."
+}

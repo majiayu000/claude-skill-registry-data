@@ -1,0 +1,39 @@
+{
+  "name": "bevy-save-load",
+  "repo": "shinyobjectz/raea",
+  "path": "skills/bevy/pack/bevy-save-load/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/shinyobjectz/raea",
+  "dir_name": "bevy-save-load",
+  "downloaded_at": "2026-12-11T13:59:44.640609Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build, debug, refactor",
+    "score": 4,
+    "runner_up": "design",
+    "runner_up_score": 3,
+    "signals": [
+      "code",
+      "build",
+      "debug",
+      "refactor"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "shinyobjectz",
+  "source_url": "https://github.com/shinyobjectz/raea/blob/main/skills/bevy/pack/bevy-save-load/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/shinyobjectz/raea/blob/main/skills/bevy/pack/bevy-save-load/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when designing Bevy 0.20 persistence with `DynamicWorldBuilder`, `DynamicWorld::serialize`, `WorldAssetRoot`, `IoTaskPool`, or `SettingsPlugin`: stable IDs, versioned save DTOs/migrations, checksums and atomic writes, snapshots plus sparse deltas, native/browser storage, and safe ECS serialization boundaries."
+}

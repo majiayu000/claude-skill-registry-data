@@ -1,0 +1,38 @@
+{
+  "name": "bevy-assets",
+  "repo": "shinyobjectz/raea",
+  "path": "skills/bevy/pack/bevy-assets/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/shinyobjectz/raea",
+  "dir_name": "bevy-assets",
+  "downloaded_at": "2026-12-11T13:59:43.138371Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: dev, code, build",
+    "score": 3,
+    "runner_up": "ai-ml",
+    "runner_up_score": 1,
+    "signals": [
+      "dev",
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "shinyobjectz",
+  "source_url": "https://github.com/shinyobjectz/raea/blob/main/skills/bevy/pack/bevy-assets/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/shinyobjectz/raea/blob/main/skills/bevy/pack/bevy-assets/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when loading with `AssetServer::load` or `AssetServer::load_builder().with_settings(..)`, holding a `Handle<T>`, spawning a glTF scene with `WorldAssetRoot` (`Handle<WorldAsset>`), mutating through `Assets::get_mut` / `AssetMut`, polling `LoadState::is_loaded`, resolving an `AssetPath`, or replacing `AssetId::invalid()` with `Option<AssetId<T>>` in Bevy 0.20."
+}

@@ -1,0 +1,38 @@
+{
+  "name": "ingest",
+  "repo": "try-gaja/jet-hr-brain",
+  "path": ".claude/skills/ingest/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/try-gaja/jet-hr-brain",
+  "dir_name": "ingest-try-gaja-jet-hr-brain",
+  "downloaded_at": "2026-12-11T14:36:11.006284Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: documents=3, writing=3",
+    "score": 3,
+    "runner_up": "writing",
+    "runner_up_score": 3,
+    "signals": [
+      "doc",
+      "docs",
+      "pdf"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "try-gaja",
+  "source_url": "https://github.com/try-gaja/jet-hr-brain/blob/main/.claude/skills/ingest/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/try-gaja/jet-hr-brain/blob/main/.claude/skills/ingest/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Write the brain from a source: extract the atoms, route each one to its home, ground every load-bearing fact, ship index.md and log.md in the same bundle. Works on one source pasted in conversation, or in batch over a folder of dropped files (text, PDF, image), where it reports and waits for approval before writing anything. Covers articles, notes, internal docs, chat and email threads, screenshots, research dumps, pasted meeting notes. Not for: call transcripts (process-call), persisting what this chat just produced (save), compressing a doc already in the brain (fold), reading the brain (query), auditing what is written (brain-lint)."
+}

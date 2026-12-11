@@ -1,0 +1,38 @@
+{
+  "name": "safe-ui-refactoring",
+  "repo": "snpkhy/medboard",
+  "path": ".agent/skills/safe-ui-refactoring/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/snpkhy/medboard",
+  "dir_name": "safe-ui-refactoring",
+  "downloaded_at": "2026-12-11T14:07:43.998109Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: design=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "ui",
+      "component"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "snpkhy",
+  "source_url": "https://github.com/snpkhy/medboard/blob/main/.agent/skills/safe-ui-refactoring/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/snpkhy/medboard/blob/main/.agent/skills/safe-ui-refactoring/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Refactor MedBoard MUI/React UI without changing behavior — preserve feature-sliced boundaries, i18n keys and test ids, extract logic into hooks/ui-kit, and verify with tests + lint + a visual check in small commits. Use when asked to \"refactor this component\", \"clean up / extract this UI\", \"split this widget\", \"move to a hook\", or \"de-duplicate components\" in apps/web.",
+  "content_fingerprint": "1fec154959c89f9166384d5619209dbdfa7e66b554960a2c988170ff3356618f"
+}

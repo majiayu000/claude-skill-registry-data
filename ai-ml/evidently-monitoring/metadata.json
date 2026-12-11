@@ -1,0 +1,39 @@
+{
+  "name": "evidently-monitoring",
+  "repo": "testland/qa-skills",
+  "path": "testland-ai/skills/evidently-monitoring/SKILL.md",
+  "github_branch": "main",
+  "category": "ai-ml",
+  "source": "github.com/testland/qa-skills",
+  "dir_name": "evidently-monitoring",
+  "downloaded_at": "2026-12-11T14:23:20.040742Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "ai-ml",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for ai-ml: ai, ml, model, training",
+    "score": 4,
+    "runner_up": "product",
+    "runner_up_score": 3,
+    "signals": [
+      "ai",
+      "ml",
+      "model",
+      "training"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "testland",
+  "source_url": "https://github.com/testland/qa-skills/blob/main/testland-ai/skills/evidently-monitoring/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/testland/qa-skills/blob/main/testland-ai/skills/evidently-monitoring/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use for any question or task about data drift or quality monitoring for a production ML model, including a fired drift alert and metrics such as precision that degrade slowly unnoticed: Evidently reports with tests for data drift, target drift and performance regression as a CI gate or scheduled job, and a playbook to pick rollback, retrain, quarantine or alert re-tuning."
+}

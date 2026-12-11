@@ -1,0 +1,37 @@
+{
+  "name": "project-builder",
+  "repo": "try-gaja/lexroom-brain",
+  "path": ".claude/skills/project-builder/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/try-gaja/lexroom-brain",
+  "dir_name": "project-builder-try-gaja-lexroom-brain",
+  "downloaded_at": "2026-12-11T14:36:32.024686Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: forensics=2, productivity=2",
+    "score": 2,
+    "runner_up": "productivity",
+    "runner_up_score": 2,
+    "signals": [
+      "evidence",
+      "triage"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "try-gaja",
+  "source_url": "https://github.com/try-gaja/lexroom-brain/blob/main/.claude/skills/project-builder/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/try-gaja/lexroom-brain/blob/main/.claude/skills/project-builder/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Triage the whole todo list into five verdicts and propose at most one project from it: what is STALE and can be ticked, what can be RESOLVED NOW, what belongs to a project that already exists, what earns a NEW PROJECT, and what is BLOCKED on somebody. Writes the personal project folder from the project template only after the operator's explicit yes. Not for: capturing a todo (update, variant todo), executing the plan once it exists (a work session), a company or department project in 05-projects/ (opened by a person), closing a finished project (it moves to the archive folder of 05-projects/CLAUDE.md)."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "query",
+  "repo": "try-gaja/exein-brain",
+  "path": ".claude/skills/query/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/try-gaja/exein-brain",
+  "dir_name": "query-try-gaja-exein-brain",
+  "downloaded_at": "2026-12-11T14:35:53.444001Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: context-management=2, documents=2",
+    "score": 2,
+    "runner_up": "documents",
+    "runner_up_score": 2,
+    "signals": [
+      "context",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "try-gaja",
+  "source_url": "https://github.com/try-gaja/exein-brain/blob/main/.claude/skills/query/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/try-gaja/exein-brain/blob/main/.claude/skills/query/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Answer a question from the brain. Runs retrieve (compiled knowledge NAVIGATED from index.md through the door files, accumulated evidence SEARCHED across 09-sources, 06-learning, 07-memory and log.md), then synthesizes an answer that carries its paths, its freshness and its gaps. Also the PRE-FLIGHT before any write: classifies each concept NO GAP / PARTIAL / TRUE GAP so a truth is never created twice. Read-only, writes no knowledge. Not for: writing a page (ingest from a source, save from this chat), touching the web (research, through the search provider or the scraper), auditing repo health (brain-lint, which reports defects of the repo where query reports gaps of a question), processing a transcript (process-call), compacting a doc (fold)."
+}

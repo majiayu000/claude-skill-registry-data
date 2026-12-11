@@ -1,0 +1,36 @@
+{
+  "name": "blender-asset-qa",
+  "repo": "shinyobjectz/raea",
+  "path": "skills/blender/pack/blender-asset-qa/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/shinyobjectz/raea",
+  "dir_name": "blender-asset-qa-shinyobjectz-raea",
+  "downloaded_at": "2026-12-11T13:59:49.102209Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "top category agent scored 1, below minimum score 2",
+    "score": 1,
+    "runner_up": "ai-ml",
+    "runner_up_score": 1,
+    "signals": [
+      "agent"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "shinyobjectz",
+  "source_url": "https://github.com/shinyobjectz/raea/blob/main/skills/blender/pack/blender-asset-qa/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/shinyobjectz/raea/blob/main/skills/blender/pack/blender-asset-qa/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Mandatory review gate for any mesh or asset created or edited in Blender. Detects z-fighting, floating/detached parts, inverted or inconsistent normals, non-manifold/open geometry, degenerate faces, duplicate verts, n-gons, unapplied scale, UV problems, bad skin weights, material/texture errors, and renders multi-angle review sheets. Use before calling any modeling, export or delivery task done."
+}

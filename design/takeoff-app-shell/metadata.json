@@ -1,0 +1,39 @@
+{
+  "name": "takeoff-app-shell",
+  "repo": "turkishtechnology/takeoff-v2",
+  "path": ".agents/skills/takeoff-app-shell/SKILL.md",
+  "github_branch": "master",
+  "category": "design",
+  "source": "github.com/turkishtechnology/takeoff-v2",
+  "dir_name": "takeoff-app-shell",
+  "downloaded_at": "2026-12-11T14:39:07.347200Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "design",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for design: design, ui, css",
+    "score": 3,
+    "runner_up": "marketing",
+    "runner_up_score": 2,
+    "signals": [
+      "design",
+      "ui",
+      "css"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "turkishtechnology",
+  "source_url": "https://github.com/turkishtechnology/takeoff-v2/blob/master/.agents/skills/takeoff-app-shell/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/turkishtechnology/takeoff-v2/blob/master/.agents/skills/takeoff-app-shell/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Build an AppShell (the application page frame / layout: a Header on top or beside, a Sidebar, and the main content, with a sticky header and sidebar, a skip link, and the sidebar as a drawer on narrow screens) — the AppShell from @takeoff-ui/react-spar (Takeoff UI / Spar React). Trigger when laying out an app page, dashboard or admin layout, combining Header and Sidebar, making the sidebar a mobile drawer / off-canvas menu, or adding a skip-to-content link. Use this skill WHENEVER building, adding, importing, styling, or fixing an AppShell or a page layout with Header + Sidebar in a React app that uses @takeoff-ui/react-spar / Takeoff / Spar. Not for the header or the sidebar themselves — use the takeoff-header / takeoff-sidebar skills for those.",
+  "content_fingerprint": "0531a27387e51ffce10476e8876739671f20318666472c1a240e721e1edb17db"
+}

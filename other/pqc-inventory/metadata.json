@@ -1,0 +1,37 @@
+{
+  "name": "pqc-inventory",
+  "repo": "sigistry/marketplace",
+  "path": "plugins/pqc-readiness/skills/pqc-inventory/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/sigistry/marketplace",
+  "dir_name": "pqc-inventory",
+  "downloaded_at": "2026-12-11T14:01:36.531856Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "sigistry",
+  "source_url": "https://github.com/sigistry/marketplace/blob/main/plugins/pqc-readiness/skills/pqc-inventory/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/sigistry/marketplace/blob/main/plugins/pqc-readiness/skills/pqc-inventory/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Inventory quantum-vulnerable cryptography in a codebase for post-quantum (PQC) migration. Finds RSA, ECDSA, ECDH, X25519, Ed25519 and finite-field DH usage, JWT RS256/ES256/EdDSA, committed private keys and certificates, legacy TLS settings and pinned TLS groups, and classical crypto libraries, then ranks what to fix first. Use when the user asks for a crypto inventory, a cryptographic bill of materials (CBOM), post-quantum or NIST IR 8547 readiness, \"where do we use RSA\", or \"are we quantum safe\"."
+}

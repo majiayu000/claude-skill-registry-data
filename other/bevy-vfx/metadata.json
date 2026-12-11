@@ -1,0 +1,38 @@
+{
+  "name": "bevy-vfx",
+  "repo": "shinyobjectz/raea",
+  "path": "skills/bevy/pack/bevy-vfx/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/shinyobjectz/raea",
+  "dir_name": "bevy-vfx",
+  "downloaded_at": "2026-12-11T13:59:42.612086Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: design=3, development=3",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 3,
+    "signals": [
+      "ui",
+      "css",
+      "animation"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "shinyobjectz",
+  "source_url": "https://github.com/shinyobjectz/raea/blob/main/skills/bevy/pack/bevy-vfx/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/shinyobjectz/raea/blob/main/skills/bevy/pack/bevy-vfx/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when adding GPU particles via `bevy_hanabi 0.20.0` (`HanabiPlugin`, `EffectAsset`, `ParticleEffect`, `ExprWriter`, `SpawnerSettings`, modifiers like `SetPositionSphereModifier` / `ColorOverLifetimeModifier`), rendering Gaussian splats via `bevy_spark`, picking between hanabi and `bevy_spritesheet_animation` flipbooks or `bevy_vector_shapes`, writing custom `Material` + `.wesl` shaders for fire/water/distortion, or budgeting GPU costs and WebGPU compatibility in Bevy 0.20."
+}

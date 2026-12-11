@@ -1,0 +1,37 @@
+{
+  "name": "forecast",
+  "repo": "try-gaja/scalapay-brain",
+  "path": ".claude/skills/forecast/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/try-gaja/scalapay-brain",
+  "dir_name": "forecast-try-gaja-scalapay-brain",
+  "downloaded_at": "2026-12-11T14:36:56.065338Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: context-management=2, data=2",
+    "score": 2,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "context",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "try-gaja",
+  "source_url": "https://github.com/try-gaja/scalapay-brain/blob/main/.claude/skills/forecast/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/try-gaja/scalapay-brain/blob/main/.claude/skills/forecast/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Call the forecast for a period, deal by deal: commit, best case and pipeline per owner and in total, read from the CRM against the stages and forecast categories of the deal record, each deal's category checked against its last call and its next step, the deals at risk of slipping named with the reason and the source, and what changed since the previous forecast, every sum computed by script. Read-only on the CRM. Not for: the health of every open deal and its stage against the calendar (pipeline-review), moving a category or a close date in the CRM (sync/crm, on the owner's decision), the brief before one call (research/meeting-prep)."
+}

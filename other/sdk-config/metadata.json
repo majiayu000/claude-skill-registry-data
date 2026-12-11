@@ -1,0 +1,38 @@
+{
+  "name": "sdk-config",
+  "repo": "tartinerlabs/skills",
+  "path": "plugins/quality/skills/sdk-config/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/tartinerlabs/skills",
+  "dir_name": "sdk-config",
+  "downloaded_at": "2026-12-11T14:19:40.492566Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=3, quality=3",
+    "score": 3,
+    "runner_up": "quality",
+    "runner_up_score": 3,
+    "signals": [
+      "code",
+      "build",
+      "refactor"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tartinerlabs",
+  "source_url": "https://github.com/tartinerlabs/skills/blob/main/plugins/quality/skills/sdk-config/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tartinerlabs/skills/blob/main/plugins/quality/skills/sdk-config/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when writing, reviewing, or refactoring code that checks an environment variable before calling an SDK \u2014 `if (process.env.X)`, `os.environ.get`, `os.Getenv` around analytics, auth tokens, OIDC, cloud clients, or API clients \u2014 or when a call is skipped because a key \"might be missing\". Checks whether the SDK already reads and validates its own credentials; drops the duplicate guard where it does, and keeps or adds one where it does not."
+}

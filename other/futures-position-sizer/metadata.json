@@ -1,0 +1,37 @@
+{
+  "name": "futures-position-sizer",
+  "repo": "tradermonty/claude-trading-skills",
+  "path": "skills/futures-position-sizer/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/tradermonty/claude-trading-skills",
+  "dir_name": "futures-position-sizer",
+  "downloaded_at": "2026-12-11T14:34:26.340090Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, workflow=2",
+    "score": 2,
+    "runner_up": "workflow",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tradermonty",
+  "source_url": "https://github.com/tradermonty/claude-trading-skills/blob/main/skills/futures-position-sizer/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tradermonty/claude-trading-skills/blob/main/skills/futures-position-sizer/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Calculate contract-based futures position sizes from a direction, entry, and stop-loss, using verified per-symbol contract specs (multiplier, tick size, tick value). Use when the user asks how many futures contracts to trade, wants to size a futures position (ES, NQ, ZB, GC, CL, 6E/E6, VX, BT, ...), or is handing off a contrarian-setup-gate READY_FOR_PLAN direction/invalidation_level for sizing. Pure, offline calculation -- no API keys, no network."
+}

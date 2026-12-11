@@ -1,0 +1,37 @@
+{
+  "name": "churn-prevent",
+  "repo": "try-gaja/scalapay-brain",
+  "path": ".claude/skills/churn-prevent/SKILL.md",
+  "github_branch": "main",
+  "category": "context-management",
+  "source": "github.com/try-gaja/scalapay-brain",
+  "dir_name": "churn-prevent-try-gaja-scalapay-brain",
+  "downloaded_at": "2026-12-11T14:37:00.515614Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "context-management",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for context-management: context, memory",
+    "score": 2,
+    "runner_up": "ai-ml",
+    "runner_up_score": 1,
+    "signals": [
+      "context",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "try-gaja",
+  "source_url": "https://github.com/try-gaja/scalapay-brain/blob/main/.claude/skills/churn-prevent/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/try-gaja/scalapay-brain/blob/main/.claude/skills/churn-prevent/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Build the save plan for one customer at risk: the risk signals read with their date and source (calls, tickets, usage, a champion who left, silence, delivery blocked), the hypothesis of the cause marked as ours, the save plan with dated actions and an owner each, the dates by script, and the message to the executive sponsor drafted in chat and never sent, all filed in the customer's folder in 04-customers/ after the operator's ok. Not for: scanning the whole base for renewals and risk (renewal-radar), the brief before a booked call (research/meeting-prep), writing the CRM or the entity page (sync)."
+}

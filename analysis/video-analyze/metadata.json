@@ -1,0 +1,38 @@
+{
+  "name": "video-analyze",
+  "repo": "xadjibayev88/inbox-agent",
+  "path": ".claude/skills/video-analyze/SKILL.md",
+  "github_branch": "master",
+  "category": "analysis",
+  "source": "github.com/xadjibayev88/inbox-agent",
+  "dir_name": "video-analyze",
+  "downloaded_at": "2026-12-11T15:03:59.852696Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "analysis",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for analysis: analysis, analyze",
+    "score": 2,
+    "runner_up": "ai-ml",
+    "runner_up_score": 1,
+    "signals": [
+      "analysis",
+      "analyze"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "xadjibayev88",
+  "source_url": "https://github.com/xadjibayev88/inbox-agent/blob/master/.claude/skills/video-analyze/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/xadjibayev88/inbox-agent/blob/master/.claude/skills/video-analyze/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Video analysis and inspection using FFprobe and FFmpeg. Reads metadata, codec info, resolution, bitrate, duration, HDR status, keyframe structure, audio loudness, scene boundaries, and quality metrics (VMAF, SSIM, PSNR). Use when user says \"analyze\", \"inspect\", \"info\", \"metadata\", \"quality\", \"VMAF\", \"SSIM\", \"PSNR\", \"scene detect\", \"keyframes\", \"HDR\", \"bitrate\", \"ffprobe\", or \"what codec\".",
+  "content_fingerprint": "7fa1392ed208db71ba1da79d351ac6f85afd0cdd5c60d2ac8f59706e94e7e080"
+}

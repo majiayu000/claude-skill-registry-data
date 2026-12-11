@@ -1,0 +1,37 @@
+{
+  "name": "fact-check",
+  "repo": "tartinerlabs/skills",
+  "path": "plugins/business/skills/fact-check/SKILL.md",
+  "github_branch": "main",
+  "category": "writing",
+  "source": "github.com/tartinerlabs/skills",
+  "dir_name": "fact-check",
+  "downloaded_at": "2026-12-11T14:19:40.700833Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "writing",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for writing: copy, blog",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "copy",
+      "blog"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tartinerlabs",
+  "source_url": "https://github.com/tartinerlabs/skills/blob/main/plugins/business/skills/fact-check/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tartinerlabs/skills/blob/main/plugins/business/skills/fact-check/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when checking the numbers, claims, and sources in a written draft before it is sent or published, such as \"fact-check this\", \"fact check my post\", \"check my numbers\", \"double-check the figures\", \"do these numbers add up\", \"is this stat right\", \"verify the claims\", \"verify the sources\", \"check the citations\", \"are these links right\", \"where does this number come from\", or \"sanity check this before I send it\", for a report, plan, pitch, investor update, proposal, blog post, newsletter, README, or slide deck. Recomputes every figure, traces each claim to its source, flags what cannot be verified, and returns a marked-up list. Read-only unless asked to apply corrections. Not for testing code, validating form input, reviewing test or coverage reports, crawling a site for broken links, or deciding what a proposal or report should contain."
+}

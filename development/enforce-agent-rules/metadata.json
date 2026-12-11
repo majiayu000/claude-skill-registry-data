@@ -1,0 +1,37 @@
+{
+  "name": "enforce-agent-rules",
+  "repo": "vinta/hal-9000",
+  "path": "skills/enforce-agent-rules/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/vinta/hal-9000",
+  "dir_name": "enforce-agent-rules",
+  "downloaded_at": "2026-12-11T14:47:44.129096Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, compile",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "compile"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "vinta",
+  "source_url": "https://github.com/vinta/hal-9000/blob/main/skills/enforce-agent-rules/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/vinta/hal-9000/blob/main/skills/enforce-agent-rules/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Audit a repo's agent-facing prose (AGENTS.md, CLAUDE.md, rules, skills) and turn every rule a machine can check into a test, lint, hook, or script, cutting the prose each one replaces"
+}

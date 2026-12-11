@@ -1,0 +1,38 @@
+{
+  "name": "llama-cpp",
+  "repo": "tdimino/minoan-starter-kit",
+  "path": "skills/integration-automation/llama-cpp/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/tdimino/minoan-starter-kit",
+  "dir_name": "llama-cpp-tdimino-minoan-starter-kit",
+  "downloaded_at": "2026-12-11T14:20:43.447639Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=3, local-ai-infrastructure=3",
+    "score": 3,
+    "runner_up": "local-ai-infrastructure",
+    "runner_up_score": 3,
+    "signals": [
+      "bash",
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tdimino",
+  "source_url": "https://github.com/tdimino/minoan-starter-kit/blob/main/skills/integration-automation/llama-cpp/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tdimino/minoan-starter-kit/blob/main/skills/integration-automation/llama-cpp/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Run GGUF models directly, load LoRA adapters, benchmark inference speed, and serve models via llama-server using llama.cpp. Includes Qwen 3.5 serve scripts (9B dense + F16, 35B MoE) with asymmetric KV cache and thinking mode. Secondary to Ollama; use when needing direct model control or LoRA hot-loading. Triggers on 'llama.cpp', 'GGUF', 'LoRA adapter', 'benchmark inference', 'llama-server'."
+}

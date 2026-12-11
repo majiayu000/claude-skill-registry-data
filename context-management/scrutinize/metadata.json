@@ -1,0 +1,37 @@
+{
+  "name": "scrutinize",
+  "repo": "try-gaja/exein-brain",
+  "path": ".claude/skills/scrutinize/SKILL.md",
+  "github_branch": "main",
+  "category": "context-management",
+  "source": "github.com/try-gaja/exein-brain",
+  "dir_name": "scrutinize",
+  "downloaded_at": "2026-12-11T14:35:57.678991Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "context-management",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for context-management: context, memory",
+    "score": 2,
+    "runner_up": "ai-ml",
+    "runner_up_score": 1,
+    "signals": [
+      "context",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "try-gaja",
+  "source_url": "https://github.com/try-gaja/exein-brain/blob/main/.claude/skills/scrutinize/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/try-gaja/exein-brain/blob/main/.claude/skills/scrutinize/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Scrutinize the week's conversations with Claude and hand every lesson to the file that owns it: list the conversations of this repository since the last run, pull by script the operator's corrections, decisions, rules and remember-this, read each one against the reply it answered, and propose for the operator's yes a Mistakes log row, a line in a skill's memory, a voice delta, a fact on an entity page or a todo, plus the questions the brain failed to answer twice. Writes through the skill that owns each home, keeps a ledger so a conversation is read once, and leaves the promotion to distil. Second stop of the weekly learning-chain. Not for: the calls (call-mining), raising what accumulated into a rule or a page (distil), a correction caught in the moment (update, variant memory), compacting a surface (fold), auditing the repo (brain-lint)."
+}

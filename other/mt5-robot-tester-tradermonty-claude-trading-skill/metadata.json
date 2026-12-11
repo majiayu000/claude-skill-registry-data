@@ -1,0 +1,37 @@
+{
+  "name": "mt5-robot-tester",
+  "repo": "tradermonty/claude-trading-skills",
+  "path": "plugins/backtesting/skills/mt5-robot-tester/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/tradermonty/claude-trading-skills",
+  "dir_name": "mt5-robot-tester-tradermonty-claude-trading-skill",
+  "downloaded_at": "2026-12-11T14:34:34.939370Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: data=2, workflow=2",
+    "score": 2,
+    "runner_up": "workflow",
+    "runner_up_score": 2,
+    "signals": [
+      "data",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tradermonty",
+  "source_url": "https://github.com/tradermonty/claude-trading-skills/blob/main/plugins/backtesting/skills/mt5-robot-tester/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tradermonty/claude-trading-skills/blob/main/plugins/backtesting/skills/mt5-robot-tester/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Select the best MetaTrader 5 trading robots (Expert Advisors) that have not been backtested yet, by running the MT5 Strategy Tester from the command line through a 3-round pipeline. Use when the user wants to batch-test MT5 bots/EAs, screen robots across all symbols, optimize EA parameters, or move candidate bots to finalists based on profit, drawdown, positive months/years and equity-curve criteria. Runs terminal64.exe headless; Windows + MetaTrader 5 required at run time."
+}

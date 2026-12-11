@@ -1,0 +1,38 @@
+{
+  "name": "data-quality-conventions",
+  "repo": "testland/qa-skills",
+  "path": "testland-ai/skills/data-quality-conventions/SKILL.md",
+  "github_branch": "main",
+  "category": "data",
+  "source": "github.com/testland/qa-skills",
+  "dir_name": "data-quality-conventions",
+  "downloaded_at": "2026-12-11T14:23:25.059395Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "data",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for data: data, sql, pipeline",
+    "score": 3,
+    "runner_up": "ai-ml",
+    "runner_up_score": 2,
+    "signals": [
+      "data",
+      "sql",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "testland",
+  "source_url": "https://github.com/testland/qa-skills/blob/main/testland-ai/skills/data-quality-conventions/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/testland/qa-skills/blob/main/testland-ai/skills/data-quality-conventions/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when designing data-quality coverage for a new data product or auditing an existing one: choosing dbt tests vs Great Expectations vs Soda, column vs table-level checks, severity tiers, SLA and freshness conventions, and anti-patterns to avoid."
+}

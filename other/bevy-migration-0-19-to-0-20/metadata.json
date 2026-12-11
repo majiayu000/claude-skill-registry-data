@@ -1,0 +1,37 @@
+{
+  "name": "bevy-migration-0-19-to-0-20",
+  "repo": "shinyobjectz/raea",
+  "path": "skills/bevy/pack/bevy-migration-0-19-to-0-20/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/shinyobjectz/raea",
+  "dir_name": "bevy-migration-0-19-to-0-20",
+  "downloaded_at": "2026-12-11T13:59:53.541303Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: design=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "ui",
+      "component"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "shinyobjectz",
+  "source_url": "https://github.com/shinyobjectz/raea/blob/main/skills/bevy/pack/bevy-migration-0-19-to-0-20/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/shinyobjectz/raea/blob/main/skills/bevy/pack/bevy-migration-0-19-to-0-20/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when upgrading from Bevy 0.19 to Bevy 0.20, when `On<Add, T>` or `On<Pointer<Click>>` stops compiling (now `On<Add<T>>` and `On<PointerClick>`), when `ui::Interaction`/`ui::widgets::Button` warn as deprecated (use `ui_widgets::Button` + `Hovered` + `Pressed`), when a `.wgsl` shader with `#import`/`#ifdef` fails to load (WESL), when `iter_many` yields `Result`, when `NextState::set_if_neq` or `Tonemapping::None` behave differently, or when translucent materials stopped refracting (`ScreenSpaceTransmission` is opt-in). Index of every breaking Bevy 0.20 change."
+}

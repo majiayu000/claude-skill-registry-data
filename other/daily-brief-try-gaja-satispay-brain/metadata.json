@@ -1,0 +1,37 @@
+{
+  "name": "daily-brief",
+  "repo": "try-gaja/satispay-brain",
+  "path": ".claude/skills/daily-brief/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/try-gaja/satispay-brain",
+  "dir_name": "daily-brief-try-gaja-satispay-brain",
+  "downloaded_at": "2026-12-11T14:36:43.835912Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: communication=2, context-management=2",
+    "score": 2,
+    "runner_up": "context-management",
+    "runner_up_score": 2,
+    "signals": [
+      "email",
+      "chat"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "try-gaja",
+  "source_url": "https://github.com/try-gaja/satispay-brain/blob/main/.claude/skills/daily-brief/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/try-gaja/satispay-brain/blob/main/.claude/skills/daily-brief/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Brief the operator on the day, on command: today's calls from the Calendar with three lines each and the hand-off to research/meeting-prep for the full brief, yesterday's calls nobody processed, the deals with a next step due or stalled, the replies waiting in the Mail, the todos due, and the signals that fired since the last working day, with the three actions that unblock the most on top. Read-only except one section of today's journal. Not for: opening a session (session-start), the full brief before one call (research/meeting-prep), the health of every open deal (pipeline-review), the number for the period (forecast), capturing a todo (update/todo)."
+}

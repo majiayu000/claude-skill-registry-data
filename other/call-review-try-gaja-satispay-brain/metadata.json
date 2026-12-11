@@ -1,0 +1,37 @@
+{
+  "name": "call-review",
+  "repo": "try-gaja/satispay-brain",
+  "path": ".claude/skills/call-review/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/try-gaja/satispay-brain",
+  "dir_name": "call-review-try-gaja-satispay-brain",
+  "downloaded_at": "2026-12-11T14:36:43.201308Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: context-management=2, data=2",
+    "score": 2,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "context",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "try-gaja",
+  "source_url": "https://github.com/try-gaja/satispay-brain/blob/main/.claude/skills/call-review/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/try-gaja/satispay-brain/blob/main/.claude/skills/call-review/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Coach one sales call from its transcript against the team's method for the call's stage, read first from its summary or the CRM deal stage, so a demo or a negotiation is never graded as a discovery: at discovery, for each letter of the qualification framework, what the seller learned, quoted with its timestamp, and how deep it went on the scale the method gives, and which questions of the discovery script were asked and which were skipped; at a later stage, the blocks of that stage's page; the talk share when the speakers are labelled; the two moments worth replaying, with timestamps; one habit for the next call. Writes the review beside the deal on the desk. Not for: the summary of the call and its writes to the entity and the CRM (process-call), the emails after it (recap), the next move on the deal (next-move), the brief before a call (research, variant meeting-prep), the agenda of a 1:1 with a rep (one-to-one-prep)."
+}

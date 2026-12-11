@@ -1,0 +1,37 @@
+{
+  "name": "competitor-watch",
+  "repo": "try-gaja/satispay-brain",
+  "path": ".claude/skills/competitor-watch/SKILL.md",
+  "github_branch": "main",
+  "category": "context-management",
+  "source": "github.com/try-gaja/satispay-brain",
+  "dir_name": "competitor-watch-try-gaja-satispay-brain",
+  "downloaded_at": "2026-12-11T14:36:47.606526Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "context-management",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for context-management: context, memory",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "context",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "try-gaja",
+  "source_url": "https://github.com/try-gaja/satispay-brain/blob/main/.claude/skills/competitor-watch/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/try-gaja/satispay-brain/blob/main/.claude/skills/competitor-watch/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Keep the competitor pages true once the brain runs, and see who enters the market. Three variants resolved at stop 0: refresh re-reads each competitor with a page through one research agent per name, rewrites the page from a dated evidence file and proposes the public half of its battlecard; spot searches the market for entrants nobody named and stops with candidates; messaging reads what the competitors say on site, blog, search pages and founders' posts and writes the report a messaging session opens. Reads the page, the last evidence, the battlecard and what buyers named before any fetch, and caps the fetches. Not for: finding and proposing the first three competitors at onboarding (scout, variant competitors); deciding who is a competitor (the operator); what to say in a deal, which comes from won and lost deals (the battlecard); alternatives that are not companies (alternatives.md); the position read against them (positioning-review); an account we sell to (research); a competitor a buyer named on a call (process-call)."
+}

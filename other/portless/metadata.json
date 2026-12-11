@@ -1,0 +1,38 @@
+{
+  "name": "portless",
+  "repo": "tartinerlabs/skills",
+  "path": ".agents/skills/portless/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/tartinerlabs/skills",
+  "dir_name": "portless",
+  "downloaded_at": "2026-12-11T14:19:39.237657Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-llm=3, bash=3",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 3,
+    "signals": [
+      "ai",
+      "prompt",
+      "prompting"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tartinerlabs",
+  "source_url": "https://github.com/tartinerlabs/skills/blob/main/.agents/skills/portless/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tartinerlabs/skills/blob/main/.agents/skills/portless/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Set up and use portless for named local dev server URLs (e.g. https://myapp.localhost instead of http://localhost:3000). Use when integrating portless into a project, configuring dev server names, setting up the local proxy, working with .localhost domains, or troubleshooting port/proxy issues."
+}

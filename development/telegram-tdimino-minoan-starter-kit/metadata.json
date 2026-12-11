@@ -1,0 +1,39 @@
+{
+  "name": "telegram",
+  "repo": "tdimino/minoan-starter-kit",
+  "path": "skills/integration-automation/telegram/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/tdimino/minoan-starter-kit",
+  "dir_name": "telegram-tdimino-minoan-starter-kit",
+  "downloaded_at": "2026-12-11T14:20:42.639568Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for development: code, framework, build, debug",
+    "score": 4,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "framework",
+      "build",
+      "debug"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tdimino",
+  "source_url": "https://github.com/tdimino/minoan-starter-kit/blob/main/skills/integration-automation/telegram/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tdimino/minoan-starter-kit/blob/main/skills/integration-automation/telegram/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Send, read, and respond to Telegram messages as Claudicle via the @claudicle_bot Bot API. Use this skill when sending Telegram messages (text, Markdown, inline keyboards), building approval gates with tappable buttons, checking the shared inbox for unhandled Telegram messages, answering callback queries, managing Telegram memory context, or checking bot and listener status. Five purpose-built scripts (send, check, status, callback, memory) wrap the python-telegram-bot v22 polling adapter at ~/.claudicle/adapters/telegram/ with REST-based senders (no asyncio). Pairs with /telegram-respond for the cognitive pipeline and with mazkir-callback-watcher.py for the Mazkir approval gate."
+}

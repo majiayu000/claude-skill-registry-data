@@ -1,0 +1,38 @@
+{
+  "name": "skill-scout",
+  "repo": "tinh2/skills-hub-registry",
+  "path": "meta/skill-scout/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/tinh2/skills-hub-registry",
+  "dir_name": "skill-scout-tinh2-skills-hub-registry",
+  "downloaded_at": "2026-12-11T14:29:37.943521Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, devops=2",
+    "score": 2,
+    "runner_up": "devops",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tinh2",
+  "source_url": "https://github.com/tinh2/skills-hub-registry/blob/main/meta/skill-scout/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tinh2/skills-hub-registry/blob/main/meta/skill-scout/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Project-aware skill discovery and installation. Scans the current repo for stack signals and pain points, searches the skills-hub registry and local ~/.claude/skills, scores candidates on relevance, quality, and maintenance, dedupes against what is already installed. Use when the user asks 'what skills should I install for this project', 'find a skill for X', or 'recommend skills for this repo'.",
+  "content_fingerprint": "0b93cf6f2981059d06bd3c215f3506cb2e4552fb685d21d4a027c2802ae976ed"
+}

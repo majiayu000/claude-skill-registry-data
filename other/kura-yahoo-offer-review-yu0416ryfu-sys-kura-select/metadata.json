@@ -1,0 +1,37 @@
+{
+  "name": "kura-yahoo-offer-review",
+  "repo": "yu0416ryfu-sys/kura-select",
+  "path": ".agents/skills/kura-yahoo-offer-review/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/yu0416ryfu-sys/kura-select",
+  "dir_name": "kura-yahoo-offer-review-yu0416ryfu-sys-kura-select",
+  "downloaded_at": "2026-12-11T15:15:25.909760Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "top category agent scored 1, below minimum score 2",
+    "score": 1,
+    "runner_up": "context-management",
+    "runner_up_score": 1,
+    "signals": [
+      "agent"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "yu0416ryfu-sys",
+  "source_url": "https://github.com/yu0416ryfu-sys/kura-select/blob/main/.agents/skills/kura-yahoo-offer-review/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/yu0416ryfu-sys/kura-select/blob/main/.agents/skills/kura-yahoo-offer-review/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "KuraSelect の products[].offers にある Yahoo offer の pending/review/matched 状態を、楽天商品・capacity・matchNotes・RAG履歴から確認し、昇格・保留・除外の候補を整理するスキル。",
+  "content_fingerprint": "4172bc855301fe3fae354ddddbfd98d7f216365288fdfef0316fc2f05144d697"
+}

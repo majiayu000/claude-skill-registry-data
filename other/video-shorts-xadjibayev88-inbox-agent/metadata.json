@@ -1,0 +1,38 @@
+{
+  "name": "video-shorts",
+  "repo": "xadjibayev88/inbox-agent",
+  "path": ".claude/skills/video-shorts/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/xadjibayev88/inbox-agent",
+  "dir_name": "video-shorts-xadjibayev88-inbox-agent",
+  "downloaded_at": "2026-12-11T15:03:58.753971Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: analysis=2, bash=2",
+    "score": 2,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "analysis",
+      "analyze"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "xadjibayev88",
+  "source_url": "https://github.com/xadjibayev88/inbox-agent/blob/master/.claude/skills/video-shorts/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/xadjibayev88/inbox-agent/blob/master/.claude/skills/video-shorts/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Longform-to-shortform video pipeline that automatically extracts viral-ready short clips from long videos. V3 pipeline with VLM-powered visual analysis (Gemini 2.5 Flash), auto-detects screen recordings vs talking-head, uses \"Framed\" layout for screen content (padded top/bottom with centered captions), face-tracked crop for talking-head. Transcribes with WhisperX, scores by visual interest + transcript quality, adds karaoke captions, hook text, normalizes audio. Use when user says \"shorts\", \"clips\", \"highlight\", \"shortform\", \"reels\", \"tiktok clips\", \"extract clips\", \"viral clips\", \"repurpose\", \"longform to shortform\", \"auto clip\", \"find best moments\", or \"screen recording shorts\".",
+  "content_fingerprint": "36bd89e26e03b69ba518c06ee9ba2bb20b613c159a4d0646da5c8232992812f3"
+}

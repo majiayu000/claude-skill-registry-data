@@ -1,0 +1,37 @@
+{
+  "name": "sync-local-repos",
+  "repo": "vinta/hal-9000",
+  "path": "skills/sync-local-repos/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/vinta/hal-9000",
+  "dir_name": "sync-local-repos",
+  "downloaded_at": "2026-12-11T14:47:43.990956Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "vinta",
+  "source_url": "https://github.com/vinta/hal-9000/blob/main/skills/sync-local-repos/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/vinta/hal-9000/blob/main/skills/sync-local-repos/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Pull the default branch of every repo in your workspace from origin, then rebase the current branch onto it. Pass `this` to sync only the current repo."
+}

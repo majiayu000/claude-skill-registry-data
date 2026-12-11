@@ -1,0 +1,38 @@
+{
+  "name": "bevy-porting",
+  "repo": "shinyobjectz/raea",
+  "path": "skills/bevy/pack/bevy-porting/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/shinyobjectz/raea",
+  "dir_name": "bevy-porting",
+  "downloaded_at": "2026-12-11T13:59:43.959390Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: design=3, gaming=3",
+    "score": 3,
+    "runner_up": "gaming",
+    "runner_up_score": 3,
+    "signals": [
+      "ui",
+      "component",
+      "animation"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "shinyobjectz",
+  "source_url": "https://github.com/shinyobjectz/raea/blob/main/skills/bevy/pack/bevy-porting/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/shinyobjectz/raea/blob/main/skills/bevy/pack/bevy-porting/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when porting a game project to Bevy 0.20 from another engine \u2014 Unity (Prefab, MonoBehaviour, Animator, UGUI), Unreal, Godot, Cocos, vanilla JavaScript / Phaser, Flash/SWF, Defold, Roblox, or GameMaker \u2014 and need a mapping of each engine's primitives to Bevy equivalents (`WorldAssetRoot`, `MessageWriter`, `ui_widgets::Button` + `Hovered`/`Pressed`, `AnimationGraph`, `AudioPlayer`), plus inventory/extraction scripts to pull assets out of the source project."
+}

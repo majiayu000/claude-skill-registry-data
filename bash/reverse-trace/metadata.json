@@ -1,0 +1,38 @@
+{
+  "name": "reverse-trace",
+  "repo": "tdimino/minoan-starter-kit",
+  "path": "skills/research/reverse-trace/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/tdimino/minoan-starter-kit",
+  "dir_name": "reverse-trace",
+  "downloaded_at": "2026-12-11T14:20:35.643698Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, script, cli",
+    "score": 3,
+    "runner_up": "ai-llm",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tdimino",
+  "source_url": "https://github.com/tdimino/minoan-starter-kit/blob/main/skills/research/reverse-trace/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tdimino/minoan-starter-kit/blob/main/skills/research/reverse-trace/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Identify the source of an image or video frame \u2014 TV show episode, movie scene, geographic location, or original publication. This skill should be used when the user asks to identify where an image is from, trace a screenshot back to its source, geolocate a photo, find what show or movie a frame is from, or do a reverse image search. Chains Google Vision, Picarta geolocation, and Gemini in parallel with graceful degradation. Triggers on: reverse image search, identify source, what show is this, where was this taken, trace image, identify video, what movie, which episode, geolocate photo, image source."
+}

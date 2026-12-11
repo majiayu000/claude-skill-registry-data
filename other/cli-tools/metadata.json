@@ -1,0 +1,37 @@
+{
+  "name": "cli-tools",
+  "repo": "stefanrusek/dark-harness",
+  "path": "src/prompt/skills/cli-tools/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/stefanrusek/dark-harness",
+  "dir_name": "cli-tools",
+  "downloaded_at": "2026-12-11T14:12:47.774075Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "stefanrusek",
+  "source_url": "https://github.com/stefanrusek/dark-harness/blob/main/src/prompt/skills/cli-tools/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/stefanrusek/dark-harness/blob/main/src/prompt/skills/cli-tools/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Reference for the domain-specific command-line tools dh agents run most often in real dark-factory sessions: git, gh, pnpm, tilt, kubectl, jq, doppler, npx/playwright, and curl. Use this whenever a task involves version control, GitHub PRs/CI, a pnpm-managed JS/TS project, a Tilt-based dev environment, a Kubernetes cluster, shaping or querying JSON, fetching secrets from Doppler, running one-off npm-published CLIs or browser automation, or scripting an HTTP request. Generic POSIX tools (grep, sed, find, ls, cat, ...) are not covered here \u2014 use your existing knowledge of those."
+}

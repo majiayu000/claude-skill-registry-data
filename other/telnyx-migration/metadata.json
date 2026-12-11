@@ -1,0 +1,37 @@
+{
+  "name": "telnyx-migration",
+  "repo": "team-telnyx/ai",
+  "path": "skills/telnyx-migration/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/team-telnyx/ai",
+  "dir_name": "telnyx-migration",
+  "downloaded_at": "2026-12-11T14:21:27.297914Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-llm=2, bash=2",
+    "score": 2,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "ai",
+      "prompt"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "team-telnyx",
+  "source_url": "https://github.com/team-telnyx/ai/blob/main/skills/telnyx-migration/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/team-telnyx/ai/blob/main/skills/telnyx-migration/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Plan a migration to Telnyx from Twilio, Bandwidth, Plivo, SignalWire, Vonage, Sinch, Vapi, ElevenLabs or a mix of them. Scans the codebase locally (server code in any language, web and mobile apps), has you classify each communications flow (IVRs, forwarding, queues, SMS, WhatsApp, verification, voice AI agents, browser and app calling, speech APIs and more), then generates a tailored agent prompt, a migration guide and a shareable cost and effort report. Use when someone wants to move off another CPaaS or voice AI provider."
+}

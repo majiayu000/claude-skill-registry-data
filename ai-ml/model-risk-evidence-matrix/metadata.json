@@ -1,0 +1,40 @@
+{
+  "name": "model-risk-evidence-matrix",
+  "repo": "testland/qa-skills",
+  "path": "testland-ai/skills/model-risk-evidence-matrix/SKILL.md",
+  "github_branch": "main",
+  "category": "ai-ml",
+  "source": "github.com/testland/qa-skills",
+  "dir_name": "model-risk-evidence-matrix",
+  "downloaded_at": "2026-12-11T14:23:27.770729Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "ai-ml",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for ai-ml: ai, ml, machine-learning, model, training",
+    "score": 5,
+    "runner_up": "forensics",
+    "runner_up_score": 2,
+    "signals": [
+      "ai",
+      "ml",
+      "machine-learning",
+      "model",
+      "training"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "testland",
+  "source_url": "https://github.com/testland/qa-skills/blob/main/testland-ai/skills/model-risk-evidence-matrix/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/testland/qa-skills/blob/main/testland-ai/skills/model-risk-evidence-matrix/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when an ML model release is up for promotion and someone must decide which fairness and explainability evidence is required, or check the evidence against the model's risk tier. Assigns a low, medium or high tier, lists required artifacts and returns promote, needs-work or block."
+}

@@ -1,0 +1,38 @@
+{
+  "name": "aiapipk-check",
+  "repo": "yiios/llm-api-purity-check",
+  "path": "skills/aiapipk-check/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/yiios/llm-api-purity-check",
+  "dir_name": "aiapipk-check",
+  "downloaded_at": "2026-12-11T15:13:14.547766Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: security, auth, audit",
+    "score": 3,
+    "runner_up": "ai-llm",
+    "runner_up_score": 2,
+    "signals": [
+      "security",
+      "auth",
+      "audit"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "yiios",
+  "source_url": "https://github.com/yiios/llm-api-purity-check/blob/main/skills/aiapipk-check/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/yiios/llm-api-purity-check/blob/main/skills/aiapipk-check/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Audit third-party LLM API proxies, relays, and gateways across three strict security tiers: (1) Default local zero-upload CLI via `npx -y llm-api-purity-check` to detect hidden/conditional prompt injection, model substitution (38-model 1-355 numerical fingerprinting), silent downgrade, fake Prompt Caching, Anthropic Thinking signature forgery, multimodal image stripping, fake streaming, and token billing inflation; (2) Explicit opt-in AIAPIPK online full suite (Pelican/Zebra 2D SVG visual comparison, exact official tokenizer recount, dual anti-backtest reasoning, public report lookup); (3) Zero-key provider lookup & pricing/reliability benchmark across 412+ relays. Use when users ask to verify an API relay, check for prompt injection/downgrade/model swap/fake caching, inspect an AIAPIPK report link, compare relay prices, or check provider reliability (\u4e2d\u8f6c\u7ad9\u9a8c\u771f\u3001\u68c0\u6d4b\u6697\u4e2d\u6ce8\u5165/\u6761\u4ef6\u6ce8\u5165/\u964d\u667a/\u6a21\u578b\u6362\u58f3\u6389\u5305/\u5047\u7f13\u5b58/\u4f2a\u9020Thinking\u7b7e\u540d\u3001\u67e5\u4e2d\u8f6c\u7ad9\u9760\u4e0d\u9760\u8c31/\u5386\u53f2\u53e3\u7891/\u6bd4\u4ef7\u4e0e\u8c03\u4ef7\u5f02\u52a8)."
+}

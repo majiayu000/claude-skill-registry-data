@@ -1,0 +1,37 @@
+{
+  "name": "reply-handler",
+  "repo": "try-gaja/scalapay-brain",
+  "path": ".claude/skills/reply-handler/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/try-gaja/scalapay-brain",
+  "dir_name": "reply-handler-try-gaja-scalapay-brain",
+  "downloaded_at": "2026-12-11T14:37:00.813980Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, communication=2",
+    "score": 2,
+    "runner_up": "communication",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "try-gaja",
+  "source_url": "https://github.com/try-gaja/scalapay-brain/blob/main/.claude/skills/reply-handler/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/try-gaja/scalapay-brain/blob/main/.claude/skills/reply-handler/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Classify the replies to a campaign and draft the answer to each: read them from the Mail tool or a pasted export, the quoted thread set apart by script, put every reply in one class (interested, question, objection, not interested, not now, referral, wrong person, data source, out of office, unsubscribe), draft the answer its class calls for on the outreach it answers, from the objection library, the objection answers and the outreach guidelines, show every draft in chat and send nothing; after the operator's ok, append each to the account's outreach log and hand the contact's status to sync (variant crm). An unsubscribe is honoured and never answered with a pitch; a data-source question is answered from what the brain records, never invented. Not for: answering someone who wrote first with no campaign behind it (outreach, variant inbound-response); the next cold touch on a quiet thread (outreach); a call transcript (process-call); designing the campaign (campaign-strategist)."
+}

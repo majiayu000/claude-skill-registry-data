@@ -1,0 +1,37 @@
+{
+  "name": "pytemplate-find",
+  "repo": "yuxuzi/pytemplate-uv",
+  "path": "skills/pytemplate-find/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/yuxuzi/pytemplate-uv",
+  "dir_name": "pytemplate-find",
+  "downloaded_at": "2026-12-11T15:17:13.041441Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, cli",
+    "score": 2,
+    "runner_up": "ai-llm",
+    "runner_up_score": 1,
+    "signals": [
+      "bash",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "yuxuzi",
+  "source_url": "https://github.com/yuxuzi/pytemplate-uv/blob/main/skills/pytemplate-find/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/yuxuzi/pytemplate-uv/blob/main/skills/pytemplate-find/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Find a template pack listed on pytemplate-hub for a new Python project made with pytemplate-uv. Use when the user asks for a template, starter, or pack, or when none of the bundled profiles fits. Searches the hub, shows the candidates with their trust and freshness, and hands off to the pytemplate skill to create the project."
+}

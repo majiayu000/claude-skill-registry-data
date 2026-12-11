@@ -1,0 +1,37 @@
+{
+  "name": "managing-secrets",
+  "repo": "tkhq/tk",
+  "path": "skills/managing-secrets/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/tkhq/tk",
+  "dir_name": "managing-secrets",
+  "downloaded_at": "2026-12-11T14:30:40.914788Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tkhq",
+  "source_url": "https://github.com/tkhq/tk/blob/main/skills/managing-secrets/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tkhq/tk/blob/main/skills/managing-secrets/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Grant agents Turnkey Secrets exports and import, export, rotate, and inject secrets with tk, including the export policies per approval column, scope isolation between agents, secret env as a process's startup environment, and finishing an approval-gated export. Use to let an agent read a value, store one, give a process its environment, complete a pending export, or replace a value; not for wallet or private-key export."
+}

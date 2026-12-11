@@ -1,0 +1,38 @@
+{
+  "name": "kura-trend-topics",
+  "repo": "yu0416ryfu-sys/kura-select",
+  "path": ".agents/skills/kura-trend-topics/SKILL.md",
+  "github_branch": "main",
+  "category": "data",
+  "source": "github.com/yu0416ryfu-sys/kura-select",
+  "dir_name": "kura-trend-topics",
+  "downloaded_at": "2026-12-11T15:15:22.058498Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "data",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for data: data, analytics",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "data",
+      "analytics"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "yu0416ryfu-sys",
+  "source_url": "https://github.com/yu0416ryfu-sys/kura-select/blob/main/.agents/skills/kura-trend-topics/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/yu0416ryfu-sys/kura-select/blob/main/.agents/skills/kura-trend-topics/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "KuraSelect の話題スキル（カタログ型 T10）の縮小版（第10版・2026-11-20 から）。新しい日付つきの話題枠は入れない。\n2つだけを行う: ① 有効中の T10 枠の見直し期限・期限切れの後始末（GSC＋Bing の話題のクエリの表示で A へ昇格・延長・一般化・削除）\n② 月1回の話題の点検（外の情報源を読み、日用品の買い方・使い方に関わる話題を、日付も期限も無い保守の加筆案として最大3件提案して止まる）。\n「話題の点検」「T10 の後始末」「話題枠の見直し」「SNS の話題を記事に反映して」「今週の話題チェック」などと頼まれた場合に使う。\n承認分の実施は kura-content-improve §5 に従い docs/CONTENT_IMPROVEMENT_LOG.md に記録する。\n投稿は貼らない・数値は書かない・測定や凍結は起こさない。\n新規記事の候補出しは kura-article-recommend、通常の加筆（T1〜T9）の選定は kura-content-improve を使う。",
+  "content_fingerprint": "b51ae9e88124eac88332bf48800a1c8cefc855d64e0e9c6c83e0e8edb9d98f10"
+}

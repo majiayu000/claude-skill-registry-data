@@ -1,0 +1,37 @@
+{
+  "name": "kura-revenue-improve",
+  "repo": "yu0416ryfu-sys/kura-select",
+  "path": ".agents/skills/kura-revenue-improve/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/yu0416ryfu-sys/kura-select",
+  "dir_name": "kura-revenue-improve-yu0416ryfu-sys-kura-select",
+  "downloaded_at": "2026-12-11T15:15:23.839243Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "top category agent scored 1, below minimum score 2",
+    "score": 1,
+    "runner_up": "analysis",
+    "runner_up_score": 1,
+    "signals": [
+      "agent"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "yu0416ryfu-sys",
+  "source_url": "https://github.com/yu0416ryfu-sys/kura-select/blob/main/.agents/skills/kura-revenue-improve/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/yu0416ryfu-sys/kura-select/blob/main/.agents/skills/kura-revenue-improve/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "KuraSelect の収益（アフィリエイト報酬）を上げるための施策を、実測データと過去の失敗履歴に基づいて提案するスキル。\n「収益を上げたい」「報酬が伸びない」「CVR/EPC が落ちた」「次に何をすれば儲かるか」「収益改善の提案をして」\nなど、順位や流入ではなく**お金の話**を持ちかけられた場合に使う。\nreports/affiliate-performance-log.md と直近の docs/ACCESS_ANALYSIS_*.md を一次データとし、\nファネルのどこがボトルネックかを数字で特定してから施策を出す。\n既存記事の順位テコ入れは pnpm gsc:harvest ＋ CLAUDE.md §5.0.2、\n新規記事の候補出しは kura-article-recommend、週次の実績確認は kura-weekly-access-review を使う。",
+  "content_fingerprint": "4c262cb4ae9943a1d68bdf60679917667df554c8d4e13db7425bfdfc5030db8a"
+}

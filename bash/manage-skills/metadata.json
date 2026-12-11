@@ -1,0 +1,39 @@
+{
+  "name": "manage-skills",
+  "repo": "tencentmusic/modus",
+  "path": "integrations/desktop/skills/manage-skills/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/tencentmusic/modus",
+  "dir_name": "manage-skills",
+  "downloaded_at": "2026-12-11T14:22:16.574449Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, shell, cli",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "shell",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tencentmusic",
+  "source_url": "https://github.com/tencentmusic/modus/blob/main/integrations/desktop/skills/manage-skills/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tencentmusic/modus/blob/main/integrations/desktop/skills/manage-skills/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Manage the user's shared agent-skill library via skills-manager-cli — install, update, remove, deploy or undeploy skills per agent or into a project's own agent directories, manage presets, organize tags, search, and adopt existing skills. Use this whenever the user wants Claude Code, Codex, Cursor, or another agent to gain or lose a skill (globally or in one repo), wants to organize the central library, or asks what is installed or deployed. Prefer this over direct agent-folder installs because Skills Manager preserves source metadata, preset membership, updates, and cross-agent deployment state.",
+  "content_fingerprint": "7234f94235cd72531a4c3817a257b13cb811de8cb58fac1da3276b331de6226f"
+}

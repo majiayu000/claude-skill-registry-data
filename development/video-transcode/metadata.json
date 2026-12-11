@@ -1,0 +1,39 @@
+{
+  "name": "video-transcode",
+  "repo": "xadjibayev88/inbox-agent",
+  "path": ".claude/skills/video-transcode/SKILL.md",
+  "github_branch": "master",
+  "category": "development",
+  "source": "github.com/xadjibayev88/inbox-agent",
+  "dir_name": "video-transcode",
+  "downloaded_at": "2026-12-11T15:04:04.359663Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: dev, code, software",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "dev",
+      "code",
+      "software"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "xadjibayev88",
+  "source_url": "https://github.com/xadjibayev88/inbox-agent/blob/master/.claude/skills/video-transcode/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/xadjibayev88/inbox-agent/blob/master/.claude/skills/video-transcode/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Video transcoding and codec conversion using FFmpeg with GPU acceleration. Converts between H.264, H.265, AV1, VP9, ProRes, and DNxHR. Handles compression, quality optimization, two-pass encoding, container remuxing, and batch processing. Use when user says \"convert\", \"transcode\", \"compress\", \"encode\", \"change format\", \"h264\", \"h265\", \"hevc\", \"av1\", \"prores\", \"mkv to mp4\", \"reduce file size\", \"remux\", \"make smaller\", \"file too big\", \"shrink video\", \"smaller file\", \"video too large\", \"reduce quality\", or \"change codec\". Also trigger when user describes needing a video in a different format or wanting to reduce file size for email, upload, or storage.",
+  "content_fingerprint": "24b7b8d7aebb301b0e3ef8d82885e6fadcf8e3ce1255fd6812dd3076c35e3f30"
+}

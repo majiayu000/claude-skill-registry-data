@@ -1,0 +1,37 @@
+{
+  "name": "claude-usage",
+  "repo": "tdimino/minoan-starter-kit",
+  "path": "skills/core-development/claude-usage/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/tdimino/minoan-starter-kit",
+  "dir_name": "claude-usage",
+  "downloaded_at": "2026-12-11T14:20:40.745505Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tdimino",
+  "source_url": "https://github.com/tdimino/minoan-starter-kit/blob/main/skills/core-development/claude-usage/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tdimino/minoan-starter-kit/blob/main/skills/core-development/claude-usage/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Report ground-truth Claude token consumption and estimated cost by parsing JSONL session files directly. Use when checking API spend, auditing token usage by project/session/model, generating daily/weekly/monthly cost reports, or diagnosing ccusage undercounting. Includes subagent files that ccusage ignores."
+}

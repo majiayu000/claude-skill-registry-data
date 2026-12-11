@@ -1,0 +1,37 @@
+{
+  "name": "review",
+  "repo": "tusharsrivastava/shark-skills",
+  "path": "skills/review/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/tusharsrivastava/shark-skills",
+  "dir_name": "review-tusharsrivastava-shark-skills",
+  "downloaded_at": "2026-12-11T14:39:19.946205Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, quality=2",
+    "score": 2,
+    "runner_up": "quality",
+    "runner_up_score": 2,
+    "signals": [
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tusharsrivastava",
+  "source_url": "https://github.com/tusharsrivastava/shark-skills/blob/main/skills/review/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tusharsrivastava/shark-skills/blob/main/skills/review/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Code review of a diff, a branch or a pull request to one standard - approve when the change makes the code health better, never when it makes it worse - by a fresh shark:reviewer agent, with proved Blockers, labelled Nits, one verdict, the owner in the loop, and a review that learns from the owner. Posts through the user's PR pointer (by hand, a CLI or a connector). Use when the user says review, code review, review this PR or look at this diff."
+}

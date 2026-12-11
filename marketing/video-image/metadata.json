@@ -1,0 +1,39 @@
+{
+  "name": "video-image",
+  "repo": "xadjibayev88/inbox-agent",
+  "path": ".claude/skills/video-image/SKILL.md",
+  "github_branch": "master",
+  "category": "marketing",
+  "source": "github.com/xadjibayev88/inbox-agent",
+  "dir_name": "video-image",
+  "downloaded_at": "2026-12-11T15:03:55.341436Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "marketing",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for marketing: marketing, seo, content",
+    "score": 3,
+    "runner_up": "ai-llm",
+    "runner_up_score": 2,
+    "signals": [
+      "marketing",
+      "seo",
+      "content"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "xadjibayev88",
+  "source_url": "https://github.com/xadjibayev88/inbox-agent/blob/master/.claude/skills/video-image/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/xadjibayev88/inbox-agent/blob/master/.claude/skills/video-image/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "AI image generation for video production using Gemini 3 Pro Image / Nano Banana Pro (API, up to 4K, $0.13-0.24/image), FLUX.2 klein 4B (local, sub-second, 13GB VRAM), SD 3.5 Medium (local fallback, 6GB), or OpenAI GPT Image 1 Mini API ($0.005/image, transparent PNGs). Generates thumbnails, backgrounds, overlays, lower thirds, title cards, and B-roll stills at video-native resolutions. Background removal via rembg. Use when user says \"generate image\", \"create image\", \"AI image\", \"thumbnail\", \"background image\", \"overlay image\", \"transparent png\", \"gemini image\", \"nano banana\", \"flux\", \"stable diffusion\", \"remove background\", or \"image for video\".",
+  "content_fingerprint": "220c609a9922623ef7a0e700b958c0ea1904e8e569c236a1810713a1498afe0b"
+}

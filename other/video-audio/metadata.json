@@ -1,0 +1,38 @@
+{
+  "name": "video-audio",
+  "repo": "xadjibayev88/inbox-agent",
+  "path": ".claude/skills/video-audio/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/xadjibayev88/inbox-agent",
+  "dir_name": "video-audio",
+  "downloaded_at": "2026-12-11T15:03:55.690999Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, workflow=2",
+    "score": 2,
+    "runner_up": "workflow",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "xadjibayev88",
+  "source_url": "https://github.com/xadjibayev88/inbox-agent/blob/master/.claude/skills/video-audio/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/xadjibayev88/inbox-agent/blob/master/.claude/skills/video-audio/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Audio processing for video files using FFmpeg. Loudness normalization to streaming standards (LUFS), noise reduction, audio mixing, extraction, replacement, silence detection and removal, equalization, compression, fade effects, format conversion, and audio ducking. Use when user says \"audio\", \"normalize\", \"volume\", \"loudness\", \"LUFS\", \"noise\", \"silence\", \"extract audio\", \"replace audio\", \"mix audio\", \"equalizer\", \"compress audio\", \"ducking\", or \"sidechain\".",
+  "content_fingerprint": "32c15884bfbe4c6b8b29409054c0443fefb778d5c8ecff651f8ff178d28ab520"
+}

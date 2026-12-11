@@ -1,0 +1,38 @@
+{
+  "name": "skillland-validate",
+  "repo": "skillland-io/skills",
+  "path": "skills/skillland-validate/SKILL.md",
+  "github_branch": "main",
+  "category": "quality",
+  "source": "github.com/skillland-io/skills",
+  "dir_name": "skillland-validate",
+  "downloaded_at": "2026-12-11T14:03:53.099260Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "quality",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for quality: lint, review, validate",
+    "score": 3,
+    "runner_up": "documents",
+    "runner_up_score": 2,
+    "signals": [
+      "lint",
+      "review",
+      "validate"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "skillland-io",
+  "source_url": "https://github.com/skillland-io/skills/blob/main/skills/skillland-validate/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/skillland-io/skills/blob/main/skills/skillland-validate/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Checks an agent skill (a SKILL.md folder) against the Skillland validator rules and reports its score, grade and each finding with a link to the rule. Use when the user asks to check, lint, review or score a skill, or right after a SKILL.md was written or edited."
+}

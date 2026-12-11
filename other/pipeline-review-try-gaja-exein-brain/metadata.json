@@ -1,0 +1,37 @@
+{
+  "name": "pipeline-review",
+  "repo": "try-gaja/exein-brain",
+  "path": ".claude/skills/pipeline-review/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/try-gaja/exein-brain",
+  "dir_name": "pipeline-review-try-gaja-exein-brain",
+  "downloaded_at": "2026-12-11T14:36:01.240627Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: context-management=2, data=2",
+    "score": 2,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "context",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "try-gaja",
+  "source_url": "https://github.com/try-gaja/exein-brain/blob/main/.claude/skills/pipeline-review/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/try-gaja/exein-brain/blob/main/.claude/skills/pipeline-review/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Read the open deals out of the CRM and report what the pipeline actually supports: every deal with its stage, the event its stage waits for and whether the calendar holds it, whether its call summaries and call-born learnings support the stage, with the line that shows it, the last activity, and the open loop on its account nobody closed. Grouped by forecast category when the team has one. The stages and the categories are read from the deal record, and when its tables are still empty the review runs generic, any meeting booked with the account, and says which page would sharpen it. Read-only on the CRM: it reports and never moves a stage. Not for: the forecast number of a period (forecast). Not for writing anything back to the CRM (sync/crm). Not for the brief before one booked call (research, variant meeting-prep). Not for the next move on one deal (next-move). Not for the fields and activities missing on records (crm-hygiene). Not for assigning a forecast category, which is the operator's judgment."
+}

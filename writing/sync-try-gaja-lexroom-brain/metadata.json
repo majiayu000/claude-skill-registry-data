@@ -1,0 +1,38 @@
+{
+  "name": "sync",
+  "repo": "try-gaja/lexroom-brain",
+  "path": ".claude/skills/sync/SKILL.md",
+  "github_branch": "main",
+  "category": "writing",
+  "source": "github.com/try-gaja/lexroom-brain",
+  "dir_name": "sync-try-gaja-lexroom-brain",
+  "downloaded_at": "2026-12-11T14:36:23.933366Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "writing",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for writing: writing, writer, copy",
+    "score": 3,
+    "runner_up": "communication",
+    "runner_up_score": 2,
+    "signals": [
+      "writing",
+      "writer",
+      "copy"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "try-gaja",
+  "source_url": "https://github.com/try-gaja/lexroom-brain/blob/main/.claude/skills/sync/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/try-gaja/lexroom-brain/blob/main/.claude/skills/sync/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Write a payload another skill produced into the store of record that owns it, by that store's conventions and nothing else: resolve the record, open the store's contract every run, read the current state, validate every item and refuse what fails its own test, merge only what changed, and report what was written and what was skipped. Two variants resolved at stop 0: crm writes the CRM company, person, deal or activity, entity writes the page, the typed timeline row, the State and the anchors under 03-entities/. The single writer of both stores. One subject per run. Not for: producing any of it, because the segment, the score, the angle and the reading are made upstream. Not for the qualification (icp-qualifier), the account POV (research), the message (outreach), duplicate records (dedup), answering what we know (query), or client delivery in 04-customers/."
+}

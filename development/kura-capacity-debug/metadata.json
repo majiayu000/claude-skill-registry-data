@@ -1,0 +1,38 @@
+{
+  "name": "kura-capacity-debug",
+  "repo": "yu0416ryfu-sys/kura-select",
+  "path": ".claude/skills/kura-capacity-debug/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/yu0416ryfu-sys/kura-select",
+  "dir_name": "kura-capacity-debug",
+  "downloaded_at": "2026-12-11T15:15:23.110558Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: build, debug",
+    "score": 2,
+    "runner_up": "bash",
+    "runner_up_score": 1,
+    "signals": [
+      "build",
+      "debug"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "yu0416ryfu-sys",
+  "source_url": "https://github.com/yu0416ryfu-sys/kura-select/blob/main/.claude/skills/kura-capacity-debug/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/yu0416ryfu-sys/kura-select/blob/main/.claude/skills/kura-capacity-debug/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "KuraSelectのcapacity抽出バグを根本原因から特定し、scripts/lib/frontmatter.ts への\n修正案をdiff形式で提示するスキル。\ncapacity値が楽天の商品表記と一致しない・update-productsを実行してもcapacityが正しく\n取れない・extractCapacityTotal関数のロジックを見直したい場合に使う。\nユーザーが「正しいcapacity」「rakutenUrl」「対象MDファイル」の3点を提供することが前提。",
+  "content_fingerprint": "7c553681275af67446cb2ecd3ed3a9a3aff293a3fe05cc73d6f47002ec03345e"
+}

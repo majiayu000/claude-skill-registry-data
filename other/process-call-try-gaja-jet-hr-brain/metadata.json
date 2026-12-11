@@ -1,0 +1,37 @@
+{
+  "name": "process-call",
+  "repo": "try-gaja/jet-hr-brain",
+  "path": ".claude/skills/process-call/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/try-gaja/jet-hr-brain",
+  "dir_name": "process-call-try-gaja-jet-hr-brain",
+  "downloaded_at": "2026-12-11T14:36:15.460200Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: communication=2, product=2",
+    "score": 2,
+    "runner_up": "product",
+    "runner_up_score": 2,
+    "signals": [
+      "email",
+      "chat"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "try-gaja",
+  "source_url": "https://github.com/try-gaja/jet-hr-brain/blob/main/.claude/skills/process-call/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/try-gaja/jet-hr-brain/blob/main/.claude/skills/process-call/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Process a call transcript end to end. Resolve the type and the subcase, open the ONE cell that governs that pair, reload the prior thread, extract what that cell declares, write the dated summary to 09-sources/call-summaries/, and walk only the output legs the cell turns on: the entity through sync/entity, the CRM through sync/crm, the content seeds, the gated proposals. One call per run, and it writes no learning: the objections, the buyer's words, the alternatives and the feature requests of the week's calls are mined once a week by call-mining. Not for: material that is not a call (ingest), questions about what the brain already knows (query), content already drafted in this chat (save), a pre-call brief (research, variant meeting-prep), the emails after the call (recap), a win-loss read on a closed deal (win-loss), a back catalogue of recordings (call-mining)."
+}

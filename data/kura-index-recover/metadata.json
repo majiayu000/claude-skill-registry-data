@@ -1,0 +1,38 @@
+{
+  "name": "kura-index-recover",
+  "repo": "yu0416ryfu-sys/kura-select",
+  "path": ".claude/skills/kura-index-recover/SKILL.md",
+  "github_branch": "main",
+  "category": "data",
+  "source": "github.com/yu0416ryfu-sys/kura-select",
+  "dir_name": "kura-index-recover",
+  "downloaded_at": "2026-12-11T15:15:22.424173Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "data",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for data: data, analytics",
+    "score": 2,
+    "runner_up": "ai-llm",
+    "runner_up_score": 1,
+    "signals": [
+      "data",
+      "analytics"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "yu0416ryfu-sys",
+  "source_url": "https://github.com/yu0416ryfu-sys/kura-select/blob/main/.claude/skills/kura-index-recover/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/yu0416ryfu-sys/kura-select/blob/main/.claude/skills/kura-index-recover/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "KuraSelect の「クロール済み・未登録」の記事を、原因を確かめたうえで登録に戻すスキル。\n「この記事がインデックスされていない」「未登録の記事を直して」「登録されるように記事を充実させて」などと\n頼まれた場合、または「未登録の再確認」と頼まれた場合に使う。1回の実行で1記事。\n今の登録状態を URL 検査で確かめ、計画書5の規則で加筆・統合・保留・noindex を判定し、加筆なら\n調査・本文・商品説明の是正・デプロイ・登録リクエスト・14日後と28日後の再確認の予定までを行う。\n登録済みの記事の保守・加筆・全面改稿は kura-content-improve（全面改稿モード §9）、効果の判定は kura-weekly-access-review を使う。",
+  "content_fingerprint": "9b17146595271a367a565f8dba00674d23750b9e6596daf6e2896f2061c4f4d3"
+}

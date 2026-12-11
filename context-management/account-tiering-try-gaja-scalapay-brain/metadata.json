@@ -1,0 +1,37 @@
+{
+  "name": "account-tiering",
+  "repo": "try-gaja/scalapay-brain",
+  "path": ".claude/skills/account-tiering/SKILL.md",
+  "github_branch": "main",
+  "category": "context-management",
+  "source": "github.com/try-gaja/scalapay-brain",
+  "dir_name": "account-tiering-try-gaja-scalapay-brain",
+  "downloaded_at": "2026-12-11T14:37:02.237957Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "context-management",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for context-management: context, memory",
+    "score": 2,
+    "runner_up": "ai-ml",
+    "runner_up_score": 1,
+    "signals": [
+      "context",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "try-gaja",
+  "source_url": "https://github.com/try-gaja/scalapay-brain/blob/main/.claude/skills/account-tiering/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/try-gaja/scalapay-brain/blob/main/.claude/skills/account-tiering/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Tier every account by fit and engagement: cross the Account Score icp-qualifier wrote, cut by the account-scoring bands, with the awareness stage of the newest engagement-tracker run, place each account on the matrix of the account-tiering page by script, show what moved tier since the previous run and which reading moved it, and hand the changed tiers to sync, variant crm, after the operator's ok. A killed account carries no tier and an unscored one goes back to icp-qualifier. With no scored engagement run, engagement is read by the page's own fallback: a trigger signal inside its window, or a reply, a meeting, an inbound or a referral. Not for: computing the fit score (icp-qualifier), counting the touches (engagement-tracker), what each tier gets (the account-prioritization page, read with query), a CRM write on its own (sync)."
+}

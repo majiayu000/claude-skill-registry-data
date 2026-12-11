@@ -1,0 +1,38 @@
+{
+  "name": "explain-well",
+  "repo": "ydmitry/explain-skills",
+  "path": "skills/explain-well/SKILL.md",
+  "github_branch": "main",
+  "category": "writing",
+  "source": "github.com/ydmitry/explain-skills",
+  "dir_name": "explain-well",
+  "downloaded_at": "2026-12-11T15:11:58.133315Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "writing",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for writing: writing, writer, copy",
+    "score": 3,
+    "runner_up": "ai-ml",
+    "runner_up_score": 1,
+    "signals": [
+      "writing",
+      "writer",
+      "copy"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "ydmitry",
+  "source_url": "https://github.com/ydmitry/explain-skills/blob/main/skills/explain-well/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/ydmitry/explain-skills/blob/main/skills/explain-well/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Runs the whole explain set, in order, on one text someone will rely on - keep-sources, skimmable-writing, deslop-prose, check-sources, cold-read, then draw-figures for the figures the text marks and render-page when a page is asked for. Called by the user only."
+}

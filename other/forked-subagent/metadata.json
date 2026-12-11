@@ -1,0 +1,37 @@
+{
+  "name": "forked-subagent",
+  "repo": "stefanrusek/dark-harness",
+  "path": ".claude/skills/forked-subagent/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/stefanrusek/dark-harness",
+  "dir_name": "forked-subagent",
+  "downloaded_at": "2026-12-11T14:12:47.959518Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: agent=2, bash=2",
+    "score": 2,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "agent",
+      "sub-agent"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "stefanrusek",
+  "source_url": "https://github.com/stefanrusek/dark-harness/blob/main/.claude/skills/forked-subagent/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/stefanrusek/dark-harness/blob/main/.claude/skills/forked-subagent/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Dispatch a sub-agent as a real OS subprocess (the `claude` CLI, non-interactive) with its cwd hard-scoped to a target directory \u2014 optionally a dedicated git worktree it creates for you \u2014 instead of the in-process Agent tool's shared checkout. Use this whenever a sub-agent will write files and you want filesystem-enforced isolation rather than directory-ownership convention: implementation work, anything with real file-write risk, or any task where a confused sub-agent writing outside its assigned scope would be a real problem. Not a full replacement for the in-process Agent tool \u2014 for read-only research, quick lookups, or anything that doesn't write files, Agent remains lower-overhead (no subprocess spin-up, no worktree bookkeeping)."
+}
