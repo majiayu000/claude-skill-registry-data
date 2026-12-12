@@ -1,0 +1,38 @@
+{
+  "name": "trae-delegate",
+  "repo": "amElnagdy/delegate-skills",
+  "path": "skills/trae-delegate/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/amElnagdy/delegate-skills",
+  "dir_name": "trae-delegate",
+  "downloaded_at": "2026-12-12T14:09:15.131891Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=3, development=3",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 3,
+    "signals": [
+      "bash",
+      "shell",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "amElnagdy",
+  "source_url": "https://github.com/amElnagdy/delegate-skills/blob/master/skills/trae-delegate/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/amElnagdy/delegate-skills/blob/master/skills/trae-delegate/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Delegate a coding task to TRAE CLI 2.0 (`traecli`) as a background implementer, then review its diff and land it yourself. Use this whenever the user wants to hand implementation work to TRAE \u2014 phrasings like \"have Trae do X\", \"delegate this to Trae\", \"run it through TRAE CLI\", or \"use traecli to implement/fix/refactor\" \u2014 or to run a queue of coding tasks through TRAE CLI while staying the reviewer. DO NOT USE for tasks small enough to do inline, or when the user wants the code written directly without delegating."
+}

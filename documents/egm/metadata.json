@@ -1,0 +1,38 @@
+{
+  "name": "egm",
+  "repo": "google/elephant-goldfish-model",
+  "path": "skills/egm/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/google/elephant-goldfish-model",
+  "dir_name": "egm",
+  "downloaded_at": "2026-12-12T14:15:13.150201Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: docs, word, documentation",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "docs",
+      "word",
+      "documentation"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "google",
+  "source_url": "https://github.com/google/elephant-goldfish-model/blob/main/skills/egm/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/google/elephant-goldfish-model/blob/main/skills/egm/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Start or resume EGM from the user's task, project context, and available tools. Use when the user asks to use EGM or invokes /egm, including action arguments such as review or draft. Adapt guidance to stated preferences and observed familiarity."
+}

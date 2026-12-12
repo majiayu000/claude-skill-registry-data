@@ -1,0 +1,38 @@
+{
+  "name": "review-evals",
+  "repo": "existential-birds/beagle",
+  "path": "skills/review-evals/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/existential-birds/beagle",
+  "dir_name": "review-evals",
+  "downloaded_at": "2026-12-12T14:13:20.152213Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-llm=3, devops=3",
+    "score": 3,
+    "runner_up": "devops",
+    "runner_up_score": 3,
+    "signals": [
+      "ai",
+      "llm",
+      "prompt"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "existential-birds",
+  "source_url": "https://github.com/existential-birds/beagle/blob/main/skills/review-evals/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/existential-birds/beagle/blob/main/skills/review-evals/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Reviews AI evaluation suites, LLM-as-a-judge pipelines, benchmarks, datasets, and scoring harnesses against empirical eval engineering principles (error analysis, binary pass/fail design, judge alignment and split hygiene, evaluator cost hierarchy, trace fidelity, and CI/production separation). Use when reviewing eval code, judge prompts, benchmark harnesses, scoring scripts, rubric definitions, synthetic data generators, or PRs that add or change AI evaluations. Not for comparing competing codebases against a spec (use llm-judge) or auditing 12-Factor agent app architecture (use agent-architecture-analysis)."
+}

@@ -1,0 +1,40 @@
+{
+  "name": "moai-ref-secops",
+  "repo": "modu-ai/moai-adk",
+  "path": "templates/bundle-packs/.claude/skills/moai-ref-secops/SKILL.md",
+  "github_branch": "main",
+  "category": "devops",
+  "source": "github.com/modu-ai/moai-adk",
+  "dir_name": "moai-ref-secops-modu-ai-moai-adk",
+  "downloaded_at": "2026-12-12T14:19:36.299233Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "devops",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for devops: ci, cd, kubernetes, infra, infrastructure",
+    "score": 5,
+    "runner_up": "development",
+    "runner_up_score": 3,
+    "signals": [
+      "ci",
+      "cd",
+      "kubernetes",
+      "infra",
+      "infrastructure"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "modu-ai",
+  "source_url": "https://github.com/modu-ai/moai-adk/blob/main/templates/bundle-packs/.claude/skills/moai-ref-secops/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/modu-ai/moai-adk/blob/main/templates/bundle-packs/.claude/skills/moai-ref-secops/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "DevSecOps, container, and API operational defensive security reference: CI/CD pipeline hardening, secret scanning, IaC misconfiguration detection, SAST/DAST integration, container image scanning, Kubernetes RBAC hardening, container-escape defense, runtime threat detection, OWASP API Top 10 operational defense, WAF rule tuning, and GraphQL/REST depth and rate limiting. Agent-extending skill that amplifies backend, security, and platform-engineering work with production-grade defensive patterns for pipelines, containers, and running APIs. NOT for: offensive techniques (exploit execution, container-escape attack steps, privilege-escalation procedures, attack tooling), dev-time web-app OWASP Top 10 (see moai-ref-owasp-checklist), LLM/AI security (see moai-ref-llm-security), supply-chain provenance and signing (see moai-ref-supply-chain), or general API design (see moai-ref-api-patterns)."
+}
