@@ -1,0 +1,38 @@
+{
+  "name": "pl-watch",
+  "repo": "sno-ai/agent-skills",
+  "path": "skills/T-delegation-and-work-orders/pl/skills/pl-watch/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/sno-ai/agent-skills",
+  "dir_name": "pl-watch-sno-ai-agent-skills",
+  "downloaded_at": "2026-12-13T12:27:59.891964Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, shell, script",
+    "score": 3,
+    "runner_up": "documents",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "shell",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "sno-ai",
+  "source_url": "https://github.com/sno-ai/agent-skills/blob/main/skills/T-delegation-and-work-orders/pl/skills/pl-watch/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/sno-ai/agent-skills/blob/main/skills/T-delegation-and-work-orders/pl/skills/pl-watch/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "PL (Project Lead) role sub-skill for supervising in-flight executors. Loaded ONLY through the pl core routing table; NEVER auto-load from context, never invoke directly."
+}
