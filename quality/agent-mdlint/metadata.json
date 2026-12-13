@@ -1,0 +1,37 @@
+{
+  "name": "agent-mdlint",
+  "repo": "CheckPickerUpper/skills",
+  "path": "skills/in-progress/agent-mdlint/SKILL.md",
+  "github_branch": "main",
+  "category": "quality",
+  "source": "github.com/CheckPickerUpper/skills",
+  "dir_name": "agent-mdlint",
+  "downloaded_at": "2026-12-13T17:07:42.003034Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "quality",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for quality: lint, review",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "lint",
+      "review"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "CheckPickerUpper",
+  "source_url": "https://github.com/CheckPickerUpper/skills/blob/main/skills/in-progress/agent-mdlint/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/CheckPickerUpper/skills/blob/main/skills/in-progress/agent-mdlint/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Review AGENTS.md changes for Markdown defects, duplicated or conflicting instructions, and unintended semantic drift. Use when editing or reviewing agent instruction files, especially large rewrites or diffs that remove existing rules."
+}

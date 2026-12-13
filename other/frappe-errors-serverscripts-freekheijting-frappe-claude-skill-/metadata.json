@@ -1,0 +1,37 @@
+{
+  "name": "frappe-errors-serverscripts",
+  "repo": "FreekHeijting/Frappe_Claude_Skill_Package",
+  "path": "skills/source/errors/frappe-errors-serverscripts/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/FreekHeijting/Frappe_Claude_Skill_Package",
+  "dir_name": "frappe-errors-serverscripts-freekheijting-frappe-claude-skill-",
+  "downloaded_at": "2026-12-13T17:31:55.872821Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: data=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "data",
+      "sql"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "FreekHeijting",
+  "source_url": "https://github.com/FreekHeijting/Frappe_Claude_Skill_Package/blob/main/skills/source/errors/frappe-errors-serverscripts/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/FreekHeijting/Frappe_Claude_Skill_Package/blob/main/skills/source/errors/frappe-errors-serverscripts/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when debugging or preventing errors in Frappe Server Scripts. Prevents ImportError (the #1 error), NameError for restricted builtins, sandbox violations, doc_events not firing, wrong script type selection, SQL injection, permission denied in scheduled scripts, infinite loops, and API scripts not returning JSON. Covers error message mapping table. Keywords: server script error, ImportError, NameError, sandbox,, ImportError in server script, script not running, sandbox error, restricted function. restricted, frappe.throw, doc_events, scheduler, API script, SQL injection."
+}

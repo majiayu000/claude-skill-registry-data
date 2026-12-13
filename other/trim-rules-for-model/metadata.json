@@ -1,0 +1,39 @@
+{
+  "name": "trim-rules-for-model",
+  "repo": "Heyvhuang/copybook-skills",
+  "path": "plugins/copybook-skills/skills/trim-rules-for-model/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/Heyvhuang/copybook-skills",
+  "dir_name": "trim-rules-for-model",
+  "downloaded_at": "2026-12-13T17:43:17.098659Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-llm=3, development=3",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 3,
+    "signals": [
+      "ai",
+      "prompt",
+      "prompting"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Heyvhuang",
+  "source_url": "https://github.com/Heyvhuang/copybook-skills/blob/main/plugins/copybook-skills/skills/trim-rules-for-model/SKILL.md",
+  "license": "Apache-2.0 (see LICENSE and LICENSE-ablate-ai-layer)",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Heyvhuang/copybook-skills/blob/main/plugins/copybook-skills/skills/trim-rules-for-model/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "unknown",
+  "description": "Use when a new model came out and you want to clean up CLAUDE.md, AGENTS.md, rules or skills for it, or when the agent over-reads, over-checks, stops early or ignores your formatting after a model switch. Names the target model, reads its vendor's current prompting guide, removes each rule the new model no longer needs with the guide's line quoted, fixes rules the code contradicts, keeps every project rule, and reports the safety and permission changes for you to decide. Not for checking rules against your code alone (review-agent-rules).",
+  "content_fingerprint": "a2a8a552b58e136d5aa0b28e1cfcdcb09138f1650dd09234636f1a7680a213e0"
+}

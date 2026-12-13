@@ -1,0 +1,37 @@
+{
+  "name": "plan-proposal",
+  "repo": "BlackBeltTechnology/pi-agent-dashboard",
+  "path": "packages/openspec-pipeline/.pi/skills/plan-proposal/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/BlackBeltTechnology/pi-agent-dashboard",
+  "dir_name": "plan-proposal-blackbelttechnology-pi-agent-dashboard",
+  "downloaded_at": "2026-12-13T17:01:33.506373Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: documents=2, planning=2",
+    "score": 2,
+    "runner_up": "planning",
+    "runner_up_score": 2,
+    "signals": [
+      "docs",
+      "documentation"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "BlackBeltTechnology",
+  "source_url": "https://github.com/BlackBeltTechnology/pi-agent-dashboard/blob/master/packages/openspec-pipeline/.pi/skills/plan-proposal/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/BlackBeltTechnology/pi-agent-dashboard/blob/master/packages/openspec-pipeline/.pi/skills/plan-proposal/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Base-branch planning orchestrator for an OpenSpec change: artifacts \u2192 doubt-driven-review \u2192 scenario-design \u2192 fold of automated scenarios into tasks.md, then STOPS at the isolation boundary (per the pipeline config). Main session only; never a subagent. Triggers: \"plan this change\", \"draft the proposal and plan\", \"scaffold + review + fold\", \"prep a change for building\"."
+}

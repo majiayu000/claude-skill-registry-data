@@ -1,0 +1,38 @@
+{
+  "name": "vectorize-cvxpy-model",
+  "repo": "GRIDAPPSD/distopf",
+  "path": ".github/skills/vectorize-cvxpy-model/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/GRIDAPPSD/distopf",
+  "dir_name": "vectorize-cvxpy-model",
+  "downloaded_at": "2026-12-13T17:33:17.288478Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: dev, code, build",
+    "score": 3,
+    "runner_up": "ai-ml",
+    "runner_up_score": 1,
+    "signals": [
+      "dev",
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "GRIDAPPSD",
+  "source_url": "https://github.com/GRIDAPPSD/distopf/blob/main/.github/skills/vectorize-cvxpy-model/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/GRIDAPPSD/distopf/blob/main/.github/skills/vectorize-cvxpy-model/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Translate scalar distopf.cvxpy_models code (VarDict, ParamDict, rule-based add_constraint) into the vectorized distopf.cvxpy_models_performance package (cp.Variable arrays, NumPy parameters, sparse matrices, ConstraintRecord rows). Use when: porting a constraint, variable, parameter, provider, objective or extension to cvxpy_models_performance; a tests/cvxpy_models_performance parity test fails; you need the scalar-to-vectorized translation table. Part of the model-parity workflow."
+}

@@ -1,0 +1,38 @@
+{
+  "name": "roblox-code-review",
+  "repo": "EL4CTEO/roblox-skills",
+  "path": "skills/roblox-code-review/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/EL4CTEO/roblox-skills",
+  "dir_name": "roblox-code-review",
+  "downloaded_at": "2026-12-13T17:22:04.803602Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: security, auth, audit",
+    "score": 3,
+    "runner_up": "context-management",
+    "runner_up_score": 2,
+    "signals": [
+      "security",
+      "auth",
+      "audit"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "EL4CTEO",
+  "source_url": "https://github.com/EL4CTEO/roblox-skills/blob/main/skills/roblox-code-review/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/EL4CTEO/roblox-skills/blob/main/skills/roblox-code-review/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Review Roblox/Luau code for exploits, data loss, memory leaks, performance problems, lifecycle bugs, policy issues, and deprecated or superseded APIs, using a severity-ranked checklist and the full 2026 deprecation map. Use when reviewing a PR or script, auditing a game before launch, modernizing legacy code, or asked what is wrong with some Roblox code."
+}

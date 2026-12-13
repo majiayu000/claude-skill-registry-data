@@ -1,0 +1,38 @@
+{
+  "name": "vault-share",
+  "repo": "GoogleCloudPlatform/knowledge-compiler",
+  "path": "skills/vault-share/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/GoogleCloudPlatform/knowledge-compiler",
+  "dir_name": "vault-share",
+  "downloaded_at": "2026-12-13T17:37:55.721883Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build, compile",
+    "score": 3,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build",
+      "compile"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "GoogleCloudPlatform",
+  "source_url": "https://github.com/GoogleCloudPlatform/knowledge-compiler/blob/main/skills/vault-share/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/GoogleCloudPlatform/knowledge-compiler/blob/main/skills/vault-share/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Audits, sanitizes (rewriting private entity links into enterprise archetype prose and scrubbing local file paths), and shares reusable architecture concepts and engineering invariants from the local knowledge vault to a shared Git pattern repository. Use when the user invokes /vault-share or /share-pattern, asks to share or publish a pattern to a team repository, or audits vault notes for sharing. Don't use for pulling upstream patterns into the local vault (use vault-pull)."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "frappe-errors-controllers",
+  "repo": "FreekHeijting/Frappe_Claude_Skill_Package",
+  "path": "skills/source/errors/frappe-errors-controllers/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/FreekHeijting/Frappe_Claude_Skill_Package",
+  "dir_name": "frappe-errors-controllers-freekheijting-frappe-claude-skill-",
+  "downloaded_at": "2026-12-13T17:31:55.199619Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, documents=2",
+    "score": 2,
+    "runner_up": "documents",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "debug"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "FreekHeijting",
+  "source_url": "https://github.com/FreekHeijting/Frappe_Claude_Skill_Package/blob/main/skills/source/errors/frappe-errors-controllers/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/FreekHeijting/Frappe_Claude_Skill_Package/blob/main/skills/source/errors/frappe-errors-controllers/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when debugging or preventing errors in Frappe Document Controllers. Prevents autoname failures, validate loops, on_submit without is_submittable, wrong lifecycle hook choice, get_list permission errors, NestedSet errors, extend_doctype_class conflicts, missing super() calls, and recursion without flags. Covers error diagnosis by lifecycle phase for v14/v15/v16. Keywords: controller error, autoname, validate loop, on_submit, is_submittable,, save fails, validate error, on_submit not working, autoname broken, controller crash. get_list, NestedSet, extend_doctype_class, super, flags, recursion guard."
+}

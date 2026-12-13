@@ -1,0 +1,38 @@
+{
+  "name": "coordinator",
+  "repo": "Heyvhuang/copybook-skills",
+  "path": "standalone/coordinator/skills/coordinator/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/Heyvhuang/copybook-skills",
+  "dir_name": "coordinator-heyvhuang-copybook-skills-2",
+  "downloaded_at": "2026-12-13T17:43:13.296732Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=3, development=3",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 3,
+    "signals": [
+      "shell",
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Heyvhuang",
+  "source_url": "https://github.com/Heyvhuang/copybook-skills/blob/main/standalone/coordinator/skills/coordinator/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Heyvhuang/copybook-skills/blob/main/standalone/coordinator/skills/coordinator/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Coordinate an ongoing software delivery run when the user assigns this session the coordinator role or asks it to manage worker handoffs, gates, release approvals and progress. Use when starting, supervising or resuming that run, including a run with one active lane. Lanes run as Claude or Codex workers on the runtime that fits the coordinating harness: Orca workers inside Orca, T3 Code child tasks inside T3 Code, Paseo agents inside Paseo, Herdr workers (parallel-goal-fleet) elsewhere. Do not start a coordinator run for discussion, a read-only review of the workflow, a standalone quick second opinion or an ordinary single-session edit."
+}

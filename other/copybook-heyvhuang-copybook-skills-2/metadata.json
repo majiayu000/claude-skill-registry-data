@@ -1,0 +1,37 @@
+{
+  "name": "copybook",
+  "repo": "Heyvhuang/copybook-skills",
+  "path": ".agents/plugins/copybook/skills/copybook/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/Heyvhuang/copybook-skills",
+  "dir_name": "copybook-heyvhuang-copybook-skills-2",
+  "downloaded_at": "2026-12-13T17:43:12.962109Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-llm=2, ai-ml=2",
+    "score": 2,
+    "runner_up": "ai-ml",
+    "runner_up_score": 2,
+    "signals": [
+      "ai",
+      "prompt"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Heyvhuang",
+  "source_url": "https://github.com/Heyvhuang/copybook-skills/blob/main/.agents/plugins/copybook/skills/copybook/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Heyvhuang/copybook-skills/blob/main/.agents/plugins/copybook/skills/copybook/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "In Codex, when asked to install, update, or save a Copybook tip, prompt, rule, checklist or setup, this turn ends with a proposal, even if the user says set it up or add it. Do not call apply_patch or write, move or delete any file in this turn. End with the exact text, its destination, and \"Reply yes to write it.\" Load for plans, multi-file PR review, repeat mistakes, two failed fixes, handoffs, ready-made prompts or rules, usage or models, site launch prep, end-of-day notes, long-run reports, multi-session or multi-agent work, main or subagent model choice, page or dashboard design, redesign or de-AI, AGENTS.md or CLAUDE.md setup or trim, agent permissions, skill or plugin installs, whole README rewrites, task briefs, checklists or setups, Copybook's catalog, and finish checks. Always load when Copybook or a tip is named, even if a built-in skill fits. Handle tiny edits, one small file, one README section, wording fixes, and single questions directly, except repeat corrections."
+}

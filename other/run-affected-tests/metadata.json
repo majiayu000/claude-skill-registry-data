@@ -1,0 +1,37 @@
+{
+  "name": "run-affected-tests",
+  "repo": "Heyvhuang/copybook-skills",
+  "path": "plugins/copybook-skills/skills/run-affected-tests/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/Heyvhuang/copybook-skills",
+  "dir_name": "run-affected-tests",
+  "downloaded_at": "2026-12-13T17:43:18.333578Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "top category development scored 1, below minimum score 2",
+    "score": 1,
+    "runner_up": "testing",
+    "runner_up_score": 1,
+    "signals": [
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Heyvhuang",
+  "source_url": "https://github.com/Heyvhuang/copybook-skills/blob/main/plugins/copybook-skills/skills/run-affected-tests/SKILL.md",
+  "license": "CC-BY-4.0 (see LICENSE)",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Heyvhuang/copybook-skills/blob/main/plugins/copybook-skills/skills/run-affected-tests/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when tests take too long and the user wants to run only the tests that matter, see which tests cover a change, check test impact, or skip the full suite. Selects and runs the smallest set of affected tests, states why each test belongs, and widens for blind spots the import graph misses. Not for proving a claim before saying done (verify-work-done).",
+  "content_fingerprint": "a437ec5d5206c1e60c33ef1fe4b5e421018c97395e834ff537e2682cfa3310f1"
+}

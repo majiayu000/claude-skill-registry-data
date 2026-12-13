@@ -1,0 +1,38 @@
+{
+  "name": "build-vs-buy",
+  "repo": "CheckPickerUpper/skills",
+  "path": "skills/in-progress/build-vs-buy/SKILL.md",
+  "github_branch": "main",
+  "category": "productivity",
+  "source": "github.com/CheckPickerUpper/skills",
+  "dir_name": "build-vs-buy",
+  "downloaded_at": "2026-12-13T17:07:41.710168Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "productivity",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for productivity: automation, planning, memory",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "automation",
+      "planning",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "CheckPickerUpper",
+  "source_url": "https://github.com/CheckPickerUpper/skills/blob/main/skills/in-progress/build-vs-buy/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/CheckPickerUpper/skills/blob/main/skills/in-progress/build-vs-buy/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Run before writing any script, service, hook or check that is not itself the fix asked for, and on every new feature, capability, service, integration or mechanism before writing code, and again on the code once it exists. That includes code an agent writes for its own work: a scratch script, a test harness, a test runner, an audit or measurement tool. Use before adding or swapping a dependency; before writing streaming, pub/sub, push, retries, rate limits, tokens, parsing, decoding, validation, money, dates, fake time, test waits, mutation testing, per-test timing, background jobs, browser automation, CLI parsing, logging or any other standard capability; when someone asks 'is there a library', 'what should we use' or 'don't hand-roll this'; when a fix means aliasing, stubbing, shimming or excluding a dependency; and when reviewing code or a diff that may hand-roll what an existing dependency, the platform or a maintained library already owns. Reads the repository's declared library choices and manifests, names the standard approach, maps coverage, picks one owner (reuse, adopt, buy, build, combine or defer), records the decision where the work is tracked, and audits written code for hand-rolled standard parts."
+}

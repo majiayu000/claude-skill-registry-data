@@ -1,0 +1,41 @@
+{
+  "name": "cloudflare-api",
+  "repo": "Ahouei/Ahouei-GetheredInOne-AIAgentSkills",
+  "path": "skills/cloudflare-api/SKILL.md",
+  "github_branch": "main",
+  "category": "devops",
+  "source": "github.com/Ahouei/Ahouei-GetheredInOne-AIAgentSkills",
+  "dir_name": "cloudflare-api",
+  "downloaded_at": "2026-12-13T16:45:37.962376Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "devops",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for devops: ci, cd, deploy, infra, infrastructure",
+    "score": 5,
+    "runner_up": "bash",
+    "runner_up_score": 3,
+    "signals": [
+      "ci",
+      "cd",
+      "deploy",
+      "infra",
+      "infrastructure"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Ahouei",
+  "source_url": "https://github.com/Ahouei/Ahouei-GetheredInOne-AIAgentSkills/blob/main/skills/cloudflare-api/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Ahouei/Ahouei-GetheredInOne-AIAgentSkills/blob/main/skills/cloudflare-api/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "How to use a Cloudflare API token (e.g. a `CLOUDFLARE_API_TOKEN` env var) directly against Cloudflare's REST API and the `wrangler` CLI when the Cloudflare MCP server's tools don't cover what's needed (Worker secrets, routes, and other config the MCP connector exposes only read-only or not at all). Covers verifying the token, finding the account ID, listing Workers, and — critically — the gradual-deployments gotcha where the classic secret-write endpoints fail with error 10215 on any Worker deployed via Git-based CI/CD (Workers Builds), and the `wrangler versions secret` + `wrangler versions deploy` workaround that actually works. Use whenever a session has direct Cloudflare API/CLI access and needs to inspect or change live Cloudflare Worker configuration — setting a secret, checking what's deployed, confirming a deploy landed — especially if a first attempt with `wrangler secret put` or the REST `/secrets` endpoint fails with \"the latest version of your Worker isn't currently deployed.\"",
+  "content_fingerprint": "2793941af715b2b10e768686529b879f64716ed78ba3732a0012f7dd391c7259"
+}

@@ -1,0 +1,38 @@
+{
+  "name": "frappe-core-logging",
+  "repo": "FreekHeijting/Frappe_Claude_Skill_Package",
+  "path": "skills/source/core/frappe-core-logging/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/FreekHeijting/Frappe_Claude_Skill_Package",
+  "dir_name": "frappe-core-logging-freekheijting-frappe-claude-skill-",
+  "downloaded_at": "2026-12-13T17:31:50.613000Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: dev, code, debug",
+    "score": 3,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "dev",
+      "code",
+      "debug"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "FreekHeijting",
+  "source_url": "https://github.com/FreekHeijting/Frappe_Claude_Skill_Package/blob/main/skills/source/core/frappe-core-logging/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/FreekHeijting/Frappe_Claude_Skill_Package/blob/main/skills/source/core/frappe-core-logging/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when implementing logging, error tracking, or monitoring in Frappe v14-v16. Covers frappe.logger() for file-based logging, frappe.log_error() for Error Log DocType entries, request logging, Sentry integration, and production logging patterns. Prevents common mistakes with print(), swapped log_error arguments, and sensitive data. Keywords: frappe.logger, log_error, Error Log, logging, Sentry,, where are the logs, how to log errors, error tracking, print not showing, production logs. monitor, request logging, error tracking, debug, production."
+}

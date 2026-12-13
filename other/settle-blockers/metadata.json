@@ -1,0 +1,37 @@
+{
+  "name": "settle-blockers",
+  "repo": "CheckPickerUpper/skills",
+  "path": "skills/productivity/settle-blockers/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/CheckPickerUpper/skills",
+  "dir_name": "settle-blockers",
+  "downloaded_at": "2026-12-13T17:07:42.719137Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "CheckPickerUpper",
+  "source_url": "https://github.com/CheckPickerUpper/skills/blob/main/skills/productivity/settle-blockers/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/CheckPickerUpper/skills/blob/main/skills/productivity/settle-blockers/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Decide whether each blocked-by link or claimed blocker between GitHub issues is real, and record the verdict on the issue. Use before offering to start an issue or asking whether to start it, before calling work blocked, waiting on another issue, or sequencing issues; when picking what can run in parallel; when reviewing or creating blocked-by edges; and when an agent reports 'blocked on #N'. A blocker is real only when the work cannot be done now or doing it now means redoing it; shared files, merge conflicts and relatedness never are. Sends cheap subagents to settle unclear links, then keeps each real link paired with its reason and removes the rest."
+}

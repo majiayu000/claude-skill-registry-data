@@ -1,0 +1,37 @@
+{
+  "name": "vault-pull",
+  "repo": "GoogleCloudPlatform/knowledge-compiler",
+  "path": "skills/vault-pull/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/GoogleCloudPlatform/knowledge-compiler",
+  "dir_name": "vault-pull",
+  "downloaded_at": "2026-12-13T17:37:55.481149Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "GoogleCloudPlatform",
+  "source_url": "https://github.com/GoogleCloudPlatform/knowledge-compiler/blob/main/skills/vault-pull/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/GoogleCloudPlatform/knowledge-compiler/blob/main/skills/vault-pull/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Pulls and synchronizes curated OKF v0.2 architectural patterns and engineering invariants from a shared Git pattern repository into the local knowledge vault ($OBSIDIAN_VAULT_PATH or ~/ObsidianVault). Use when the user invokes /vault-pull or /pull-patterns, asks to pull shared patterns, sync team patterns, or import patterns from a shared repository. Don't use for sharing local vault notes outbound to a shared repository (use vault-share) or for read-only vault queries (use vault-query)."
+}

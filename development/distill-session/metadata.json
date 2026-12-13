@@ -1,0 +1,39 @@
+{
+  "name": "distill-session",
+  "repo": "GoogleCloudPlatform/knowledge-compiler",
+  "path": "skills/distill-session/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/GoogleCloudPlatform/knowledge-compiler",
+  "dir_name": "distill-session",
+  "downloaded_at": "2026-12-13T17:37:56.100314Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for development: framework, software, compile, debug",
+    "score": 4,
+    "runner_up": "performance",
+    "runner_up_score": 2,
+    "signals": [
+      "framework",
+      "software",
+      "compile",
+      "debug"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "GoogleCloudPlatform",
+  "source_url": "https://github.com/GoogleCloudPlatform/knowledge-compiler/blob/main/skills/distill-session/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/GoogleCloudPlatform/knowledge-compiler/blob/main/skills/distill-session/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Scans the active conversation history or session transcript to extract and compile new architectural concepts, entity dossiers, decisions, and patterns into the local OKF v0.2 knowledge vault. Use when the user invokes /distill-session or /sync-vault, asks to distill or save the current session into the vault, or after completing a complex design or debugging workflow. Don't use for ingesting external files or slide decks (use ingest) or for read-only vault searches (use vault-query)."
+}

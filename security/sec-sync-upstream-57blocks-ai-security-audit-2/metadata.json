@@ -1,0 +1,38 @@
+{
+  "name": "sec-sync-upstream",
+  "repo": "57blocks/ai-security-audit",
+  "path": "dist/cursor/.cursor/57blocks-security/sec-sync-upstream/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/57blocks/ai-security-audit",
+  "dir_name": "sec-sync-upstream-57blocks-ai-security-audit-2",
+  "downloaded_at": "2026-12-13T16:38:13.976656Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: security, vulnerability, audit",
+    "score": 3,
+    "runner_up": "documents",
+    "runner_up_score": 2,
+    "signals": [
+      "security",
+      "vulnerability",
+      "audit"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "57blocks",
+  "source_url": "https://github.com/57blocks/ai-security-audit/blob/main/dist/cursor/.cursor/57blocks-security/sec-sync-upstream/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/57blocks/ai-security-audit/blob/main/dist/cursor/.cursor/57blocks-security/sec-sync-upstream/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "For maintainers: compares the upstream security skills pinned in sources.yaml with their latest commits, finds new or changed security content, and produces knowledge pack update suggestions. Use when the user says \"sec-sync-upstream\", \"sync upstream security rules\" or \"check whether upstream skills have updates\". Use only in the 57blocks/ai-security-audit repo."
+}

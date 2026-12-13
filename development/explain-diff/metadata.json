@@ -1,0 +1,37 @@
+{
+  "name": "explain-diff",
+  "repo": "CheckPickerUpper/skills",
+  "path": "skills/engineering/explain-diff/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/CheckPickerUpper/skills",
+  "dir_name": "explain-diff",
+  "downloaded_at": "2026-12-13T17:07:41.870257Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build",
+    "score": 2,
+    "runner_up": "ai-llm",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "CheckPickerUpper",
+  "source_url": "https://github.com/CheckPickerUpper/skills/blob/main/skills/engineering/explain-diff/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/CheckPickerUpper/skills/blob/main/skills/engineering/explain-diff/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Explain a code change, diff, branch, commit, or PR as a rich, self-contained page: background, intuition with concrete examples, a walkthrough in execution order, what could break, and a quiz that cannot be gamed by picking the longest answer. Use when the user asks to explain, walk through, teach, or help them understand a change, diff, branch, or PR. Output is HTML by default, Markdown with --md (cheapest), and --chat moves the quiz into conversation as free-response questions."
+}

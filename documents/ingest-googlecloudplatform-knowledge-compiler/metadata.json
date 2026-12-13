@@ -1,0 +1,40 @@
+{
+  "name": "ingest",
+  "repo": "GoogleCloudPlatform/knowledge-compiler",
+  "path": "skills/ingest/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/GoogleCloudPlatform/knowledge-compiler",
+  "dir_name": "ingest-googlecloudplatform-knowledge-compiler",
+  "downloaded_at": "2026-12-13T17:37:55.067664Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for documents: docs, word, excel, pptx, markdown",
+    "score": 5,
+    "runner_up": "analysis",
+    "runner_up_score": 2,
+    "signals": [
+      "docs",
+      "word",
+      "excel",
+      "pptx",
+      "markdown"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "GoogleCloudPlatform",
+  "source_url": "https://github.com/GoogleCloudPlatform/knowledge-compiler/blob/main/skills/ingest/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/GoogleCloudPlatform/knowledge-compiler/blob/main/skills/ingest/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Extracts, distills, and compiles raw sources (PPTX slide decks, PDFs, Word docs, Excel sheets, web URLs, transcripts, codebases, or raw/ directories) into persistent, structured Knowledge Compiler markdown wikis following the Open Knowledge Format (OKF v0.2) and Andrej Karpathy LLM-Wiki standard. Use when the user invokes /ingest, asks to ingest raw files or a target path, compile knowledge, update the wiki, or extract unstructured files into markdown knowledge bases. Don't use for retrospectively compiling the active chat conversation without external files (use distill-session) or for read-only vault lookups (use vault-query)."
+}

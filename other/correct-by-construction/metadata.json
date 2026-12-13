@@ -1,0 +1,38 @@
+{
+  "name": "correct-by-construction",
+  "repo": "CheckPickerUpper/skills",
+  "path": "skills/engineering/correct-by-construction/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/CheckPickerUpper/skills",
+  "dir_name": "correct-by-construction",
+  "downloaded_at": "2026-12-13T17:07:43.486936Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=3, writing=3",
+    "score": 3,
+    "runner_up": "writing",
+    "runner_up_score": 3,
+    "signals": [
+      "code",
+      "build",
+      "compile"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "CheckPickerUpper",
+  "source_url": "https://github.com/CheckPickerUpper/skills/blob/main/skills/engineering/correct-by-construction/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/CheckPickerUpper/skills/blob/main/skills/engineering/correct-by-construction/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Make a bad state impossible to write, at the earliest owner that knows it, with one owner per fact. Use for bugs, corrupted or generated artifacts, recurring agent mistakes, code smells, root-cause requests, 'prevent this class', bad APIs, models and schemas, repeated API or CLI friction, and enforcement rules (hooks, lints, guards, skills). Use before building a plan, design, architecture, API or state machine to find where it breaks ('pressure test this', 'poke holes in this', 'what are the edge cases', 'will this hold up'). Use when writing or reviewing types: deriving one type from another, loosening fields with optional, Partial, Any, Option or casts, or asking how to extract part of a type. Use for drift questions: 'where can this drift', 'is any fact owned twice', a check that said green while the enforcer said red, or before trusting a status surface. Use when several bugs come from one family of things built the same way, or someone asks whether a class is gone. Use before working an issue or checklist line that repeats one change across members (each language, client, rule or package). Locates the writer, strips incident words, names the class, climbs to the earliest owner (type, source of truth, generator, judge), lists the steps every member of the family passes through and makes each one shared, removes competing representations and every bypass, and proves the bad state cannot be written."
+}

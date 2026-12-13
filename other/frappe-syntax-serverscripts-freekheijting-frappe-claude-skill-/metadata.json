@@ -1,0 +1,37 @@
+{
+  "name": "frappe-syntax-serverscripts",
+  "repo": "FreekHeijting/Frappe_Claude_Skill_Package",
+  "path": "skills/source/syntax/frappe-syntax-serverscripts/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/FreekHeijting/Frappe_Claude_Skill_Package",
+  "dir_name": "frappe-syntax-serverscripts-freekheijting-frappe-claude-skill-",
+  "downloaded_at": "2026-12-13T17:31:56.019376Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: api=2, bash=2",
+    "score": 2,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "api",
+      "endpoint"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "FreekHeijting",
+  "source_url": "https://github.com/FreekHeijting/Frappe_Claude_Skill_Package/blob/main/skills/source/syntax/frappe-syntax-serverscripts/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/FreekHeijting/Frappe_Claude_Skill_Package/blob/main/skills/source/syntax/frappe-syntax-serverscripts/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when writing Python code for ERPNext/Frappe Server Scripts including Document Events, API endpoints, Scheduler Events, and Permission Queries. Prevents the #1 AI mistake: using import statements in Server Scripts (sandbox blocks ALL imports). Covers frappe.* methods, event name mapping, and correct v14/v15/v16 syntax. Keywords: Server Script, frappe, ERPNext, sandbox, import, doc event, validate, on_submit, before_save, server script example, import not allowed, sandbox rules, which script type to use."
+}

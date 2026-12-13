@@ -1,0 +1,38 @@
+{
+  "name": "review-my-changes",
+  "repo": "Heyvhuang/copybook-skills",
+  "path": "plugins/copybook-skills/skills/review-my-changes/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/Heyvhuang/copybook-skills",
+  "dir_name": "review-my-changes",
+  "downloaded_at": "2026-12-13T17:43:15.728901Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, data=2",
+    "score": 2,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Heyvhuang",
+  "source_url": "https://github.com/Heyvhuang/copybook-skills/blob/main/plugins/copybook-skills/skills/review-my-changes/SKILL.md",
+  "license": "MIT (see LICENSE)",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Heyvhuang/copybook-skills/blob/main/plugins/copybook-skills/skills/review-my-changes/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "unknown",
+  "description": "Use when the user asks to review a branch, a pull request, a diff, a patch or their work in progress before merging, wants a read-only pre-merge pass, or asks what a change or a dependency bump might break (affected callers, blast radius). Follows every changed function to its callers outside the diff, proves each finding by running it, and ranks them by how often and how badly they would hit, leaving small ones as notes. Not for reviewing UI against design and accessibility rules (review-ui-code).",
+  "content_fingerprint": "4346a827a244a54f1e32b9aad29d2898534cac39a1ba021cd983103d80ed8d89"
+}

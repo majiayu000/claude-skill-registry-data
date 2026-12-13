@@ -1,0 +1,37 @@
+{
+  "name": "sec-audit",
+  "repo": "57blocks/ai-security-audit",
+  "path": "src/skills/sec-audit/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/57blocks/ai-security-audit",
+  "dir_name": "sec-audit-57blocks-ai-security-audit-3",
+  "downloaded_at": "2026-12-13T16:38:15.302463Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: agent=2, security=2",
+    "score": 2,
+    "runner_up": "security",
+    "runner_up_score": 2,
+    "signals": [
+      "agent",
+      "sub-agent"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "57blocks",
+  "source_url": "https://github.com/57blocks/ai-security-audit/blob/main/src/skills/sec-audit/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/57blocks/ai-security-audit/blob/main/src/skills/sec-audit/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Pre-delivery security audit of the whole project: runs the required scanners, multi-perspective review and adversarial verification, and outputs findings.json plus internal and client reports (P0/P1/P2/P3 + fixes). Use when the user says \"sec-audit\", \"full project security audit\", \"produce a security report\" or \"pre-delivery audit\". Read-only; does not change business code."
+}

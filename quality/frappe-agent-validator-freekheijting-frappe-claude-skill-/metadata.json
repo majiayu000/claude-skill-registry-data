@@ -1,0 +1,38 @@
+{
+  "name": "frappe-agent-validator",
+  "repo": "FreekHeijting/Frappe_Claude_Skill_Package",
+  "path": "skills/source/agents/frappe-agent-validator/SKILL.md",
+  "github_branch": "main",
+  "category": "quality",
+  "source": "github.com/FreekHeijting/Frappe_Claude_Skill_Package",
+  "dir_name": "frappe-agent-validator-freekheijting-frappe-claude-skill-",
+  "downloaded_at": "2026-12-13T17:31:54.231729Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "quality",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for quality: quality, review, validate",
+    "score": 3,
+    "runner_up": "documents",
+    "runner_up_score": 2,
+    "signals": [
+      "quality",
+      "review",
+      "validate"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "FreekHeijting",
+  "source_url": "https://github.com/FreekHeijting/Frappe_Claude_Skill_Package/blob/main/skills/source/agents/frappe-agent-validator/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/FreekHeijting/Frappe_Claude_Skill_Package/blob/main/skills/source/agents/frappe-agent-validator/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when reviewing or validating Frappe/ERPNext code against best practices and common pitfalls. Checks generated code before deployment, validates against all 61 frappe-* skills, catches v16 patterns (extend_doctype_class, type annotations), validates ops patterns (bench commands, deployment), and generates correction reports. Keywords: review code, check script, validate deployment, find bugs, code quality, check my code, is this correct, code review, before deploying, best practices check."
+}

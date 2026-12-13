@@ -1,0 +1,38 @@
+{
+  "name": "implement-it",
+  "repo": "BlackBeltTechnology/pi-agent-dashboard",
+  "path": ".pi/skills/implement-it/SKILL.md",
+  "github_branch": "master",
+  "category": "bash",
+  "source": "github.com/BlackBeltTechnology/pi-agent-dashboard",
+  "dir_name": "implement-it",
+  "downloaded_at": "2026-12-13T17:01:32.096287Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: shell, script, cli",
+    "score": 3,
+    "runner_up": "planning",
+    "runner_up_score": 2,
+    "signals": [
+      "shell",
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "BlackBeltTechnology",
+  "source_url": "https://github.com/BlackBeltTechnology/pi-agent-dashboard/blob/master/.pi/skills/implement-it/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/BlackBeltTechnology/pi-agent-dashboard/blob/master/.pi/skills/implement-it/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Dispatch an OpenSpec change's implementation from the orchestrator session to a fresh worktree (.worktrees/os-<change> on os/<change>) and a spawned pi session whose first message is your free-form prompt \u2014 the dashboard's \"start work\" handshake, scripted. Triggers: \"implement it\", \"dispatch this change\", \"auto-ship <change>\", \"run implementation in a worktree\"."
+}

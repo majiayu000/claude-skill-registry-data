@@ -1,0 +1,38 @@
+{
+  "name": "quantum-safe",
+  "repo": "DrCintas/quantum-safe",
+  "path": "skills/quantum-safe/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/DrCintas/quantum-safe",
+  "dir_name": "quantum-safe",
+  "downloaded_at": "2026-12-13T17:20:16.469589Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: security, crypto, audit",
+    "score": 3,
+    "runner_up": "ai-ml",
+    "runner_up_score": 2,
+    "signals": [
+      "security",
+      "crypto",
+      "audit"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "DrCintas",
+  "source_url": "https://github.com/DrCintas/quantum-safe/blob/main/skills/quantum-safe/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/DrCintas/quantum-safe/blob/main/skills/quantum-safe/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Migrates an existing codebase to post-quantum cryptography, or sets up a new project quantum-safe from the start, without breaking it. Inventories RSA/ECDSA/ECDH/X25519/Ed25519/DH/DSA use in code, dependencies, TLS/SSH config, JWTs, signing and stored data, then moves key exchange to hybrid ML-KEM (FIPS 203), signatures to ML-DSA/SLH-DSA (FIPS 204/205), symmetric crypto to AES-256/ChaCha20, and puts everything behind one crypto-agile module. Use when the user asks to make an app quantum-safe, quantum-resistant or post-quantum (PQC/PQ) ready, mentions ML-KEM, Kyber, ML-DSA, Dilithium, CNSA 2.0, NIST IR 8547, \"harvest now, decrypt later\", a crypto inventory/CBOM, or crypto agility, and when starting a new project that will use TLS, encryption, signing or tokens and the user wants it future-proof."
+}

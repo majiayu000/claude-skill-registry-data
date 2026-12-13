@@ -1,0 +1,36 @@
+{
+  "name": "video-director",
+  "repo": "Agents365-ai/video-podcast-maker",
+  "path": "skills/video-director/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/Agents365-ai/video-podcast-maker",
+  "dir_name": "video-director-agents365-ai-video-podcast-maker",
+  "downloaded_at": "2026-12-13T16:44:37.333936Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "top category agent scored 1, below minimum score 2",
+    "score": 1,
+    "runner_up": "ai-ml",
+    "runner_up_score": 1,
+    "signals": [
+      "agent"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Agents365-ai",
+  "source_url": "https://github.com/Agents365-ai/video-podcast-maker/blob/main/skills/video-director/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Agents365-ai/video-podcast-maker/blob/main/skills/video-director/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "The visual stage of a narrated explainer video, replacing \"one section = one slide\" with a shot list: 2-6 s shots anchored to subtitle cues, each drawn by the right source (terminal and web captures, footage, generated clips, Blender, Manim, a camera over a large canvas, kinetic type), and Remotion used as the editor that cuts them together. Use when the user asks for director mode, a less slide-like video, or shot-based visuals for a video-podcast-maker-lite episode. Runs after TTS (needs timing.json and cues.json); hands back to lite's still audit, Studio gate and render."
+}

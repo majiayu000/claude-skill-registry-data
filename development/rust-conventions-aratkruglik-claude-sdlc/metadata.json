@@ -1,0 +1,40 @@
+{
+  "name": "rust-conventions",
+  "repo": "AratKruglik/claude-sdlc",
+  "path": "plugins/rust-foundation/skills/rust-conventions/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/AratKruglik/claude-sdlc",
+  "dir_name": "rust-conventions-aratkruglik-claude-sdlc",
+  "downloaded_at": "2026-12-13T16:52:35.678819Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for development: code, framework, build, compile, debug",
+    "score": 5,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "framework",
+      "build",
+      "compile",
+      "debug"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "AratKruglik",
+  "source_url": "https://github.com/AratKruglik/claude-sdlc/blob/main/plugins/rust-foundation/skills/rust-conventions/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/AratKruglik/claude-sdlc/blob/main/plugins/rust-foundation/skills/rust-conventions/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Rust language conventions for any Rust codebase: ownership and borrowing, value types and enums for state, error handling (Result, ?, thiserror for libraries, no unwrap/expect on input), Option without panics, traits and generics (impl Trait vs dyn Trait), async/await on tokio (no blocking on the runtime, Send futures, cancellation), shared state (Arc, Mutex, channels), unsafe discipline, visibility and module layout, and Rust API naming. Stack-agnostic \u2014 referenced by laravel-rust-plugin.\n\nUse this skill to:\n- Write Rust that compiles cleanly under the project's edition and lints.\n- Choose between owned and borrowed data, struct and enum, generics and trait objects.\n- Model failures and absence without panics.\n- Name and lay out modules the way the rest of the Rust ecosystem does.\n\nDo NOT use this skill for:\n- Cargo.toml, features, formatting and clippy setup \u2014 see rust-foundation:cargo-tooling.\n- Tests \u2014 see rust-foundation:rust-testing.\n- Framework APIs (routing, models, queues) \u2014 see the stack plugin's skills."
+}

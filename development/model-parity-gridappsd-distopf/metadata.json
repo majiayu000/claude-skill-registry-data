@@ -1,0 +1,38 @@
+{
+  "name": "model-parity",
+  "repo": "GRIDAPPSD/distopf",
+  "path": ".github/skills/model-parity/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/GRIDAPPSD/distopf",
+  "dir_name": "model-parity-gridappsd-distopf",
+  "downloaded_at": "2026-12-13T17:33:16.966053Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: dev, code, build",
+    "score": 3,
+    "runner_up": "ai-ml",
+    "runner_up_score": 1,
+    "signals": [
+      "dev",
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "GRIDAPPSD",
+  "source_url": "https://github.com/GRIDAPPSD/distopf/blob/main/.github/skills/model-parity/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/GRIDAPPSD/distopf/blob/main/.github/skills/model-parity/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Keep distopf.pyomo_models, distopf.cvxpy_models (scalar CVXPY) and distopf.cvxpy_models_performance (vectorized CVXPY) in parity. Use when: adding or changing a constraint, variable, parameter, device provider, build option, objective, extension, validation rule or result table in any of the three model packages; porting a Pyomo fix to CVXPY; a parity test in tests/cvxpy_models or tests/cvxpy_models_performance fails; reviewing a change that touched only one of the three packages."
+}

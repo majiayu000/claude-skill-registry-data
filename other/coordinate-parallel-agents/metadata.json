@@ -1,0 +1,37 @@
+{
+  "name": "coordinate-parallel-agents",
+  "repo": "Heyvhuang/copybook-skills",
+  "path": "standalone/tips/coordinate-parallel-agents/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/Heyvhuang/copybook-skills",
+  "dir_name": "coordinate-parallel-agents",
+  "downloaded_at": "2026-12-13T17:43:13.447491Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, writing=2",
+    "score": 2,
+    "runner_up": "writing",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "shell"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Heyvhuang",
+  "source_url": "https://github.com/Heyvhuang/copybook-skills/blob/main/standalone/tips/coordinate-parallel-agents/SKILL.md",
+  "license": "CC-BY-4.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Heyvhuang/copybook-skills/blob/main/standalone/tips/coordinate-parallel-agents/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when a job is too big for one session, or parallel agents keep overwriting each other in one repo, and you want to coordinate parallel agents. Plans the job before anyone writes code: lanes with one branch and one brief each, the files each lane owns, the check that proves it done and the decisions that are yours; or installs Copybook's coordinator to run the lanes. Not for keeping one agent's change small (stop-overengineering)."
+}

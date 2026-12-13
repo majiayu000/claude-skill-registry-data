@@ -1,0 +1,40 @@
+{
+  "name": "write-codex-goal",
+  "repo": "Heyvhuang/copybook-skills",
+  "path": "plugins/copybook-skills/skills/write-codex-goal/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/Heyvhuang/copybook-skills",
+  "dir_name": "write-codex-goal",
+  "downloaded_at": "2026-12-13T17:43:15.533149Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for development: code, build, debug, refactor",
+    "score": 4,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "build",
+      "debug",
+      "refactor"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Heyvhuang",
+  "source_url": "https://github.com/Heyvhuang/copybook-skills/blob/main/plugins/copybook-skills/skills/write-codex-goal/SKILL.md",
+  "license": "CC-BY-4.0 (see LICENSE)",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Heyvhuang/copybook-skills/blob/main/plugins/copybook-skills/skills/write-codex-goal/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when the user wants a prompt to paste into Codex so it keeps working on its own: an overnight or unattended run, a /goal prompt, using leftover Codex quota before it resets, or a long cleanup, audit or refactor Codex should finish without them. Checks the installed Codex for goals and its flags, writes one /goal prompt under 4,000 characters that names each skill as $name with the path of its SKILL.md and ends on a finish a command can check, and gives a start command that keeps a read-only job read-only. Not for doing the cleanup, audit or refactor in this session.",
+  "content_fingerprint": "1b52b095b13f39f34e4af32c3324c257a227f4f580f49b9b517d0fc5434cbc6e"
+}

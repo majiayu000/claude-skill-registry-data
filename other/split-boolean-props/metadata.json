@@ -1,0 +1,38 @@
+{
+  "name": "split-boolean-props",
+  "repo": "Heyvhuang/copybook-skills",
+  "path": "plugins/copybook-skills/skills/split-boolean-props/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/Heyvhuang/copybook-skills",
+  "dir_name": "split-boolean-props",
+  "downloaded_at": "2026-12-13T17:43:16.880885Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: creative=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "story",
+      "writing"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Heyvhuang",
+  "source_url": "https://github.com/Heyvhuang/copybook-skills/blob/main/plugins/copybook-skills/skills/split-boolean-props/SKILL.md",
+  "license": "CC-BY-4.0 (see LICENSE)",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Heyvhuang/copybook-skills/blob/main/plugins/copybook-skills/skills/split-boolean-props/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when a React component has too many boolean props, its API is a mess, or a request asks to refactor props, use compound components, or add another mode. Reshapes boolean flags into explicit variants or composed parts, adds the new case without another boolean, and verifies every existing call site renders the same. Not for restructuring modules across a codebase (improve-codebase-structure).",
+  "content_fingerprint": "afb38f0deee18189078d9c3242c87add0f9d96d19caa52983fa6ce624ec9fe88"
+}

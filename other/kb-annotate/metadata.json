@@ -1,0 +1,38 @@
+{
+  "name": "kb-annotate",
+  "repo": "BlackBeltTechnology/pi-agent-dashboard",
+  "path": "packages/kb/skill/kb-annotate/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/BlackBeltTechnology/pi-agent-dashboard",
+  "dir_name": "kb-annotate",
+  "downloaded_at": "2026-12-13T17:01:32.353805Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: documents=3, quality=3",
+    "score": 3,
+    "runner_up": "quality",
+    "runner_up_score": 3,
+    "signals": [
+      "doc",
+      "docs",
+      "markdown"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "BlackBeltTechnology",
+  "source_url": "https://github.com/BlackBeltTechnology/pi-agent-dashboard/blob/master/packages/kb/skill/kb-annotate/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/BlackBeltTechnology/pi-agent-dashboard/blob/master/packages/kb/skill/kb-annotate/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Stage typed entities/relations into the kb: frontmatter via @fast subagents, then hand the diff to the user to approve. Use on \"annotate the docs\", \"build the knowledge graph\", \"run kb annotate\", \"promote this vocabulary term\". The model only proposes; a human approves; indexing stays zero-LLM."
+}

@@ -1,0 +1,39 @@
+{
+  "name": "knowledge-compiler",
+  "repo": "GoogleCloudPlatform/knowledge-compiler",
+  "path": "skills/knowledge-compiler/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/GoogleCloudPlatform/knowledge-compiler",
+  "dir_name": "knowledge-compiler",
+  "downloaded_at": "2026-12-13T17:37:56.230762Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: docs, word, pptx, markdown",
+    "score": 4,
+    "runner_up": "bash",
+    "runner_up_score": 3,
+    "signals": [
+      "docs",
+      "word",
+      "pptx",
+      "markdown"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "GoogleCloudPlatform",
+  "source_url": "https://github.com/GoogleCloudPlatform/knowledge-compiler/blob/main/skills/knowledge-compiler/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/GoogleCloudPlatform/knowledge-compiler/blob/main/skills/knowledge-compiler/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Compiles raw sources (PDFs, PPTX slide decks, Word docs, spreadsheets, transcripts, codebases, and URLs) into an Open Knowledge Format (OKF v0.2) Markdown wiki with a master index, audit log, and link linter. Use when initializing a knowledge vault, compiling documents or transcripts into wiki pages, or maintaining a persistent LLM-maintained knowledge base. Don't use for one-off web searches or temporary scratch notes unrelated to a knowledge vault."
+}

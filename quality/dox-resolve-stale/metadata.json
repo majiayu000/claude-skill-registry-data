@@ -1,0 +1,38 @@
+{
+  "name": "dox-resolve-stale",
+  "repo": "BlackBeltTechnology/pi-agent-dashboard",
+  "path": "packages/kb-plugin/skills/dox-resolve-stale/SKILL.md",
+  "github_branch": "master",
+  "category": "quality",
+  "source": "github.com/BlackBeltTechnology/pi-agent-dashboard",
+  "dir_name": "dox-resolve-stale",
+  "downloaded_at": "2026-12-13T17:01:32.779727Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "quality",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for quality: lint, review, validate",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "lint",
+      "review",
+      "validate"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "BlackBeltTechnology",
+  "source_url": "https://github.com/BlackBeltTechnology/pi-agent-dashboard/blob/master/packages/kb-plugin/skills/dox-resolve-stale/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/BlackBeltTechnology/pi-agent-dashboard/blob/master/packages/kb-plugin/skills/dox-resolve-stale/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Resolve stale rows of a folder's DOX AGENTS.md files \u2014 triage each against the git diff, judge with parallel read-only fast-model subagents, rewrite rows that no longer match, confirm the rest, leave an uncommitted diff. Use when the dashboard's \"Resolve N stale rows\" starts a session, or when asked to resolve or refresh stale DOX rows."
+}

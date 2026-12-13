@@ -1,0 +1,38 @@
+{
+  "name": "release",
+  "repo": "AlicanKaya192/Mindgate",
+  "path": "vault/_system/skills/release/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/AlicanKaya192/Mindgate",
+  "dir_name": "release-alicankaya192-mindgate",
+  "downloaded_at": "2026-12-13T16:47:48.086004Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: quality=3, security=3",
+    "score": 3,
+    "runner_up": "security",
+    "runner_up_score": 3,
+    "signals": [
+      "quality",
+      "lint",
+      "review"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "AlicanKaya192",
+  "source_url": "https://github.com/AlicanKaya192/Mindgate/blob/main/vault/_system/skills/release/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/AlicanKaya192/Mindgate/blob/main/vault/_system/skills/release/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Load when publishing a new version of a software project (release) - bumping the version number, writing the release notes or CHANGELOG, tagging, publishing to a package index (PyPI, npm) or GitHub Releases, publishing installers, checking after the release. Also load when the user says \"ship the release\", \"publish it\", \"prepare a release\", \"new version\", \"tag it\", \"push to PyPI\", \"draft release\". Loaded by the main chat. Not for publishing writing (blog, LinkedIn); that is expert-content."
+}

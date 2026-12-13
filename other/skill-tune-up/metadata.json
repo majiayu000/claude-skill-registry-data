@@ -1,0 +1,37 @@
+{
+  "name": "skill-tune-up",
+  "repo": "BretFisher/skills",
+  "path": "plugins/agent-dev/skills/skill-tune-up/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/BretFisher/skills",
+  "dir_name": "skill-tune-up",
+  "downloaded_at": "2026-12-13T17:02:21.457153Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, quality=2",
+    "score": 2,
+    "runner_up": "quality",
+    "runner_up_score": 2,
+    "signals": [
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "BretFisher",
+  "source_url": "https://github.com/BretFisher/skills/blob/main/plugins/agent-dev/skills/skill-tune-up/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/BretFisher/skills/blob/main/plugins/agent-dev/skills/skill-tune-up/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Reviews one existing agent skill and its evals, then reports a short ranked list of small improvements. Use it whenever the user asks to improve, tune, tighten, review, or audit a skill, make a skill more deterministic or reliable between runs, make its evals cheaper or faster, or check whether its evals test real use, even if they don't say \"tune-up\". To create a new skill or run a full eval loop, use skill-creator instead."
+}

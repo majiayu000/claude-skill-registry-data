@@ -1,0 +1,36 @@
+{
+  "name": "pr-review",
+  "repo": "8eeth0ven/skillfit",
+  "path": "library/rtk-ai__rtk/pr-review/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/8eeth0ven/skillfit",
+  "dir_name": "pr-review-8eeth0ven-skillfit",
+  "downloaded_at": "2026-12-13T16:38:51.048252Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "top category ai-llm scored 1, below minimum score 2",
+    "score": 1,
+    "runner_up": "ai-ml",
+    "runner_up_score": 1,
+    "signals": [
+      "ai"
+    ],
+    "semantic_sources": {
+      "name": "metadata",
+      "description": "frontmatter"
+    }
+  },
+  "author": "8eeth0ven",
+  "source_url": "https://github.com/8eeth0ven/skillfit/blob/main/library/rtk-ai__rtk/pr-review/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/8eeth0ven/skillfit/blob/main/library/rtk-ai__rtk/pr-review/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Batch review des PRs RTK par ordre de complexit\u00e9 croissante (XS \u2192 S \u2192 M \u2192 L). Pour chaque PR : v\u00e9rifie l'\u00e9tat (conflits, CLA, reviews), lit le diff complet, analyse le code en contexte, pr\u00e9sente un r\u00e9sum\u00e9 avec lien + taille + recommandation. Attend validation explicite avant tout merge. Poste des commentaires boldguy-adapt sur les PRs bloqu\u00e9es (conflit, CLA, CHANGES_REQUESTED). Args: \"triage\" pour lancer un triage complet avant la review. \"from:<num>\" pour reprendre \u00e0 partir d'un num\u00e9ro de PR sp\u00e9cifique."
+}

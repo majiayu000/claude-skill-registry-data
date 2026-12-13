@@ -1,0 +1,38 @@
+{
+  "name": "cargo-tooling",
+  "repo": "AratKruglik/claude-sdlc",
+  "path": "plugins/rust-foundation/skills/cargo-tooling/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/AratKruglik/claude-sdlc",
+  "dir_name": "cargo-tooling",
+  "downloaded_at": "2026-12-13T16:52:35.535852Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: dev, code, build",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "dev",
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "AratKruglik",
+  "source_url": "https://github.com/AratKruglik/claude-sdlc/blob/main/plugins/rust-foundation/skills/cargo-tooling/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/AratKruglik/claude-sdlc/blob/main/plugins/rust-foundation/skills/cargo-tooling/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Rust project tooling with Cargo: Cargo.toml (package metadata, edition, rust-version, dependencies and version requirements, features, dev-dependencies, build scripts, profiles, lints), workspaces and workspace inheritance, the Cargo.lock policy, cargo build / check / test / run / update, rustfmt and rustfmt.toml, clippy and clippy.toml. Stack-agnostic \u2014 referenced by laravel-rust-plugin.\n\nUse this skill to:\n- Add a dependency or a feature the way the project already manages them.\n- Run the project's formatter, linter, build and tests the way CI does.\n- Keep a workspace consistent.\n\nDo NOT use this skill for:\n- Language idioms \u2014 see rust-foundation:rust-conventions.\n- Testing patterns \u2014 see rust-foundation:rust-testing."
+}

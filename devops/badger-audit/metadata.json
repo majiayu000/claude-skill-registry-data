@@ -1,0 +1,40 @@
+{
+  "name": "badger-audit",
+  "repo": "ChiefYasser/badger",
+  "path": ".claude/skills/badger-audit/SKILL.md",
+  "github_branch": "main",
+  "category": "devops",
+  "source": "github.com/ChiefYasser/badger",
+  "dir_name": "badger-audit",
+  "downloaded_at": "2026-12-13T17:08:19.748550Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "devops",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for devops: ci, docker, kubernetes, infra, infrastructure",
+    "score": 5,
+    "runner_up": "development",
+    "runner_up_score": 3,
+    "signals": [
+      "ci",
+      "docker",
+      "kubernetes",
+      "infra",
+      "infrastructure"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "ChiefYasser",
+  "source_url": "https://github.com/ChiefYasser/badger/blob/main/.claude/skills/badger-audit/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/ChiefYasser/badger/blob/main/.claude/skills/badger-audit/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "BADGER security audit. Reviews a whole codebase for exposed secrets, vulnerable dependencies, injection flaws and insecure configuration, then writes audit.md with every finding ranked by severity, with its file, line, impact and fix. Use when the user asks for a security audit, a security review of a repository, or to check a project for leaked credentials or vulnerable packages."
+}
