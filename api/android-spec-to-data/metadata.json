@@ -1,0 +1,39 @@
+{
+  "name": "android-spec-to-data",
+  "repo": "abhishekgarg-wiom/wiom-builder-documents",
+  "path": "skills/code-generation/app-skills/android-spec-to-data/SKILL.md",
+  "github_branch": "main",
+  "category": "api",
+  "source": "github.com/abhishekgarg-wiom/wiom-builder-documents",
+  "dir_name": "android-spec-to-data",
+  "downloaded_at": "2026-12-14T14:17:07.069490Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "api",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for api: api, endpoint, openapi",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "api",
+      "endpoint",
+      "openapi"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "abhishekgarg-wiom",
+  "source_url": "https://github.com/abhishekgarg-wiom/wiom-builder-documents/blob/main/skills/code-generation/app-skills/android-spec-to-data/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/abhishekgarg-wiom/wiom-builder-documents/blob/main/skills/code-generation/app-skills/android-spec-to-data/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Given a PRD API section, endpoint list, or API spec, generates the complete data layer (DTOs, ApiService, Repository, error handling, Hilt DI) into a feature-scoped vertical slice. Maps DTOs to existing domain models if they exist, or flags fields for the domain-mapping skill. Use when a PRD, API spec, endpoint list, or \"here's the API\" is provided.",
+  "content_fingerprint": "899ee8c07efec482fc7665678977a80c38dc7109d0720f6e0ef15740ddafb3ce"
+}

@@ -1,0 +1,38 @@
+{
+  "name": "roblox-cutscene",
+  "repo": "SyphoDev-yt/roblox-ai-skills",
+  "path": "skills/roblox-cutscene/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/SyphoDev-yt/roblox-ai-skills",
+  "dir_name": "roblox-cutscene",
+  "downloaded_at": "2026-12-14T13:46:40.420851Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: design=2, quality=2",
+    "score": 2,
+    "runner_up": "quality",
+    "runner_up_score": 2,
+    "signals": [
+      "design",
+      "animation"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "SyphoDev-yt",
+  "source_url": "https://github.com/SyphoDev-yt/roblox-ai-skills/blob/main/skills/roblox-cutscene/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/SyphoDev-yt/roblox-ai-skills/blob/main/skills/roblox-cutscene/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Make cinematic in-engine Roblox cutscenes - anime fight scenes, story intros, boss reveals, transformations, character moments - with film grammar (shot sizes, angles, 180 line, cut on action, beats with a value change) and anime impact (hit-stop, impact frames, speed lines, beams, auras, hair transformations, physics destruction, ragdolls, layered sound). Starts every cutscene from an approved low-fidelity storyboard (a shot table with camera, action, effects and sound per shot, plus sketched panels and a pre-build check for rig, eyelines, canon and engine reach). Writes the cutscene as a Python timeline played by a data-driven client engine that poses R6 rigs, drives the camera, swaps faces and can change the whole environment mid-scene; any frame previews in edit mode and motion is judged on recorded playtests. Signature moves can play as whole Studio kits you build with the roblox-vfx skill (own meshes, textures, debris and the caster's move animation), with the kit's hit times handed back to the timeline. Uses roblox-map for the set, roblox-vfx and roblox-sfx for effects and sound, and draws custom anime faces. Use whenever the user wants a cutscene, cinematic, storyboard or shot list, intro, fight scene, boss intro, story scene or anime moment in Roblox, wants characters from a game to act out a scene, or asks how to make Roblox camera work look like film or anime - even if they never say \"cutscene\".",
+  "content_fingerprint": "90037e988257cf67c3017aebf25dec90b005b9af49a07eea4e767cabafbd5af1"
+}

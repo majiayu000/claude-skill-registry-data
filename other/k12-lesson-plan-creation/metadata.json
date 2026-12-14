@@ -1,0 +1,38 @@
+{
+  "name": "k12-lesson-plan-creation",
+  "repo": "adrianmikigo-cloud/01",
+  "path": ".agents/skills/k12-lesson-plan-creation/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/adrianmikigo-cloud/01",
+  "dir_name": "k12-lesson-plan-creation",
+  "downloaded_at": "2026-12-14T14:19:13.557275Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, documents=2",
+    "score": 2,
+    "runner_up": "documents",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "adrianmikigo-cloud",
+  "source_url": "https://github.com/adrianmikigo-cloud/01/blob/main/.agents/skills/k12-lesson-plan-creation/SKILL.md",
+  "license": "Copyright 2026 Anthropic, PBC · Copyright 2026 Learning Commons · SPDX-License-Identifier: Apache-2.0. Complete terms in LICENSE and NOTICE.",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/adrianmikigo-cloud/01/blob/main/.agents/skills/k12-lesson-plan-creation/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Creates a lesson plan, student-facing materials, and observation template. Load this skill BEFORE asking the teacher any clarifying question about grade, subject, topic, standard, or timing. Use when a K-12 teacher needs a math, ELA, science, or social studies lesson built from scratch — even if grade, subject, or topic isn't yet stated. Do NOT load for grading, a rubric, assessment feedback, a quiz, or a standards lookup — answer those directly. Triggers on explicit requests (lesson plan, mini-lesson, unit plan, daily plan) and implicit teacher intent: \"I'm teaching long division to 5th graders,\" \"need to teach photosynthesis tomorrow.\" Core signal: teacher needs new instructional content created. A new lesson that asks for differentiated, tiered, or leveled materials is still ONE planning request — this skill produces those materials inside the lesson package; do not also invoke k12-lesson-differentiation. Not for differentiating an existing lesson (use k12-lesson-differentiation) or passage rewrites.",
+  "content_fingerprint": "524b9d8a84e7dbb26a98a21da3b6e1ced1d8fa32fd0faea12baa3b041a76f444"
+}

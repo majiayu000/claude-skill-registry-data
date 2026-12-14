@@ -1,0 +1,38 @@
+{
+  "name": "support-articles",
+  "repo": "Syntek-Dev/syntek-base",
+  "path": ".claude/skills/support-articles/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/Syntek-Dev/syntek-base",
+  "dir_name": "support-articles",
+  "downloaded_at": "2026-12-14T13:46:33.881454Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: documents=3, marketing=3",
+    "score": 3,
+    "runner_up": "marketing",
+    "runner_up_score": 3,
+    "signals": [
+      "doc",
+      "word",
+      "documentation"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Syntek-Dev",
+  "source_url": "https://github.com/Syntek-Dev/syntek-base/blob/main/.claude/skills/support-articles/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Syntek-Dev/syntek-base/blob/main/.claude/skills/support-articles/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Write end-user help content for <%PROJECT_NAME%> \u2014 getting-started tutorials, how-to guides, feature overviews, troubleshooting, FAQs and user-facing release notes, in plain language a non-technical reader can follow to finish a task. Load when a shipped capability needs public help content. Not developer documentation or `CONTEXT.md` files (`doc-writer`), not the guides an operator runs the system by (`runbook`), not building the help-centre pages (`frontend`), and not their metadata (`seo`)."
+}

@@ -1,0 +1,38 @@
+{
+  "name": "voice-changer",
+  "repo": "RobStrayer/voice-agent-skills",
+  "path": "skills/elevenlabs/voice-changer/SKILL.md",
+  "github_branch": "main",
+  "category": "api",
+  "source": "github.com/RobStrayer/voice-agent-skills",
+  "dir_name": "voice-changer",
+  "downloaded_at": "2026-12-14T13:31:46.975020Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "api",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for api: api, sdk, endpoint",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "api",
+      "sdk",
+      "endpoint"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "RobStrayer",
+  "source_url": "https://github.com/RobStrayer/voice-agent-skills/blob/main/skills/elevenlabs/voice-changer/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/RobStrayer/voice-agent-skills/blob/main/skills/elevenlabs/voice-changer/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Transform the voice in an audio recording into a different target voice while preserving emotion, timing, and delivery using the ElevenLabs Voice Changer (speech-to-speech) API. Use when converting one voice to another, changing the speaker/narrator of an existing recording, dubbing a voice-over in a different voice, creating character voices from a scratch performance, anonymizing a speaker, or any \"voice conversion / voice transfer / speech-to-speech\" task. Make sure to use this skill whenever the user mentions voice changing, voice conversion, speech-to-speech, swapping a voice in audio, re-voicing a clip, or applying a different voice to an existing recording \u2014 even if they don't explicitly say \"voice changer\". Do not use this skill to create or clone a new voice from a voice sample \u2014 that is voice cloning (IVC/PVC), a separate feature; this skill only converts an existing recording into an existing voice_id."
+}

@@ -1,0 +1,40 @@
+{
+  "name": "doca-argus",
+  "repo": "NVIDIA-DOCA/doca-skills",
+  "path": "plugins/nvidia-doca/skills/doca-argus/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/NVIDIA-DOCA/doca-skills",
+  "dir_name": "doca-argus-nvidia-doca-doca-skills",
+  "downloaded_at": "2026-12-14T13:12:37.117134Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for development: dev, code, programming, build, debug",
+    "score": 5,
+    "runner_up": "forensics",
+    "runner_up_score": 2,
+    "signals": [
+      "dev",
+      "code",
+      "programming",
+      "build",
+      "debug"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "NVIDIA-DOCA",
+  "source_url": "https://github.com/NVIDIA-DOCA/doca-skills/blob/main/plugins/nvidia-doca/skills/doca-argus/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/NVIDIA-DOCA/doca-skills/blob/main/plugins/nvidia-doca/skills/doca-argus/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use this skill when the user is deploying or operating the DOCA Argus Service \u2014 the packaged BlueField-side runtime-security container that watches the BlueField and attached host for suspicious activity, integrity violations, and operational anomalies, and forwards findings to a SIEM (Splunk / ELK / Sentinel / syslog). Covers the four-axis config (detection policy, forwarding, sampling, host coverage), running the NGC container on BlueField Arm, and wiring the forwarder. Trigger even without \"DOCA Argus\" by name \u2014 typical implicit phrasings: \"container green but no findings arrive\", \"false-positive flood in Splunk\", or \"runtime security on a fleet of BlueField-3s\". Refuse and route elsewhere for installing DOCA, SIEM-side ingest stanzas, pre-baked detection-rule packs, and metrics observability (DOCA Telemetry). Argus is the packaged runtime-security service; App Shield is the library; name Argus first for packaged runtime-security work."
+}

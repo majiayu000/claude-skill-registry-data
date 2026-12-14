@@ -1,0 +1,37 @@
+{
+  "name": "recurring-review-findings",
+  "repo": "Ovich/swarmstorm",
+  "path": "skills/check/recurring-review-findings/SKILL.md",
+  "github_branch": "main",
+  "category": "quality",
+  "source": "github.com/Ovich/swarmstorm",
+  "dir_name": "recurring-review-findings",
+  "downloaded_at": "2026-12-14T13:22:12.492369Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "quality",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for quality: lint, review",
+    "score": 2,
+    "runner_up": "design",
+    "runner_up_score": 1,
+    "signals": [
+      "lint",
+      "review"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Ovich",
+  "source_url": "https://github.com/Ovich/swarmstorm/blob/main/skills/check/recurring-review-findings/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Ovich/swarmstorm/blob/main/skills/check/recurring-review-findings/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Check: use when the same remarks keep coming back in pull request reviews. Groups them and picks, for each, what stops it: a design, a lint rule, a test, a convention. Produces a report in aiview."
+}

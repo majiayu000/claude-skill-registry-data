@@ -1,0 +1,38 @@
+{
+  "name": "planner",
+  "repo": "Syntek-Dev/syntek-base",
+  "path": ".claude/skills/planner/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/Syntek-Dev/syntek-base",
+  "dir_name": "planner-syntek-dev-syntek-base",
+  "downloaded_at": "2026-12-14T13:46:29.236645Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: design=3, productivity=3",
+    "score": 3,
+    "runner_up": "productivity",
+    "runner_up_score": 3,
+    "signals": [
+      "design",
+      "frontend",
+      "component"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Syntek-Dev",
+  "source_url": "https://github.com/Syntek-Dev/syntek-base/blob/main/.claude/skills/planner/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Syntek-Dev/syntek-base/blob/main/.claude/skills/planner/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Architect a feature for <%PROJECT_NAME%> into a phased, independently-testable implementation plan before any code is written \u2014 scope, system impact, technical design, interfaces, risks and open questions. Load when a story needs its `STORY-PLAN-US###` and its manual testing guide written, or when a design has to be settled ahead of backend and frontend work. Not writing the story itself (`story`), not slicing stories into sprints (`sprint`), not writing the code, migrations or tests (`backend`, `database`, `frontend`, `test-writer`), and not sizing the deployment for a user count (`scale-planning`)."
+}

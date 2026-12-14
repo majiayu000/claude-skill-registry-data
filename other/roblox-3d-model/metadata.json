@@ -1,0 +1,38 @@
+{
+  "name": "roblox-3d-model",
+  "repo": "SyphoDev-yt/roblox-ai-skills",
+  "path": "skills/roblox-3d-model/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/SyphoDev-yt/roblox-ai-skills",
+  "dir_name": "roblox-3d-model",
+  "downloaded_at": "2026-12-14T13:46:40.299367Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-ml=2, data=2",
+    "score": 2,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "ml",
+      "model"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "SyphoDev-yt",
+  "source_url": "https://github.com/SyphoDev-yt/roblox-ai-skills/blob/main/skills/roblox-3d-model/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/SyphoDev-yt/roblox-ai-skills/blob/main/skills/roblox-3d-model/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Generate game-ready 3D models for Roblox from text prompts, headlessly and end to end, one asset or a whole batch - EVERY MODEL IS BUILT IN HEADLESS BLENDER BY DEFAULT: creatures and animals from measured volumes against a reference picture (references/creature-route.md), props, weapons, buildings, vehicles and furniture code-built in bpy from their real components, plants and foliage code-built in bpy, all coloured by the procedural painter. An optional generative route (text to a VERIFIED 2D concept image, image to a high-poly mesh with Hi3DGen on a HuggingFace Space, then Blender weld + decimate + UV + normal bake) and Kiln are there if you want them (Kaggle is OFF, see the notice at the top). GEOMETRY AND COLOUR BOTH WORK as of 2026-08-26 - colour is PAINTED procedurally into the UV atlas from a small JSON spec of stamps (paint_texture.py), which is exact and has no camera to align; the older concept-projection route still exists but smears and is only for assets that need the concept's actual markings. Hard-surface props go through Kiln (code-authored GLB). Assets go into Studio either with NO UPLOAD via AssetService EditableMesh/EditableImage (session-local, no credentials) or PERMANENTLY via a free Open Cloud upload as Model + Image (never Decal). batch.py chains the whole set: concepts, sheet, meshes, orient, paint, publish, studio - proven end to end. Use this whenever the user wants a Roblox mesh, prop, weapon, animal, creature, crate, vehicle or any MeshPart generated rather than modelled by hand, wants a set of models made, wants an image turned into a Roblox model, wants a playable custom character, asks about mesh triangle budgets, decimation, UV unwrapping or normal baking, or hits an asset upload that fails looking like a permissions error. Also trigger when a generated mesh is too heavy for Roblox, has no UVs, looks smooth and detail-less after being reduced, or when GPU quota is the thing blocking a batch of 3D generations.",
+  "content_fingerprint": "0587b6f3c8958373a5a365af0a4af2f52ca1e1785505632836f0d4de47aa241b"
+}

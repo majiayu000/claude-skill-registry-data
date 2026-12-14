@@ -1,0 +1,38 @@
+{
+  "name": "doca-verbs",
+  "repo": "NVIDIA-DOCA/doca-skills",
+  "path": "plugins/nvidia-doca/skills/doca-verbs/SKILL.md",
+  "github_branch": "main",
+  "category": "api",
+  "source": "github.com/NVIDIA-DOCA/doca-skills",
+  "dir_name": "doca-verbs-nvidia-doca-doca-skills",
+  "downloaded_at": "2026-12-14T13:12:36.826357Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "api",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for api: api, sdk, endpoint",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "api",
+      "sdk",
+      "endpoint"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "NVIDIA-DOCA",
+  "source_url": "https://github.com/NVIDIA-DOCA/doca-skills/blob/main/plugins/nvidia-doca/skills/doca-verbs/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/NVIDIA-DOCA/doca-skills/blob/main/plugins/nvidia-doca/skills/doca-verbs/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Raw verbs inside DOCA Core (doca-verbs): direct control of QP, CQ, PD, SRQ and address-handle objects through doca_verbs_context and doca_verbs_qp_create / doca_verbs_qp_modify / doca_verbs_cq_create, porting libibverbs code into DOCA Core, or a QP attribute, opcode or WR flag the doca-rdma task API does not expose. Trigger on \"raw QP attribute the task API does not expose\", \"porting libibverbs code\", \"IO_FAILED on WR submit\", \"QP state transition rejected\", or \"attach a congestion-control group\", even without naming doca-verbs. Refuse and route elsewhere for ordinary doca-rdma / doca-eth / doca-rmax workloads, DOCA install, Core internals, and general libibverbs theory."
+}

@@ -1,0 +1,38 @@
+{
+  "name": "test-writer",
+  "repo": "Syntek-Dev/syntek-base",
+  "path": ".claude/skills/test-writer/SKILL.md",
+  "github_branch": "main",
+  "category": "testing",
+  "source": "github.com/Syntek-Dev/syntek-base",
+  "dir_name": "test-writer-syntek-dev-syntek-base",
+  "downloaded_at": "2026-12-14T13:46:34.797878Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "testing",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for testing: test, qa, tdd",
+    "score": 3,
+    "runner_up": "api",
+    "runner_up_score": 2,
+    "signals": [
+      "test",
+      "qa",
+      "tdd"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Syntek-Dev",
+  "source_url": "https://github.com/Syntek-Dev/syntek-base/blob/main/.claude/skills/test-writer/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Syntek-Dev/syntek-base/blob/main/.claude/skills/test-writer/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Produce the TDD Red phase for one <%PROJECT_NAME%> story \u2014 failing tests across the Django backend, the templated frontend and the MCP tools, plus the minimal skeleton that lets them run. Load when the failing tests have to exist before implementation starts, or a story's coverage has to reach its floor. Not implementing against them (`backend`, `frontend`), not hunting extra edge cases adversarially (`qa-tester`), not diagnosing a fault in code that already runs (`bugfix`), and not wiring the suite into CI (`cicd`)."
+}

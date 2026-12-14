@@ -1,0 +1,38 @@
+{
+  "name": "voice-data-capture",
+  "repo": "RobStrayer/voice-agent-skills",
+  "path": "plugins/voice-foundations/skills/voice-data-capture/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/RobStrayer/voice-agent-skills",
+  "dir_name": "voice-data-capture",
+  "downloaded_at": "2026-12-14T13:31:49.635358Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, framework, build",
+    "score": 3,
+    "runner_up": "ai-llm",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "framework",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "RobStrayer",
+  "source_url": "https://github.com/RobStrayer/voice-agent-skills/blob/main/plugins/voice-foundations/skills/voice-data-capture/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/RobStrayer/voice-agent-skills/blob/main/plugins/voice-foundations/skills/voice-data-capture/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Capture phone numbers, emails, names, addresses, dates, amounts, confirmation codes and yes or no answers correctly on a voice call. Use when a voice agent mishears or misspells what callers say, treats a transcript as truth, flips a negation, or fails on long digit strings or spelled codes, or when spoken data is read back, validated or written to a CRM, booking or payment system. Also for slot filling, E.164 phone numbers, spelling alphabets such as NATO, keypad or DTMF entry, SSML say-as read-back, and keyterms or phrase lists for speech recognition. Covers per-field protocols, asking and read-back, recognition aids, validation in code, test fixtures and keeping card data off the model path. Needs no tools. The optional script needs Python 3."
+}

@@ -1,0 +1,38 @@
+{
+  "name": "doca-urom-svc",
+  "repo": "NVIDIA-DOCA/doca-skills",
+  "path": "skills/services/doca-urom-svc/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/NVIDIA-DOCA/doca-skills",
+  "dir_name": "doca-urom-svc",
+  "downloaded_at": "2026-12-14T13:12:33.098138Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: dev, code, debug",
+    "score": 3,
+    "runner_up": "design",
+    "runner_up_score": 2,
+    "signals": [
+      "dev",
+      "code",
+      "debug"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "NVIDIA-DOCA",
+  "source_url": "https://github.com/NVIDIA-DOCA/doca-skills/blob/main/skills/services/doca-urom-svc/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/NVIDIA-DOCA/doca-skills/blob/main/skills/services/doca-urom-svc/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Operate the DOCA UROM Service container on BlueField Arm for remote memory operations (puts, gets, atomics, collectives) enqueued by a paired host using `doca-urom`: pull the NGC image, choose the UCX component, size queues, configure Comch pairing, and align host and service versions. SECURITY: the service has no standalone access control; Comch pairing and RDMA permissions are the boundary. Pair only intended hosts, expose least-privilege memory regions, and verify both views before start. Trigger for slow UCX collectives, unexpected NOT_PERMITTED, or missing completions. Do not use for host application code, MPI/UCX integration design, or DOCA install."
+}

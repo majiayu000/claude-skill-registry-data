@@ -1,0 +1,37 @@
+{
+  "name": "syntax",
+  "repo": "Syntek-Dev/syntek-base",
+  "path": ".claude/skills/syntax/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/Syntek-Dev/syntek-base",
+  "dir_name": "syntax",
+  "downloaded_at": "2026-12-14T13:46:28.758266Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, design=2",
+    "score": 2,
+    "runner_up": "design",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Syntek-Dev",
+  "source_url": "https://github.com/Syntek-Dev/syntek-base/blob/main/.claude/skills/syntax/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Syntek-Dev/syntek-base/blob/main/.claude/skills/syntax/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Make <%PROJECT_NAME%> parse, lint clean, format, and type-check \u2014 clear ruff, ESLint, Prettier, basedpyright, tsc or markdownlint failures left by an edit, or explain a piece of obscure syntax. Load when the tree is mechanically broken or a syntax gate is red. Strictly behaviour-preserving: never a logic or structural change (`refactor`), never a runtime fault with a behavioural root cause (`bugfix`), and never the CI configuration behind the gates (`cicd`)."
+}

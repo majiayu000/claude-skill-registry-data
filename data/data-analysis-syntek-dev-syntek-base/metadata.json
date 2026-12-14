@@ -1,0 +1,39 @@
+{
+  "name": "data-analysis",
+  "repo": "Syntek-Dev/syntek-base",
+  "path": ".claude/skills/data-analysis/SKILL.md",
+  "github_branch": "main",
+  "category": "data",
+  "source": "github.com/Syntek-Dev/syntek-base",
+  "dir_name": "data-analysis-syntek-dev-syntek-base",
+  "downloaded_at": "2026-12-14T13:46:32.267924Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "data",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for data: data, sql, database, pipeline",
+    "score": 4,
+    "runner_up": "development",
+    "runner_up_score": 3,
+    "signals": [
+      "data",
+      "sql",
+      "database",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Syntek-Dev",
+  "source_url": "https://github.com/Syntek-Dev/syntek-base/blob/main/.claude/skills/data-analysis/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Syntek-Dev/syntek-base/blob/main/.claude/skills/data-analysis/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Answer a question from <%PROJECT_NAME%>'s own data \u2014 read the schema, query it safely under row-level security, check the data's quality before trusting it, and return quantified findings with the code that produced them. Load when someone needs to know what the data says. Surfaces the numbers and recommends; never makes the business call, and never builds. Not the role-scoped report services (`reporting`), not the downloadable file (`export`), and not the pipeline or model the findings might justify (`backend`)."
+}

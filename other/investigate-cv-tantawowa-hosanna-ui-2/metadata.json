@@ -1,0 +1,37 @@
+{
+  "name": "investigate-cv",
+  "repo": "TantaWowa/hosanna-ui",
+  "path": ".claude/skills/investigate-cv/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/TantaWowa/hosanna-ui",
+  "dir_name": "investigate-cv-tantawowa-hosanna-ui-2",
+  "downloaded_at": "2026-12-14T13:47:46.123741Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: data=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "data",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "TantaWowa",
+  "source_url": "https://github.com/TantaWowa/hosanna-ui/blob/main/.claude/skills/investigate-cv/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/TantaWowa/hosanna-ui/blob/main/.claude/skills/investigate-cv/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Investigate CollectionView issues using the CV diagnostic report from the browser extension. Call get_cv_diagnostic_report() to get the report, then run follow-up MCP tools and read source code to identify root causes. Use when the developer clicks \"Ask Agent\" in the extension after running Diagnose on a CV recording."
+}

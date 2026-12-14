@@ -1,0 +1,37 @@
+{
+  "name": "Safe Retry",
+  "repo": "agentskillexchange/skills",
+  "path": "skills/safe-retry/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/agentskillexchange/skills",
+  "dir_name": "safe-retry",
+  "downloaded_at": "2026-12-14T14:22:53.869820Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "agentskillexchange",
+  "source_url": "https://github.com/agentskillexchange/skills/blob/main/skills/safe-retry/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/agentskillexchange/skills/blob/main/skills/safe-retry/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use before you resend anything that reads failed, pending or timed out (a post, comment, message, email, API write). Stops duplicate sends. Reads the destination back before any retry."
+}

@@ -1,0 +1,38 @@
+{
+  "name": "resolving-merge-conflicts",
+  "repo": "Syntek-Dev/syntek-base",
+  "path": ".claude/skills/resolving-merge-conflicts/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/Syntek-Dev/syntek-base",
+  "dir_name": "resolving-merge-conflicts-syntek-dev-syntek-base",
+  "downloaded_at": "2026-12-14T13:46:34.405969Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build, compile",
+    "score": 3,
+    "runner_up": "api",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "build",
+      "compile"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Syntek-Dev",
+  "source_url": "https://github.com/Syntek-Dev/syntek-base/blob/main/.claude/skills/resolving-merge-conflicts/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Syntek-Dev/syntek-base/blob/main/.claude/skills/resolving-merge-conflicts/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Resolve an in-progress git merge or rebase conflict in <%PROJECT_SLUG%> \u2014 recover the intent behind both sides, resolve every hunk, and prove the result with the project gates. Load when a merge, rebase, or `copier update` has left conflict markers, when promoting a branch up the chain, or when <%DEVELOPER_NAME%> types /resolving-merge-conflicts. Knows the file classes that must never be hand-merged \u2014 migrations, lockfiles, version state, and frozen PM artefacts."
+}

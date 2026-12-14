@@ -1,0 +1,38 @@
+{
+  "name": "ue-profile-gpu",
+  "repo": "NVIDIA/skills",
+  "path": "skills/ue-profile-gpu/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/NVIDIA/skills",
+  "dir_name": "ue-profile-gpu",
+  "downloaded_at": "2026-12-14T13:12:54.292358Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: analysis=2, performance=2",
+    "score": 2,
+    "runner_up": "performance",
+    "runner_up_score": 2,
+    "signals": [
+      "analysis",
+      "analyze"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "NVIDIA",
+  "source_url": "https://github.com/NVIDIA/skills/blob/main/skills/ue-profile-gpu/SKILL.md",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/NVIDIA/skills/blob/main/skills/ue-profile-gpu/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Measure and investigate Unreal Engine GPU cost, regressions and hitches. Use profilegpu_log.py for a single frame or a saved ProfileGPU log, and utrace_gpu.py for multi-frame GPU capture or analysis of a saved UTrace with UnrealInsights. For live timing both tools send RemoteControl HTTP/JSON requests to a running Windows Unreal session with capture enabled at startup. For shader register pressure, occupancy, attach failures or performance-counter permissions, use the bundled Nsight Graphics workflow. Live Nsight capture uses ue-run preflight and launches through Nsight for injection. Saved artifacts can be analyzed offline. CPU cost, builds and standalone session management are outside the profiling workflow.",
+  "content_fingerprint": "4da842f45e3d7f3c6fdc2610bdbf0cdaf128bfc3da1d0d1cfe3c1c06fb38e2fd"
+}

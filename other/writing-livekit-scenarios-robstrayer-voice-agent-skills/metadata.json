@@ -1,0 +1,37 @@
+{
+  "name": "writing-livekit-scenarios",
+  "repo": "RobStrayer/voice-agent-skills",
+  "path": "skills/livekit/writing-livekit-scenarios/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/RobStrayer/voice-agent-skills",
+  "dir_name": "writing-livekit-scenarios-robstrayer-voice-agent-skills",
+  "downloaded_at": "2026-12-14T13:31:48.832968Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-llm=2, bash=2",
+    "score": 2,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "llm",
+      "prompt"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "RobStrayer",
+  "source_url": "https://github.com/RobStrayer/voice-agent-skills/blob/main/skills/livekit/writing-livekit-scenarios/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/RobStrayer/voice-agent-skills/blob/main/skills/livekit/writing-livekit-scenarios/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Creates and maintains the scenarios a LiveKit agent simulation runs, and wires the agent to consume them. Use when the user asks \"what should I test\", \"generate simulation scenarios\", \"write scenarios for my agent\", \"add a scenario for X\", \"organize my scenario files\", \"my simulations are flaky\", \"the scenario hits my real database\", \"seed state per scenario\", \"it passed but booked the wrong thing\", \"grade the final state\", or wants to stress-test a flow before shipping. Covers generating a baseline with the LiveKit scenario generator and refining it, writing the cases generation misses, phrasing simulated-user instructions so they steer reliably, splitting scenarios into sets across files, and the agent-side code that seeds deterministic state from a scenario and fails a run on its final state. To run them use running-livekit-simulations."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "qa-tester",
+  "repo": "Syntek-Dev/syntek-base",
+  "path": ".claude/skills/qa-tester/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/Syntek-Dev/syntek-base",
+  "dir_name": "qa-tester-syntek-dev-syntek-base",
+  "downloaded_at": "2026-12-14T13:46:31.150649Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, productivity=2",
+    "score": 2,
+    "runner_up": "productivity",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "debug"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Syntek-Dev",
+  "source_url": "https://github.com/Syntek-Dev/syntek-base/blob/main/.claude/skills/qa-tester/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Syntek-Dev/syntek-base/blob/main/.claude/skills/qa-tester/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Break a <%PROJECT_NAME%> change before its users do \u2014 a hostile adversarial pass over one diff, hunting IDOR and missing permission checks, injection and XSS, empty states and boundaries, races, N+1s, and the WCAG failures a happy-path test never reaches. Load when a change needs an independent breaker pass before it ships. Finds and proves, never fixes and never approves. Not the style and architecture review (`code-reviewer`), not hardening a whole feature (`security`), not writing the missing tests (`test-writer`), and not root-causing a confirmed fault (`bugfix`)."
+}

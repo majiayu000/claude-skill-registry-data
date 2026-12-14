@@ -1,0 +1,40 @@
+{
+  "name": "doca-telemetry-traceback-application",
+  "repo": "NVIDIA-DOCA/doca-skills",
+  "path": "skills/tools/doca-telemetry-traceback-application/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/NVIDIA-DOCA/doca-skills",
+  "dir_name": "doca-telemetry-traceback-application",
+  "downloaded_at": "2026-12-14T13:12:40.829234Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for development: dev, code, programming, build, compile",
+    "score": 5,
+    "runner_up": "api",
+    "runner_up_score": 2,
+    "signals": [
+      "dev",
+      "code",
+      "programming",
+      "build",
+      "compile"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "NVIDIA-DOCA",
+  "source_url": "https://github.com/NVIDIA-DOCA/doca-skills/blob/main/skills/tools/doca-telemetry-traceback-application/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/NVIDIA-DOCA/doca-skills/blob/main/skills/tools/doca-telemetry-traceback-application/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use this skill when the operator is driving the DOCA Telemetry Traceback application to monitor telemetry data locally on a BlueField DPU or ConnectX NIC, detect long-term trends and threshold breaches with user-defined rules, and capture pre-event history plus active-event data to a log file. Trigger even when the user does not explicitly mention \"DOCA Telemetry Traceback\" \u2014 typical implicit phrasings include \"monitor telemetry trends on the DPU without streaming all raw data\", \"log the samples before and after a threshold breach\", \"set up a rule that triggers when rx bytes/s exceeds 1M\", \"differential greater than rule on a data ID\", \"circular buffer of telemetry samples\", or \"traceback event log\". Refuse and route elsewhere: the DOCA Telemetry Diag programming API and raw counter reads to doca-telemetry, DOCA install/bring-up to doca-setup, and version questions to doca-version."
+}

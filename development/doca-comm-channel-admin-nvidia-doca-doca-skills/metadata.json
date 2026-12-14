@@ -1,0 +1,38 @@
+{
+  "name": "doca-comm-channel-admin",
+  "repo": "NVIDIA-DOCA/doca-skills",
+  "path": "plugins/nvidia-doca/skills/doca-comm-channel-admin/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/NVIDIA-DOCA/doca-skills",
+  "dir_name": "doca-comm-channel-admin-nvidia-doca-doca-skills",
+  "downloaded_at": "2026-12-14T13:12:41.210536Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: dev, programming, debug",
+    "score": 3,
+    "runner_up": "api",
+    "runner_up_score": 2,
+    "signals": [
+      "dev",
+      "programming",
+      "debug"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "NVIDIA-DOCA",
+  "source_url": "https://github.com/NVIDIA-DOCA/doca-skills/blob/main/plugins/nvidia-doca/skills/doca-comm-channel-admin/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/NVIDIA-DOCA/doca-skills/blob/main/plugins/nvidia-doca/skills/doca-comm-channel-admin/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use this skill to enumerate host\u2194DPU DOCA comch (formerly Comm Channel) servers and connections via the shipped doca_comm_channel_admin binary \u2014 listing comch-capable devices and decoding the per-device server / connection table (server name, PID, in-use / max, PCIe address). The shipped binary is a SINGLE-SHOT SCAN-AND-PRINT tool with no registered arguments \u2014 NO list / inspect / drain / restart subcommands; one inventory pass over every comch-capable doca_dev on this side. Channel reset / drain / restart go to doca-comch (program side), doca-setup / doca-hardware-safety (driver reload), or BFB / RShim \u2014 NOT to this binary. Trigger on phrasings like \"list comch servers\", \"which channels are active on this BlueField\", or \"verify admin tool sees same channel as program.\" Refuse and route elsewhere for the comch programming API, library install, protocol design, channel reset, or general orientation."
+}

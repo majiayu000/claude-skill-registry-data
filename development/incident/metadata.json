@@ -1,0 +1,38 @@
+{
+  "name": "incident",
+  "repo": "Syntek-Dev/syntek-base",
+  "path": ".claude/skills/incident/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/Syntek-Dev/syntek-base",
+  "dir_name": "incident",
+  "downloaded_at": "2026-12-14T13:46:29.900630Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: dev, code, debug",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "dev",
+      "code",
+      "debug"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Syntek-Dev",
+  "source_url": "https://github.com/Syntek-Dev/syntek-base/blob/main/.claude/skills/incident/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Syntek-Dev/syntek-base/blob/main/.claude/skills/incident/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Run a live incident alongside <%DEVELOPER_NAME%> \u2014 keep the timestamped notes, hold the clock, produce the seven-field handover when he has to stop, and write the blameless postmortem and the PII-free register entry at stand-down. Invoke by typing /incident, or when something is broken in staging or production and the response needs a scribe rather than another pair of hands on the keyboard. The practice it executes is `how-to/docs/INCIDENT-PRACTICE.md`."
+}

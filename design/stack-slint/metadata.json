@@ -1,0 +1,39 @@
+{
+  "name": "stack-slint",
+  "repo": "Syntek-Dev/syntek-base",
+  "path": ".claude/skills/stack-slint/SKILL.md",
+  "github_branch": "main",
+  "category": "design",
+  "source": "github.com/Syntek-Dev/syntek-base",
+  "dir_name": "stack-slint",
+  "downloaded_at": "2026-12-14T13:46:31.685705Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "design",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for design: design, ui, frontend, component",
+    "score": 4,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "design",
+      "ui",
+      "frontend",
+      "component"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Syntek-Dev",
+  "source_url": "https://github.com/Syntek-Dev/syntek-base/blob/main/.claude/skills/stack-slint/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Syntek-Dev/syntek-base/blob/main/.claude/skills/stack-slint/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Build and review the native desktop surface of <%PROJECT_NAME%> \u2014 the Slint application at `code/src/rust/crates/desktop/`, carrying the Royalty-free licence obligation and its AboutSlint disclosure, the generated-code lint boundary, properties and callbacks, threading off the UI thread, and AccessKit accessibility. Load when a story needs its windows built, an existing window needs a UI or accessibility pass, or when a rust, security or review skill needs Slint conventions without owning them. Not the Django-templated web pages (`frontend`), not the PyO3 extensions in the same workspace (`stack-rust`), and not the API it consumes (`backend`). DESKTOP-ONLY \u2014 present only in a project generated with the desktop surface."
+}

@@ -1,0 +1,38 @@
+{
+  "name": "to-pull-requests",
+  "repo": "PVMalove/agent-harness-next",
+  "path": "skills/first-party/engineering/to-pull-requests/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/PVMalove/agent-harness-next",
+  "dir_name": "to-pull-requests-pvmalove-agent-harness-next",
+  "downloaded_at": "2026-12-14T13:23:14.198419Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: productivity=2, workflow=2",
+    "score": 2,
+    "runner_up": "workflow",
+    "runner_up_score": 2,
+    "signals": [
+      "workflow",
+      "task"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "PVMalove",
+  "source_url": "https://github.com/PVMalove/agent-harness-next/blob/master/skills/first-party/engineering/to-pull-requests/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/PVMalove/agent-harness-next/blob/master/skills/first-party/engineering/to-pull-requests/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Opens the PR/MR for a pushed issue branch after explicit confirmation and, once the developer confirms the merge, closes the ticket, unblocks dependent tickets and cleans up; with `--release <epic>`, opens the epic's integration PR and closes the epic. Use explicitly after /implement or /fast-implement; not for an unpushed branch and never to merge.",
+  "content_fingerprint": "884e6be56477bb065de17b824e763902203326449cd510c5f2348017b74ec3de"
+}

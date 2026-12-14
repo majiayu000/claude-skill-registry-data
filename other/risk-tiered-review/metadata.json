@@ -1,0 +1,37 @@
+{
+  "name": "risk-tiered-review",
+  "repo": "NickCrew/Claude-Cortex",
+  "path": "skills/risk-tiered-review/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/NickCrew/Claude-Cortex",
+  "dir_name": "risk-tiered-review",
+  "downloaded_at": "2026-12-14T13:16:06.297084Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: design=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "ui",
+      "css"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "NickCrew",
+  "source_url": "https://github.com/NickCrew/Claude-Cortex/blob/main/skills/risk-tiered-review/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/NickCrew/Claude-Cortex/blob/main/skills/risk-tiered-review/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when deciding how much review and testing a change needs before committing or opening a PR. Classifies a change into Tier A (local), Tier B (behavioral), or Tier C (controlled) risk, defines what a review packet contains, runs exactly one bounded review pass after implementation and testing, and sets the test-balance and outside-LLM policy. Trigger on \"how much review does this need,\" \"what tier is this change,\" \"do I need a review packet,\" \"is this test enough,\" or before closing out a change that touches auth, migrations, evidence semantics, or durable writes."
+}

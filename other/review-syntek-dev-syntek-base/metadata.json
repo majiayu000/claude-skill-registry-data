@@ -1,0 +1,37 @@
+{
+  "name": "review",
+  "repo": "Syntek-Dev/syntek-base",
+  "path": ".claude/skills/review/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/Syntek-Dev/syntek-base",
+  "dir_name": "review-syntek-dev-syntek-base",
+  "downloaded_at": "2026-12-14T13:46:28.146633Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, documents=2",
+    "score": 2,
+    "runner_up": "documents",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Syntek-Dev",
+  "source_url": "https://github.com/Syntek-Dev/syntek-base/blob/main/.claude/skills/review/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Syntek-Dev/syntek-base/blob/main/.claude/skills/review/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Run a review pass over work in progress for <%PROJECT_NAME%> \u2014 sequence the content review, the hostile QA pass and, where auth, permissions, PII or a new state-changing endpoint are in scope, the security pass. Load when a change needs checking before it is proposed, or when someone asks how a branch is looking. Not the read-only content review itself (`code-reviewer`), not the adversarial breaker pass itself (`qa-tester`), not raising or merging the pull request (`pr`), and not the architectural-depth sweep (`improve-codebase-architecture`)."
+}

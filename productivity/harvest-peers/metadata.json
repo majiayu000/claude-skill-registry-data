@@ -1,0 +1,37 @@
+{
+  "name": "harvest-peers",
+  "repo": "Luisotee/agent-mesh",
+  "path": "daemon/share/plugins/agent-mesh-root/skills/harvest-peers/SKILL.md",
+  "github_branch": "main",
+  "category": "productivity",
+  "source": "github.com/Luisotee/agent-mesh",
+  "dir_name": "harvest-peers",
+  "downloaded_at": "2026-12-14T12:55:58.245912Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "productivity",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for productivity: task, memory",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "task",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Luisotee",
+  "source_url": "https://github.com/Luisotee/agent-mesh/blob/main/daemon/share/plugins/agent-mesh-root/skills/harvest-peers/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Luisotee/agent-mesh/blob/main/daemon/share/plugins/agent-mesh-root/skills/harvest-peers/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "agent-mesh (daemon): runs a research round by the registered peer projects for ideas, improvements and bugs we may have: a root the daemon runs briefs them all at once (one brief: what we do, what changed here since the last round, what they already told us, our riskiest mechanisms), checks every finding against our code, ranks them, and files the survivors in the tracker on your yes. Use it, typed or not, when the user wants ideas or likely bugs from the peers (\"harvest the peers\", \"brief the new peers\", \"have the peers hunt for our bugs\"). Not for one question to a peer (`delegate`), finding new peers (`find-peers`), or a mesh agent (your task came by a `\ud83d\udcec [mesh]` doorbell)."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "release",
+  "repo": "Syntek-Dev/syntek-base",
+  "path": ".claude/skills/release/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/Syntek-Dev/syntek-base",
+  "dir_name": "release-syntek-dev-syntek-base",
+  "downloaded_at": "2026-12-14T13:46:29.633189Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, product=2",
+    "score": 2,
+    "runner_up": "product",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Syntek-Dev",
+  "source_url": "https://github.com/Syntek-Dev/syntek-base/blob/main/.claude/skills/release/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Syntek-Dev/syntek-base/blob/main/.claude/skills/release/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Cut a release of <%PROJECT_NAME%> \u2014 sequence the version bump, the full test suite, the version commit, and the handover to whoever owns the target environment. Load when a tested branch is ready to ship, or when someone asks to deploy. Not choosing and applying the increment itself (`version`), not raising the pull request that got the code here (`pr`), and not the release's own commit mechanics (`git`)."
+}

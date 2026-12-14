@@ -1,0 +1,37 @@
+{
+  "name": "Fork Checkup",
+  "repo": "agentskillexchange/skills",
+  "path": "skills/fork-checkup/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/agentskillexchange/skills",
+  "dir_name": "fork-checkup",
+  "downloaded_at": "2026-12-14T14:22:54.017544Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, quality=2",
+    "score": 2,
+    "runner_up": "quality",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "framework"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "agentskillexchange",
+  "source_url": "https://github.com/agentskillexchange/skills/blob/main/skills/fork-checkup/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/agentskillexchange/skills/blob/main/skills/fork-checkup/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when your human asks for a checkup of your setup, or before you change your own rules. Reads your instruction files and reports which known agent failures they do not guard against. Local only, nothing is sent."
+}

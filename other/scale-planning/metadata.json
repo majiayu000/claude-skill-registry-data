@@ -1,0 +1,38 @@
+{
+  "name": "scale-planning",
+  "repo": "Syntek-Dev/syntek-base",
+  "path": ".claude/skills/scale-planning/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/Syntek-Dev/syntek-base",
+  "dir_name": "scale-planning",
+  "downloaded_at": "2026-12-14T13:46:32.585028Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: devops=3, productivity=3",
+    "score": 3,
+    "runner_up": "productivity",
+    "runner_up_score": 3,
+    "signals": [
+      "deploy",
+      "infra",
+      "infrastructure"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Syntek-Dev",
+  "source_url": "https://github.com/Syntek-Dev/syntek-base/blob/main/.claude/skills/scale-planning/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Syntek-Dev/syntek-base/blob/main/.claude/skills/scale-planning/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Plan the deployment for a target number of users and prove it is built to scale \u2014 a readiness audit plus a sizing envelope keyed to the scaling phase-gates, charted as a wayfinder epic and settled node-by-node with grilling. Maintains two living snapshots (how-to/src/SCALE-ARCHITECTURE and how-to/src/SERVER-ARCHITECTURE) that feed the NixOS deploy repo with headroom. Invoke by typing /scale-planning, or when sizing the stack for growth, reconciling the architecture against what the server must provide, or preparing the server/edge contract the <%DEPLOY_REPO%> repo consumes. Not writing feature code, migrations or endpoints (`backend`), not the pipelines, Compose or deploy scripts (`cicd`), and not the NixOS config itself \u2014 that lives in the deploy repo this only specifies the contract for."
+}

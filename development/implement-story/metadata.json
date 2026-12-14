@@ -1,0 +1,39 @@
+{
+  "name": "implement-story",
+  "repo": "Syntek-Dev/syntek-base",
+  "path": ".claude/skills/implement-story/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/Syntek-Dev/syntek-base",
+  "dir_name": "implement-story",
+  "downloaded_at": "2026-12-14T13:46:32.955921Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: dev, code, build, refactor",
+    "score": 4,
+    "runner_up": "productivity",
+    "runner_up_score": 3,
+    "signals": [
+      "dev",
+      "code",
+      "build",
+      "refactor"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Syntek-Dev",
+  "source_url": "https://github.com/Syntek-Dev/syntek-base/blob/main/.claude/skills/implement-story/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Syntek-Dev/syntek-base/blob/main/.claude/skills/implement-story/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Build one `US###` user story for <%PROJECT_NAME%> end to end \u2014 plan, failing tests, models and migration, service layer, Django Ninja endpoints, the HTMX frontend, review, QA, documentation and commit, in that order. Load when a story is ready to implement. **The unit is one story, not a whole feature** \u2014 an epic spanning several stories is charted first with `wayfinder`, then cut into stories. Not fixing something broken (`bugfix`), not restructuring working code without changing behaviour (`refactor`), not a single scoped layer someone else is sequencing (`backend`, `frontend`, `database`), and not the PR that ships it (`pr`)."
+}

@@ -1,0 +1,36 @@
+{
+  "name": "broll",
+  "repo": "Melvynx/video-agent-skills",
+  "path": "skills/broll/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/Melvynx/video-agent-skills",
+  "dir_name": "broll-melvynx-video-agent-skills",
+  "downloaded_at": "2026-12-14T13:04:34.823456Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "top category agent scored 1, below minimum score 2",
+    "score": 1,
+    "runner_up": "bash",
+    "runner_up_score": 1,
+    "signals": [
+      "agent"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Melvynx",
+  "source_url": "https://github.com/Melvynx/video-agent-skills/blob/main/skills/broll/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Melvynx/video-agent-skills/blob/main/skills/broll/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "The creator's own B-roll (their clips, screen recordings, photos) turned into a library any agent can search in one grep - scanned once with ffprobe and ffmpeg (length, orientation, date, GPS, one contact sheet per clip), tagged by cheap Haiku sub-agents (title, description, mood, keywords, creator on screen), then placed full screen in a short by short-editing. Use for /broll setup, /broll add, /broll use, /broll search, or when the user says \"my B-roll\", \"add these clips\", \"put my B-roll on this short\", \"find me a sunset shot\"."
+}

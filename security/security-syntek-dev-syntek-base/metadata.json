@@ -1,0 +1,39 @@
+{
+  "name": "security",
+  "repo": "Syntek-Dev/syntek-base",
+  "path": ".claude/skills/security/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/Syntek-Dev/syntek-base",
+  "dir_name": "security-syntek-dev-syntek-base",
+  "downloaded_at": "2026-12-14T13:46:30.122993Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: security, auth, audit, owasp",
+    "score": 4,
+    "runner_up": "productivity",
+    "runner_up_score": 3,
+    "signals": [
+      "security",
+      "auth",
+      "audit",
+      "owasp"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Syntek-Dev",
+  "source_url": "https://github.com/Syntek-Dev/syntek-base/blob/main/.claude/skills/security/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Syntek-Dev/syntek-base/blob/main/.claude/skills/security/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Audit and harden <%PROJECT_NAME%> against OWASP, NIST and UK Cyber Essentials \u2014 access control and IDOR, enumeration defence, irreversible routing, security headers, rate limiting, and enforcement of the PII rules. Load for a security review of built code, a threat model before it is built, or hardening after a finding. Not building login, MFA or session handling (`authentication`), not designing lawful basis, retention or consent \u2014 this enforces what `gdpr-mechanics` designs \u2014 and not the hostile break-it pass it dispatches (`qa-tester`)."
+}

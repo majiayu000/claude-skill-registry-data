@@ -1,0 +1,39 @@
+{
+  "name": "pr-brightscript-map-check",
+  "repo": "TantaWowa/hosanna-ui",
+  "path": ".agents/skills/pr-brightscript-map-check/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/TantaWowa/hosanna-ui",
+  "dir_name": "pr-brightscript-map-check",
+  "downloaded_at": "2026-12-14T13:47:47.271577Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for development: code, framework, build, compile",
+    "score": 4,
+    "runner_up": "design",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "framework",
+      "build",
+      "compile"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "TantaWowa",
+  "source_url": "https://github.com/TantaWowa/hosanna-ui/blob/main/.agents/skills/pr-brightscript-map-check/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/TantaWowa/hosanna-ui/blob/main/.agents/skills/pr-brightscript-map-check/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Check a Hosanna UI branch or PR for TypeScript-to-BrightScript transpiler mistranslations by building Roku output, mapping changed PR lines through generated .brs.map source maps, and reviewing the mapped BrightScript. Use when the user asks to inspect generated BrightScript for a PR, verify transpilation/source maps, do a Roku safety guard, or check changed TypeScript against generated BrightScript."
+}

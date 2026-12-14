@@ -1,0 +1,38 @@
+{
+  "name": "completion",
+  "repo": "Syntek-Dev/syntek-base",
+  "path": ".claude/skills/completion/SKILL.md",
+  "github_branch": "main",
+  "category": "productivity",
+  "source": "github.com/Syntek-Dev/syntek-base",
+  "dir_name": "completion",
+  "downloaded_at": "2026-12-14T13:46:31.588889Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "productivity",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for productivity: workflow, task, planning",
+    "score": 3,
+    "runner_up": "documents",
+    "runner_up_score": 2,
+    "signals": [
+      "workflow",
+      "task",
+      "planning"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Syntek-Dev",
+  "source_url": "https://github.com/Syntek-Dev/syntek-base/blob/main/.claude/skills/completion/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Syntek-Dev/syntek-base/blob/main/.claude/skills/completion/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Own <%PROJECT_NAME%>'s PM status vocabulary and record its transitions \u2014 advance a `US###` `**Status:**` line through its lifecycle with a status-history row, tick the sprint's Story Summary, move a `SPRINT-##.md` to Done, and regenerate the boards. Load when a status transition has to be recorded against evidence already in hand, or the meaning of a status is in question. Not judging whether it passed (`qa-tester`), not authoring or numbering the story (`story`), not rebalancing the sprint (`sprint`), and not committing the edited artefacts (`git`)."
+}

@@ -1,0 +1,38 @@
+{
+  "name": "routing-registry",
+  "repo": "abhishekgarg-wiom/wiom-builder-documents",
+  "path": "skills/code-generation/Backend Skills/routing-registry/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/abhishekgarg-wiom/wiom-builder-documents",
+  "dir_name": "routing-registry",
+  "downloaded_at": "2026-12-14T14:17:07.452790Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: devops=2, security=2",
+    "score": 2,
+    "runner_up": "security",
+    "runner_up_score": 2,
+    "signals": [
+      "ci",
+      "cd"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "abhishekgarg-wiom",
+  "source_url": "https://github.com/abhishekgarg-wiom/wiom-builder-documents/blob/main/skills/code-generation/Backend Skills/routing-registry/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/abhishekgarg-wiom/wiom-builder-documents/blob/main/skills/code-generation/Backend Skills/routing-registry/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Implementation reference for the HTTP Routing Registry pattern — how domain events are dispatched to downstream services via HTTP. Covers yml-driven producer and subscription registration (RegistryProperties + RegistryAutoRegistrar), RegistryRoutingClient (fetches routes from registry-service), HttpRoutingPublisher (try-all-then-throw dispatch), required HTTP headers, InboundEventFilter, and subscriber idempotency requirements. Adding a new producer or subscriber requires only a yml change — no Java code change. Use when adding a new event producer, registering a new subscriber, or implementing cross-service HTTP event dispatch.",
+  "content_fingerprint": "6776a819cdbdf25ef5cee11827c1684dffaaeaf988e8f58f2b8ff540775666ad"
+}

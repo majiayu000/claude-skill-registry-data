@@ -1,0 +1,38 @@
+{
+  "name": "backend",
+  "repo": "Syntek-Dev/syntek-base",
+  "path": ".claude/skills/backend/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/Syntek-Dev/syntek-base",
+  "dir_name": "backend-syntek-dev-syntek-base",
+  "downloaded_at": "2026-12-14T13:46:28.991859Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: data=3, design=3",
+    "score": 3,
+    "runner_up": "design",
+    "runner_up_score": 3,
+    "signals": [
+      "data",
+      "database",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Syntek-Dev",
+  "source_url": "https://github.com/Syntek-Dev/syntek-base/blob/main/.claude/skills/backend/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Syntek-Dev/syntek-base/blob/main/.claude/skills/backend/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Build the server side of a <%PROJECT_NAME%> feature \u2014 Django models and migrations, the service layer holding the business logic, and the two adapters over it: Django Ninja endpoints at `/api/` and FastMCP tools at `/mcp/`. Load when a story needs server-side data modelling, query and index work, RLS session context, or an API/tool surface implemented. Not the UI that consumes it (`frontend`), not designing the schema it builds to (`database`), not authoring its tests (`test-writer`), and not root-causing a fault in code already shipped (`bugfix`)."
+}

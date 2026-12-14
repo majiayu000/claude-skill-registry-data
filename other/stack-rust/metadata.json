@@ -1,0 +1,38 @@
+{
+  "name": "stack-rust",
+  "repo": "Syntek-Dev/syntek-base",
+  "path": ".claude/skills/stack-rust/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/Syntek-Dev/syntek-base",
+  "dir_name": "stack-rust",
+  "downloaded_at": "2026-12-14T13:46:31.376100Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=3, productivity=3",
+    "score": 3,
+    "runner_up": "productivity",
+    "runner_up_score": 3,
+    "signals": [
+      "code",
+      "build",
+      "compile"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Syntek-Dev",
+  "source_url": "https://github.com/Syntek-Dev/syntek-base/blob/main/.claude/skills/stack-rust/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Syntek-Dev/syntek-base/blob/main/.claude/skills/stack-rust/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Build and review the Rust surface of <%PROJECT_NAME%> \u2014 PyO3 extension modules, binaries and CLI tools in the Cargo workspace at `code/src/rust/`, built with maturin behind a never-panic FFI boundary, with secret-wiping memory hygiene and a cargo-deny supply-chain gate. Load when native code has to be written or audited \u2014 constant-time comparison, secret-wiping key handling, a hot path Python is too slow for \u2014 when deciding whether work belongs in Rust at all, or when a backend, security or test skill needs Rust conventions without owning them. Not the Django models, services or endpoints that call it (`backend`), not the threat model over it (`security`), and not the desktop app in the same workspace (`stack-slint`). RUST-ONLY \u2014 present only in a project generated with the Rust surface."
+}

@@ -1,0 +1,38 @@
+{
+  "name": "scaffold",
+  "repo": "Syntek-Dev/syntek-base",
+  "path": ".claude/skills/scaffold/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/Syntek-Dev/syntek-base",
+  "dir_name": "scaffold",
+  "downloaded_at": "2026-12-14T13:46:30.019713Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: doc, docs, documentation",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "doc",
+      "docs",
+      "documentation"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Syntek-Dev",
+  "source_url": "https://github.com/Syntek-Dev/syntek-base/blob/main/.claude/skills/scaffold/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Syntek-Dev/syntek-base/blob/main/.claude/skills/scaffold/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Build <%PROJECT_NAME%>'s organisational layer \u2014 the `CONTEXT.md` + `CLAUDE.md` pairs that route Claude to the right context, numbered `NN-name/` workflow folders with their `STEPS.md` and `CHECKLIST.md`, the routing and index surfaces that make them discoverable, and the `GAPS.md` rows for what is left unfinished. Load when a new workflow, documentation directory or layer sub-tree has to exist. Never touches source code. Not the Django app, view or config scaffolding (`setup`), not authoring a guide's substance (`doc-writer`), and not an operator procedure a human executes (`runbook`)."
+}

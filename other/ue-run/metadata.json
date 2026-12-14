@@ -1,0 +1,39 @@
+{
+  "name": "ue-run",
+  "repo": "NVIDIA/skills",
+  "path": "skills/ue-run/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/NVIDIA/skills",
+  "dir_name": "ue-run",
+  "downloaded_at": "2026-12-14T13:12:53.747969Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=3, workflow=3",
+    "score": 3,
+    "runner_up": "workflow",
+    "runner_up_score": 3,
+    "signals": [
+      "bash",
+      "shell",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "NVIDIA",
+  "source_url": "https://github.com/NVIDIA/skills/blob/main/skills/ue-run/SKILL.md",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/NVIDIA/skills/blob/main/skills/ue-run/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Launch and drive Unreal Engine sessions on Windows. Use preflight to resolve projects, maps and binaries and check module and plugin manifests before launch. The prepare command previews required project plugin changes and applies approved changes on request. Other commands open the editor or a standalone game, manage Play In Editor, read or move cameras, capture screenshots, record MP4s, and lock input. The compare command measures SSIM between existing PNGs offline on any supported platform. Live operations require a local Unreal installation. Use the project build workflow for compilation and ue-profile-gpu for GPU profiling.",
+  "content_fingerprint": "a3671dbffee27f96494b64a64476947f06c6bbb63cf26eb5554a7a73e9aec852"
+}

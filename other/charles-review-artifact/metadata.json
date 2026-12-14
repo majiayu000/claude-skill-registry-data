@@ -1,0 +1,38 @@
+{
+  "name": "charles-review-artifact",
+  "repo": "LemonFace0309/charles-skills",
+  "path": "skills/qol/charles-review-artifact/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/LemonFace0309/charles-skills",
+  "dir_name": "charles-review-artifact",
+  "downloaded_at": "2026-12-14T12:50:48.405545Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=3, platform=3",
+    "score": 3,
+    "runner_up": "platform",
+    "runner_up_score": 3,
+    "signals": [
+      "code",
+      "build",
+      "refactor"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "LemonFace0309",
+  "source_url": "https://github.com/LemonFace0309/charles-skills/blob/main/skills/qol/charles-review-artifact/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/LemonFace0309/charles-skills/blob/main/skills/qol/charles-review-artifact/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Builds a review page, published as a Claude artifact, for work an agent did: each change asked for, numbered, shown working in a screen recording or screenshot of the real app or site, marked done, done differently or not done, with decisions on top. Use when someone wants to review the work or see what changed without opening the app. Not a code review; UI finishing goes to charles-polish."
+}

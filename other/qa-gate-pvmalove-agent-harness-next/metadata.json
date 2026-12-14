@@ -1,0 +1,39 @@
+{
+  "name": "qa-gate",
+  "repo": "PVMalove/agent-harness-next",
+  "path": "skills/first-party/engineering/qa-gate/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/PVMalove/agent-harness-next",
+  "dir_name": "qa-gate-pvmalove-agent-harness-next",
+  "downloaded_at": "2026-12-14T13:23:10.743040Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=3, testing=3",
+    "score": 3,
+    "runner_up": "testing",
+    "runner_up_score": 3,
+    "signals": [
+      "bash",
+      "shell",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "PVMalove",
+  "source_url": "https://github.com/PVMalove/agent-harness-next/blob/master/skills/first-party/engineering/qa-gate/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/PVMalove/agent-harness-next/blob/master/skills/first-party/engineering/qa-gate/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Runs the project's full local quality gate (qa_gate_commands in .harness/project.json) and reports pass/fail only. Use before opening a PR or when asked for the full check/test suite; not for one targeted test.",
+  "content_fingerprint": "317b8c34d742eb72bdefb4f7b621558d1cfca1c4bc237a07736124622c80b595"
+}

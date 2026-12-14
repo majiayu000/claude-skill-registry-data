@@ -1,0 +1,38 @@
+{
+  "name": "fix-audit",
+  "repo": "a-pavithraa/springboot-skills-marketplace",
+  "path": "plugins/springboot-architecture/skills/spring-boot-team-harness/assets/project-skills/fix-audit/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/a-pavithraa/springboot-skills-marketplace",
+  "dir_name": "fix-audit",
+  "downloaded_at": "2026-12-14T14:13:42.438508Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build, compile",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build",
+      "compile"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "a-pavithraa",
+  "source_url": "https://github.com/a-pavithraa/springboot-skills-marketplace/blob/main/plugins/springboot-architecture/skills/spring-boot-team-harness/assets/project-skills/fix-audit/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/a-pavithraa/springboot-skills-marketplace/blob/main/plugins/springboot-architecture/skills/spring-boot-team-harness/assets/project-skills/fix-audit/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Fixes causes and work items from a harness assessment (report.json from assess.py), one branch per item, and proves each one fixed by rerunning the assessment. Use when the user pastes a /fix-audit command from the assessment page, names cause ids such as C-3f2a1b0c or work item ids such as W-3f2a1b0c, or asks to burn down the findings an assessment reported."
+}

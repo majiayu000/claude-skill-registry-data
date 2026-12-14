@@ -1,0 +1,38 @@
+{
+  "name": "pm-tool-sync",
+  "repo": "Syntek-Dev/syntek-base",
+  "path": ".claude/skills/pm-tool-sync/SKILL.md",
+  "github_branch": "main",
+  "category": "productivity",
+  "source": "github.com/Syntek-Dev/syntek-base",
+  "dir_name": "pm-tool-sync",
+  "downloaded_at": "2026-12-14T13:46:31.939899Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "productivity",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for productivity: workflow, task, planning",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "workflow",
+      "task",
+      "planning"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Syntek-Dev",
+  "source_url": "https://github.com/Syntek-Dev/syntek-base/blob/main/.claude/skills/pm-tool-sync/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Syntek-Dev/syntek-base/blob/main/.claude/skills/pm-tool-sync/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Configure and maintain how <%PROJECT_NAME%>'s PM artefacts sync to an external project-management tool \u2014 the status and field mapping, the credentials as environment variables, the webhook secret, and the CI sync workflow. Load when the integration has to be set up, repaired, or pointed at a different tool. Integration plumbing only. Not writing the user stories being synced (`story`), not planning or balancing the sprints (`sprint`), not marking either complete (`completion`), and not the branch or PR mechanics the sync reads (`git`)."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "find-peers",
+  "repo": "Luisotee/agent-mesh",
+  "path": "daemon/share/plugins/agent-mesh-root/skills/find-peers/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/Luisotee/agent-mesh",
+  "dir_name": "find-peers",
+  "downloaded_at": "2026-12-14T12:55:58.152462Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: docs, word",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "docs",
+      "word"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Luisotee",
+  "source_url": "https://github.com/Luisotee/agent-mesh/blob/main/daemon/share/plugins/agent-mesh-root/skills/find-peers/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Luisotee/agent-mesh/blob/main/daemon/share/plugins/agent-mesh-root/skills/find-peers/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "agent-mesh (daemon): finds open-source projects that share a repo's core mechanisms, to learn from their code and history: searches GitHub, awesome lists and the web, ranks by mechanism overlap rather than stars, shows you the shortlist, and on your yes registers each as a peer. Use it, typed or not, when the user wants similar projects, competitors or prior art (\"find peer projects\", \"who else solves this\", \"find projects to learn from\"). Not for asking registered peers (`harvest-peers` for a round, `delegate` for one question), or a mesh agent (your task came by a `\ud83d\udcec [mesh]` doorbell)."
+}

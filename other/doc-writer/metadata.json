@@ -1,0 +1,39 @@
+{
+  "name": "doc-writer",
+  "repo": "Syntek-Dev/syntek-base",
+  "path": ".claude/skills/doc-writer/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/Syntek-Dev/syntek-base",
+  "dir_name": "doc-writer",
+  "downloaded_at": "2026-12-14T13:46:31.477553Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: documents=4, writing=4",
+    "score": 4,
+    "runner_up": "writing",
+    "runner_up_score": 4,
+    "signals": [
+      "doc",
+      "docs",
+      "markdown",
+      "documentation"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Syntek-Dev",
+  "source_url": "https://github.com/Syntek-Dev/syntek-base/blob/main/.claude/skills/doc-writer/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Syntek-Dev/syntek-base/blob/main/.claude/skills/doc-writer/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Write and maintain <%PROJECT_NAME%>'s developer documentation \u2014 docstrings and code comments, `CONTEXT.md` + `CLAUDE.md` pairs, the reference guides under `code/docs/`, workflow files, and README sections. Load when code has to be documented, a directory's context refreshed after files moved, or a developer guide authored. Not the guides a human executes to run the system (`runbook`), not end-user help for the product (`support-articles`), not generating the documentation shell itself (`scaffold`), and not a legal or compliance document (`legal-documents`, `msp-scp-documents`)."
+}

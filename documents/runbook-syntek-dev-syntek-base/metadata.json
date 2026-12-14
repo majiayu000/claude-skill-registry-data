@@ -1,0 +1,39 @@
+{
+  "name": "runbook",
+  "repo": "Syntek-Dev/syntek-base",
+  "path": ".claude/skills/runbook/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/Syntek-Dev/syntek-base",
+  "dir_name": "runbook-syntek-dev-syntek-base",
+  "downloaded_at": "2026-12-14T13:46:28.884298Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for documents: doc, docs, markdown, documentation",
+    "score": 4,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "doc",
+      "docs",
+      "markdown",
+      "documentation"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Syntek-Dev",
+  "source_url": "https://github.com/Syntek-Dev/syntek-base/blob/main/.claude/skills/runbook/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Syntek-Dev/syntek-base/blob/main/.claude/skills/runbook/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Write or restructure operator documentation for <%PROJECT_NAME%> \u2014 the guides in `how-to/docs/` and `how-to/src/` that tell a human how to run this system: environment setup, Docker, the dev scripts, database operations, quality gates, deploys and server runbooks, plus the `how-to/workflows/` procedures themselves. Load when authoring or restructuring anything under `how-to/`, or when any request asks for a procedure a person will follow start to finish. Not how to write the project's code, and not end-user help for the product \u2014 different audiences, different registers."
+}

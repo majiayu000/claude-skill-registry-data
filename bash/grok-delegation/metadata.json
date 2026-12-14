@@ -1,0 +1,39 @@
+{
+  "name": "grok-delegation",
+  "repo": "NickCrew/Claude-Cortex",
+  "path": "skills/grok-delegation/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/NickCrew/Claude-Cortex",
+  "dir_name": "grok-delegation",
+  "downloaded_at": "2026-12-14T13:16:05.935755Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for bash: bash, shell, script, cli",
+    "score": 4,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "shell",
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "NickCrew",
+  "source_url": "https://github.com/NickCrew/Claude-Cortex/blob/main/skills/grok-delegation/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/NickCrew/Claude-Cortex/blob/main/skills/grok-delegation/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Orchestrate one or more Grok CLI workers for delegated implementation in isolated git worktrees, then independently verify, review, remediate, and integrate their changes. Inverts agent-loops so Grok workers implement while the current agent owns decomposition, evidence checks, review, integration, and commits. Covers disjoint multi-worker dispatch, anti-hallucination evidence contracts, enforced path and git boundaries, fresh verification commands, session-resumed remediation, and the three-cycle circuit breaker. Use when handing scoped code changes to Grok instead of writing them in the current session."
+}

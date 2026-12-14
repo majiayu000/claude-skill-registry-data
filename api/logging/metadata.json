@@ -1,0 +1,38 @@
+{
+  "name": "logging",
+  "repo": "Syntek-Dev/syntek-base",
+  "path": ".claude/skills/logging/SKILL.md",
+  "github_branch": "main",
+  "category": "api",
+  "source": "github.com/Syntek-Dev/syntek-base",
+  "dir_name": "logging",
+  "downloaded_at": "2026-12-14T13:46:29.501999Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "api",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for api: api, sdk, endpoint",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "api",
+      "sdk",
+      "endpoint"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Syntek-Dev",
+  "source_url": "https://github.com/Syntek-Dev/syntek-base/blob/main/.claude/skills/logging/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Syntek-Dev/syntek-base/blob/main/.claude/skills/logging/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Instrument <%PROJECT_NAME%> with structured logging and observability \u2014 Django `LOGGING` config and module loggers, error tracking, log aggregation and metrics, and closing off sensitive-data leakage into any of them. Load when log instrumentation has to be added, a channel configured, or a leak stopped. Not root-causing a fault from the logs once they exist (`bugfix`), not ruling on whether a field is sensitive (`security`), not testing log behaviour (`test-writer`), and not wiring collector endpoints into a pipeline (`cicd`)."
+}

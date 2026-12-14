@@ -1,0 +1,39 @@
+{
+  "name": "wiom-progress-indicator",
+  "repo": "abhishekgarg-wiom/solution-to-design-agent",
+  "path": "csp-design-builder/02-implementation-design-agent/skills/wiom-design-system/skills/components/wiom-progress-indicator/SKILL.md",
+  "github_branch": "main",
+  "category": "design",
+  "source": "github.com/abhishekgarg-wiom/solution-to-design-agent",
+  "dir_name": "wiom-progress-indicator-abhishekgarg-wiom-solution-to-design-a",
+  "downloaded_at": "2026-12-14T14:16:55.774541Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "design",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for design: design, component, figma",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "design",
+      "component",
+      "figma"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "abhishekgarg-wiom",
+  "source_url": "https://github.com/abhishekgarg-wiom/solution-to-design-agent/blob/main/csp-design-builder/02-implementation-design-agent/skills/wiom-design-system/skills/components/wiom-progress-indicator/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/abhishekgarg-wiom/solution-to-design-agent/blob/main/csp-design-builder/02-implementation-design-agent/skills/wiom-design-system/skills/components/wiom-progress-indicator/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Wiom Progress Indicator — the determinate-progress family for the Wiom apps. 4 component sets · 29 ship variants total: `Linear` (plain bar · 6 = 2 sizes × 3 states) · `Completion` (rich completion meter with title + status pill + value · 4 state variants) · `Milestones` (named-stage bar · 14 = 4 stage counts (2/3/4/5) × current stage 1..N + Has Labels boolean) · `Circular` (donut, sm 24 dp / lg 48 dp, no centre label · 5 progress variants). All reversed semantics — more = better, greener — since Wiom is an unlimited-data ISP and never renders a \"usage meter\". State colour ladder: < 35 % `bg.info` (purple) → 35–80 % `bg.brand` (pink) → > 80 % `bg.positive` (green). Reference for generating Jetpack Compose code with `WiomProgressLinear` / `WiomProgressCompletion` / `WiomProgressMilestones` / `WiomProgressCircular` and for instancing the Figma component sets via MCP. Use this skill EVERY TIME you place a determinate progress bar, completion meter, installation tracker, KYC / onboarding / profile completion card, delivery tracker, or any Figma frame involving forward motion toward a known target. Trigger on: progress, progress indicator, progress bar, completion meter, milestone, tracker, installation progress, KYC progress, profile completion, onboarding progress, circular progress, donut progress, instance of 2814:14 / 2815:38 / 3108:496 / 3109:110. Pairs with wiom-design-foundations (tokens), wiom-loader (sibling skill — `Loader/Linear` Indeterminate is for short waits with no progress signal; `Loader/Brand` Overlay for blocking critical ops), wiom-list-item (host for completion cards), wiom-bottomsheet (outcome surface when progress completes), and wiom-compose-layout-rules (Modifier discipline).",
+  "content_fingerprint": "81dd38614ec0bd11b9af236bc0b7859fbb1a494745b6e40cb83237d6dcb01896"
+}

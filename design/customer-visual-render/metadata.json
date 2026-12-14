@@ -1,0 +1,39 @@
+{
+  "name": "customer-visual-render",
+  "repo": "abhishekgarg-wiom/solution-to-design-agent",
+  "path": "customer-design-builder/02-implementation-design-agent/skills/customer-visual-render/SKILL.md",
+  "github_branch": "main",
+  "category": "design",
+  "source": "github.com/abhishekgarg-wiom/solution-to-design-agent",
+  "dir_name": "customer-visual-render",
+  "downloaded_at": "2026-12-14T14:16:50.560245Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "design",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for design: design, component, figma",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "design",
+      "component",
+      "figma"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "abhishekgarg-wiom",
+  "source_url": "https://github.com/abhishekgarg-wiom/solution-to-design-agent/blob/main/customer-design-builder/02-implementation-design-agent/skills/customer-visual-render/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/abhishekgarg-wiom/solution-to-design-agent/blob/main/customer-design-builder/02-implementation-design-agent/skills/customer-visual-render/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "The SHOW-THE-DESIGN lane of the Wiom Customer Design Builder V1.0, applied in-flow by the customer-implementation-design-agent operator (the session applying it holds the lane's pen; there is no customer-visual-render agent). Renders the specified screens and chat states as HTML review visuals — I6 structure pass (intent chips) and I8 final pass (OUTPUT.md strings): flow board, a chat-thread board per chat lifecycle state, one 360x720 frame per screen-state, VISUAL_RENDER_LOG.md. Render only; not Figma, not code. Use at I6/I8 or when asked to render a run's screens or chat states.",
+  "content_fingerprint": "b24a0faf3729328b3e9468875cb78c4fb2998bb53592ee89975ee4e253c2556e"
+}

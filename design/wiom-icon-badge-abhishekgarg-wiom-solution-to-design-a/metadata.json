@@ -1,0 +1,39 @@
+{
+  "name": "wiom-icon-badge",
+  "repo": "abhishekgarg-wiom/solution-to-design-agent",
+  "path": "csp-design-builder/02-implementation-design-agent/skills/wiom-design-system/skills/components/wiom-icon-badge/SKILL.md",
+  "github_branch": "main",
+  "category": "design",
+  "source": "github.com/abhishekgarg-wiom/solution-to-design-agent",
+  "dir_name": "wiom-icon-badge-abhishekgarg-wiom-solution-to-design-a",
+  "downloaded_at": "2026-12-14T14:16:54.479704Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "design",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for design: design, component, figma",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "design",
+      "component",
+      "figma"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "abhishekgarg-wiom",
+  "source_url": "https://github.com/abhishekgarg-wiom/solution-to-design-agent/blob/main/csp-design-builder/02-implementation-design-agent/skills/wiom-design-system/skills/components/wiom-icon-badge/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/abhishekgarg-wiom/solution-to-design-agent/blob/main/csp-design-builder/02-implementation-design-agent/skills/wiom-design-system/skills/components/wiom-icon-badge/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Wiom Icon Badge (`icon_with_bg`) — a single glyph inside a filled, always-circular container. 1 component · 3 sizes (Sm 24 / Md 48 / Lg 96 dp) · 6 tones (Neutral · Brand · Positive · Warning · Critical · Info) → 18 effective combinations. Figma ships only the Neutral tone; the other 5 tones are synthesised from foundations bg.*.subtle + icon.* token pairs. Display-only — never a tap target on its own (the parent row / card / CTA owns the tap). Distinct from `wiom-badge` (count / dot / label chip). Reference for generating Jetpack Compose code with `WiomIconBadge` and for instancing the Figma component (frame `3063:10031`) via MCP. Use this skill EVERY TIME you render a glyph inside a coloured circular background — list-row leading affordance, empty- state hero, settings entry, status summary, inline information hit. Trigger on: icon-with-bg, icon container, settings icon, list leading icon, status icon bubble, empty-state icon, or any Compose call that wraps an Icon inside a Box with a circular background. Pairs with wiom-design-foundations (tokens), wiom-list-item (primary host), wiom-dialog (Alert type header), and wiom-compose-layout-rules (Modifier discipline).",
+  "content_fingerprint": "3f84ede0b2f8f77701bb522c595649d5a1a4f7a4cc60a8ec19c9e7bbb7bab196"
+}

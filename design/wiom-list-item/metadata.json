@@ -1,0 +1,39 @@
+{
+  "name": "wiom-list-item",
+  "repo": "abhishekgarg-wiom/solution-to-design-agent",
+  "path": "csp-design-builder/90-later-versions/on-hold/skills/wiom-ds-design-lens/skills/components/wiom-list-item/SKILL.md",
+  "github_branch": "main",
+  "category": "design",
+  "source": "github.com/abhishekgarg-wiom/solution-to-design-agent",
+  "dir_name": "wiom-list-item",
+  "downloaded_at": "2026-12-14T14:16:52.401259Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "design",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for design: design, component, figma",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "design",
+      "component",
+      "figma"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "abhishekgarg-wiom",
+  "source_url": "https://github.com/abhishekgarg-wiom/solution-to-design-agent/blob/main/csp-design-builder/90-later-versions/on-hold/skills/wiom-ds-design-lens/skills/components/wiom-list-item/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/abhishekgarg-wiom/solution-to-design-agent/blob/main/csp-design-builder/90-later-versions/on-hold/skills/wiom-ds-design-lens/skills/components/wiom-list-item/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Wiom List Item — the unified row component for every list pattern in the Wiom apps: navigation, settings, selection (multi / single), toggle, and information rows. 1 component · 5 types (Default · icon with bg · Checkbox · Radio · Switch) × 2 states (Default · Disabled) = **10 ship variants**, plus 5 booleans (Pressed, Selected, Has Leading, Has Trailing Icon, Has Secondary, Has Trailing Meta) and 3 text props (Primary, Secondary, Trailing Meta). Hosts `wiom-icon-badge` (icon-with-bg type), `wiom-selection- controls` (Checkbox / Radio / Switch types). Reference for generating Jetpack Compose code with `WiomListItem` and its 4 type- specific helpers, and for instancing the Figma component (set `1655:487`) via MCP. Use this skill EVERY TIME you place a list row, settings entry, multi-select / single-select picker row, toggle row, contact / profile row, or information row in the Wiom Partner or Customer Android app, or when assembling Figma frames with stacked rows. Trigger on: list item, list row, settings list, selection list, toggle list, list cell, navigation row, picker row, contact row, instance of 1655:487. Pairs with wiom-design-foundations (tokens), wiom-icon-badge (icon-with-bg leading), wiom-selection- controls (Checkbox / Radio / Switch leading or trailing), wiom-cta (don't put a CTA in a row — route via row tap), and wiom-compose- layout-rules (Modifier discipline).",
+  "content_fingerprint": "be50a197e796c8776cd613f8188e04627b6a56c79c07cc60fdeb1172ba889def"
+}

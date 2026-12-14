@@ -1,0 +1,38 @@
+{
+  "name": "mira-survey",
+  "repo": "aislansf/unifor-aprendizado-maquina-especializacao-seguranca-cibernetica-devops",
+  "path": ".agents/skills/mira-survey/SKILL.md",
+  "github_branch": "main",
+  "category": "data",
+  "source": "github.com/aislansf/unifor-aprendizado-maquina-especializacao-seguranca-cibernetica-devops",
+  "dir_name": "mira-survey-aislansf-unifor-aprendizado-m",
+  "downloaded_at": "2026-12-14T14:27:20.077070Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "data",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for data: data, visualization",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "data",
+      "visualization"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "aislansf",
+  "source_url": "https://github.com/aislansf/unifor-aprendizado-maquina-especializacao-seguranca-cibernetica-devops/blob/main/.agents/skills/mira-survey/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/aislansf/unifor-aprendizado-maquina-especializacao-seguranca-cibernetica-devops/blob/main/.agents/skills/mira-survey/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Cria um slide de ENQUETE AO VIVO: a plateia escaneia um QR-code, vota num Google Forms, e o resultado se atualiza em TEMPO REAL no slide (donut 3D girando ou barras). Recebe dois links — o de votação (vira o QR gerado local) e o da planilha de respostas (o slide lê a contagem via endpoint gviz/JSONP). Use SEMPRE que o usuário disser /mira-survey, enquete, enquete ao vivo, votação em tempo real, poll, resultado ao vivo no slide, QR de enquete, a plateia vota e o slide atualiza, tipo Mentimeter, tipo Slido, ou pedir um slide que mostra votação em tempo real. Para um QR sem votação use /mira-qrcode; para um gráfico estático use /mira-chart.",
+  "content_fingerprint": "7a2bb3a5fa93c71ccd728e0d1580ee7ba8225689f846644b7fbceb5a59de2c27"
+}

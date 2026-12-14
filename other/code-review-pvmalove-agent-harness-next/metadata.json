@@ -1,0 +1,38 @@
+{
+  "name": "code-review",
+  "repo": "PVMalove/agent-harness-next",
+  "path": "skills/first-party/engineering/code-review/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/PVMalove/agent-harness-next",
+  "dir_name": "code-review-pvmalove-agent-harness-next",
+  "downloaded_at": "2026-12-14T13:23:12.829588Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: agent=2, workflow=2",
+    "score": 2,
+    "runner_up": "workflow",
+    "runner_up_score": 2,
+    "signals": [
+      "agent",
+      "sub-agent"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "PVMalove",
+  "source_url": "https://github.com/PVMalove/agent-harness-next/blob/master/skills/first-party/engineering/code-review/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/PVMalove/agent-harness-next/blob/master/skills/first-party/engineering/code-review/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Reviews the changes since a fixed point (commit, branch, tag, or a PR's target) against this repo's coding standards and the originating issue's acceptance criteria, in two parallel sub-agents. Use when asked to review a branch, a PR, or work in progress; reports findings only, never edits code (use /qa-gate for checks).",
+  "content_fingerprint": "dc33ddfa12cbfbdf7f58598bfe34894df12f883a6484f63e02e9c3a952de120a"
+}

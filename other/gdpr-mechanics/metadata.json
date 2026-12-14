@@ -1,0 +1,38 @@
+{
+  "name": "gdpr-mechanics",
+  "repo": "Syntek-Dev/syntek-base",
+  "path": ".claude/skills/gdpr-mechanics/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/Syntek-Dev/syntek-base",
+  "dir_name": "gdpr-mechanics",
+  "downloaded_at": "2026-12-14T13:46:32.702326Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: data=3, security=3",
+    "score": 3,
+    "runner_up": "security",
+    "runner_up_score": 3,
+    "signals": [
+      "data",
+      "analytics",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Syntek-Dev",
+  "source_url": "https://github.com/Syntek-Dev/syntek-base/blob/main/.claude/skills/gdpr-mechanics/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Syntek-Dev/syntek-base/blob/main/.claude/skills/gdpr-mechanics/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Build UK GDPR into <%PROJECT_NAME%>'s stack \u2014 PII classified and encrypted at rest, consent records, the DSAR export endpoint, right-to-erasure as soft-delete then anonymise, retention windows as configuration, and the audit trail that proves all of it. Load when a feature touches personal data. Mechanics only: it never gives legal advice, drafts a policy (`legal-documents`), or sets a retention period or lawful basis \u2014 those are business and legal decisions it surfaces. Not the access-control audit over what it builds (`security`), and not the file generation a DSAR export uses (`export`)."
+}

@@ -1,0 +1,38 @@
+{
+  "name": "wiom-rca-lint",
+  "repo": "abhishekgarg-wiom/wiom-builder-documents",
+  "path": "skills/product/wiom-agents/wiom-rca-lint/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/abhishekgarg-wiom/wiom-builder-documents",
+  "dir_name": "wiom-rca-lint",
+  "downloaded_at": "2026-12-14T14:17:01.167985Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: context-management=2, quality=2",
+    "score": 2,
+    "runner_up": "quality",
+    "runner_up_score": 2,
+    "signals": [
+      "context",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "abhishekgarg-wiom",
+  "source_url": "https://github.com/abhishekgarg-wiom/wiom-builder-documents/blob/main/skills/product/wiom-agents/wiom-rca-lint/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/abhishekgarg-wiom/wiom-builder-documents/blob/main/skills/product/wiom-agents/wiom-rca-lint/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Independent review of a Wiom RCA report. Checks customer framing, measurement validity, inference strength, and fitness for the next decision. Runs in a forked context so it cannot inherit the analysis it is reviewing. Produces rca_lint_report.md.",
+  "content_fingerprint": "5dade294937defa65fd853f75ba3855df499d167a975d0c9f46412d0f39ad433"
+}

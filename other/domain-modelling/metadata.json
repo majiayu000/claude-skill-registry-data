@@ -1,0 +1,38 @@
+{
+  "name": "domain-modelling",
+  "repo": "Syntek-Dev/syntek-base",
+  "path": ".claude/skills/domain-modelling/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/Syntek-Dev/syntek-base",
+  "dir_name": "domain-modelling",
+  "downloaded_at": "2026-12-14T13:46:33.645038Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=3, documents=3",
+    "score": 3,
+    "runner_up": "documents",
+    "runner_up_score": 3,
+    "signals": [
+      "code",
+      "build",
+      "refactor"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Syntek-Dev",
+  "source_url": "https://github.com/Syntek-Dev/syntek-base/blob/main/.claude/skills/domain-modelling/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Syntek-Dev/syntek-base/blob/main/.claude/skills/domain-modelling/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Keep the project's domain model current as design decisions crystallise \u2014 the names for good seams live in the layered CONTEXT.md files and the ADRs, and this is the discipline for adding a term, sharpening a fuzzy one, and recording a load-bearing decision so future reviews don't re-litigate it. Load when naming a new module/concept during architecture, refactor, or review, or when the `codebase-design` / `improve-codebase-architecture` skills need a name recorded. Cited by the doc-writer, planner, and database skills. Deeper guidance: `code/docs/data-structures/DOMAIN-MODELLING.md`."
+}

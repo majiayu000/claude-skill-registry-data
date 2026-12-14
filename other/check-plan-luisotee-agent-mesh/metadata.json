@@ -1,0 +1,37 @@
+{
+  "name": "check-plan",
+  "repo": "Luisotee/agent-mesh",
+  "path": "daemon/share/skills/check-plan/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/Luisotee/agent-mesh",
+  "dir_name": "check-plan-luisotee-agent-mesh",
+  "downloaded_at": "2026-12-14T12:55:56.736302Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: context-management=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "context",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Luisotee",
+  "source_url": "https://github.com/Luisotee/agent-mesh/blob/main/daemon/share/skills/check-plan/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Luisotee/agent-mesh/blob/main/daemon/share/skills/check-plan/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Checks a plan you wrote against the code before you send it or act on it: verifies its load-bearing claims, finds the strongest objection, gives a verdict (GO / FIX / RETHINK) and fixes the plan. Use it as a mesh worker before you first send a plan and after a substantive revision, and whenever the user asks you to check, stress-test, question or grill your own plan. Edits only the plan. Not for reviewing someone else's plan or a PR."
+}

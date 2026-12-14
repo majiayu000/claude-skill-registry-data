@@ -1,0 +1,38 @@
+{
+  "name": "stack-wagtail",
+  "repo": "Syntek-Dev/syntek-base",
+  "path": ".claude/skills/stack-wagtail/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/Syntek-Dev/syntek-base",
+  "dir_name": "stack-wagtail",
+  "downloaded_at": "2026-12-14T13:46:32.486187Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: data=3, design=3",
+    "score": 3,
+    "runner_up": "design",
+    "runner_up_score": 3,
+    "signals": [
+      "data",
+      "database",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Syntek-Dev",
+  "source_url": "https://github.com/Syntek-Dev/syntek-base/blob/main/.claude/skills/stack-wagtail/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Syntek-Dev/syntek-base/blob/main/.claude/skills/stack-wagtail/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Wagtail CMS idioms for <%PROJECT_NAME%> \u2014 the content management surface running inside the Django deployable: page models and the page tree, StreamField blocks, the native Willow rendition pipeline on Cloudinary storage, the editor admin as a second authentication surface, and the audit and personal-data debt a CMS arrives with. Load this when writing or reviewing a Page subclass, a StreamField block, a Wagtail hook or the CMS admin wiring, or when a backend, frontend, database or security skill needs the canonical Wagtail idioms."
+}

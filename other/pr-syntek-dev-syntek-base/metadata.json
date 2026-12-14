@@ -1,0 +1,37 @@
+{
+  "name": "pr",
+  "repo": "Syntek-Dev/syntek-base",
+  "path": ".claude/skills/pr/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/Syntek-Dev/syntek-base",
+  "dir_name": "pr-syntek-dev-syntek-base",
+  "downloaded_at": "2026-12-14T13:46:27.271141Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, documents=2",
+    "score": 2,
+    "runner_up": "documents",
+    "runner_up_score": 2,
+    "signals": [
+      "dev",
+      "code"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Syntek-Dev",
+  "source_url": "https://github.com/Syntek-Dev/syntek-base/blob/main/.claude/skills/pr/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Syntek-Dev/syntek-base/blob/main/.claude/skills/pr/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Raise a pull request for <%PROJECT_NAME%> and take it through the branch chain \u2014 the final QA and review passes, the PR body with its `US###` reference and test plan, the documentation hard gate, and the worktree exit. Load when a finished story branch is ready to propose, or when an open PR needs promoting. Not the individual git commands behind it (`git`), not the content review it dispatches (`code-reviewer`), and not the version bump and deploy that follow a merge (`release`)."
+}

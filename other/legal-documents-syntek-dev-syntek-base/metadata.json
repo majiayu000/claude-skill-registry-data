@@ -1,0 +1,37 @@
+{
+  "name": "legal-documents",
+  "repo": "Syntek-Dev/syntek-base",
+  "path": ".claude/skills/legal-documents/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/Syntek-Dev/syntek-base",
+  "dir_name": "legal-documents-syntek-dev-syntek-base",
+  "downloaded_at": "2026-12-14T13:46:33.076674Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: documents=2, productivity=2",
+    "score": 2,
+    "runner_up": "productivity",
+    "runner_up_score": 2,
+    "signals": [
+      "docs",
+      "word"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Syntek-Dev",
+  "source_url": "https://github.com/Syntek-Dev/syntek-base/blob/main/.claude/skills/legal-documents/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Syntek-Dev/syntek-base/blob/main/.claude/skills/legal-documents/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Draft a legal document under English law for <%PROJECT_NAME%> \u2014 a service or consultancy contract, an NDA, Terms & Conditions, a Privacy Policy, a UK GDPR Article 13/14 data subject notice, or an Article 28 Data Processing Agreement. Carries the required sections per type, clause formatting, jurisdiction rules, the mandatory professional-review disclaimer, and the pre-delivery checklist. Load when a document governs a relationship with a person outside the business \u2014 a customer, a supplier, a data subject, a controller. Not an internal security or compliance policy governing staff and systems, which is `msp-scp-documents`."
+}

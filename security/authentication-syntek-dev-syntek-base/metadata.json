@@ -1,0 +1,39 @@
+{
+  "name": "authentication",
+  "repo": "Syntek-Dev/syntek-base",
+  "path": ".claude/skills/authentication/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/Syntek-Dev/syntek-base",
+  "dir_name": "authentication-syntek-dev-syntek-base",
+  "downloaded_at": "2026-12-14T13:46:32.816645Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: security, auth, crypto, audit",
+    "score": 4,
+    "runner_up": "development",
+    "runner_up_score": 3,
+    "signals": [
+      "security",
+      "auth",
+      "crypto",
+      "audit"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Syntek-Dev",
+  "source_url": "https://github.com/Syntek-Dev/syntek-base/blob/main/.claude/skills/authentication/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Syntek-Dev/syntek-base/blob/main/.claude/skills/authentication/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Build <%PROJECT_NAME%>'s credential and session layer \u2014 password validation, MFA with TOTP and backup codes, session and token issuance and invalidation, brute-force lockout, and secure password reset, on Django's own auth framework. Load when a story needs login, registration, credential handling, or session plumbing. Not auditing the surface once it is built (`security`), not the login screens over it (`frontend`), not lawful basis or retention for auth PII (`gdpr-mechanics`), and not the delivery of a reset or MFA email (`notifications`)."
+}

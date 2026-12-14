@@ -1,0 +1,38 @@
+{
+  "name": "codebase-design",
+  "repo": "Syntek-Dev/syntek-base",
+  "path": ".claude/skills/codebase-design/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/Syntek-Dev/syntek-base",
+  "dir_name": "codebase-design-syntek-dev-syntek-base",
+  "downloaded_at": "2026-12-14T13:46:33.547299Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=3, documents=3",
+    "score": 3,
+    "runner_up": "documents",
+    "runner_up_score": 3,
+    "signals": [
+      "code",
+      "framework",
+      "refactor"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Syntek-Dev",
+  "source_url": "https://github.com/Syntek-Dev/syntek-base/blob/main/.claude/skills/codebase-design/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Syntek-Dev/syntek-base/blob/main/.claude/skills/codebase-design/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "The shared architecture vocabulary and design principles for <%PROJECT_NAME%> \u2014 module, interface, implementation, depth, seam, adapter, leverage, locality, and the rules that go with them (the deletion test, \"the interface is the test surface\", \"one adapter is a hypothetical seam, two are real\", design it twice). Load when reasoning about module depth during architecture, refactor, or review \u2014 or when the `improve-codebase-architecture` skill needs the vocabulary or its design-it-twice parallel sub-agent pattern. Cited by the refactor, review, planner, and code-reviewer skills. The canonical write-up is `code/docs/architecture/SERVICE-AND-MIDDLEWARE.md`."
+}

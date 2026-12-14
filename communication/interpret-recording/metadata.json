@@ -1,0 +1,37 @@
+{
+  "name": "interpret-recording",
+  "repo": "Luisotee/agent-mesh",
+  "path": "daemon/share/skills/interpret-recording/SKILL.md",
+  "github_branch": "main",
+  "category": "communication",
+  "source": "github.com/Luisotee/agent-mesh",
+  "dir_name": "interpret-recording",
+  "downloaded_at": "2026-12-14T12:55:57.528813Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "communication",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for communication: email, chat",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "email",
+      "chat"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Luisotee",
+  "source_url": "https://github.com/Luisotee/agent-mesh/blob/main/daemon/share/skills/interpret-recording/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Luisotee/agent-mesh/blob/main/daemon/share/skills/interpret-recording/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Interprets a recording's transcript (a meeting, an interview, a call, a note to self) that the user recorded with the Record button: says where you were opened and what kind of recording it is, summarises it, lists decisions and tasks, gives feedback on an interview, and delivers the results where the user's own guidance says. Use it when your first prompt says \"Interpret this recording\" and names a transcript file. Not for transcribing audio (the host already did)."
+}

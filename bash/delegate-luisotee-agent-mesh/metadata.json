@@ -1,0 +1,38 @@
+{
+  "name": "delegate",
+  "repo": "Luisotee/agent-mesh",
+  "path": "daemon/share/plugins/agent-mesh-root/skills/delegate/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/Luisotee/agent-mesh",
+  "dir_name": "delegate-luisotee-agent-mesh",
+  "downloaded_at": "2026-12-14T12:55:57.957567Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, shell, cli",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "shell",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Luisotee",
+  "source_url": "https://github.com/Luisotee/agent-mesh/blob/main/daemon/share/plugins/agent-mesh-root/skills/delegate/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Luisotee/agent-mesh/blob/main/daemon/share/plugins/agent-mesh-root/skills/delegate/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "agent-mesh (daemon): hands work to agents, supervised by a root agent the daemon runs: each repo's part of a change, a task list, or a question about another repo; large tasks get their plan reviewed first, each PR gets self-review and outside reviewers, and every agent's model and effort is a tier the root picks per task. Use it, typed or not, when the user wants work or a question handed to agents, in this repo or others (\"have Claude do it\", \"delegate this\", \"ask the shop-api agent\"), or when you judge workers would do it better (several repos, a task list, parallel work, a long job you would otherwise do inline). The root picks each worker's CLI (Claude, agy and OpenCode included) by the work, and a request that names one sets it. Not for a PR review the user asks for on its own (`delegate-review`), or for a mesh agent (your task came by a `\ud83d\udcec [mesh]` doorbell)."
+}
