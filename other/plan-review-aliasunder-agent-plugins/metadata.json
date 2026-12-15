@@ -1,0 +1,37 @@
+{
+  "name": "plan-review",
+  "repo": "aliasunder/agent-plugins",
+  "path": "plugins/plan-check/skills/plan-review/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/aliasunder/agent-plugins",
+  "dir_name": "plan-review-aliasunder-agent-plugins",
+  "downloaded_at": "2026-12-15T18:51:46.916873Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, planning=2",
+    "score": 2,
+    "runner_up": "planning",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "aliasunder",
+  "source_url": "https://github.com/aliasunder/agent-plugins/blob/main/plugins/plan-check/skills/plan-review/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/aliasunder/agent-plugins/blob/main/plugins/plan-check/skills/plan-review/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Adversarial critique of an implementation plan BEFORE any code exists \u2014 premise audit, alternatives comparison, guard/control arithmetic, concurrent-writer analysis, mechanism-cost proportionality, and verification-plan quality. Derived from analysis of real planning failures that survived a full post-implementation review pipeline because review verifies mechanisms, not premises. Use when asked to \"review this plan\", \"critique the plan\", \"plan check\", \"is this plan ready\", \"review the task note before I start\", or before implementing any card that adds behavior, a guard, or spans sessions. NOT for: reviewing implemented code or PRs (use ship-check / pr-review), writing the plan itself (that's fable-mode + Plan agents), or auditing tests (test-audit)."
+}

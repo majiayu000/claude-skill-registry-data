@@ -1,0 +1,39 @@
+{
+  "name": "clean-ocr-formatting",
+  "repo": "esnible/esnible.github.io",
+  "path": ".claude/skills/clean-ocr-formatting/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/esnible/esnible.github.io",
+  "dir_name": "clean-ocr-formatting",
+  "downloaded_at": "2026-12-15T20:12:57.399189Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: pdf, word, markdown",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 1,
+    "signals": [
+      "pdf",
+      "word",
+      "markdown"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "esnible",
+  "source_url": "https://github.com/esnible/esnible.github.io/blob/main/.claude/skills/clean-ocr-formatting/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/esnible/esnible.github.io/blob/main/.claude/skills/clean-ocr-formatting/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Repair four OCR layout artifacts in a `jons/` Markdown file -- per-word asterisks (`*word *` or `**word **`), words split with internal spaces (`Numi smat i c` → `Numismatic`), paragraphs severed mid-sentence by a stray blank line where `pdfmd` read one physical line of the scan as its own block (including the case where the continuation begins with an OCR'd dash that Markdown then renders as a bullet), and the mirror of that -- two blocks of the scan run together into one, so a section head, a signature or a list item renders mid-sentence. Use when an OCR'd file has passages wrapped in per-word emphasis marks, letter-spaced words, a sentence that breaks off mid-clause and resumes in the next paragraph (including across an unclosed bracket), a one-item bullet list that is really the middle of a sentence, or a heading or byline swallowed by the paragraph beside it. Typically followed by the `fix-ocr` skill to clean up remaining single-word OCR errors.",
+  "content_fingerprint": "c4e9abc00248db7e97c52fcca91534f80ef50cf265f61e3017c2b7695162eb05"
+}

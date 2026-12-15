@@ -1,0 +1,39 @@
+{
+  "name": "restore-italics",
+  "repo": "esnible/esnible.github.io",
+  "path": ".claude/skills/restore-italics/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/esnible/esnible.github.io",
+  "dir_name": "restore-italics",
+  "downloaded_at": "2026-12-15T20:12:56.700348Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: pdf, word, markdown",
+    "score": 3,
+    "runner_up": "",
+    "runner_up_score": 0,
+    "signals": [
+      "pdf",
+      "word",
+      "markdown"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "esnible",
+  "source_url": "https://github.com/esnible/esnible.github.io/blob/main/.claude/skills/restore-italics/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/esnible/esnible.github.io/blob/main/.claude/skills/restore-italics/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Restore italic passages -- book and journal titles, foreign terms, the masthead's run-in labels -- that the source PDF's text layer records and the `jons/` Markdown lost, because `pdfmd` re-OCR'd the page image and never saw the fonts. Use when a file's bibliography reads as plain prose, when a title or a transliterated term that is italic in the scan is unmarked in the Markdown, or when checking a file against its PDF for emphasis rather than for spelling, tables or headings.",
+  "content_fingerprint": "229d1428751b16afb3bea0eb2874c7f79a8ed4599ef6aa319df9bc83e8be657d"
+}

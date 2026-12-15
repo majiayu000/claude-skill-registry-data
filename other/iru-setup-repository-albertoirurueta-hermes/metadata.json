@@ -1,0 +1,38 @@
+{
+  "name": "iru-setup-repository",
+  "repo": "albertoirurueta/hermes",
+  "path": ".claude/skills/iru-setup-repository/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/albertoirurueta/hermes",
+  "dir_name": "iru-setup-repository-albertoirurueta-hermes",
+  "downloaded_at": "2026-12-15T18:42:31.059654Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: design=3, development=3",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 3,
+    "signals": [
+      "ui",
+      "frontend",
+      "component"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "albertoirurueta",
+  "source_url": "https://github.com/albertoirurueta/hermes/blob/main/.claude/skills/iru-setup-repository/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/albertoirurueta/hermes/blob/main/.claude/skills/iru-setup-repository/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "/iru-setup-repository [args] is the single front door for bootstrapping any repository in this catalog. It surveys the working directory (running iru-explore first when code exists), detects or asks the project type (JVM, Web and Node, PHP, Python, Mobile and Apple, desktop, command-line tool), asks only the shared cross-cutting questions still needed (CI, Sonar, CI test scope, Pages, accessibility, with public vs private cost notes), then delegates to the matching stack orchestrator via iru-isolated-skill-executor. Announces from-scratch vs update mode; key: value args pre-resolve answers. Use to bootstrap or catch up a repository when you do not know which setup orchestrator applies."
+}

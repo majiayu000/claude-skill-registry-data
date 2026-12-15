@@ -1,0 +1,36 @@
+{
+  "name": "germany-cars",
+  "repo": "carabain-digital/apify-agent-skills",
+  "path": "skills/germany-cars/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/carabain-digital/apify-agent-skills",
+  "dir_name": "germany-cars",
+  "downloaded_at": "2026-12-15T19:26:53.839018Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "top category ai-ml scored 1, below minimum score 2",
+    "score": 1,
+    "runner_up": "api",
+    "runner_up_score": 1,
+    "signals": [
+      "model"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "carabain-digital",
+  "source_url": "https://github.com/carabain-digital/apify-agent-skills/blob/main/skills/germany-cars/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/carabain-digital/apify-agent-skills/blob/main/skills/germany-cars/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Search mobile.de, AutoScout24, Kleinanzeigen and AutoUncle at once for used and new cars in Germany. One search, one dataset: merged, deduplicated across the sites, newest first. Filter by make, model, year, price, mileage, fuel, location. Optional full details and price history. JSON, CSV or Excel. Runs the Apify Actor carabain-digital/germany-cars. Use for tasks like: Used BMW X1 under 30,000 EUR from mobile.de and AutoScout24; Electric cars in Germany with price history."
+}

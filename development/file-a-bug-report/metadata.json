@@ -1,0 +1,37 @@
+{
+  "name": "file-a-bug-report",
+  "repo": "detail-embedding/detail",
+  "path": ".claude/skills/file-a-bug-report/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/detail-embedding/detail",
+  "dir_name": "file-a-bug-report",
+  "downloaded_at": "2026-12-15T19:54:17.886724Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: dev, code",
+    "score": 2,
+    "runner_up": "context-management",
+    "runner_up_score": 1,
+    "signals": [
+      "dev",
+      "code"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "detail-embedding",
+  "source_url": "https://github.com/detail-embedding/detail/blob/main/.claude/skills/file-a-bug-report/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/detail-embedding/detail/blob/main/.claude/skills/file-a-bug-report/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Capture the evidence before it expires, then write a report a fixer who cannot reach the machine can act on. Use when filing a bug report, triaging one from another machine, or when a user describes a failure you cannot reproduce."
+}

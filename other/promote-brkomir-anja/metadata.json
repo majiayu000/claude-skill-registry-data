@@ -1,0 +1,37 @@
+{
+  "name": "promote",
+  "repo": "brkomir/anja",
+  "path": ".claude/skills/promote/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/brkomir/anja",
+  "dir_name": "promote-brkomir-anja",
+  "downloaded_at": "2026-12-15T19:20:32.242077Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, devops=2",
+    "score": 2,
+    "runner_up": "devops",
+    "runner_up_score": 2,
+    "signals": [
+      "dev",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "brkomir",
+  "source_url": "https://github.com/brkomir/anja/blob/main/.claude/skills/promote/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/brkomir/anja/blob/main/.claude/skills/promote/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Promote dev (or a hotfix branch cut from main) to production by pull request \u2014 preconditions (source on GitHub, migrations on production, no open promote), the full local main gate, the PR and its full CI run, the owner's explicit \"merge it\" for the exact head sha (or the owner's advance go bound to that head, merged once its CI conditions all read green), a MERGE commit, then dev brought back in line with main so the next promote is not blocked, and the hand-off to /push's deploy verification, then step 9's post-deploy watch, all-clear and owner-gated rollback (absorbed /deploy 2026-10-02). Use when the owner asks to promote, to ship dev to production, or to merge dev into main; also when asked how deploy-ready the queue is or to arm a launch window. The merge is owner-gated; opening the PR is not."
+}

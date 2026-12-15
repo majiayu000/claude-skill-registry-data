@@ -1,0 +1,39 @@
+{
+  "name": "run-android-tv-app",
+  "repo": "codebend3r/maester",
+  "path": ".claude/skills/run-android-tv-app/SKILL.md",
+  "github_branch": "main",
+  "category": "platform",
+  "source": "github.com/codebend3r/maester",
+  "dir_name": "run-android-tv-app",
+  "downloaded_at": "2026-12-15T19:38:42.935489Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "platform",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for platform: platform, device, adb, android",
+    "score": 4,
+    "runner_up": "development",
+    "runner_up_score": 3,
+    "signals": [
+      "platform",
+      "device",
+      "adb",
+      "android"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "codebend3r",
+  "source_url": "https://github.com/codebend3r/maester/blob/main/.claude/skills/run-android-tv-app/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/codebend3r/maester/blob/main/.claude/skills/run-android-tv-app/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when running raven's device app (`@raven/app`) on Android TV, a real Google TV Streamer or other Android TV over adb, or the `raven_tv` emulator: \"run the app on my Google TV\", \"install raven on the Streamer\", \"sideload the APK\", \"run the Android TV e2e\", \"adb device offline\", \"failed to connect to 127.0.0.1\", \"debug the TV over Ethernet\", \"Wireless debugging will not turn on\", Maestro saying \"0 devices connected\" or \"Device emulator-5554 was requested, but it is not connected\", or the e2e flows stuck on \"Sign in to raven\" instead of Home."
+}

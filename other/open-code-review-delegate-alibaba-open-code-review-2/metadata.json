@@ -1,0 +1,37 @@
+{
+  "name": "open-code-review-delegate",
+  "repo": "alibaba/open-code-review",
+  "path": "plugins/open-code-review/codex/skills/open-code-review-delegate/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/alibaba/open-code-review",
+  "dir_name": "open-code-review-delegate-alibaba-open-code-review-2",
+  "downloaded_at": "2026-12-15T18:51:50.807885Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: api=2, bash=2",
+    "score": 2,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "api",
+      "endpoint"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "alibaba",
+  "source_url": "https://github.com/alibaba/open-code-review/blob/main/plugins/open-code-review/codex/skills/open-code-review-delegate/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/alibaba/open-code-review/blob/main/plugins/open-code-review/codex/skills/open-code-review-delegate/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Review workspace changes, PRs, commits, or branch comparisons with the host agent's model. OCR's CLI selects files and resolves rules; the host reviews them for defects and explains changes that affect users or callers. Use when the user has no separate API key for OCR or wants to reuse their coding-agent subscription or model setup. For OCR's full native pipeline with its own model provider, choose open-code-review instead."
+}

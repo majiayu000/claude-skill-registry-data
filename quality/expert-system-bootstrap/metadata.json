@@ -1,0 +1,38 @@
+{
+  "name": "expert-system-bootstrap",
+  "repo": "brkomir/anja",
+  "path": ".claude/skills/expert-system-bootstrap/SKILL.md",
+  "github_branch": "main",
+  "category": "quality",
+  "source": "github.com/brkomir/anja",
+  "dir_name": "expert-system-bootstrap",
+  "downloaded_at": "2026-12-15T19:20:43.455941Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "quality",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for quality: quality, review, validate",
+    "score": 3,
+    "runner_up": "context-management",
+    "runner_up_score": 2,
+    "signals": [
+      "quality",
+      "review",
+      "validate"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "brkomir",
+  "source_url": "https://github.com/brkomir/anja/blob/main/.claude/skills/expert-system-bootstrap/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/brkomir/anja/blob/main/.claude/skills/expert-system-bootstrap/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "The front door for a new project on this expert system: from a repository path and a specification (an md or pdf file, a folder, or pasted text) it runs a lean panel that validates the specification, challenges its technical assumptions and sizes the expert lineup, waits for the owner's OK, then copies Anja into that repository, writes the product context file and each expert in today's shape, and hands over to the new repository's first panel. Use when the owner briefs a new project or asks to set the expert system up in a fresh codebase. Owner-invoked; never on this repository."
+}

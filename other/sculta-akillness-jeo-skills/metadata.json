@@ -1,0 +1,38 @@
+{
+  "name": "sculta",
+  "repo": "akillness/jeo-skills",
+  "path": ".agent-skills/sculta/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/akillness/jeo-skills",
+  "dir_name": "sculta-akillness-jeo-skills",
+  "downloaded_at": "2026-12-15T18:41:32.226685Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=3, quality=3",
+    "score": 3,
+    "runner_up": "quality",
+    "runner_up_score": 3,
+    "signals": [
+      "bash",
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "akillness",
+  "source_url": "https://github.com/akillness/jeo-skills/blob/main/.agent-skills/sculta/SKILL.md",
+  "license": "GPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/akillness/jeo-skills/blob/main/.agent-skills/sculta/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Operate wrong-nebula/sculta, a ~1.7 MB native / ~0.8 MB WASM pure-Rust headless 3D polyhedral and B-rep CAD modeling engine, CLI (sculta / sculta-3d), and 4-tool MCP server (sculta-mcp: eval, inspect, tx, export) built for AI agents. Use when generating watertight 3D meshes via declarative Sculta-Pipe scripts with semantic selectors, running manifold CSG booleans, exporting GLB/STEP/3MF/STL/OBJ, rendering zero-GPU 4-view studio PNGs or SVG blueprints (sculta draw), or linting assembly contacts (sculta lint) without desktop Blender. Do not use when driving a live Blender GUI/Cycles/Eevee session (route to rust-blender-mcp or blender-mcp). Triggers on: sculta, sculta-3d, sculta-mcp, Sculta-Pipe, headless rust blender, pure rust 3d cad mcp, step glb 3mf export."
+}

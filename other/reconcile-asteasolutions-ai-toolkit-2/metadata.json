@@ -1,0 +1,37 @@
+{
+  "name": "reconcile",
+  "repo": "asteasolutions/ai-toolkit",
+  "path": ".claude/skills/setup/templates/reconcile/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/asteasolutions/ai-toolkit",
+  "dir_name": "reconcile-asteasolutions-ai-toolkit-2",
+  "downloaded_at": "2026-12-15T19:05:37.801606Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: documents=2, planning=2",
+    "score": 2,
+    "runner_up": "planning",
+    "runner_up_score": 2,
+    "signals": [
+      "doc",
+      "docs"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "asteasolutions",
+  "source_url": "https://github.com/asteasolutions/ai-toolkit/blob/main/.claude/skills/setup/templates/reconcile/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/asteasolutions/ai-toolkit/blob/main/.claude/skills/setup/templates/reconcile/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Report the delta between a planned change and what was actually built \u2014 deviations, unplanned decisions, whether the result meets the intent, and any docs to update. Use to close out a task before calling it done, whenever a plan or spec was followed. Especially important after a change that drifted from its plan or made judgment calls the plan did not pin down."
+}

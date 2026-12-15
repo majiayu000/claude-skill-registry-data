@@ -1,0 +1,37 @@
+{
+  "name": "clutch-reviews",
+  "repo": "carabain-digital/apify-agent-skills",
+  "path": "skills/clutch-reviews/SKILL.md",
+  "github_branch": "main",
+  "category": "quality",
+  "source": "github.com/carabain-digital/apify-agent-skills",
+  "dir_name": "clutch-reviews",
+  "downloaded_at": "2026-12-15T19:26:58.411003Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "quality",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for quality: quality, review",
+    "score": 2,
+    "runner_up": "ai-llm",
+    "runner_up_score": 1,
+    "signals": [
+      "quality",
+      "review"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "carabain-digital",
+  "source_url": "https://github.com/carabain-digital/apify-agent-skills/blob/main/skills/clutch-reviews/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/carabain-digital/apify-agent-skills/blob/main/skills/clutch-reviews/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Scrape all client reviews of any agency or IT company on Clutch.co: rating, project, budget, quality/schedule/cost scores, reviewer and full interview. Export to JSON, CSV or Excel. Runs the Apify Actor carabain-digital/clutch-reviews. Use for tasks like: Export Clutch reviews to CSV or Excel; Monitor new Clutch reviews of your agency."
+}

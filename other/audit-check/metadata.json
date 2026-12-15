@@ -1,0 +1,38 @@
+{
+  "name": "audit-check",
+  "repo": "brkomir/anja",
+  "path": ".claude/skills/audit-check/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/brkomir/anja",
+  "dir_name": "audit-check",
+  "downloaded_at": "2026-12-15T19:20:36.304479Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: design=3, quality=3",
+    "score": 3,
+    "runner_up": "quality",
+    "runner_up_score": 3,
+    "signals": [
+      "design",
+      "ui",
+      "component"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "brkomir",
+  "source_url": "https://github.com/brkomir/anja/blob/main/.claude/skills/audit-check/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/brkomir/anja/blob/main/.claude/skills/audit-check/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Verify the quality and completeness of a feature or flow audit. Use after an audit's fixes are implemented and before marking it COMPLETE \u2014 catches lazy deferrals, source-grep disguised as tests, missing fixes, unverified claims."
+}

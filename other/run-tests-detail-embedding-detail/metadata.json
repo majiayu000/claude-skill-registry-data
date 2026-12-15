@@ -1,0 +1,37 @@
+{
+  "name": "run-tests",
+  "repo": "detail-embedding/detail",
+  "path": ".claude/skills/run-tests/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/detail-embedding/detail",
+  "dir_name": "run-tests-detail-embedding-detail",
+  "downloaded_at": "2026-12-15T19:54:18.767508Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, testing=2",
+    "score": 2,
+    "runner_up": "testing",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "detail-embedding",
+  "source_url": "https://github.com/detail-embedding/detail/blob/main/.claude/skills/run-tests/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/detail-embedding/detail/blob/main/.claude/skills/run-tests/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Run tests so the person watching sees their progress and result \u2014 a live bar on the status line in a terminal, bars posted in the conversation when they may be watching from the Claude app, and the result posted the moment a run ends. Use whenever you run pytest, from one file to the full suite."
+}

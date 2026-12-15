@@ -1,0 +1,39 @@
+{
+  "name": "serena",
+  "repo": "akillness/jeo-skills",
+  "path": ".agent-skills/serena/SKILL.md",
+  "github_branch": "main",
+  "category": "context-management",
+  "source": "github.com/akillness/jeo-skills",
+  "dir_name": "serena",
+  "downloaded_at": "2026-12-15T18:41:31.370245Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "context-management",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for context-management: context, retrieval, memory",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "context",
+      "retrieval",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "akillness",
+  "source_url": "https://github.com/akillness/jeo-skills/blob/main/.agent-skills/serena/SKILL.md",
+  "license": "MIT AND GPL-3.0-or-later",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/akillness/jeo-skills/blob/main/.agent-skills/serena/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Operate oraios/serena, a semantic coding agent toolkit and MCP server backed by SolidLSP language servers for symbol-level retrieval and editing across 30+ programming languages. Use when installing serena-agent with uv, initializing or indexing a project, running serena start-mcp-server with context/mode profiles, or troubleshooting language server setups and JetBrains integration. Do not use for lightweight AST/ripgrep search without LSP daemons (route to semble) or document+code community graphs (route to graphify). Triggers on: serena, serena-agent, solidlsp, serena start-mcp-server, symbol-level mcp.",
+  "content_fingerprint": "7d7c4821a0349f20c835c07ea3c6bcaacccaca30fa23afddef7629ac307f1e11"
+}

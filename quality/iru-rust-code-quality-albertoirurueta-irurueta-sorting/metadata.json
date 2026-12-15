@@ -1,0 +1,37 @@
+{
+  "name": "iru-rust-code-quality",
+  "repo": "albertoirurueta/irurueta-sorting",
+  "path": ".claude/skills/iru-rust-code-quality/SKILL.md",
+  "github_branch": "master",
+  "category": "quality",
+  "source": "github.com/albertoirurueta/irurueta-sorting",
+  "dir_name": "iru-rust-code-quality-albertoirurueta-irurueta-sorting",
+  "downloaded_at": "2026-12-15T18:43:06.324579Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "quality",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for quality: quality, lint",
+    "score": 2,
+    "runner_up": "ai-llm",
+    "runner_up_score": 1,
+    "signals": [
+      "quality",
+      "lint"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "albertoirurueta",
+  "source_url": "https://github.com/albertoirurueta/irurueta-sorting/blob/master/.claude/skills/iru-rust-code-quality/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/albertoirurueta/irurueta-sorting/blob/master/.claude/skills/iru-rust-code-quality/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "/iru-rust-code-quality [file-or-dir,...] - runs Clippy, rustfmt --check and (when deny.toml exists) cargo-deny on a Rust crate or workspace and reports issues per tool and rule id; with a `baseline:` line, only the new-vs-baseline diff. Report-only; a missing tool is reported as skipped."
+}

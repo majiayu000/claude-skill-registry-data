@@ -1,0 +1,37 @@
+{
+  "name": "sanity-check",
+  "repo": "brkomir/anja",
+  "path": ".claude/skills/sanity-check/SKILL.md",
+  "github_branch": "main",
+  "category": "agent",
+  "source": "github.com/brkomir/anja",
+  "dir_name": "sanity-check",
+  "downloaded_at": "2026-12-15T19:20:36.697237Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "agent",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for agent: agent, sub-agent",
+    "score": 2,
+    "runner_up": "ai-llm",
+    "runner_up_score": 1,
+    "signals": [
+      "agent",
+      "sub-agent"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "brkomir",
+  "source_url": "https://github.com/brkomir/anja/blob/main/.claude/skills/sanity-check/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/brkomir/anja/blob/main/.claude/skills/sanity-check/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "A fresh-context reader, on Fable (Opus at extra-high effort while Fable is at its limit), with a refute mandate over one session's whole body of work \u2014 before a GO-for-push signal, a wrap, or any handoff that says \"done\". It asks whether the session did what the owner asked, whether its claims are backed by artifacts, what it promised and never delivered, and what the push will ship that no test and no paid draw has read. Distinct from the review hub, which reviews commits; this reads the session. Use before a GO-for-push, a wrap, or a \"done\" handoff. It began as a one-off fresh-agent check of one session's work and was codified as this command once that first run found real gaps."
+}

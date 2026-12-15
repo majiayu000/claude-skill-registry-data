@@ -1,0 +1,39 @@
+{
+  "name": "security",
+  "repo": "crewrig/crewrig",
+  "path": "artifacts/core/skills/security/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/crewrig/crewrig",
+  "dir_name": "security-crewrig-crewrig-4",
+  "downloaded_at": "2026-12-15T19:43:23.737651Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for security: security, auth, crypto, audit",
+    "score": 4,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "security",
+      "auth",
+      "crypto",
+      "audit"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "crewrig",
+  "source_url": "https://github.com/crewrig/crewrig/blob/main/artifacts/core/skills/security/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/crewrig/crewrig/blob/main/artifacts/core/skills/security/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Reviews code and designs through a security lens: threat models, findings that trace a path from a trust boundary to a sink, secret handling and dependency audits, then checks its own report with bundled scripts. Use when asked for a threat model, attack surface or trust boundary analysis, or a review of authentication, authorization, session handling, secrets, a credential leak, cryptography, deserialization, input validation or SSRF, or for a dependency audit, a CVE check or a dependency upgrade review. Not for authoring or hardening GitHub Actions workflows or GitLab pipelines (github-actions, gitlab-ci), applying a fix (developer), pull request verdicts (pr-reviewer), pull request descriptions (pr-logbook) or design alternatives (architect)."
+}

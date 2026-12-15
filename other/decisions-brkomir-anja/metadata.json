@@ -1,0 +1,37 @@
+{
+  "name": "decisions",
+  "repo": "brkomir/anja",
+  "path": ".claude/skills/decisions/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/brkomir/anja",
+  "dir_name": "decisions-brkomir-anja",
+  "downloaded_at": "2026-12-15T19:20:34.846595Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: business=2, context-management=2",
+    "score": 2,
+    "runner_up": "context-management",
+    "runner_up_score": 2,
+    "signals": [
+      "business",
+      "strategy"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "brkomir",
+  "source_url": "https://github.com/brkomir/anja/blob/main/.claude/skills/decisions/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/brkomir/anja/blob/main/.claude/skills/decisions/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Record or manage entries in DECISIONS.md at repo root \u2014 the project's human-readable decisions log. Use after shipping a bundle of changes (capture what/why), when you say \"we already decided this\" and want to prevent re-litigation, when parking a decision for later (add to Open with trigger), or at end of a significant session to sweep for undocumented calls. Distinct from /session-memory (which writes to the project memory and each skill's memory file) \u2014 DECISIONS.md is the human-readable owner-scannable companion at repo root."
+}

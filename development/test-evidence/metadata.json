@@ -1,0 +1,38 @@
+{
+  "name": "test-evidence",
+  "repo": "dotnet/skills",
+  "path": "plugins/dotnet-test/skills/test-evidence/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/dotnet/skills",
+  "dir_name": "test-evidence",
+  "downloaded_at": "2026-12-15T20:01:08.150138Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, framework, compile",
+    "score": 3,
+    "runner_up": "product",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "framework",
+      "compile"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "dotnet",
+  "source_url": "https://github.com/dotnet/skills/blob/main/plugins/dotnet-test/skills/test-evidence/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/dotnet/skills/blob/main/plugins/dotnet-test/skills/test-evidence/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "ALWAYS USE when tagging or classifying tests with traits, proving tests detect a specific code change, or verifying/closing surviving mutation gaps in ANY language: tag, label, categorize, or audit existing tests by standard traits (positive, negative, boundary, critical-path, smoke, regression; audit happy-vs-error mix; Go defaults to reports); prove tests catch a PR, commit, bug fix, or feature defect with authorized red-green counterfactual runs, or statically predict detection for that identified change; verify surviving mutations (including guard/exception cases) or close verified gaps in a partial suite. DO NOT USE for grading or reviewing a supplied test (A-F, Pass/Failed, readiness), existing-suite blind spots, or \"would tests catch a bug?\" without an identified change or explicit mutation run request, or static gap/quality/smell/assertion reviews (all test-review); new suites (test-authoring); runner-only tasks (dotnet-test-runner); C# seams (dotnet-testability)."
+}

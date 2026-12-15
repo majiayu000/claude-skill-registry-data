@@ -1,0 +1,39 @@
+{
+  "name": "iru-setup-python-django",
+  "repo": "albertoirurueta/hermes",
+  "path": ".claude/skills/iru-setup-python-django/SKILL.md",
+  "github_branch": "main",
+  "category": "testing",
+  "source": "github.com/albertoirurueta/hermes",
+  "dir_name": "iru-setup-python-django-albertoirurueta-hermes",
+  "downloaded_at": "2026-12-15T18:42:38.738565Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "testing",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for testing: test, pytest, integration, playwright",
+    "score": 4,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "test",
+      "pytest",
+      "integration",
+      "playwright"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "albertoirurueta",
+  "source_url": "https://github.com/albertoirurueta/hermes/blob/main/.claude/skills/iru-setup-python-django/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/albertoirurueta/hermes/blob/main/.claude/skills/iru-setup-python-django/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Invoked as /iru-setup-python-django with optional key: value args, usually by iru-setup-python-repository. Scaffolds a Django project with uv (or upgrades one): split settings, custom user, sample app with DRF or Ninja, pytest-django, Ruff, mypy, Sphinx, Dockerfile, Playwright-based UI tier and optional Sonar."
+}

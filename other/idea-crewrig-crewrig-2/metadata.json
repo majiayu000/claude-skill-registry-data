@@ -1,0 +1,37 @@
+{
+  "name": "idea",
+  "repo": "crewrig/crewrig",
+  "path": ".agents/skills/idea/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/crewrig/crewrig",
+  "dir_name": "idea-crewrig-crewrig-2",
+  "downloaded_at": "2026-12-15T19:43:13.682318Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, security=2",
+    "score": 2,
+    "runner_up": "security",
+    "runner_up_score": 2,
+    "signals": [
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "crewrig",
+  "source_url": "https://github.com/crewrig/crewrig/blob/main/.agents/skills/idea/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/crewrig/crewrig/blob/main/.agents/skills/idea/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Runs a structured idea-convergence session on a forge issue: opens the session, triages and compares competing proposals, tallies votes under the solo, unanimity or vote governance mode, and closes with one or more SPECS issues or a no-consensus record. Use when several competing, overlapping or complementary proposals address the same parent issue and must converge before a spec is written, or when asked to open, tally or close an IDEA session. Trigger terms: IDEA session, converge proposals, competing designs, candidate, VOTE comment, quorum, unanimity, no consensus. Not for a ticket whose intent is already clear (spec-author), reviewing a pull request (pr-reviewer) or open-ended brainstorming."
+}

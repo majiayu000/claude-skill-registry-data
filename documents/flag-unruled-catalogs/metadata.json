@@ -1,0 +1,39 @@
+{
+  "name": "flag-unruled-catalogs",
+  "repo": "esnible/esnible.github.io",
+  "path": ".claude/skills/flag-unruled-catalogs/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/esnible/esnible.github.io",
+  "dir_name": "flag-unruled-catalogs",
+  "downloaded_at": "2026-12-15T20:12:57.611306Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: pdf, word, markdown",
+    "score": 3,
+    "runner_up": "ai-ml",
+    "runner_up_score": 1,
+    "signals": [
+      "pdf",
+      "word",
+      "markdown"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "esnible",
+  "source_url": "https://github.com/esnible/esnible.github.io/blob/main/.claude/skills/flag-unruled-catalogs/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/esnible/esnible.github.io/blob/main/.claude/skills/flag-unruled-catalogs/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Tell an isolated foreign-script legend (fine for transcribe-foreign-script to handle one line at a time) apart from a sustained, unruled catalog table (dozens of coin-type entries typed in whitespace-aligned columns with no ruled borders, which neither transcribe-foreign-script nor detect-missing-tables can safely process automatically). Use before running transcribe-foreign-script's Tier 2 on a file with many raw foreign-script hits, or when a file's OCR reads as a long run of interleaved Latin/Arabic (or Devanagari/Chinese) noise that might be a flattened reference catalogue rather than prose.",
+  "content_fingerprint": "0c3b0ca515ccc384303cf80d6b5503c129c47cc45f6aff1f86111b3a4faa4dac"
+}

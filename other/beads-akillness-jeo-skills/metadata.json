@@ -1,0 +1,39 @@
+{
+  "name": "beads",
+  "repo": "akillness/jeo-skills",
+  "path": ".agent-skills/beads/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/akillness/jeo-skills",
+  "dir_name": "beads-akillness-jeo-skills",
+  "downloaded_at": "2026-12-15T18:41:28.625968Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=4, productivity=4",
+    "score": 4,
+    "runner_up": "productivity",
+    "runner_up_score": 4,
+    "signals": [
+      "bash",
+      "shell",
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "akillness",
+  "source_url": "https://github.com/akillness/jeo-skills/blob/main/.agent-skills/beads/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/akillness/jeo-skills/blob/main/.agent-skills/beads/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Manage gastownhall/beads (bd), a distributed git-backed and Dolt-backed graph issue tracker built for coding agents with hash-based IDs, dependency edges, and JSON task queries. Use when initializing .beads/, finding unblocked work with bd ready --json, creating or claiming issues, wiring blocks or discovered-from dependencies, compacting memory, or syncing via bd dolt. Do not use for lightweight product specs (route to spec-kit) or git branch/worktree fleets (route to orca). Triggers on: beads, bd ready, bd create, bd dolt, graph issue tracker, gastownhall/beads."
+}

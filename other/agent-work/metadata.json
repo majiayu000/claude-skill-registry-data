@@ -1,0 +1,38 @@
+{
+  "name": "agent-work",
+  "repo": "brkomir/anja",
+  "path": ".claude/skills/agent-work/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/brkomir/anja",
+  "dir_name": "agent-work",
+  "downloaded_at": "2026-12-15T19:20:35.668895Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: design=3, development=3",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 3,
+    "signals": [
+      "ui",
+      "frontend",
+      "component"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "brkomir",
+  "source_url": "https://github.com/brkomir/anja/blob/main/.claude/skills/agent-work/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/brkomir/anja/blob/main/.claude/skills/agent-work/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Orchestrate 1-5 specialist agents to execute a task in parallel (code changes, not consultation). Use when a task needs multiple experts touching code simultaneously, or when /expert-review advice needs to be implemented by specialists. Partitions files, launches agents, integrates changes."
+}

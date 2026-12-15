@@ -1,0 +1,37 @@
+{
+  "name": "schema-edge-tests",
+  "repo": "detail-embedding/detail",
+  "path": ".claude/skills/schema-edge-tests/SKILL.md",
+  "github_branch": "main",
+  "category": "testing",
+  "source": "github.com/detail-embedding/detail",
+  "dir_name": "schema-edge-tests",
+  "downloaded_at": "2026-12-15T19:54:18.994464Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "testing",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for testing: test, integration",
+    "score": 2,
+    "runner_up": "creative",
+    "runner_up_score": 1,
+    "signals": [
+      "test",
+      "integration"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "detail-embedding",
+  "source_url": "https://github.com/detail-embedding/detail/blob/main/.claude/skills/schema-edge-tests/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/detail-embedding/detail/blob/main/.claude/skills/schema-edge-tests/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Derive test cases from the edges of the schema and the workflow, not from typical scenarios. Use when writing tests for a stage that consumes a zarr, a run record, or anything another stage produced."
+}

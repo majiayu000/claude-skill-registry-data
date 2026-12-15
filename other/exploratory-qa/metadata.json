@@ -1,0 +1,37 @@
+{
+  "name": "exploratory-qa",
+  "repo": "chrislacey89/skills",
+  "path": "exploratory-qa/SKILL.md",
+  "github_branch": "prod",
+  "category": "other",
+  "source": "github.com/chrislacey89/skills",
+  "dir_name": "exploratory-qa",
+  "downloaded_at": "2026-12-15T19:33:14.390028Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "chrislacey89",
+  "source_url": "https://github.com/chrislacey89/skills/blob/prod/exploratory-qa/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/chrislacey89/skills/blob/prod/exploratory-qa/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "User-invoked side-route for an unattended exploratory QA pass on a built feature that shows records to a user, before the human's manual QA. A guarded session explores a disposable local copy of the app with a browser and seeded data, and writes a sealed debrief of facts. It never fixes code, never files issues, and never touches a system the profile does not declare disposable. Not for intake of reported bugs (that is /qa), not for codebase search, not model-invoked."
+}

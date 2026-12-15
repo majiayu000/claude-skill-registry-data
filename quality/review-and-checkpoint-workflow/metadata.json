@@ -1,0 +1,38 @@
+{
+  "name": "review-and-checkpoint-workflow",
+  "repo": "dynamics365ninja/d365fo-cli",
+  "path": "skills/anthropic/review-and-checkpoint-workflow/SKILL.md",
+  "github_branch": "main",
+  "category": "quality",
+  "source": "github.com/dynamics365ninja/d365fo-cli",
+  "dir_name": "review-and-checkpoint-workflow",
+  "downloaded_at": "2026-12-15T20:04:55.883847Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "quality",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for quality: lint, review, validate",
+    "score": 3,
+    "runner_up": "ai-ml",
+    "runner_up_score": 2,
+    "signals": [
+      "lint",
+      "review",
+      "validate"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "dynamics365ninja",
+  "source_url": "https://github.com/dynamics365ninja/d365fo-cli/blob/main/skills/anthropic/review-and-checkpoint-workflow/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/dynamics365ninja/d365fo-cli/blob/main/skills/anthropic/review-and-checkpoint-workflow/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use Git as the review layer for AI-driven D365FO edits, `d365fo review diff` for a shallow BP-style probe over changed AxTable/AxClass XML, and `d365fo review branch --base <rev>` for one ready / not-ready verdict on a whole branch (privileges, role coverage, label translations, project membership, lint). Invoke whenever the user is about to start a non-trivial change, before \"accepting\" AI edits, before a PR, or asks whether a branch is complete."
+}

@@ -1,0 +1,38 @@
+{
+  "name": "report",
+  "repo": "brkomir/anja",
+  "path": ".claude/skills/report/SKILL.md",
+  "github_branch": "main",
+  "category": "context-management",
+  "source": "github.com/brkomir/anja",
+  "dir_name": "report",
+  "downloaded_at": "2026-12-15T19:20:32.057647Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "context-management",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for context-management: context, compaction, memory",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "context",
+      "compaction",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "brkomir",
+  "source_url": "https://github.com/brkomir/anja/blob/main/.claude/skills/report/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/brkomir/anja/blob/main/.claude/skills/report/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Build ONE self-contained local HTML page that shows one session topic, arc, run or artifact in detail \u2014 visually and structurally, one row per item, images that open full-size, colour for right/wrong, the numbers in cells, the answer at the top. Use when the owner asks for a report, when a subject has more than about three moving parts (a multi-frame verdict, a model comparison, a smoke or eval run, a fork with measurements), or when a readout would otherwise be a long prose wall."
+}

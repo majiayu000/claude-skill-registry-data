@@ -1,0 +1,39 @@
+{
+  "name": "security-audit",
+  "repo": "aliasunder/agent-plugins",
+  "path": "plugins/ship-check/skills/security-audit/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/aliasunder/agent-plugins",
+  "dir_name": "security-audit-aliasunder-agent-plugins",
+  "downloaded_at": "2026-12-15T18:51:47.403109Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for security: security, auth, vulnerability, audit",
+    "score": 4,
+    "runner_up": "forensics",
+    "runner_up_score": 2,
+    "signals": [
+      "security",
+      "auth",
+      "vulnerability",
+      "audit"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "aliasunder",
+  "source_url": "https://github.com/aliasunder/agent-plugins/blob/main/plugins/ship-check/skills/security-audit/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/aliasunder/agent-plugins/blob/main/plugins/ship-check/skills/security-audit/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Run a whole-repository security audit to find vulnerabilities before outside researchers file advisories: make a clean checkout of the default branch, collect the known advisories and open security cards, run ship-check:security-auditor agents in parallel, one or two per profile (access: the network-facing sign-in and HTTP surface; data: what an authenticated caller or a crafted input file can do beyond its grant), merge and spot-check their reports into one ranked table, triage each finding, and keep every finding out of public channels until it is fixed. Works from Claude Code, Codex and OpenCode. Use when asked for a \"security audit\", to \"audit this repo for vulnerabilities\", \"find vulnerabilities before researchers do\", \"I don't want to keep getting these advisories\", or after a security advisory arrives. NOT for: ordinary PR/diff review (pr-review or security-review; ship-check owns its conditional security checkpoint), dependency CVE scanning, or testing systems the user does not own."
+}

@@ -1,0 +1,38 @@
+{
+  "name": "pr-logbook",
+  "repo": "crewrig/crewrig",
+  "path": ".agents/skills/pr-logbook/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/crewrig/crewrig",
+  "dir_name": "pr-logbook-crewrig-crewrig",
+  "downloaded_at": "2026-12-15T19:43:20.518790Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, script, cli",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "crewrig",
+  "source_url": "https://github.com/crewrig/crewrig/blob/main/.agents/skills/pr-logbook/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/crewrig/crewrig/blob/main/.agents/skills/pr-logbook/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Composes PR titles and bodies, logbook entries and a PR's squash-merge message, and marks a spec implemented in its PR. Use when opening or updating a PR, logging to an issue, writing a PR squash-merge message, or flipping a spec to implemented. Not for local commit messages."
+}

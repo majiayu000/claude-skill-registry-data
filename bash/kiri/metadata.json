@@ -1,0 +1,38 @@
+{
+  "name": "kiri",
+  "repo": "akillness/jeo-skills",
+  "path": ".agent-skills/kiri/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/akillness/jeo-skills",
+  "dir_name": "kiri",
+  "downloaded_at": "2026-12-15T18:41:28.296522Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, script, cli",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "akillness",
+  "source_url": "https://github.com/akillness/jeo-skills/blob/main/.agent-skills/kiri/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/akillness/jeo-skills/blob/main/.agent-skills/kiri/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Operate libracoder/kiri, a lightweight Rust container runtime for macOS, Windows, and Linux that replaces Docker Desktop while staying compatible with the `docker` CLI, Compose, and buildx. Use when installing or configuring Kiri (`kiri setup`), switching Docker contexts (`docker --context kiri` / `docker context use kiri`), running containers with `.kiri.local` hostnames, starting single-node Kubernetes (`kiri k8s start`), managing Linux VMs (`kiri machine`), or migrating from Docker Desktop/OrbStack (`kiri import`). Do not use unofficial zero-code forks or Windows .exe impersonators (e.g., `scarletdonorhovel/kiri-agent-extended`). Triggers on: kiri, libracoder kiri, runkiri, kiri container runtime, docker context kiri, kiri k8s, kiri machine."
+}

@@ -1,0 +1,38 @@
+{
+  "name": "clean-dictionary",
+  "repo": "esnible/esnible.github.io",
+  "path": ".claude/skills/clean-dictionary/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/esnible/esnible.github.io",
+  "dir_name": "clean-dictionary",
+  "downloaded_at": "2026-12-15T20:12:57.176288Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: docs, word",
+    "score": 2,
+    "runner_up": "bash",
+    "runner_up_score": 1,
+    "signals": [
+      "docs",
+      "word"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "esnible",
+  "source_url": "https://github.com/esnible/esnible.github.io/blob/main/.claude/skills/clean-dictionary/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/esnible/esnible.github.io/blob/main/.claude/skills/clean-dictionary/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Audit the project spellcheck dictionaries (`dictionaries/{chinese,islamic,indian}-numismatics.txt`) and remove entries that are OCR garble incorrectly added by earlier fix-ocr runs — corrupted words, and the all-capitals entries that are really a coin legend in another script, read as its Latin lookalikes (`MEFAAOY` for ΜΕΓΑΛΟΥ) and so written down as a word. Preserves legitimate words — terms found in online language dictionaries, numismatic specialist references, proper names of places and scholars, and the legends an article prints in Latin capitals on purpose. Use when the user asks to clean, audit, prune, or validate the dictionaries, or when a garbled word is discovered to be masked by a dictionary entry.",
+  "content_fingerprint": "2f185d6b405eb79a68c6a2ceca8e9f99eae7a27f1019944c8cb22d280936fbb5"
+}

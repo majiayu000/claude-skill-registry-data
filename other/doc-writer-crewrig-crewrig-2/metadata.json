@@ -1,0 +1,38 @@
+{
+  "name": "doc-writer",
+  "repo": "crewrig/crewrig",
+  "path": "artifacts/core/skills/doc-writer/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/crewrig/crewrig",
+  "dir_name": "doc-writer-crewrig-crewrig-2",
+  "downloaded_at": "2026-12-15T19:43:24.868699Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=3, documents=3",
+    "score": 3,
+    "runner_up": "documents",
+    "runner_up_score": 3,
+    "signals": [
+      "bash",
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "crewrig",
+  "source_url": "https://github.com/crewrig/crewrig/blob/main/artifacts/core/skills/doc-writer/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/crewrig/crewrig/blob/main/artifacts/core/skills/doc-writer/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Writes and updates project documentation for a named reader: ADRs (numbered by a bundled script and checked for shape), READMEs, in-code docstrings that state the contract, and reference docs, preferring text that lives next to the code. Use when asked to write or update a README, an ADR, docstrings or reference docs, when a public contract (CLI flags, API surface, config schema) changed and the docs no longer match, or when an architect recommendation must be recorded as an ADR. Not for PR descriptions, commit messages, inline code comments, implementation plans, specs with requirements and scenarios (spec-author), or design alternatives (architect)."
+}

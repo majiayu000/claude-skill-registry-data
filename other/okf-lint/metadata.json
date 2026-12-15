@@ -1,0 +1,38 @@
+{
+  "name": "okf-lint",
+  "repo": "choococo/okf-skill",
+  "path": "skills/okf-lint/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/choococo/okf-skill",
+  "dir_name": "okf-lint",
+  "downloaded_at": "2026-12-15T19:32:45.822728Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=3, security=3",
+    "score": 3,
+    "runner_up": "security",
+    "runner_up_score": 3,
+    "signals": [
+      "bash",
+      "shell",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "choococo",
+  "source_url": "https://github.com/choococo/okf-skill/blob/main/skills/okf-lint/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/choococo/okf-skill/blob/main/skills/okf-lint/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Audit an OKF knowledge base or agent memory repository for health issues: missing YAML frontmatter `type`, broken or ambiguous [[wiki-links]], orphan files, oversized files (>200 lines), and stale timestamps. Use for OKF QA, \u68c0\u67e5\u77e5\u8bc6\u5e93, \u6b7b\u94fe\u68c0\u67e5, \u5b64\u5c9b\u68c0\u6d4b, or when the user invokes /okf-lint."
+}

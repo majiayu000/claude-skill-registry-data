@@ -1,0 +1,38 @@
+{
+  "name": "helm",
+  "repo": "asteasolutions/ai-toolkit",
+  "path": ".claude/skills/helm/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/asteasolutions/ai-toolkit",
+  "dir_name": "helm",
+  "downloaded_at": "2026-12-15T19:05:31.565840Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: doc, word, markdown",
+    "score": 3,
+    "runner_up": "agent",
+    "runner_up_score": 2,
+    "signals": [
+      "doc",
+      "word",
+      "markdown"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "asteasolutions",
+  "source_url": "https://github.com/asteasolutions/ai-toolkit/blob/main/.claude/skills/helm/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/asteasolutions/ai-toolkit/blob/main/.claude/skills/helm/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Deprecated \u2014 drove a task through capture intent, plan, execute, reconcile by invoking other skills. Plan directly instead (plan mode where the harness has one), then use grill-me, to-spec, to-tickets, tdd, diagnosing-bugs, and reconcile on their own."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "rebase-stack",
+  "repo": "codebend3r/maester",
+  "path": ".claude/skills/rebase-stack/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/codebend3r/maester",
+  "dir_name": "rebase-stack-codebend3r-maester",
+  "downloaded_at": "2026-12-15T19:38:39.953422Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, refactor",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "refactor"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "codebend3r",
+  "source_url": "https://github.com/codebend3r/maester/blob/main/.claude/skills/rebase-stack/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/codebend3r/maester/blob/main/.claude/skills/rebase-stack/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when stacked PR branches in maester need to move onto the latest origin/main: \"rebase these stacked branches against origin/main\", \"restack\", \"the bottom of my stack merged\", \"rebase the stack and push\", \"fix the stack's conflicts\". Finds the stack from the open PRs' base branches, rebases each branch onto the one below it (the bottom onto origin/main), resolves conflicts, verifies, and force-pushes the whole stack with `--force-with-lease`. Not for rebasing every unrelated branch; use `rebase-everything-against-main` for that."
+}

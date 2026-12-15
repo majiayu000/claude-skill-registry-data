@@ -1,0 +1,38 @@
+{
+  "name": "okf-update",
+  "repo": "choococo/okf-skill",
+  "path": "skills/okf-update/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/choococo/okf-skill",
+  "dir_name": "okf-update",
+  "downloaded_at": "2026-12-15T19:32:45.977155Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build, debug",
+    "score": 3,
+    "runner_up": "documents",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build",
+      "debug"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "choococo",
+  "source_url": "https://github.com/choococo/okf-skill/blob/main/skills/okf-update/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/choococo/okf-skill/blob/main/skills/okf-update/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Incrementally update an OKF knowledge base or agent memory with dedup-first upsert, episodic journal logging, and journal-to-concept consolidation (GC). Use after fixing a tricky bug, learning a user preference, \u8bb0\u4e00\u4e0b\u8e29\u5751, \u66f4\u65b0\u77e5\u8bc6\u5e93, \u6c89\u6dc0\u89c4\u8303, \u6574\u7406\u8bb0\u5fc6, or when the user invokes /okf-update."
+}

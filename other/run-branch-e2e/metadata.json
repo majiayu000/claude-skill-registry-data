@@ -1,0 +1,37 @@
+{
+  "name": "run-branch-e2e",
+  "repo": "codebend3r/maester",
+  "path": ".claude/skills/run-branch-e2e/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/codebend3r/maester",
+  "dir_name": "run-branch-e2e",
+  "downloaded_at": "2026-12-15T19:38:41.205343Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, testing=2",
+    "score": 2,
+    "runner_up": "testing",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "codebend3r",
+  "source_url": "https://github.com/codebend3r/maester/blob/main/.claude/skills/run-branch-e2e/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/codebend3r/maester/blob/main/.claude/skills/run-branch-e2e/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when the \ud83c\udfac E2E Tests workflow (`.github/workflows/e2e-tests.yml`) should run on GitHub for a branch before it merges, instead of only after a push to main: \"run the e2e workflow on this branch\", \"run the e2e tests from this branch\", \"test this PR end to end on CI\", \"make sure every e2e passes before I merge\", \"dispatch e2e-tests.yml for <branch>\". Targets any branch with an open pull request. Covers the manual trigger (on main already; a temporary one only for a branch whose base lacks it) and its removal afterwards, waiting for the pull request checks to build the apps, starting the run, reporting each job as it lands, the known flakes and the jobs that never got a runner, and the loop that is the point of it: fix each real failure locally, push, wait for the builds and run again, unattended for hours, until one run has every job green."
+}

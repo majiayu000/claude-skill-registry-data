@@ -1,0 +1,36 @@
+{
+  "name": "poc",
+  "repo": "cloudripper/cc-fuzzer",
+  "path": "skills/poc/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/cloudripper/cc-fuzzer",
+  "dir_name": "poc-cloudripper-cc-fuzzer",
+  "downloaded_at": "2026-12-15T19:36:52.883670Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "top category agent scored 1, below minimum score 2",
+    "score": 1,
+    "runner_up": "ai-llm",
+    "runner_up_score": 1,
+    "signals": [
+      "agent"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "cloudripper",
+  "source_url": "https://github.com/cloudripper/cc-fuzzer/blob/main/skills/poc/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/cloudripper/cc-fuzzer/blob/main/skills/poc/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Characterize the security impact of a confirmed finding for responsible disclosure. Produces a mechanically-verified impact bundle whose verify.sh exits 0 only when the bug is shown crossing a trust/privilege boundary the attacker couldn't otherwise cross \u2014 preferably as a pasteable CLI before/after a maintainer can grasp. Auto-dispatched after triage; available standalone for rebuilds and upgrades. \u2014 usage: <finding-id> [--rebuild] [--upgrade]"
+}

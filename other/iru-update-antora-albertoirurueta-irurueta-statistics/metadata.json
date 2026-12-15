@@ -1,0 +1,37 @@
+{
+  "name": "iru-update-antora",
+  "repo": "albertoirurueta/irurueta-statistics",
+  "path": ".claude/skills/iru-update-antora/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/albertoirurueta/irurueta-statistics",
+  "dir_name": "iru-update-antora-albertoirurueta-irurueta-statistics",
+  "downloaded_at": "2026-12-15T18:43:32.162439Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "albertoirurueta",
+  "source_url": "https://github.com/albertoirurueta/irurueta-statistics/blob/master/.claude/skills/iru-update-antora/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/albertoirurueta/irurueta-statistics/blob/master/.claude/skills/iru-update-antora/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Invoke as `/iru-update-antora [<version>]`. Upgrades the Antora setup of a repository that already has one: pinned exact versions from reference/toolchain.md (or the given Antora version, resolved with npm view; `latest` for the newest), Lunr to Pagefind, npm ci workflows, slim-nav override, lockfile, untracked node_modules. Proves the result with a before/after build diff. Never edits pages. Use on sites still on Antora 3.1 or older."
+}

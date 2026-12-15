@@ -1,0 +1,37 @@
+{
+  "name": "pr-format",
+  "repo": "codebend3r/maester",
+  "path": ".claude/skills/pr-format/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/codebend3r/maester",
+  "dir_name": "pr-format",
+  "downloaded_at": "2026-12-15T19:38:38.503917Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-ml=2, documents=2",
+    "score": 2,
+    "runner_up": "documents",
+    "runner_up_score": 2,
+    "signals": [
+      "ai",
+      "model"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "codebend3r",
+  "source_url": "https://github.com/codebend3r/maester/blob/main/.claude/skills/pr-format/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/codebend3r/maester/blob/main/.claude/skills/pr-format/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when opening, drafting, or editing a pull request in maester: \"open a PR\", \"write the PR description\", `gh pr create`, `gh pr edit`, \"update the PR body\", \"clean up the PR\", \"add screenshots to the PR\", or after pushing new commits to a branch with an open PR. Covers the `MAE:` title, the What / Why / Testing body grouped by Nx project and area (a superset of the commit message), screenshots of visual changes, keeping the PR in sync with the branch, and zero agent attribution. For commit messages, use `commit-format`."
+}

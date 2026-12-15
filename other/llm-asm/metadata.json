@@ -1,0 +1,37 @@
+{
+  "name": "llm-asm",
+  "repo": "akillness/jeo-skills",
+  "path": ".agent-skills/llm-asm/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/akillness/jeo-skills",
+  "dir_name": "llm-asm",
+  "downloaded_at": "2026-12-15T18:41:34.091057Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-ml=2, bash=2",
+    "score": 2,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "model",
+      "training"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "akillness",
+  "source_url": "https://github.com/akillness/jeo-skills/blob/main/.agent-skills/llm-asm/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/akillness/jeo-skills/blob/main/.agent-skills/llm-asm/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Inspect, assemble, and run alesha-pro/llm.asm, a pure x86-64 NASM assembly implementation of Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and Mini-GPT trainer with live Braille TUI (32 KB) with zero C and zero libc runtime dependencies. Use when studying minimal AVX2/FMA/F16C GEMM/GEMV matrix kernels, low-level transformer arithmetic (expf, sincosf, RMSNorm, RoPE, SiLU, Softmax), bare-metal OS boot routines with QEMU, or building zero-dependency assembly binaries. Do not use for high-throughput CUDA/ROCm cluster inference (route to vllm) or PyTorch model training (route to architecture). Triggers on: llm.asm, nasm llm, baremetal os llm, qwen3 assembly, zero libc inference, alesha-pro/llm.asm."
+}

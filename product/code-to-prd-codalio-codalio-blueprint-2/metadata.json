@@ -1,0 +1,38 @@
+{
+  "name": "code-to-prd",
+  "repo": "codalio/codalio-blueprint",
+  "path": "plugins/codalio-blueprint/skills/code-to-prd/SKILL.md",
+  "github_branch": "main",
+  "category": "product",
+  "source": "github.com/codalio/codalio-blueprint",
+  "dir_name": "code-to-prd-codalio-codalio-blueprint-2",
+  "downloaded_at": "2026-12-15T19:38:08.403910Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "product",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for product: product, prd, feature",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "product",
+      "prd",
+      "feature"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "codalio",
+  "source_url": "https://github.com/codalio/codalio-blueprint/blob/main/plugins/codalio-blueprint/skills/code-to-prd/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/codalio/codalio-blueprint/blob/main/plugins/codalio-blueprint/skills/code-to-prd/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when the user wants a PRD reconstructed from an existing codebase rather than a new idea \u2014 e.g. \"write a PRD from this codebase\", \"document what this app already does as a PRD\", \"reverse-engineer a PRD for this project\", \"we never wrote a PRD, can you make one from the code\" \u2014 or wants an existing PRD or README checked against the code \u2014 e.g. \"is our PRD still accurate\", \"has the code drifted from the spec\", \"does the README match what the app does\". The reverse direction of prd-builder \u2014 starts from code, not from a described idea."
+}

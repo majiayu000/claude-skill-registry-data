@@ -1,0 +1,37 @@
+{
+  "name": "pr-review",
+  "repo": "aliasunder/agent-plugins",
+  "path": "plugins/ship-check/skills/pr-review/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/aliasunder/agent-plugins",
+  "dir_name": "pr-review-aliasunder-agent-plugins",
+  "downloaded_at": "2026-12-15T18:51:45.671407Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: context-management=2, documents=2",
+    "score": 2,
+    "runner_up": "documents",
+    "runner_up_score": 2,
+    "signals": [
+      "context",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "aliasunder",
+  "source_url": "https://github.com/aliasunder/agent-plugins/blob/main/plugins/ship-check/skills/pr-review/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/aliasunder/agent-plugins/blob/main/plugins/ship-check/skills/pr-review/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Project-aware PR review grounded in AGENTS.md conventions and vault memory. Runs a multi-dimension review: correctness, convention compliance, test quality, security, performance, and conditional checks (the tool-definition handoff, feature surface docs). Use when asked to \"review this PR\", \"review PR #X\", \"do a thorough review\", \"review against AGENTS.md\", or \"review with my preferences in mind\". Complements the built-in /code-review (which is generic) by loading project-specific conventions and personal preferences. NOT for: quick CI failure diagnosis (use pr-monitor), post-merge cleanup (use land-task), or code simplification without a PR context (use code-quality)."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "explain",
+  "repo": "brkomir/anja",
+  "path": ".claude/skills/explain/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/brkomir/anja",
+  "dir_name": "explain",
+  "downloaded_at": "2026-12-15T19:20:33.324614Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: auth, audit",
+    "score": 2,
+    "runner_up": "context-management",
+    "runner_up_score": 1,
+    "signals": [
+      "auth",
+      "audit"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "brkomir",
+  "source_url": "https://github.com/brkomir/anja/blob/main/.claude/skills/explain/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/brkomir/anja/blob/main/.claude/skills/explain/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Expand ONE compressed statement of mine \u2014 a decision-queue row, a table cell, a closer line \u2014 into what it actually means, how I know, and what it costs the owner. Use when the owner quotes my own words back and asks for more context. A bare topic is /eli5, not this; /eli5 \"<line>\" re-says a line plainly and read-only, while this command audits the line and fixes the row it lives in. WRITES \u2014 it fixes the stale row it finds, so it carries the [explain] prefix and is not a read-only state query. Every claim is re-derived this invocation; the quoted row is itself a claim and is checked for staleness before it is defended."
+}

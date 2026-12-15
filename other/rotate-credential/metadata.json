@@ -1,0 +1,38 @@
+{
+  "name": "rotate-credential",
+  "repo": "boykush/infrastructure-as-code",
+  "path": ".apm/skills/rotate-credential/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/boykush/infrastructure-as-code",
+  "dir_name": "rotate-credential",
+  "downloaded_at": "2026-12-15T19:19:23.992143Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: devops=2, productivity=2",
+    "score": 2,
+    "runner_up": "productivity",
+    "runner_up_score": 2,
+    "signals": [
+      "ci",
+      "deploy"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "boykush",
+  "source_url": "https://github.com/boykush/infrastructure-as-code/blob/main/.apm/skills/rotate-credential/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/boykush/infrastructure-as-code/blob/main/.apm/skills/rotate-credential/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "資格情報を入れる・入れ替える。Claude Code のトークン、CI の token（DO・Cloudflare）、クラスタの Secret に入る値（tunnel token・R2 token・Image Updater の App）、External Secrets Operator の access key、Access の GitHub ログイン。「トークンの期限が切れる」「漏れたかもしれない」「Secret を入れる」「tunnel を作り直した」「CreateContainerConfigError」ときに使う。",
+  "content_fingerprint": "d24de6b457c306dfd6003007b0e5207593e219dfc89e28e3c242ec3599167f32"
+}

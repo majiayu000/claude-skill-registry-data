@@ -1,0 +1,38 @@
+{
+  "name": "github-actions",
+  "repo": "crewrig/crewrig",
+  "path": ".github/skills/github-actions/SKILL.md",
+  "github_branch": "main",
+  "category": "quality",
+  "source": "github.com/crewrig/crewrig",
+  "dir_name": "github-actions-crewrig-crewrig-2",
+  "downloaded_at": "2026-12-15T19:43:30.385972Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "quality",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for quality: lint, review, validate",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "lint",
+      "review",
+      "validate"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "crewrig",
+  "source_url": "https://github.com/crewrig/crewrig/blob/main/.github/skills/github-actions/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/crewrig/crewrig/blob/main/.github/skills/github-actions/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Writes, reviews and hardens GitHub Actions workflows and composite actions, and bundles scripts that check permissions, pinned actions, pull_request_target checkouts and expression injection. Use when working on a file under .github/workflows or an action.yml, when a workflow needs a GITHUB_TOKEN permissions block, OIDC instead of long-lived cloud keys, pinned actions, caching, a reusable workflow or a composite action, when a pull request changes CI, or when a failing pipeline may be caused by the workflow definition. Trigger terms: workflow, GitHub Actions, CI pipeline, permissions, pull_request_target, OIDC, pinned actions, reusable workflow, composite action, failing pipeline. Not for GitLab CI pipelines (gitlab-ci), security review of application code (security) or pull request descriptions (pr-logbook)."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "standby",
+  "repo": "brkomir/anja",
+  "path": ".claude/skills/standby/SKILL.md",
+  "github_branch": "main",
+  "category": "agent",
+  "source": "github.com/brkomir/anja",
+  "dir_name": "standby",
+  "downloaded_at": "2026-12-15T19:20:32.442246Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "agent",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for agent: agent, sub-agent",
+    "score": 2,
+    "runner_up": "ai-llm",
+    "runner_up_score": 1,
+    "signals": [
+      "agent",
+      "sub-agent"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "brkomir",
+  "source_url": "https://github.com/brkomir/anja/blob/main/.claude/skills/standby/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/brkomir/anja/blob/main/.claude/skills/standby/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Park THIS session on the owner's order \u2014 stop the inbound-mail listener, stamp the state peers read as \u23f8 standby, and stay deaf to everything but the owner's next message. `/standby resume` (auto-directed on that message) clears the state, reads what arrived, re-arms the listener, then answers the owner. Owner-invoked; distinct from /wrap (which keeps the listener armed) and from exit (the process and its work stay). Use when the owner types `/standby` to park this seat, or when the owner's next message after a park auto-directs `/standby resume`."
+}

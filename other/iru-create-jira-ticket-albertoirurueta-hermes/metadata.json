@@ -1,0 +1,37 @@
+{
+  "name": "iru-create-jira-ticket",
+  "repo": "albertoirurueta/hermes",
+  "path": ".claude/skills/iru-create-jira-ticket/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/albertoirurueta/hermes",
+  "dir_name": "iru-create-jira-ticket-albertoirurueta-hermes",
+  "downloaded_at": "2026-12-15T18:42:35.022238Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, documents=2",
+    "score": 2,
+    "runner_up": "documents",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "albertoirurueta",
+  "source_url": "https://github.com/albertoirurueta/hermes/blob/main/.claude/skills/iru-create-jira-ticket/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/albertoirurueta/hermes/blob/main/.claude/skills/iru-create-jira-ticket/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Invoke as `/iru-create-jira-ticket` or `/iru-create-jira-ticket <short description>`. Drafts and files a Jira ticket ready for the `/iru-issue`, `/iru-plan`, `/iru-code` flow: explores the codebase, asks purpose, context, epic, files (attached), due date and importance, then files via Jira MCP after confirmation. Needs a Jira MCP tool. Use to turn an idea, bug report or request into an actionable ticket."
+}

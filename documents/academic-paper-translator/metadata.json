@@ -1,0 +1,39 @@
+{
+  "name": "academic-paper-translator",
+  "repo": "alizeisnotalice/Math-Research-Skills",
+  "path": "skills/academic-paper-translator/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/alizeisnotalice/Math-Research-Skills",
+  "dir_name": "academic-paper-translator",
+  "downloaded_at": "2026-12-15T18:53:31.507001Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: pdf, word, docx",
+    "score": 3,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "pdf",
+      "word",
+      "docx"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "alizeisnotalice",
+  "source_url": "https://github.com/alizeisnotalice/Math-Research-Skills/blob/main/skills/academic-paper-translator/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/alizeisnotalice/Math-Research-Skills/blob/main/skills/academic-paper-translator/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "将数学、物理、计算机领域的英文学术文献忠实翻译为简体中文，支持 PDF、Word、网页和粘贴文本，保留公式与图表，默认交付中文 Word 和 PDF。 用于英文论文翻译、文献汉化、整篇或指定章节翻译；长文可由多个 subagent 分工。单纯文献检索、摘要提炼或论文润色不触发本技能。",
+  "content_fingerprint": "a62a51528eb50780344d10b84361c6a828c595ec0026d427fedbf3619072b44b"
+}

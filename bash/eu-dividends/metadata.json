@@ -1,0 +1,37 @@
+{
+  "name": "eu-dividends",
+  "repo": "carabain-digital/apify-agent-skills",
+  "path": "skills/eu-dividends/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/carabain-digital/apify-agent-skills",
+  "dir_name": "eu-dividends",
+  "downloaded_at": "2026-12-15T19:26:51.575711Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, shell",
+    "score": 2,
+    "runner_up": "api",
+    "runner_up_score": 1,
+    "signals": [
+      "bash",
+      "shell"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "carabain-digital",
+  "source_url": "https://github.com/carabain-digital/apify-agent-skills/blob/main/skills/eu-dividends/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/carabain-digital/apify-agent-skills/blob/main/skills/eu-dividends/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Dividend history and splits per ISIN for European and UK shares: ex-date, pay date, declaration date, type, status and the declared amount and currency, merged from Yahoo Finance, Dividendmax and Borsa Italiana. Built for portfolio trackers. Runs the Apify Actor carabain-digital/eu-dividends. Use for tasks like: AEX dividend history and upcoming dividends; Euro Stoxx blue chips: full dividend history."
+}

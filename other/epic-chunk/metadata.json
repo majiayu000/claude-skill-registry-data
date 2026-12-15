@@ -1,0 +1,37 @@
+{
+  "name": "epic-chunk",
+  "repo": "cassiossousa/career-hub",
+  "path": ".agents/skills/epic-chunk/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/cassiossousa/career-hub",
+  "dir_name": "epic-chunk",
+  "downloaded_at": "2026-12-15T19:27:51.169783Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: context-management=2, planning=2",
+    "score": 2,
+    "runner_up": "planning",
+    "runner_up_score": 2,
+    "signals": [
+      "context",
+      "compaction"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "cassiossousa",
+  "source_url": "https://github.com/cassiossousa/career-hub/blob/main/.agents/skills/epic-chunk/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/cassiossousa/career-hub/blob/main/.agents/skills/epic-chunk/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Decomposes a large change into independently verifiable chunks - each with a goal, write scope, file budget, and definition of done - before any code is written. Load at planning start when a change is estimated to touch more than ~15 files, span multiple sessions, or lack a single obvious DoD. For work spanning multiple repos/workspaces, load multi-part-change first; this skill chunks within each part."
+}

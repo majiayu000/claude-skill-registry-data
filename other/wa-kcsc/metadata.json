@@ -1,0 +1,36 @@
+{
+  "name": "wa-kcsc",
+  "repo": "azalith-9/hermes-the-firm",
+  "path": "skills/wa-kcsc/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/azalith-9/hermes-the-firm",
+  "dir_name": "wa-kcsc",
+  "downloaded_at": "2026-12-15T19:08:47.962142Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "top category agent scored 1, below minimum score 2",
+    "score": 1,
+    "runner_up": "design",
+    "runner_up_score": 1,
+    "signals": [
+      "agent"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "azalith-9",
+  "source_url": "https://github.com/azalith-9/hermes-the-firm/blob/main/skills/wa-kcsc/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/azalith-9/hermes-the-firm/blob/main/skills/wa-kcsc/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "This skill should be used when drafting or filing documents in the King County Superior Court (KCSC), the general-jurisdiction trial court for King County, sitting in Seattle (King County Courthouse) and Kent (Maleng Regional Justice Center, \"MRJC\"). Triggers include \"KCSC\", \"King County Superior Court\", \"Seattle case assignment area\" / \"Kent case assignment area\", \"MRJC\", \"Maleng Regional Justice Center\", \"case schedule\" / \"order setting civil case schedule\", \"case information cover sheet\" / \"case assignment designation\" / \"CICS\", \"working copies to the judge\", \"Submit Working Copies\", \"Note for Civil Motion Calendar\" in King County Superior Court, \"Ex Parte via the Clerk\", or a KCSC cause number (\"25-2-#####-# SEA\" / \"... KNT\"). For the King County *District* Court (limited jurisdiction, \u2264 $100,000) use the `wa-kcdc` skill; for other counties' superior/district courts use `wa-county-courts`. Layer on top of the `wa-statewide-format` skill."
+}

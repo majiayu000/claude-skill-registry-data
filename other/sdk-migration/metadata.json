@@ -1,0 +1,37 @@
+{
+  "name": "sdk-migration",
+  "repo": "codemod/codemod",
+  "path": "skills/sdk-migration/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/codemod/codemod",
+  "dir_name": "sdk-migration",
+  "downloaded_at": "2026-12-15T19:39:01.453466Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: api=2, bash=2",
+    "score": 2,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "api",
+      "sdk"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "codemod",
+  "source_url": "https://github.com/codemod/codemod/blob/main/skills/sdk-migration/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/codemod/codemod/blob/main/skills/sdk-migration/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Plan, build, test, and publish public Codemod Registry packages for an SDK or library version migration. Use when the user provides a source version, target version, and a changelog, migration guide, or related docs link, and wants reusable codemods authored and published (not only applied to one repo)."
+}

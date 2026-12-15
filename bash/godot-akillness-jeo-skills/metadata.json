@@ -1,0 +1,38 @@
+{
+  "name": "godot",
+  "repo": "akillness/jeo-skills",
+  "path": ".agent-skills/godot/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/akillness/jeo-skills",
+  "dir_name": "godot-akillness-jeo-skills",
+  "downloaded_at": "2026-12-15T18:41:30.419826Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, script, cli",
+    "score": 3,
+    "runner_up": "agent",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "akillness",
+  "source_url": "https://github.com/akillness/jeo-skills/blob/main/.agent-skills/godot/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/akillness/jeo-skills/blob/main/.agent-skills/godot/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Operate godotengine/godot, the MIT cross-platform 2D and 3D game engine whose plain-text .tscn/.tres scenes and GDScript files are directly inspectable and editable by AI coding agents. Use when checking project scenes/scripts, running headless Godot CLI validation or export commands (godot --headless --path . --quit, --export-release), or planning SCons engine builds. Do not use for live Godot 4 editor MCP control (route to godot-ai), voxel terrain modules (route to godot-voxel-tools), or autonomous agent-built C# games (route to godogen). Triggers on: godot, godotengine, gdscript, tscn, godot headless, godot scons."
+}

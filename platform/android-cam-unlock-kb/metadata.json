@@ -1,0 +1,39 @@
+{
+  "name": "android-cam-unlock-kb",
+  "repo": "bitz010/OpenCamSilicon",
+  "path": "07_Codex_Skills/android-cam-unlock-kb/SKILL.md",
+  "github_branch": "main",
+  "category": "platform",
+  "source": "github.com/bitz010/OpenCamSilicon",
+  "dir_name": "android-cam-unlock-kb",
+  "downloaded_at": "2026-12-15T19:15:51.737823Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "platform",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for platform: platform, device, adb, android",
+    "score": 4,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "platform",
+      "device",
+      "adb",
+      "android"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "bitz010",
+  "source_url": "https://github.com/bitz010/OpenCamSilicon/blob/main/07_Codex_Skills/android-cam-unlock-kb/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/bitz010/OpenCamSilicon/blob/main/07_Codex_Skills/android-cam-unlock-kb/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "End-to-end autonomous Android camera sensor reverse-engineering, official CMOS datasheet alignment, pixel-pure overclocking, and reversible KernelSU module packaging anchored to the open-source OpenCamSilicon Knowledge Base (KB_ROOT). Actively reuses matching SoC platform notes, device profiles, and historical thought-chain logs up front while verifying every offset, register, and firmware hash against the target device's own binaries, enforced by a fail-closed 5-stage checkpoint state machine and machine-scored audit gate (audit_gate.py)."
+}

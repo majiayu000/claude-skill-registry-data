@@ -1,0 +1,39 @@
+{
+  "name": "iru-update-docs",
+  "repo": "albertoirurueta/irurueta-sorting",
+  "path": ".claude/skills/iru-update-docs/SKILL.md",
+  "github_branch": "master",
+  "category": "documents",
+  "source": "github.com/albertoirurueta/irurueta-sorting",
+  "dir_name": "iru-update-docs-albertoirurueta-irurueta-sorting",
+  "downloaded_at": "2026-12-15T18:42:50.596727Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for documents: doc, docs, markdown, documentation",
+    "score": 4,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "doc",
+      "docs",
+      "markdown",
+      "documentation"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "albertoirurueta",
+  "source_url": "https://github.com/albertoirurueta/irurueta-sorting/blob/master/.claude/skills/iru-update-docs/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/albertoirurueta/irurueta-sorting/blob/master/.claude/skills/iru-update-docs/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "/iru-update-docs [<git-ref-or-range>] [target: markdown|antora|mcp] [pages: <paths>] [content: <kinds>] - updates the repository's Antora AsciiDoc or Markdown docs to reflect code changes: uncommitted changes plus unmerged branch commits, or the given ref/range (commit, main..HEAD, tag). Produces data model, UML, sequence, workflow, architecture, API, configuration, equation and figure content on request. Uses Mermaid and MathJax only where the pipeline supports them. For repositories with a UI it maintains the User interface section illustrated with UI-test screenshots (reference/ui-docs.md). Proposes matching updates to a connected documentation MCP (Confluence, Notion) for approval before sending; skips if read-only. Use whenever source changes should be reflected in the docs site."
+}

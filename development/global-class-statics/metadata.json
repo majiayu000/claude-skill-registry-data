@@ -1,0 +1,37 @@
+{
+  "name": "global-class-statics",
+  "repo": "dynamics365ninja/d365fo-cli",
+  "path": "skills/anthropic/global-class-statics/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/dynamics365ninja/d365fo-cli",
+  "dir_name": "global-class-statics",
+  "downloaded_at": "2026-12-15T20:04:49.128592Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: build, compile",
+    "score": 2,
+    "runner_up": "ai-ml",
+    "runner_up_score": 1,
+    "signals": [
+      "build",
+      "compile"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "dynamics365ninja",
+  "source_url": "https://github.com/dynamics365ninja/d365fo-cli/blob/main/skills/anthropic/global-class-statics/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/dynamics365ninja/d365fo-cli/blob/main/skills/anthropic/global-class-statics/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "The Global class's ~375 static methods, and which of them a bare unqualified call resolves to. Distinguishes the 34 that are ALSO compiler predefined functions from the 341 that require Global::. Invoke when a bare call to a Global helper does not compile, when deciding between Global::x() and x(), or when adding a helper to Global."
+}

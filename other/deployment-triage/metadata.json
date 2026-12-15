@@ -1,0 +1,38 @@
+{
+  "name": "deployment-triage",
+  "repo": "chiefxai/attendance-call-service",
+  "path": "skills/deployment-triage/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/chiefxai/attendance-call-service",
+  "dir_name": "deployment-triage",
+  "downloaded_at": "2026-12-15T19:31:56.674499Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, devops=2",
+    "score": 2,
+    "runner_up": "devops",
+    "runner_up_score": 2,
+    "signals": [
+      "build",
+      "compile"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "chiefxai",
+  "source_url": "https://github.com/chiefxai/attendance-call-service/blob/main/skills/deployment-triage/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/chiefxai/attendance-call-service/blob/main/skills/deployment-triage/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Find and fix the root cause of a failed GitHub Actions deployment for the attendance call service. Use for failed or unhealthy main-branch deployments, including build, SSH/IAP, Docker, migration, and HTTPS health-check failures.",
+  "content_fingerprint": "c72227b37f0b9faef97ae67a0b01714fac92afbeb04e914e4627ac6e7201faf0"
+}

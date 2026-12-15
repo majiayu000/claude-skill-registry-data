@@ -1,0 +1,37 @@
+{
+  "name": "report",
+  "repo": "cloudripper/cc-fuzzer",
+  "path": "skills/report/SKILL.md",
+  "github_branch": "main",
+  "category": "writing",
+  "source": "github.com/cloudripper/cc-fuzzer",
+  "dir_name": "report",
+  "downloaded_at": "2026-12-15T19:36:53.881992Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "writing",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for writing: writer, copy",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "writer",
+      "copy"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "cloudripper",
+  "source_url": "https://github.com/cloudripper/cc-fuzzer/blob/main/skills/report/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/cloudripper/cc-fuzzer/blob/main/skills/report/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Re-run every recorded reproducer and write fuzz/state/FINDINGS-REPORT-<target>.md with confirmed bugs, copy-pasteable reproducer commands, and false-positive analysis. \u2014 usage: [--mode pre-contact | maintainer | public]"
+}

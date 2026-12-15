@@ -1,0 +1,38 @@
+{
+  "name": "docs-generator",
+  "repo": "asteasolutions/ai-toolkit",
+  "path": ".claude/skills/docs-generator/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/asteasolutions/ai-toolkit",
+  "dir_name": "docs-generator-asteasolutions-ai-toolkit",
+  "downloaded_at": "2026-12-15T19:05:35.655734Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: docs, word, markdown",
+    "score": 3,
+    "runner_up": "generation",
+    "runner_up_score": 1,
+    "signals": [
+      "docs",
+      "word",
+      "markdown"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "asteasolutions",
+  "source_url": "https://github.com/asteasolutions/ai-toolkit/blob/main/.claude/skills/docs-generator/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/asteasolutions/ai-toolkit/blob/main/.claude/skills/docs-generator/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Sync issue-tracker tickets into docs/ markdown files. Use when the user wants to export or refresh project backlog docs from an issue tracker."
+}

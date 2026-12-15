@@ -1,0 +1,40 @@
+{
+  "name": "deploy-tv-apps",
+  "repo": "codebend3r/maester",
+  "path": ".claude/skills/deploy-tv-apps/SKILL.md",
+  "github_branch": "main",
+  "category": "platform",
+  "source": "github.com/codebend3r/maester",
+  "dir_name": "deploy-tv-apps",
+  "downloaded_at": "2026-12-15T19:38:41.592824Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "platform",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for platform: platform, device, adb, android, ios",
+    "score": 5,
+    "runner_up": "bash",
+    "runner_up_score": 3,
+    "signals": [
+      "platform",
+      "device",
+      "adb",
+      "android",
+      "ios"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "codebend3r",
+  "source_url": "https://github.com/codebend3r/maester/blob/main/.claude/skills/deploy-tv-apps/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/codebend3r/maester/blob/main/.claude/skills/deploy-tv-apps/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when putting the checked-out raven (`@raven/app`) on the real TVs at home, the Google TV Streamer and the Apple TV, together or one at a time: \"deploy to my TVs\", \"put this branch on the TV\", \"install raven on the Apple TV\", \"update the Android TV app\", \"deploy the TV apps\", \"is the TV on the latest\", or after a change to the app that should be tried on a TV. Covers the one command, the variant it builds, what it needs from each TV, how long it takes and what to check afterwards. Not for the simulators, the emulator or the e2e flows."
+}

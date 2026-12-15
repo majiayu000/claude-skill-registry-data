@@ -1,0 +1,37 @@
+{
+  "name": "almost-paid",
+  "repo": "anilsoylu/consigliere",
+  "path": "skills/almost-paid/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/anilsoylu/consigliere",
+  "dir_name": "almost-paid",
+  "downloaded_at": "2026-12-15T18:57:24.534472Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, data=2",
+    "score": 2,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "anilsoylu",
+  "source_url": "https://github.com/anilsoylu/consigliere/blob/master/skills/almost-paid/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/anilsoylu/consigliere/blob/master/skills/almost-paid/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Find the users who almost paid \u2014 saw the paywall, started checkout, ran out of free credits, let a trial lapse \u2014 size what they are worth, and turn them into a one-screen dashboard with a ready-to-send offer per segment (email + push drafts, CSV export, send gate). Trigger when the user asks about \"almost paid\", \"abandoned checkout\", \"paywall drop-off\", \"trial expired\", \"win-back\", \"recover revenue\", \"who should I send an offer to\", or wants a revenue-recovery dashboard. Works on any product analytics (Amplitude / Mixpanel / PostHog / warehouse SQL / CSV export) \u2014 it needs events, not a vendor. Never sends anything itself: it produces the list, the copy and the numbers, and hands off to the user's own sender behind a confirm gate."
+}

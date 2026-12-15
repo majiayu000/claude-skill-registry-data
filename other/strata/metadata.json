@@ -1,0 +1,38 @@
+{
+  "name": "strata",
+  "repo": "akillness/jeo-skills",
+  "path": ".agent-skills/strata/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/akillness/jeo-skills",
+  "dir_name": "strata",
+  "downloaded_at": "2026-12-15T18:41:33.553773Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=3, local-ai-infrastructure=3",
+    "score": 3,
+    "runner_up": "local-ai-infrastructure",
+    "runner_up_score": 3,
+    "signals": [
+      "bash",
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "akillness",
+  "source_url": "https://github.com/akillness/jeo-skills/blob/main/.agent-skills/strata/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/akillness/jeo-skills/blob/main/.agent-skills/strata/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Operate Niko1221/Strata, the MIT local LLM inference engine and desktop app/Terminal (`strata launch`, `strata connect`) that runs large MoE models such as Qwen3.8-Flash-Next and Qwen3.6-35B-A3B on consumer NVIDIA, AMD, Intel Arc and Apple Silicon hardware with an OpenAI- and Anthropic-compatible local server. Use when planning a Strata install, picking a model pack (ISTA-DASLab, Unsloth, Gyro) that fits RAM/VRAM, or wiring Claude Code, Codex CLI or OpenCode to a local Strata endpoint. Do not use for generic hardware-fit benchmarking (route to llmfit), Ollama-based uncensored model setup (route to all-uncensored-ai), or raw llama.cpp server tuning (route to llama-cpp). Triggers on: strata, strata launch, strata connect, Niko1221/Strata, local moe inference, qwen3.8-flash-next."
+}

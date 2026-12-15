@@ -1,0 +1,38 @@
+{
+  "name": "codemod",
+  "repo": "codemod/codemod",
+  "path": "skills/codemod/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/codemod/codemod",
+  "dir_name": "codemod",
+  "downloaded_at": "2026-12-15T19:39:01.236364Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=3, development=3",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 3,
+    "signals": [
+      "bash",
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "codemod",
+  "source_url": "https://github.com/codemod/codemod/blob/main/skills/codemod/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/codemod/codemod/blob/main/skills/codemod/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use Codemod CLI whenever the user wants to migrate, upgrade, update, or refactor a codebase in a repeatable way. This includes framework migrations, library upgrades, version bump migrations, API surface changes, deprecations, large-scale mechanical edits, codemod package authoring, AST inspection, tree-sitter node type lookup, and Codemod documentation lookup through `npx codemod ai` commands. First search the Codemod Registry for an existing package, prefer deterministic codemods before open-ended AI rewrites, run dry-runs before apply, and create a codemod package only when no suitable package exists. For authoring and publishing SDK/library version-migration packages from a changelog or migration guide, use the sibling sdk-migration skill."
+}

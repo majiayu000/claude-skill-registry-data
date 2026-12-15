@@ -1,0 +1,37 @@
+{
+  "name": "zola-reviews",
+  "repo": "carabain-digital/apify-agent-skills",
+  "path": "skills/zola-reviews/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/carabain-digital/apify-agent-skills",
+  "dir_name": "zola-reviews",
+  "downloaded_at": "2026-12-15T19:26:53.492134Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: planning=2, productivity=2",
+    "score": 2,
+    "runner_up": "productivity",
+    "runner_up_score": 2,
+    "signals": [
+      "planning",
+      "plan"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "carabain-digital",
+  "source_url": "https://github.com/carabain-digital/apify-agent-skills/blob/main/skills/zola-reviews/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/carabain-digital/apify-agent-skills/blob/main/skills/zola-reviews/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Scrape all reviews of any wedding vendor on Zola: rating (1-5), text, date, reviewer and reply. Export to JSON, CSV or Excel. Runs the Apify Actor carabain-digital/zola-reviews. Use for tasks like: Export Zola reviews to CSV or Excel; Monitor new Zola reviews of your wedding business."
+}

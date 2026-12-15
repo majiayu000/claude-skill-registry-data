@@ -1,0 +1,37 @@
+{
+  "name": "run-ios-e2e",
+  "repo": "codebend3r/maester",
+  "path": ".claude/skills/run-ios-e2e/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/codebend3r/maester",
+  "dir_name": "run-ios-e2e",
+  "downloaded_at": "2026-12-15T19:38:39.348757Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, testing=2",
+    "score": 2,
+    "runner_up": "testing",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "codebend3r",
+  "source_url": "https://github.com/codebend3r/maester/blob/main/.claude/skills/run-ios-e2e/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/codebend3r/maester/blob/main/.claude/skills/run-ios-e2e/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when running the iPhone and iPad end to end suites locally on a Mac, Raven's and Wren's: the `\ud83c\udfac Build Raven iPhone`, `\ud83c\udfac E2E Raven iPhone`, `\ud83c\udfac E2E Raven iPad`, `\ud83c\udfb5 Build Wren iPhone`, `\ud83c\udfb5 E2E Wren iPhone` and `\ud83c\udfb5 E2E Wren iPad` CI jobs, or `app:e2e`: \"run the iOS e2e\", \"run the iPhone and iPad e2e\", \"run the Wren iPhone e2e\", \"run the app e2e on the simulator\", \"reproduce the iPhone build and E2E jobs\", \"the iPad check failed, run it here\", \"run ci:raven:ios\", \"run ci:wren:ios\". Covers the one command that runs all four suites, each suite's own command, what they install, their Nx caching, and what appears on screen. Not the Apple TV suites (`run-tvos-e2e`)."
+}

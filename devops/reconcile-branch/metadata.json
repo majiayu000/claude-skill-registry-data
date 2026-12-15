@@ -1,0 +1,39 @@
+{
+  "name": "reconcile-branch",
+  "repo": "averagejoematt/life-platform",
+  "path": ".claude/skills/reconcile-branch/SKILL.md",
+  "github_branch": "main",
+  "category": "devops",
+  "source": "github.com/averagejoematt/life-platform",
+  "dir_name": "reconcile-branch",
+  "downloaded_at": "2026-12-15T19:07:36.158938Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "devops",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for devops: deploy, infra, infrastructure",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "deploy",
+      "infra",
+      "infrastructure"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "averagejoematt",
+  "source_url": "https://github.com/averagejoematt/life-platform/blob/main/.claude/skills/reconcile-branch/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/averagejoematt/life-platform/blob/main/.claude/skills/reconcile-branch/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Merge a queue of concurrent PRs that each touch the doc-sync literals, without opening a red-main window. Use when several open PRs collide on generated counts, or a merge left the tree drifted.",
+  "content_fingerprint": "6dc55bb637867e39495e1feec5ad6b5e67fcf897633c8bfd3a8d68b162474392"
+}

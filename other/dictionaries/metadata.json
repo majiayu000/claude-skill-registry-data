@@ -1,0 +1,37 @@
+{
+  "name": "dictionaries",
+  "repo": "cloudripper/cc-fuzzer",
+  "path": "skills/dictionaries/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/cloudripper/cc-fuzzer",
+  "dir_name": "dictionaries",
+  "downloaded_at": "2026-12-15T19:36:56.895566Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, marketing=2",
+    "score": 2,
+    "runner_up": "marketing",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "cloudripper",
+  "source_url": "https://github.com/cloudripper/cc-fuzzer/blob/main/skills/dictionaries/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/cloudripper/cc-fuzzer/blob/main/skills/dictionaries/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Manage libFuzzer/AFL++ dictionaries for the active campaign. List, add, remove, or inspect bundled and project-local dictionaries. \u2014 usage: [list|available|active|add <name>|remove <name>|show <name>]"
+}

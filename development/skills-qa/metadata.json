@@ -1,0 +1,38 @@
+{
+  "name": "skills-qa",
+  "repo": "azalith-9/hermes-the-firm",
+  "path": "skills/skills-qa/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/azalith-9/hermes-the-firm",
+  "dir_name": "skills-qa",
+  "downloaded_at": "2026-12-15T19:08:52.990483Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: dev, framework, build",
+    "score": 3,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "dev",
+      "framework",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "azalith-9",
+  "source_url": "https://github.com/azalith-9/hermes-the-firm/blob/main/skills/skills-qa/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/azalith-9/hermes-the-firm/blob/main/skills/skills-qa/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Evaluate a skill against the Legal Skill Design Framework \u2014 thirteen design parameters (including trust-surface, freshness, schema validation, and conflict detection), three legal failure modes, and a three-band verdict (Ready / Some Concern / Material Concerns). Use when deciding whether to trust a community skill before installing it, before deploying a first-party skill to your team, or whenever the user asks \"should I trust this?\" or \"is this skill well-designed?\". Runs automatically as part of hermes-the-firm:skill-installer."
+}

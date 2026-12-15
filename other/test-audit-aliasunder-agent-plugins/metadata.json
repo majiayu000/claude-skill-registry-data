@@ -1,0 +1,37 @@
+{
+  "name": "test-audit",
+  "repo": "aliasunder/agent-plugins",
+  "path": "plugins/ship-check/skills/test-audit/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/aliasunder/agent-plugins",
+  "dir_name": "test-audit-aliasunder-agent-plugins",
+  "downloaded_at": "2026-12-15T18:51:47.967222Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: product=2, quality=2",
+    "score": 2,
+    "runner_up": "quality",
+    "runner_up_score": 2,
+    "signals": [
+      "product",
+      "metrics"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "aliasunder",
+  "source_url": "https://github.com/aliasunder/agent-plugins/blob/main/plugins/ship-check/skills/test-audit/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/aliasunder/agent-plugins/blob/main/plugins/ship-check/skills/test-audit/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Audit test files against the project's AGENTS.md test conventions, ensuring tests meet the bar for high-quality behavioral specs. Also checks whether production code changes have adequate test coverage (coverage gap analysis). Use when asked to \"audit tests\", \"check test quality\", \"review tests against AGENTS.md\", \"do a test pass\", \"check test conventions\", \"ensure tests are high quality\", or \"are there missing tests\". Focuses on test design, assertion quality, and coverage gaps \u2014 not code coverage metrics. NOT for: production code quality (use code-quality) or full PR review (use pr-review)."
+}

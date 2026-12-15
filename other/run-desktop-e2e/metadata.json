@@ -1,0 +1,38 @@
+{
+  "name": "run-desktop-e2e",
+  "repo": "codebend3r/maester",
+  "path": ".claude/skills/run-desktop-e2e/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/codebend3r/maester",
+  "dir_name": "run-desktop-e2e",
+  "downloaded_at": "2026-12-15T19:38:41.964457Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=3, testing=3",
+    "score": 3,
+    "runner_up": "testing",
+    "runner_up_score": 3,
+    "signals": [
+      "bash",
+      "shell",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "codebend3r",
+  "source_url": "https://github.com/codebend3r/maester/blob/main/.claude/skills/run-desktop-e2e/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/codebend3r/maester/blob/main/.claude/skills/run-desktop-e2e/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when running the `\ud83c\udfac E2E Raven Mac desktop` CI check locally on a Mac, or `desktop:e2e`: \"run the desktop e2e\", \"run the Desktop end to end check locally\", \"run the Playwright tests for Raven\", \"the desktop e2e failed, run it here\", \"reproduce the desktop-playback job\", \"run ci:desktop:e2e\". Covers the one command that runs the check, what it installs, its Nx caching, the traces and what appears on screen."
+}

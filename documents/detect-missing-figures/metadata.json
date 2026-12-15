@@ -1,0 +1,39 @@
+{
+  "name": "detect-missing-figures",
+  "repo": "esnible/esnible.github.io",
+  "path": ".claude/skills/detect-missing-figures/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/esnible/esnible.github.io",
+  "dir_name": "detect-missing-figures",
+  "downloaded_at": "2026-12-15T20:12:58.036309Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: pdf, word, markdown",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 1,
+    "signals": [
+      "pdf",
+      "word",
+      "markdown"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "esnible",
+  "source_url": "https://github.com/esnible/esnible.github.io/blob/main/.claude/skills/detect-missing-figures/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/esnible/esnible.github.io/blob/main/.claude/skills/detect-missing-figures/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Find maps, graphs, drawings, coin photographs and plates on a source-PDF page that the `jons/` Markdown file has no `figure` (or `script-*` / `table-*`) marker for — figures `pdfmd` dropped silently or OCR'd into garbage text that no other screen notices. Works from the rendered page, not the Markdown, so it catches problems that leave no trace in the text. Use when checking a file or the whole corpus for unmarked figures, when a rendered file seems to be missing artwork, or as a sweep for problems the other detection scripts can't see.",
+  "content_fingerprint": "b736454dd30c616020d58e1cf9d302e220c8057f645ce9905d895c89e70d7041"
+}

@@ -1,0 +1,38 @@
+{
+  "name": "basinkv",
+  "repo": "akillness/jeo-skills",
+  "path": ".agent-skills/basinkv/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/akillness/jeo-skills",
+  "dir_name": "basinkv",
+  "downloaded_at": "2026-12-15T18:41:34.998255Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: local-ai-infrastructure=3, testing=3",
+    "score": 3,
+    "runner_up": "testing",
+    "runner_up_score": 3,
+    "signals": [
+      "llama-cpp",
+      "gguf",
+      "vllm"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "akillness",
+  "source_url": "https://github.com/akillness/jeo-skills/blob/main/.agent-skills/basinkv/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/akillness/jeo-skills/blob/main/.agent-skills/basinkv/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Operate zellige-ai/basinkv, a bounded-VRAM sparse KV-cache offloading engine (OasisKV / SphereIndex / WHT-INT4 / RAM+NVMe tiered prefix caches) for llama.cpp, SGLang, and vLLM V1. Use when serving 64K to 256K+ long-context LLMs under tight GPU VRAM budgets without retraining, configuring `OasisKVConnector` in vLLM V1, launching SGLang with `--enable-oasiskv`, or patching pinned `llama.cpp` builds with `--oasiskv`. Do not use for general model weight quantization (route to gguf-quantization or awq-quantization). Triggers on: basinkv, oasiskv, OasisKVConnector, sparse kv cache, bounded vram kv offload, nvme kv cache, sphereindex, wht_int4."
+}

@@ -1,0 +1,36 @@
+{
+  "name": "wa-kcdc",
+  "repo": "azalith-9/hermes-the-firm",
+  "path": "skills/wa-kcdc/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/azalith-9/hermes-the-firm",
+  "dir_name": "wa-kcdc",
+  "downloaded_at": "2026-12-15T19:08:48.300482Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "top category agent scored 1, below minimum score 2",
+    "score": 1,
+    "runner_up": "business",
+    "runner_up_score": 1,
+    "signals": [
+      "agent"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "azalith-9",
+  "source_url": "https://github.com/azalith-9/hermes-the-firm/blob/main/skills/wa-kcdc/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/azalith-9/hermes-the-firm/blob/main/skills/wa-kcdc/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "This skill should be used when drafting or filing documents in the King County District Court (KCDC), especially the South Division at Burien. Triggers include \"KCDC\", \"King County District Court\", \"Burien courthouse\", \"civil motion docket\", \"note for motion docket in Burien\", or any case with number format \"25CIVxxxxxxKCX\". Covers local practice, filing procedures, and the two-step motion-docket scheduling protocol (CivilMGT email request \u2192 clerk-issued date \u2192 e-filing within the clerk's deadline). Layer on top of the wa-statewide-format skill."
+}

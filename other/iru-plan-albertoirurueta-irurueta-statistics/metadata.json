@@ -1,0 +1,37 @@
+{
+  "name": "iru-plan",
+  "repo": "albertoirurueta/irurueta-statistics",
+  "path": ".claude/skills/iru-plan/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/albertoirurueta/irurueta-statistics",
+  "dir_name": "iru-plan-albertoirurueta-irurueta-statistics",
+  "downloaded_at": "2026-12-15T18:43:24.163346Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, planning=2",
+    "score": 2,
+    "runner_up": "planning",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "framework"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "albertoirurueta",
+  "source_url": "https://github.com/albertoirurueta/irurueta-statistics/blob/master/.claude/skills/iru-plan/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/albertoirurueta/irurueta-statistics/blob/master/.claude/skills/iru-plan/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "/iru-plan <ticket-id> (GitHub issue id or Jira key, auto-detected) or /iru-plan plus a description of the work. Writes implementation_plan.md at the repository root: runs iru-explore first (unless already done this conversation), records the Source ticket and a Base branch line when known, and groups tasks into dependency-aware groups marked parallelizable or not, each task tagged with the language/framework key of an installed iru-<key>-code-one-task skill. Adds an acceptance-criteria coverage table and persists unanswerable questions as [NEEDS CLARIFICATION] markers that iru-code gates on. If a plan already exists, asks whether to resume, regenerate, or update preserving completed tasks. Use when the user wants a reviewable step-by-step plan before code changes begin."
+}

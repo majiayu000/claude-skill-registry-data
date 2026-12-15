@@ -1,0 +1,39 @@
+{
+  "name": "mistake-to-rule",
+  "repo": "devkade/pivot",
+  "path": ".agents/skills/mistake-to-rule/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/devkade/pivot",
+  "dir_name": "mistake-to-rule",
+  "downloaded_at": "2026-12-15T19:55:09.478946Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=3, documents=3",
+    "score": 3,
+    "runner_up": "documents",
+    "runner_up_score": 3,
+    "signals": [
+      "dev",
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "devkade",
+  "source_url": "https://github.com/devkade/pivot/blob/main/.agents/skills/mistake-to-rule/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/devkade/pivot/blob/main/.agents/skills/mistake-to-rule/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Turn a mistake made while building Pivot into something that fails mechanically: record it with its evidence, decide whether it becomes a check, a test, or an `R-nn` rule in REVIEW.md, and drain the open records in a retrospective. Use when a review, CI, a deploy, verify-pivot or a person catches a mistake an agent or person made in this repo; when asked to record a mistake, run a retrospective, or ask what went wrong; and before a merge or the end of a long session.",
+  "content_fingerprint": "f3cbefbd8fcbc738f7c72b84e21cb055a18784384ab803a5ab75dfd076650f68"
+}

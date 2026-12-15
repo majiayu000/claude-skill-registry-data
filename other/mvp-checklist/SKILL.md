@@ -1,0 +1,107 @@
+---
+name: mvp-checklist
+description: Use when the user wants to scope or cut down an MVP, e.g. "scope my MVP", "what should I cut for v1". Lists what is in v1, what is cut and why, and when v1 counts as done.
+---
+
+# MVP Checklist
+
+## Overview
+
+Turn a product idea (or an already-written PRD) into a rigorous MVP scope: not
+just what's in v1, but what's explicitly cut and why, and what "done" means
+for v1 so scope can't quietly creep. This is deeper than the lite MVP section
+inside `prd-builder` — use this when the user needs to actually defend a v1
+scope decision, not just sketch one.
+
+**Announce at start:** "I'm using the mvp-checklist skill to scope your MVP."
+
+## Process Flow
+
+1. **Gather context.** If the user has an existing PRD (in a coding tool,
+   check `docs/prd/` in their project first; in a chat app, use one from
+   earlier in the conversation or ask them to paste it), read it and reuse its
+   target user, problem, and user stories rather than re-asking. Otherwise ask
+   for the idea and target user directly, one open question.
+2. **Clarifying questions.** Ask one at a time. Cover: timeline/deadline
+   pressure, team size, what "launch" means for this project (paying
+   customers? internal pilot? public beta?), and any hard constraint that
+   caps scope (budget, a must-hit date, a single-person team). Keep each
+   question short and in plain words; many users are founders, not engineers.
+3. **List every candidate feature.** Pull from the PRD's user stories if one
+   exists, or elicit them directly. Don't filter yet — get the full
+   candidate list first so cuts are visible decisions, not silent omissions.
+4. **Score each feature.** For each candidate, judge: does the core value
+   proposition work without it? Cheap or expensive to build? Does removing it
+   break a user story that's otherwise in v1? Use these judgments, not gut
+   feel alone, to sort into Now/Next/Later.
+5. **Write the explicit cut list.** Every feature sorted Next or Later gets
+   one line: what it is and why it's not in v1. Every Later item also gets
+   what would bring it back: a specific thing that, if it happened, would
+   make it worth building ("10+ users ask for it", "a second city signs
+   up"). This is the section users skip when scoping casually — don't skip
+   it here.
+6. **Define v1 done-criteria.** 3-5 concrete, checkable conditions that mean
+   v1 is complete and shippable (not "feels done" — checkable facts: "a user
+   can sign up, create X, and see Y without support intervention").
+7. **Say what v1 should teach you.** Every v1 feature is a bet about what
+   users need. For each Now feature, write one line with three parts: the
+   one signal to watch (something you can actually see or count, like
+   "bookings made" or "users who come back in week two"), the line that
+   counts as success ("at least 20 bookings in the first month"), and how
+   long to wait before judging it. If there's no way to see the signal yet,
+   say what to add so you can (a counter, a simple survey, a weekly check
+   of the database). Keep the waits real: judging a feature before users
+   have had time to use it teaches you nothing.
+8. **Write the doc.** Where it goes depends on your environment; see
+   §Coding Tool or Chat App.
+9. **Self-review.** Check every Now item traces to a real user need, every
+   cut has a stated reason, every Later item says what would bring it back,
+   done-criteria are actually checkable (not vague), and every Now feature
+   has a signal, a success line and a wait.
+10. **User review gate.** Point the user to the file (in a chat app: to the
+   checklist above) and ask them to review before treating scope as final.
+   Wait for their response.
+
+## Coding Tool or Chat App
+
+Check once, silently, before step 1:
+
+**Are you working inside the user's own project folder, with a tool that saves
+files there (as a coding agent or IDE assistant does)?**
+
+- **Yes → coding tool.** In step 1, check `docs/prd/` for an existing PRD. In
+  step 8, write the doc to
+  `docs/mvp/YYYY-MM-DD-<project-slug>-mvp-checklist.md` in the user's project
+  (create `docs/mvp/` if it doesn't exist). Then steps 9 and 10 as written.
+- **No → chat app.** A private sandbox or scratch space the user can't open
+  counts as "no". In step 1, use a PRD from earlier in this conversation if
+  there is one, or ask the user to paste theirs. In step 8, do step 9's
+  self-review first, so the user sees one finished version. Then show the
+  complete checklist in your reply, with the template's headings, as normal
+  formatted text rather than a code block. After it, tell the user in one or
+  two plain sentences how to keep it: copy it into Google Docs, Notion or
+  Word, or save it as a `.md` file. If you can create files the user can
+  save, also offer it as a `.md` file.
+- **In a chat app, talk like a chat app.** Don't mention file paths, folders,
+  repos or IDEs to the user.
+
+## Output Template
+
+```markdown
+# <Project Name> — MVP Checklist
+
+> Generated by the mvp-checklist skill on <date>. Review and edit before treating this as final.
+
+## 1. Context
+## 2. Now (v1 scope)
+## 3. Next
+## 4. Later
+## 5. Explicit Cut List (what's out and why)
+## 6. V1 Done-Criteria
+## 7. What V1 Should Teach Us
+
+| Now feature | Signal to watch | Success line | Judge after |
+|---|---|---|---|
+
+## 8. Open Questions
+```

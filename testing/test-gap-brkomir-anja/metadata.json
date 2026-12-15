@@ -1,0 +1,38 @@
+{
+  "name": "test-gap",
+  "repo": "brkomir/anja",
+  "path": ".claude/skills/test-gap/SKILL.md",
+  "github_branch": "main",
+  "category": "testing",
+  "source": "github.com/brkomir/anja",
+  "dir_name": "test-gap-brkomir-anja",
+  "downloaded_at": "2026-12-15T19:20:44.151457Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "testing",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for testing: test, qa, integration",
+    "score": 3,
+    "runner_up": "analysis",
+    "runner_up_score": 2,
+    "signals": [
+      "test",
+      "qa",
+      "integration"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "brkomir",
+  "source_url": "https://github.com/brkomir/anja/blob/main/.claude/skills/test-gap/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/brkomir/anja/blob/main/.claude/skills/test-gap/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Analyze a specific file or feature and identify what's tested vs what's not. Use when writing tests for legacy code or when an audit surfaces coverage gaps."
+}

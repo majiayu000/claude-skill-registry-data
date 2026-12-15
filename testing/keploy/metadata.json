@@ -1,0 +1,38 @@
+{
+  "name": "keploy",
+  "repo": "akillness/jeo-skills",
+  "path": ".agent-skills/keploy/SKILL.md",
+  "github_branch": "main",
+  "category": "testing",
+  "source": "github.com/akillness/jeo-skills",
+  "dir_name": "keploy",
+  "downloaded_at": "2026-12-15T18:41:33.088891Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "testing",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for testing: test, integration, e2e",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "test",
+      "integration",
+      "e2e"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "akillness",
+  "source_url": "https://github.com/akillness/jeo-skills/blob/main/.agent-skills/keploy/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/akillness/jeo-skills/blob/main/.agent-skills/keploy/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Operate keploy/keploy, an open-source testing platform that generates automated API tests and data mocks directly from real network traffic. Use when capturing production/staging HTTP, gRPC, and SQL interactions to create hermetic, zero-maintenance integration test suites and isolated sandbox mocks for microservices. Do not use for unit test mocking of pure functions. Triggers on: keploy, traffic to tests, api test generator, automated e2e tests, mock network traffic, zero code testing, regression sandbox."
+}

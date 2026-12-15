@@ -1,0 +1,38 @@
+{
+  "name": "run-device-app",
+  "repo": "codebend3r/maester",
+  "path": ".claude/skills/run-device-app/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/codebend3r/maester",
+  "dir_name": "run-device-app",
+  "downloaded_at": "2026-12-15T19:38:41.756232Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: dev, build, debug",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "dev",
+      "build",
+      "debug"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "codebend3r",
+  "source_url": "https://github.com/codebend3r/maester/blob/main/.claude/skills/run-device-app/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/codebend3r/maester/blob/main/.claude/skills/run-device-app/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when running raven's device app (`@raven/app`) locally on an iPhone, iPad or Apple TV simulator: \"run the app in the simulator\", \"start the iPhone app dev server\", \"run the dev client\", \"hot reload the app\", \"build the iOS app\", \"run the app e2e flows\", \"boot a simulator for raven\". Covers creating the simulators, the dev scripts (Metro and a Debug build with the raven server), the Release build, Xcode, and the Maestro flows."
+}

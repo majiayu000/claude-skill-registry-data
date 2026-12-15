@@ -1,0 +1,37 @@
+{
+  "name": "circuit-break",
+  "repo": "brkomir/anja",
+  "path": ".claude/skills/circuit-break/SKILL.md",
+  "github_branch": "main",
+  "category": "agent",
+  "source": "github.com/brkomir/anja",
+  "dir_name": "circuit-break",
+  "downloaded_at": "2026-12-15T19:20:37.745549Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "agent",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for agent: agent, sub-agent",
+    "score": 2,
+    "runner_up": "bash",
+    "runner_up_score": 1,
+    "signals": [
+      "agent",
+      "sub-agent"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "brkomir",
+  "source_url": "https://github.com/brkomir/anja/blob/main/.claude/skills/circuit-break/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/brkomir/anja/blob/main/.claude/skills/circuit-break/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "The owner invokes this when I have started wandering \u2014 making things up, half-checking evidence, correcting myself every turn \u2014 and the owner can no longer tell where the work stands. It stops the current line of work, re-derives what is actually true right now from a fixed set of commands, withdraws every claim I cannot back, and restarts from that. Use when the owner types /circuit-break. Owner-invoked. The output is hard-capped and short by design; a long answer here is the failure repeating itself."
+}

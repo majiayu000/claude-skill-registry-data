@@ -1,0 +1,37 @@
+{
+  "name": "iru-setup-kmp-app",
+  "repo": "albertoirurueta/hermes",
+  "path": ".claude/skills/iru-setup-kmp-app/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/albertoirurueta/hermes",
+  "dir_name": "iru-setup-kmp-app",
+  "downloaded_at": "2026-12-15T18:42:26.030639Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, devops=2",
+    "score": 2,
+    "runner_up": "devops",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "albertoirurueta",
+  "source_url": "https://github.com/albertoirurueta/hermes/blob/main/.claude/skills/iru-setup-kmp-app/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/albertoirurueta/hermes/blob/main/.claude/skills/iru-setup-kmp-app/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Invoke as `/iru-setup-kmp-app`, optionally with `args` (key: value lines such as `ui`, `app-name`, `application-id`, `bundle-id`, `distribution`, `on-existing`); normally called by `iru-setup-kmp-repository`. Scaffolds a Kotlin Multiplatform Android + iOS app (Gradle KTS, `shared/`, `androidApp/`, XcodeGen `iosApp/`) with quality tooling, UI test wiring and sample tests."
+}

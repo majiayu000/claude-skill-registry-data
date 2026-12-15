@@ -1,0 +1,38 @@
+{
+  "name": "add-a-docs-page",
+  "repo": "detail-embedding/detail",
+  "path": ".claude/skills/add-a-docs-page/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/detail-embedding/detail",
+  "dir_name": "add-a-docs-page",
+  "downloaded_at": "2026-12-15T19:54:17.531575Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: doc, docs, documentation",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "doc",
+      "docs",
+      "documentation"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "detail-embedding",
+  "source_url": "https://github.com/detail-embedding/detail/blob/main/.claude/skills/add-a-docs-page/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/detail-embedding/detail/blob/main/.claude/skills/add-a-docs-page/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Add or regenerate a documentation page so the build, the nav, the guards and the in-app help all agree. Use when adding a docs page, changing what a page describes, or when a CLI command, GUI screen or public API a doc covers has changed."
+}

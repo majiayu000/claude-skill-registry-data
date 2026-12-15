@@ -1,0 +1,38 @@
+{
+  "name": "fresh-eyes",
+  "repo": "aliasunder/agent-plugins",
+  "path": "plugins/ship-check/skills/fresh-eyes/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/aliasunder/agent-plugins",
+  "dir_name": "fresh-eyes",
+  "downloaded_at": "2026-12-15T18:51:45.862268Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: security, auth, audit",
+    "score": 3,
+    "runner_up": "quality",
+    "runner_up_score": 2,
+    "signals": [
+      "security",
+      "auth",
+      "audit"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "aliasunder",
+  "source_url": "https://github.com/aliasunder/agent-plugins/blob/main/plugins/ship-check/skills/fresh-eyes/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/aliasunder/agent-plugins/blob/main/plugins/ship-check/skills/fresh-eyes/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Read code as someone who has never seen the codebase \u2014 no conventions, no history, no attachment \u2014 and report every place a newcomer pauses: a name that had to be traced, a loop or branch with no stated reason, a term never introduced, a comparison that had to be reasoned about, a comment that promised something the code did not do. Report only; never edits. The dispatcher may name who the reader is (a persona \u2014 \"a junior developer\", \"a developer coming from Python\"); the default is an experienced developer new to the codebase. Use when asked to \"read this as a stranger\", \"fresh eyes on this\", \"would a newcomer understand this\", \"would a junior follow this\", or to compare two candidate versions of a function on readability. NOT for: convention compliance (use code-quality), correctness or bug hunting (use pr-review / bug-check), or test review (use test-audit)."
+}

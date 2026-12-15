@@ -1,0 +1,38 @@
+{
+  "name": "board",
+  "repo": "brkomir/anja",
+  "path": ".claude/skills/board/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/brkomir/anja",
+  "dir_name": "board-brkomir-anja",
+  "downloaded_at": "2026-12-15T19:20:30.719813Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, script, cli",
+    "score": 3,
+    "runner_up": "documents",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "brkomir",
+  "source_url": "https://github.com/brkomir/anja/blob/main/.claude/skills/board/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/brkomir/anja/blob/main/.claude/skills/board/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Render the fleet board \u2014 one read-only card per session open in this repo (alive, lifecycle, subject, last commit, review loops, holds, plan currency, owner-pending rows), every cell derived on this render from the instrument named in its column, nothing stored. Use when the owner asks where the fleet stands, which seat holds what, or whether anyone's plan is behind; the short form of /peers --board."
+}

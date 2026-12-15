@@ -1,0 +1,38 @@
+{
+  "name": "coach-session",
+  "repo": "averagejoematt/life-platform",
+  "path": ".claude/skills/coach-session/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/averagejoematt/life-platform",
+  "dir_name": "coach-session",
+  "downloaded_at": "2026-12-15T19:07:35.061909Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-ml=2, bash=2",
+    "score": 2,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "ai",
+      "training"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "averagejoematt",
+  "source_url": "https://github.com/averagejoematt/life-platform/blob/main/.claude/skills/coach-session/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/averagejoematt/life-platform/blob/main/.claude/skills/coach-session/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Run a training coach session for Matthew: propose the next workout, review recent training on demand, or read a single session. Use when he says \"coach session\", \"coaching session\", \"what workout tomorrow\", \"plan tomorrow's session\", or asks for a routine, a training read, or a Hevy plan (the nightly end-of-day routine is daily-debrief). Reads the coach-session packet and its charter context first, plans through plan_next_session, and authors tier-agnostic Hevy routines he can run at 5am without adjusting.",
+  "content_fingerprint": "05d7d6ba4ac575fe72b9a4fb59bdec8c91a4e137dadf33bf482ee2735612ddf9"
+}

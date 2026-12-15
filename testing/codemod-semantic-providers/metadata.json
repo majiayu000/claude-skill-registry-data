@@ -1,0 +1,37 @@
+{
+  "name": "codemod-semantic-providers",
+  "repo": "codemod/codemod",
+  "path": ".agents/skills/codemod-semantic-providers/SKILL.md",
+  "github_branch": "main",
+  "category": "testing",
+  "source": "github.com/codemod/codemod",
+  "dir_name": "codemod-semantic-providers",
+  "downloaded_at": "2026-12-15T19:39:02.538652Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "testing",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for testing: test, integration",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "test",
+      "integration"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "codemod",
+  "source_url": "https://github.com/codemod/codemod/blob/main/.agents/skills/codemod-semantic-providers/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/codemod/codemod/blob/main/.agents/skills/codemod-semantic-providers/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when changing Codemod semantic analysis providers, language-core traits, JavaScript/TypeScript provider behavior, Python provider behavior, semantic-factory routing, tree-sitter loader behavior, goto-definition, find-references, or semantic integration tests."
+}

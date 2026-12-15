@@ -1,0 +1,37 @@
+{
+  "name": "system-objects",
+  "repo": "dynamics365ninja/d365fo-cli",
+  "path": "skills/anthropic/system-objects/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/dynamics365ninja/d365fo-cli",
+  "dir_name": "system-objects",
+  "downloaded_at": "2026-12-15T20:04:46.378099Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, compile",
+    "score": 2,
+    "runner_up": "ai-ml",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "compile"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "dynamics365ninja",
+  "source_url": "https://github.com/dynamics365ninja/d365fo-cli/blob/main/skills/anthropic/system-objects/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/dynamics365ninja/d365fo-cli/blob/main/skills/anthropic/system-objects/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "The kernel (system) types X++ has that no AOT file declares \u2014 xRecord, Common, xSession, xApplication, Args, ClassFactory, the collection and reflection classes \u2014 why the metadata index cannot see them, and what that means for validation. Invoke when a type resolves at compile time but not in the index, when `validate references` warns about a declared type, or when reasoning about what every table buffer or object inherits."
+}

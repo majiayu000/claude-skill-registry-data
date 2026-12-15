@@ -1,0 +1,37 @@
+{
+  "name": "add-github-app",
+  "repo": "boykush/infrastructure-as-code",
+  "path": ".claude/skills/add-github-app/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/boykush/infrastructure-as-code",
+  "dir_name": "add-github-app-boykush-infrastructure-as-co-2",
+  "downloaded_at": "2026-12-15T19:19:24.357265Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "top category agent scored 1, below minimum score 2",
+    "score": 1,
+    "runner_up": "devops",
+    "runner_up_score": 1,
+    "signals": [
+      "agent"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "boykush",
+  "source_url": "https://github.com/boykush/infrastructure-as-code/blob/main/.claude/skills/add-github-app/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/boykush/infrastructure-as-code/blob/main/.claude/skills/add-github-app/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "GitHub App の private key を AWS KMS に入れ、指定した repo の workflow がその App として署名できるようにする。鍵の入れ替えもこれで行う。「App を KMS に入れる」「github_apps に足す」「App の鍵を入れ替える」「repo secret の App 鍵を消す」ときに使う。",
+  "content_fingerprint": "3edf4a5b48a19d4a2cb1fa544e1082fd1759c296d4b495f82aed215c4c2b64f6"
+}

@@ -1,0 +1,37 @@
+{
+  "name": "render-mcp",
+  "repo": "esoteria-hq/atlas",
+  "path": "skills/render-mcp/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/esoteria-hq/atlas",
+  "dir_name": "render-mcp",
+  "downloaded_at": "2026-12-15T20:13:05.465572Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-llm=2, bash=2",
+    "score": 2,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "ai",
+      "prompt"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "esoteria-hq",
+  "source_url": "https://github.com/esoteria-hq/atlas/blob/main/skills/render-mcp/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/esoteria-hq/atlas/blob/main/skills/render-mcp/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Connects and configures the Render MCP server for AI coding tools - setup per tool (Cursor, Claude Code, Codex), authentication, workspace selection, tool catalog, and troubleshooting. Use when MCP is not configured, list_services() fails, the user asks about Render MCP setup, or an action skill needs MCP but it's not connected yet. Trigger terms: MCP, Render MCP, list_services, MCP setup, MCP server, OAuth, API key, Bearer token, mcp.render.com, workspace selection."
+}

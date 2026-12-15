@@ -1,0 +1,38 @@
+{
+  "name": "run-android-tv-e2e",
+  "repo": "codebend3r/maester",
+  "path": ".claude/skills/run-android-tv-e2e/SKILL.md",
+  "github_branch": "main",
+  "category": "platform",
+  "source": "github.com/codebend3r/maester",
+  "dir_name": "run-android-tv-e2e",
+  "downloaded_at": "2026-12-15T19:38:42.748903Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "platform",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for platform: device, adb, android",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "device",
+      "adb",
+      "android"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "codebend3r",
+  "source_url": "https://github.com/codebend3r/maester/blob/main/.claude/skills/run-android-tv-e2e/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/codebend3r/maester/blob/main/.claude/skills/run-android-tv-e2e/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when running the `\ud83c\udfac Build Raven Android TV` and `\ud83c\udfac E2E Raven Android TV` CI jobs locally on a Mac, or any of its steps: \"run the Android TV CI locally\", \"build the Android TV APK\", \"run the Android TV e2e\", \"run app:e2e:android-tv\", \"reproduce the Android TV job\", \"the Android TV check failed, run it here\", \"run ci:raven:android-tv\". Covers the one command that runs the whole job, what it installs, its Nx caching, and what appears on screen."
+}

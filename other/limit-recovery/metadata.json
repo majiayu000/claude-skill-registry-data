@@ -1,0 +1,37 @@
+{
+  "name": "limit-recovery",
+  "repo": "brkomir/anja",
+  "path": ".claude/skills/limit-recovery/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/brkomir/anja",
+  "dir_name": "limit-recovery",
+  "downloaded_at": "2026-12-15T19:20:40.025012Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: agent=2, bash=2",
+    "score": 2,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "agent",
+      "sub-agent"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "brkomir",
+  "source_url": "https://github.com/brkomir/anja/blob/main/.claude/skills/limit-recovery/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/brkomir/anja/blob/main/.claude/skills/limit-recovery/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Recover the sub-agents of this session that died at an API usage limit (or the auth error a limit hit cascades into) \u2014 detect them from their transcripts, decide per agent between resuming it and seating a FRESH agent over a digest of its work, dispatch, and record what was done so the detector stops naming them. Auto-directed by the UserPromptSubmit hook whenever an unrecovered death exists; owner-invoked as `/limit-recovery` after a limit reset or a re-login. Use when a limit, a logout or a revoked token stopped background agents mid-work."
+}

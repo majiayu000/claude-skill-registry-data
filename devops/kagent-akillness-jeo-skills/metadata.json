@@ -1,0 +1,40 @@
+{
+  "name": "kagent",
+  "repo": "akillness/jeo-skills",
+  "path": ".agent-skills/kagent/SKILL.md",
+  "github_branch": "main",
+  "category": "devops",
+  "source": "github.com/akillness/jeo-skills",
+  "dir_name": "kagent-akillness-jeo-skills",
+  "downloaded_at": "2026-12-15T18:41:32.745490Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "devops",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for devops: docker, kubernetes, deploy, infra, infrastructure",
+    "score": 5,
+    "runner_up": "development",
+    "runner_up_score": 4,
+    "signals": [
+      "docker",
+      "kubernetes",
+      "deploy",
+      "infra",
+      "infrastructure"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "akillness",
+  "source_url": "https://github.com/akillness/jeo-skills/blob/main/.agent-skills/kagent/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/akillness/jeo-skills/blob/main/.agent-skills/kagent/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when configuring, invoking, testing, or troubleshooting kagent Kubernetes-native AI agents, Agent and Harness CRDs, gRPC/A2A Sessions, or Substrate sandboxes. Covers discovering agents and templates, managing conversations via Sessions, streaming tasks over A2A, executing commands and transferring files in isolated sandboxes, or inspecting Kubernetes custom resources. Route format-only skill linting to skill-standardization, raw multi-agent protocol design to a2a-protocol, and standalone Kubernetes cluster deployment to deployment-automation."
+}

@@ -1,0 +1,39 @@
+{
+  "name": "restore-headings",
+  "repo": "esnible/esnible.github.io",
+  "path": ".claude/skills/restore-headings/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/esnible/esnible.github.io",
+  "dir_name": "restore-headings",
+  "downloaded_at": "2026-12-15T20:12:56.954359Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: pdf, word, markdown",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "pdf",
+      "word",
+      "markdown"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "esnible",
+  "source_url": "https://github.com/esnible/esnible.github.io/blob/main/.claude/skills/restore-headings/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/esnible/esnible.github.io/blob/main/.claude/skills/restore-headings/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Find section headings that `pdfmd` folded into the body text of a `jons/` Markdown file, and headings it invented where the scan has none. Use when a file's headings render in the wrong place -- glued to the end of a paragraph, or missing their emphasis -- or when checking a file against its PDF for structure rather than for spelling or tables.",
+  "content_fingerprint": "d07e1d559e12de09ab287b1fa2a574545363411f4d6ec3d2dd81758350a89ec4"
+}

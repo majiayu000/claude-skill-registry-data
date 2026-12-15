@@ -1,0 +1,37 @@
+{
+  "name": "tree-definitions",
+  "repo": "danny-sg/internals-viewer",
+  "path": ".claude/skills/tree-definitions/SKILL.md",
+  "github_branch": "main",
+  "category": "writing",
+  "source": "github.com/danny-sg/internals-viewer",
+  "dir_name": "tree-definitions",
+  "downloaded_at": "2026-12-15T19:49:28.975960Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "writing",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for writing: writer, copy",
+    "score": 2,
+    "runner_up": "context-management",
+    "runner_up_score": 1,
+    "signals": [
+      "writer",
+      "copy"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "danny-sg",
+  "source_url": "https://github.com/danny-sg/internals-viewer/blob/main/.claude/skills/tree-definitions/SKILL.md",
+  "license": "GPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/danny-sg/internals-viewer/blob/main/.claude/skills/tree-definitions/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Working with the tree definition file that lays out the Compilation Tree and the Execution Trace (definitions/tree/compilation_tree_all.definition.psv) and the local definition file the Configuration panel writes over it. Use when the user asks to import, apply, merge or promote settings or lines from the local definition file, says \"import settings from local\", asks what the Configuration panel changed, or wants a tree layout change (field options such as Own, Embed or Position, class rules such as Shared, Detach or Container) moved into the shipped definition file."
+}

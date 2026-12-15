@@ -1,0 +1,38 @@
+{
+  "name": "failure-triage",
+  "repo": "asteasolutions/ai-toolkit",
+  "path": ".claude/skills/failure-triage/SKILL.md",
+  "github_branch": "main",
+  "category": "devops",
+  "source": "github.com/asteasolutions/ai-toolkit",
+  "dir_name": "failure-triage",
+  "downloaded_at": "2026-12-15T19:05:34.079418Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "devops",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for devops: ci, infra, infrastructure",
+    "score": 3,
+    "runner_up": "data",
+    "runner_up_score": 1,
+    "signals": [
+      "ci",
+      "infra",
+      "infrastructure"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "asteasolutions",
+  "source_url": "https://github.com/asteasolutions/ai-toolkit/blob/main/.claude/skills/failure-triage/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/asteasolutions/ai-toolkit/blob/main/.claude/skills/failure-triage/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Triage failed test runs, flaky tests, and stack traces into groups with ranked, checkable hypotheses. Use when a CI or local test run fails, a test is flaky, or the user shares sanitized logs or a stack trace."
+}

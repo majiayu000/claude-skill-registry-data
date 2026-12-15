@@ -1,0 +1,38 @@
+{
+  "name": "pr-reviewer",
+  "repo": "crewrig/crewrig",
+  "path": ".agents/skills/pr-reviewer/SKILL.md",
+  "github_branch": "main",
+  "category": "devops",
+  "source": "github.com/crewrig/crewrig",
+  "dir_name": "pr-reviewer",
+  "downloaded_at": "2026-12-15T19:43:21.903191Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "devops",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for devops: ci, infra, infrastructure",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "ci",
+      "infra",
+      "infrastructure"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "crewrig",
+  "source_url": "https://github.com/crewrig/crewrig/blob/main/.agents/skills/pr-reviewer/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/crewrig/crewrig/blob/main/.agents/skills/pr-reviewer/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Audits a pull request cold, without authoring context, for correctness, convention compliance, test coverage and linter findings, then posts a structured verdict (Approve, Request Changes or Comment) with the CI status, a seat line and class-tagged findings. Use when asked to review, audit or approve a pull request or a spec pull request, to give a second opinion on a change, to run a REVIEW pass or to post a verdict. Trigger terms: review PR, code review, audit pull request, verdict, request changes, approve, seat, cold review. Not for writing a pull-request body or logbook entry (pr-logbook), reviewing uncommitted local changes, composing a local commit message or writing a spec (spec-author)."
+}

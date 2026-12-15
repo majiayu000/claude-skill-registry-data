@@ -1,0 +1,38 @@
+{
+  "name": "tweet",
+  "repo": "dvwinck/capybara-toolbox",
+  "path": "plugins/housekeeping/skills/tweet/SKILL.md",
+  "github_branch": "master",
+  "category": "bash",
+  "source": "github.com/dvwinck/capybara-toolbox",
+  "dir_name": "tweet",
+  "downloaded_at": "2026-12-15T20:04:38.355157Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, shell, script",
+    "score": 3,
+    "runner_up": "ai-llm",
+    "runner_up_score": 1,
+    "signals": [
+      "bash",
+      "shell",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "dvwinck",
+  "source_url": "https://github.com/dvwinck/capybara-toolbox/blob/master/plugins/housekeeping/skills/tweet/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/dvwinck/capybara-toolbox/blob/master/plugins/housekeeping/skills/tweet/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Summarizes the current Claude Code session in at most 280 characters, in the session's dominant language, always written by Haiku through a separate `claude -p` call (no tools, no hooks, nothing saved). Prints only, posts nothing. Use when the user asks for a tweet-sized summary of the session, for example \"resume a sess\u00e3o num tweet\", \"faz um tweet da sess\u00e3o\", \"summarize this session in a tweet\", \"tweet this session\". Triggers - /tweet or /housekeeping:tweet."
+}

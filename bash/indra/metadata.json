@@ -1,0 +1,38 @@
+{
+  "name": "indra",
+  "repo": "akillness/jeo-skills",
+  "path": ".agent-skills/indra/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/akillness/jeo-skills",
+  "dir_name": "indra",
+  "downloaded_at": "2026-12-15T18:41:29.909846Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, script, cli",
+    "score": 3,
+    "runner_up": "documents",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "akillness",
+  "source_url": "https://github.com/akillness/jeo-skills/blob/main/.agent-skills/indra/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/akillness/jeo-skills/blob/main/.agent-skills/indra/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Run fast CPU document OCR and layout extraction on PDFs and images using datalab-to/indra (`indra-ocr`). Use when converting PDFs, scans, rotated/tilted documents, or multilingual pages (80+ languages including CJK, RTL Arabic/Hebrew, Latin, Indic) into Markdown, plain text, or JSON bounding boxes and reading-order layout blocks on CPU via ONNX Runtime without PyTorch/GPU, launching the local `indra-ocr-viewer` (`http://localhost:8765`), enabling `--math` inline LaTeX recognition, or batching pages via `convert_many`. Route Korean HWP/HWPX document parsing to hwp or rhwp-edit, and SKILL.md format linting to skill-standardization."
+}

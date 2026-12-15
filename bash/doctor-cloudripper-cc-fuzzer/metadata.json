@@ -1,0 +1,38 @@
+{
+  "name": "doctor",
+  "repo": "cloudripper/cc-fuzzer",
+  "path": "skills/doctor/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/cloudripper/cc-fuzzer",
+  "dir_name": "doctor-cloudripper-cc-fuzzer",
+  "downloaded_at": "2026-12-15T19:36:53.748014Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, shell, script",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "shell",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "cloudripper",
+  "source_url": "https://github.com/cloudripper/cc-fuzzer/blob/main/skills/doctor/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/cloudripper/cc-fuzzer/blob/main/skills/doctor/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Diagnose cc-fuzzer state corruption and plugin file modifications. Read-only \u2014 never modifies state. Detects recursive fuzz/fuzz/, multiple fuzzers, modified plugin files, dangerous fuzzer flags, stale PIDs, stray snapshot files, and legacy paths. Suggests fixes for each."
+}

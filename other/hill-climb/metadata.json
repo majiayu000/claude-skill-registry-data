@@ -1,0 +1,38 @@
+{
+  "name": "hill-climb",
+  "repo": "cassiossousa/career-hub",
+  "path": ".agents/skills/hill-climb/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/cassiossousa/career-hub",
+  "dir_name": "hill-climb",
+  "downloaded_at": "2026-12-15T19:27:50.993447Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: design=3, testing=3",
+    "score": 3,
+    "runner_up": "testing",
+    "runner_up_score": 3,
+    "signals": [
+      "ui",
+      "ux",
+      "frontend"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "cassiossousa",
+  "source_url": "https://github.com/cassiossousa/career-hub/blob/main/.agents/skills/hill-climb/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/cassiossousa/career-hub/blob/main/.agents/skills/hill-climb/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Run one hill-climbing loop across every registered hill in .agents/hills/ - measure each fitness function, attempt one bounded improvement per hill, and record the result. Use for periodic repo-wide metric improvement passes."
+}

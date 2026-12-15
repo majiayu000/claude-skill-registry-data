@@ -1,0 +1,38 @@
+{
+  "name": "docs-review",
+  "repo": "aliasunder/agent-plugins",
+  "path": "plugins/ship-check/skills/docs-review/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/aliasunder/agent-plugins",
+  "dir_name": "docs-review-aliasunder-agent-plugins",
+  "downloaded_at": "2026-12-15T18:51:46.701615Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: doc, docs, word",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "doc",
+      "docs",
+      "word"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "aliasunder",
+  "source_url": "https://github.com/aliasunder/agent-plugins/blob/main/plugins/ship-check/skills/docs-review/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/aliasunder/agent-plugins/blob/main/plugins/ship-check/skills/docs-review/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Review the documents a change touches as the people who read them: load the project's docs guide (readers, doc map, rules, approved copy) and the docs standard, read each changed document whole as each reader, and report claims that contradict the code or another document, facts stated in two homes, passages written for another document's reader or under the wrong heading, text past the reader's depth with its replacement, dropped facts, a lost lead or emphasis, a section left without a purpose, a dropped contents entry, orders that disagree, and format faults. Report only: it writes only its own report. Use when asked to \"review the docs as their readers\", \"check these docs against the docs guide\", \"did this PR's docs drop anything\", or as ship-check's docs review step after Phase 5 and before each merge-ready verdict. NOT for: code comments (code-quality's dimension 7), a stranger read with no conventions (fresh-eyes), MCP tool descriptions (tool-definition-review), or whether code matches its own description (bug-check)."
+}

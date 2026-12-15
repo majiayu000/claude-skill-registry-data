@@ -1,0 +1,38 @@
+{
+  "name": "clarify",
+  "repo": "cmitchellVFS/Scrabble",
+  "path": ".claude/skills/clarify/SKILL.md",
+  "github_branch": "main",
+  "category": "productivity",
+  "source": "github.com/cmitchellVFS/Scrabble",
+  "dir_name": "clarify-cmitchellvfs-scrabble",
+  "downloaded_at": "2026-12-15T19:37:16.823217Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "productivity",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for productivity: task, memory",
+    "score": 2,
+    "runner_up": "communication",
+    "runner_up_score": 1,
+    "signals": [
+      "task",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "cmitchellVFS",
+  "source_url": "https://github.com/cmitchellVFS/Scrabble/blob/main/.claude/skills/clarify/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/cmitchellVFS/Scrabble/blob/main/.claude/skills/clarify/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Clarify the current task by grilling the user through multiple-choice questions shown one at a time (AskUserQuestion), challenging weak answers, until no open question or ambiguity is left; then summarize the decisions and ask one final question that confirms its assumptions and starts the work. Use when the user explicitly asks to clarify a task before work starts (\"/clarify\", \"clarify this task\", \"ask me clarifying questions\", \"let's clarify before you start\"). A request to explain or describe something (\"clarify what this function does\") is a normal answer, and \"grill me\" belongs to the grilling skill.",
+  "content_fingerprint": "1baf197d6576fc4522cdb5a72463ee5bc733182bc2eeee27d348bb0316cdd164"
+}

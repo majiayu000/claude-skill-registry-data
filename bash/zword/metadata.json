@@ -1,0 +1,38 @@
+{
+  "name": "zword",
+  "repo": "akillness/jeo-skills",
+  "path": ".agent-skills/zword/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/akillness/jeo-skills",
+  "dir_name": "zword",
+  "downloaded_at": "2026-12-15T18:41:30.273468Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, script, cli",
+    "score": 3,
+    "runner_up": "productivity",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "akillness",
+  "source_url": "https://github.com/akillness/jeo-skills/blob/main/.agent-skills/zword/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/akillness/jeo-skills/blob/main/.agent-skills/zword/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Operate sai2fast/zword, a pure-Rust (Apache-2.0, Rust 1.98+, ~60 MB memory, no JVM/Python) binary reverse engineering engine shipping the zword CLI and multi-agent zword-mcp server. Decompiles ELF, PE, Mach-O, firmware, IPSW, kernelcache, dyld shared cache, APK, and IPA targets into typed C pseudocode backed by original bytes and confidence status (complete/partial). Use when inspecting binaries via zword, registering zword-mcp (previewing with zword-mcp setup --print), or calling find_function, function_at, decompile, callers, caller_args, find_string, or metadata. Do not use for clean-room JS/Electron/app rebuilding (route to craft-anything or rea) or external web bug-bounty recon (route to claude-bughunter). Triggers on: zword, zword-mcp, rust decompiler mcp, decompile binary elf pe mach-o, firmware reverse engineering mcp."
+}

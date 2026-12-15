@@ -1,0 +1,39 @@
+{
+  "name": "unity-cliext-import",
+  "repo": "cmitchellVFS/Scrabble",
+  "path": ".claude/skills/unity-cliext-import/SKILL.md",
+  "github_branch": "main",
+  "category": "platform",
+  "source": "github.com/cmitchellVFS/Scrabble",
+  "dir_name": "unity-cliext-import",
+  "downloaded_at": "2026-12-15T19:37:17.556922Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "platform",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for platform: platform, android, ios",
+    "score": 3,
+    "runner_up": "ai-ml",
+    "runner_up_score": 1,
+    "signals": [
+      "platform",
+      "android",
+      "ios"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "cmitchellVFS",
+  "source_url": "https://github.com/cmitchellVFS/Scrabble/blob/main/.claude/skills/unity-cliext-import/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/cmitchellVFS/Scrabble/blob/main/.claude/skills/unity-cliext-import/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Change import settings across folders, set up default presets per folder, and import .unitypackage files from the command line with Unity CLI Extensions' cliext.import, cliext.presets and cliext.package commands instead of the Inspector, the Preset Manager or Assets > Import Package. Use before changing texture, model or audio import settings on more than one asset, before making a preset a folder's default (\"new textures there should import as ...\"), when auditing which assets break their presets, and before importing any .unitypackage (never AssetDatabase.ImportPackage, never unpacking it by hand). Load the unity-cliext skill too for the general Editor loop.",
+  "content_fingerprint": "c300277ef23af6bacfea2da32e6cacadb6494ca6d900d284c5b40bea49b3fba9"
+}

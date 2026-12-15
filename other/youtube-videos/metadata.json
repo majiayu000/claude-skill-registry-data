@@ -1,0 +1,36 @@
+{
+  "name": "youtube-videos",
+  "repo": "carabain-digital/apify-agent-skills",
+  "path": "skills/youtube-videos/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/carabain-digital/apify-agent-skills",
+  "dir_name": "youtube-videos",
+  "downloaded_at": "2026-12-15T19:26:57.333933Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "top category api scored 1, below minimum score 2",
+    "score": 1,
+    "runner_up": "bash",
+    "runner_up_score": 1,
+    "signals": [
+      "api"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "carabain-digital",
+  "source_url": "https://github.com/carabain-digital/apify-agent-skills/blob/main/skills/youtube-videos/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/carabain-digital/apify-agent-skills/blob/main/skills/youtube-videos/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Scrape YouTube videos from search results, channels (videos, Shorts, live streams), playlists and video links: title, channel, views, duration, date, thumbnail. Optional likes, description and tags. No login, no API key. JSON, CSV, Excel. Runs the Apify Actor carabain-digital/youtube-videos. Use for tasks like: Most viewed YouTube videos of a search; Latest videos of a YouTube channel."
+}

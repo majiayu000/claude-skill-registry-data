@@ -1,0 +1,38 @@
+{
+  "name": "code-quality",
+  "repo": "codalio/codalio-blueprint",
+  "path": "plugins/codalio-blueprint/skills/code-quality/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/codalio/codalio-blueprint",
+  "dir_name": "code-quality-codalio-codalio-blueprint-3",
+  "downloaded_at": "2026-12-15T19:38:08.958167Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=3, quality=3",
+    "score": 3,
+    "runner_up": "quality",
+    "runner_up_score": 3,
+    "signals": [
+      "code",
+      "framework",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "codalio",
+  "source_url": "https://github.com/codalio/codalio-blueprint/blob/main/plugins/codalio-blueprint/skills/code-quality/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/codalio/codalio-blueprint/blob/main/plugins/codalio-blueprint/skills/code-quality/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when the user wants the quality of a codebase or a change measured \u2014 e.g. \"assess code quality\", \"how maintainable is this\", \"is this PR up to our quality bar\", \"give me a quality scorecard\", \"is the AI-generated code any good\", \"score this codebase out of 10\". Produces normalized, reproducible numbers graded against named public benchmarks, not an impression."
+}

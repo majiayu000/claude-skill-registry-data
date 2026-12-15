@@ -1,0 +1,39 @@
+{
+  "name": "iru-kmp-code-quality",
+  "repo": "albertoirurueta/hermes",
+  "path": ".claude/skills/iru-kmp-code-quality/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/albertoirurueta/hermes",
+  "dir_name": "iru-kmp-code-quality",
+  "downloaded_at": "2026-12-15T18:42:30.478969Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for development: dev, code, build, compile",
+    "score": 4,
+    "runner_up": "analysis",
+    "runner_up_score": 2,
+    "signals": [
+      "dev",
+      "code",
+      "build",
+      "compile"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "albertoirurueta",
+  "source_url": "https://github.com/albertoirurueta/hermes/blob/main/.claude/skills/iru-kmp-code-quality/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/albertoirurueta/hermes/blob/main/.claude/skills/iru-kmp-code-quality/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "/iru-kmp-code-quality [scope] runs a Kotlin Multiplatform project's wired detekt, ktlint, Android Lint and SwiftLint (iosApp) across every source set and reports issues per tool and rule id; scope (file, path, module, source set) narrows the run and the report. Unwired tools are reported as not wired; a supplied baseline reports only the diff. Report-only."
+}

@@ -1,0 +1,39 @@
+{
+  "name": "turborepo",
+  "repo": "andrmaz/cortex",
+  "path": ".agents/skills/turborepo/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/andrmaz/cortex",
+  "dir_name": "turborepo-andrmaz-cortex",
+  "downloaded_at": "2026-12-15T18:57:00.437875Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for development: dev, code, build, debug",
+    "score": 4,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "dev",
+      "code",
+      "build",
+      "debug"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "andrmaz",
+  "source_url": "https://github.com/andrmaz/cortex/blob/main/.agents/skills/turborepo/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/andrmaz/cortex/blob/main/.agents/skills/turborepo/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Turborepo monorepo build system guidance. Triggers on: turbo.json, task pipelines,\ndependsOn, caching, remote cache, the \"turbo\" CLI, --filter, --affected, CI optimization, environment\nvariables, internal packages, monorepo structure/best practices, and boundaries.\n\nUse when user: configures tasks/workflows/pipelines, creates packages, sets up\nmonorepo, shares code between apps, runs changed/affected packages, debugs cache,\nor has apps/packages directories."
+}

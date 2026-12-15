@@ -1,0 +1,39 @@
+{
+  "name": "prune-dead-code",
+  "repo": "cassiossousa/career-hub",
+  "path": ".agents/skills/prune-dead-code/SKILL.md",
+  "github_branch": "main",
+  "category": "testing",
+  "source": "github.com/cassiossousa/career-hub",
+  "dir_name": "prune-dead-code",
+  "downloaded_at": "2026-12-15T19:27:51.740637Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "testing",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for testing: test, jest, e2e, playwright",
+    "score": 4,
+    "runner_up": "development",
+    "runner_up_score": 3,
+    "signals": [
+      "test",
+      "jest",
+      "e2e",
+      "playwright"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "cassiossousa",
+  "source_url": "https://github.com/cassiossousa/career-hub/blob/main/.agents/skills/prune-dead-code/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/cassiossousa/career-hub/blob/main/.agents/skills/prune-dead-code/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Deterministic dead-code and reachable-bloat pruning - gather candidates from the repo's dead-code gates, coverage, and search tools; prove non-reachability before deleting; land deletions in small verified commits. Use for dedicated cleanup passes, never mixed with feature work."
+}

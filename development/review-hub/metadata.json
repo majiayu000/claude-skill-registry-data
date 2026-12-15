@@ -1,0 +1,37 @@
+{
+  "name": "review-hub",
+  "repo": "brkomir/anja",
+  "path": ".claude/skills/review-hub/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/brkomir/anja",
+  "dir_name": "review-hub",
+  "downloaded_at": "2026-12-15T19:20:35.439875Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "brkomir",
+  "source_url": "https://github.com/brkomir/anja/blob/main/.claude/skills/review-hub/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/brkomir/anja/blob/main/.claude/skills/review-hub/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Turn THIS session into the fleet's dedicated cross-session `--code` review hub \u2014 arm a persistent inbound-mail listener, broadcast availability to peers, run a lens-matched builder\u2260breaker panel on each delegated commit, verify findings at file:line, mail the verdict back (tagged DEPLOY-CLEAR/HOLD for /promote to consume), and loop-close/fold-verify when the delegator folds. Use when the owner dedicates THIS session as the fleet's review hub (invoked on the session's first turn); at retirement, releases the fleet-claim BEFORE removing the markers and stops the listener only if it announced POLL-ONLY (an ARMED retirement leaves it running, by design). The RECEIVER/HUB side of review delegation (the delegating session is the other side)."
+}

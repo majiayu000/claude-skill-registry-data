@@ -1,0 +1,37 @@
+{
+  "name": "delta-sweep",
+  "repo": "cloudripper/cc-fuzzer",
+  "path": "skills/delta-sweep/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/cloudripper/cc-fuzzer",
+  "dir_name": "delta-sweep",
+  "downloaded_at": "2026-12-15T19:36:56.550935Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build",
+    "score": 2,
+    "runner_up": "planning",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "cloudripper",
+  "source_url": "https://github.com/cloudripper/cc-fuzzer/blob/main/skills/delta-sweep/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/cloudripper/cc-fuzzer/blob/main/skills/delta-sweep/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Work a diff line by line: every changed sink (format calls, copies, size arithmetic, pointer arithmetic, indexes, string scans, integer types, frees, loops) gets a verdict backed by an input you ran. Use when looking for the bug a change introduced. \u2014 usage: <diff file | git range>"
+}

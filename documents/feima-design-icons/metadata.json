@@ -1,0 +1,37 @@
+{
+  "name": "feima-design-icons",
+  "repo": "feimacode/open-design-agent-kit",
+  "path": ".agents/skills/feima-design-icons/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/feimacode/open-design-agent-kit",
+  "dir_name": "feima-design-icons",
+  "downloaded_at": "2026-12-15T20:18:07.924999Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: word, markdown",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "word",
+      "markdown"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "feimacode",
+  "source_url": "https://github.com/feimacode/open-design-agent-kit/blob/main/.agents/skills/feima-design-icons/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/feimacode/open-design-agent-kit/blob/main/.agents/skills/feima-design-icons/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Make a set of icons in one style (from the bundled Lucide set, tuned to the brand's stroke and corners, or drawn new on the same grid) as SVG files with a specimen sheet and a sprite, checked for one stroke, the pixel grid and even size, and saved into a design system \u2014 use whenever the user wants an icon set, custom icons, icons in their brand's style, a sprite or icon font replacement, or icons drawn for an app or website, even if they don't mention Feima Design; for one or two icons inside a design, call get_feima_design_icons instead"
+}

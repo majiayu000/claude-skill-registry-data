@@ -1,0 +1,37 @@
+{
+  "name": "google-trends",
+  "repo": "carabain-digital/apify-agent-skills",
+  "path": "skills/google-trends/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/carabain-digital/apify-agent-skills",
+  "dir_name": "google-trends",
+  "downloaded_at": "2026-12-15T19:26:55.652064Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-ml=2, devops=2",
+    "score": 2,
+    "runner_up": "devops",
+    "runner_up_score": 2,
+    "signals": [
+      "ai",
+      "ml"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "carabain-digital",
+  "source_url": "https://github.com/carabain-digital/apify-agent-skills/blob/main/skills/google-trends/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/carabain-digital/apify-agent-skills/blob/main/skills/google-trends/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Google Trends data by search term or URL: interest over time, by country, region, city and metro, related queries, plus Trending now per country. Same output as Apify's Google Trends Scraper, with a residential IP per term so runs don't hit 429. Runs the Apify Actor carabain-digital/google-trends. Use for tasks like: Keyword trends in the US: past 12 months; Trending now: US, UK, Germany and the Netherlands."
+}

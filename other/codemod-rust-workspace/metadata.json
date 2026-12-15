@@ -1,0 +1,37 @@
+{
+  "name": "codemod-rust-workspace",
+  "repo": "codemod/codemod",
+  "path": ".agents/skills/codemod-rust-workspace/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/codemod/codemod",
+  "dir_name": "codemod-rust-workspace",
+  "downloaded_at": "2026-12-15T19:39:02.401910Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "shell",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "codemod",
+  "source_url": "https://github.com/codemod/codemod/blob/main/.agents/skills/codemod-rust-workspace/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/codemod/codemod/blob/main/.agents/skills/codemod-rust-workspace/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when working on Codemod's Rust workspace, including workflow engine crates, models, state, runners, CLI-adjacent Rust crates, schema generation, Cargo features, Rust tests, clippy, rustfmt, or CI parity."
+}

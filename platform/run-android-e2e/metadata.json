@@ -1,0 +1,38 @@
+{
+  "name": "run-android-e2e",
+  "repo": "codebend3r/maester",
+  "path": ".claude/skills/run-android-e2e/SKILL.md",
+  "github_branch": "main",
+  "category": "platform",
+  "source": "github.com/codebend3r/maester",
+  "dir_name": "run-android-e2e",
+  "downloaded_at": "2026-12-15T19:38:42.231270Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "platform",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for platform: device, adb, android",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "device",
+      "adb",
+      "android"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "codebend3r",
+  "source_url": "https://github.com/codebend3r/maester/blob/main/.claude/skills/run-android-e2e/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/codebend3r/maester/blob/main/.claude/skills/run-android-e2e/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when running raven's end to end tests for Android phones locally on a Mac, or any of its steps: \"run the Android phone e2e\", \"run the Android e2e\", \"run the phone flows on the emulator\", \"run app:e2e:android\", \"run ci:raven:android\", \"build the Android phone APK for the fixture\", \"test raven on an Android phone\". Covers the one command that runs the whole job, the emulator it always runs on, what it installs, its Nx caching, and what appears on screen. Not for Android TV (use `run-android-tv-e2e`) or for a real phone (`bun run app:deploy:android`, `apps/raven/app/scripts/deploy_android.sh`)."
+}

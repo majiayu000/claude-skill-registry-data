@@ -1,0 +1,38 @@
+{
+  "name": "arch-evaluation",
+  "repo": "codalio/codalio-blueprint",
+  "path": "plugins/codalio-blueprint/skills/arch-evaluation/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/codalio/codalio-blueprint",
+  "dir_name": "arch-evaluation-codalio-codalio-blueprint",
+  "downloaded_at": "2026-12-15T19:38:09.918891Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=3, documents=3",
+    "score": 3,
+    "runner_up": "documents",
+    "runner_up_score": 3,
+    "signals": [
+      "code",
+      "build",
+      "refactor"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "codalio",
+  "source_url": "https://github.com/codalio/codalio-blueprint/blob/main/plugins/codalio-blueprint/skills/arch-evaluation/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/codalio/codalio-blueprint/blob/main/plugins/codalio-blueprint/skills/arch-evaluation/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when the user wants their existing codebase's architecture assessed against a set of requirements \u2014 e.g. \"evaluate my architecture\", \"is my codebase ready for X\", \"assess our tech debt against these requirements\", \"will this scale to Y\", \"is my codebase good enough for this contract/business\". Reads the actual codebase, not just a description of it."
+}

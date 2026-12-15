@@ -1,0 +1,38 @@
+{
+  "name": "antfu-repo-security",
+  "repo": "antfu/skills",
+  "path": "skills/antfu-repo-security/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/antfu/skills",
+  "dir_name": "antfu-repo-security",
+  "downloaded_at": "2026-12-15T18:58:09.743398Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: security, auth, audit",
+    "score": 3,
+    "runner_up": "forensics",
+    "runner_up_score": 2,
+    "signals": [
+      "security",
+      "auth",
+      "audit"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "antfu",
+  "source_url": "https://github.com/antfu/skills/blob/main/skills/antfu-repo-security/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/antfu/skills/blob/main/skills/antfu-repo-security/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Audit, harden, and triage GitHub repository and organization security - Actions workflows, secrets and environments, repo and org rulesets, member/collaborator permissions, 2FA/PAT/OAuth policies, npm Trusted Publishing (OIDC) branch binding, supply-chain defaults, and stolen-token workflow exfiltration incidents. Use when asked to audit or harden a repo or GitHub org, review GitHub Actions security, configure trusted publishing safely, or investigate suspicious CI runs."
+}

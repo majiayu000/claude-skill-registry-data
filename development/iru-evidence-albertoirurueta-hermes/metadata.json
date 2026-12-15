@@ -1,0 +1,37 @@
+{
+  "name": "iru-evidence",
+  "repo": "albertoirurueta/hermes",
+  "path": ".claude/skills/iru-evidence/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/albertoirurueta/hermes",
+  "dir_name": "iru-evidence-albertoirurueta-hermes",
+  "downloaded_at": "2026-12-15T18:42:22.666386Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "albertoirurueta",
+  "source_url": "https://github.com/albertoirurueta/hermes/blob/main/.claude/skills/iru-evidence/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/albertoirurueta/hermes/blob/main/.claude/skills/iru-evidence/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "/iru-evidence [<pr-id>] [<ticket-id>] [type: <screenshot|gif|video|curl|cli>,...] [target: pr|ticket|both] [captures: <dir>] - captures evidence that each acceptance criterion works (screenshots, GIF, video, cURL, CLI transcript, text), redacts secrets, shows the comment draft and, after confirmation, posts it on the PR and/or ticket (GitHub, Bitbucket, Azure DevOps/TFS, Jira). Opt-in; stops when the security gate fired. Use after implementing a ticket to prove the result."
+}

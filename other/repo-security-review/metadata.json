@@ -1,0 +1,38 @@
+{
+  "name": "repo-security-review",
+  "repo": "aliasunder/agent-plugins",
+  "path": "plugins/ship-check/skills/repo-security-review/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/aliasunder/agent-plugins",
+  "dir_name": "repo-security-review",
+  "downloaded_at": "2026-12-15T18:51:47.580007Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=3, security=3",
+    "score": 3,
+    "runner_up": "security",
+    "runner_up_score": 3,
+    "signals": [
+      "shell",
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "aliasunder",
+  "source_url": "https://github.com/aliasunder/agent-plugins/blob/main/plugins/ship-check/skills/repo-security-review/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/aliasunder/agent-plugins/blob/main/plugins/ship-check/skills/repo-security-review/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "The security auditor's method for one profile of a repository or selected complete security surface: the threat model and its drop and setup rules, the two profiles (access: the network-facing sign-in and HTTP surface; data: what an authenticated caller or a crafted input file can do beyond its grant), entry-point mapping, local-only reproduction against throwaway processes, CVSS 3.1 rating, duplicate marking against known advisories and cards, and the fixed report format. Preloaded into ship-check:security-auditor for standalone audits and ship-check's conditional security checkpoint. NOT for: dispatching auditors (use security-audit or ship-check), ordinary PR/diff security review (pr-review or security-review), or dependency CVE scanning."
+}

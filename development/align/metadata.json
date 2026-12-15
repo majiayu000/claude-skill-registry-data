@@ -1,0 +1,38 @@
+{
+  "name": "align",
+  "repo": "broomva/skills",
+  "path": "skills/orchestration/align/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/broomva/skills",
+  "dir_name": "align",
+  "downloaded_at": "2026-12-15T19:20:52.266286Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build, refactor",
+    "score": 3,
+    "runner_up": "design",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build",
+      "refactor"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "broomva",
+  "source_url": "https://github.com/broomva/skills/blob/main/skills/orchestration/align/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/broomva/skills/blob/main/skills/orchestration/align/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Align with the user on what to build before editing code using blast-radius-ordered declarative proposals, collapsed rationale/alternative foldouts, terse prefix-accept replies (like `3b`), one-way-door sign-off guards, and a durable Markdown decision log. Ships a deterministic stdlib engine (`scripts/align_round.py`) that validates rounds, parses terse replies without letting prefix shortcuts silently approve irreversible one-way-door proposals, renders theme-aware inline HTML for T3 (`html_render`) or self-contained `#pN` fallback HTML for terminal hosts, and exports settled decisions to Markdown. USE WHEN: aligning on an implementation plan before coding without a wall-of-text interview, presenting design choices with hidden-by-default rationale and alternatives, fast pre-code plan convergence, or when the user says \"align on the plan\", \"/align\", \"propose a plan with foldouts\", \"quick alignment before coding\", or wants a lower-friction alternative to multi-question grilling. NOT FOR: adversarial stress-testing of an existing spec with no human present (use `autoreview`), writing a full architectural design doc or RFC (use `spec-contract` / `make-spec`), asynchronous cross-session owner holds (use `handback` / Maestro asks), or executing an already-agreed plan (use `autonomous`)."
+}

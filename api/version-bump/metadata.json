@@ -1,0 +1,37 @@
+{
+  "name": "version-bump",
+  "repo": "codebend3r/maester",
+  "path": ".claude/skills/version-bump/SKILL.md",
+  "github_branch": "main",
+  "category": "api",
+  "source": "github.com/codebend3r/maester",
+  "dir_name": "version-bump",
+  "downloaded_at": "2026-12-15T19:38:40.512785Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "api",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for api: api, endpoint",
+    "score": 2,
+    "runner_up": "ai-llm",
+    "runner_up_score": 1,
+    "signals": [
+      "api",
+      "endpoint"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "codebend3r",
+  "source_url": "https://github.com/codebend3r/maester/blob/main/.claude/skills/version-bump/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/codebend3r/maester/blob/main/.claude/skills/version-bump/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when cutting a release or bumping the version in this workspace, \"npm version minor\", \"npm version patch\", \"npm version major\", \"bump the version\", \"cut a release\", \"tag a new version\", \"release a patch/minor/major\", \"tag v1.2.0\". Every app, lib and API shares one semver version; bumps all of them, makes a \"Release vX.Y.Z\" commit and puts an annotated vX.Y.Z tag on that commit. CI tags each merge between releases as a vX.Y.Z.N build."
+}

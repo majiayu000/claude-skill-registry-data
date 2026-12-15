@@ -1,0 +1,38 @@
+{
+  "name": "antfu-dispatcher",
+  "repo": "antfu/skills",
+  "path": "skills/antfu-dispatcher/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/antfu/skills",
+  "dir_name": "antfu-dispatcher",
+  "downloaded_at": "2026-12-15T18:58:09.598878Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build, debug",
+    "score": 3,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "build",
+      "debug"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "antfu",
+  "source_url": "https://github.com/antfu/skills/blob/main/skills/antfu-dispatcher/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/antfu/skills/blob/main/skills/antfu-dispatcher/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Turn this session into a master dispatcher that delegates tasks to isolated worker subagents, tracks branches and PRs on a persistent board, and auto-heals CI failures, conflicts, and bot/maintainer review comments."
+}

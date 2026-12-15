@@ -1,0 +1,37 @@
+{
+  "name": "keep-warm",
+  "repo": "brkomir/anja",
+  "path": ".claude/skills/keep-warm/SKILL.md",
+  "github_branch": "main",
+  "category": "context-management",
+  "source": "github.com/brkomir/anja",
+  "dir_name": "keep-warm",
+  "downloaded_at": "2026-12-15T19:20:34.281330Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "context-management",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for context-management: context, compaction",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "context",
+      "compaction"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "brkomir",
+  "source_url": "https://github.com/brkomir/anja/blob/main/.claude/skills/keep-warm/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/brkomir/anja/blob/main/.claude/skills/keep-warm/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Keep THIS session's prompt cache warm while the owner is away \u2014 arm, disarm or inspect the 15-minute keep-alive timer whose fires the keep-warm gate lets through only when the cache countdown shows 9-27 minutes left and nothing says \"off\". Armed at SessionStart only where the fleet switch (`.claude/state/keep-warm-enabled`) or this session's pilot marker exists; `/keep-warm off` stops it for this session, `/keep-warm on` re-arms it, `/keep-warm status` reads the state and the last fires, and replaces a timer left on a stale cron string. Use when the owner types `/keep-warm`, asks whether the cache is being kept warm, or wants it stopped for a session."
+}

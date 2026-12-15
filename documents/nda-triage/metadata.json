@@ -1,0 +1,37 @@
+{
+  "name": "nda-triage",
+  "repo": "azalith-9/hermes-the-firm",
+  "path": "skills/nda-triage/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/azalith-9/hermes-the-firm",
+  "dir_name": "nda-triage",
+  "downloaded_at": "2026-12-15T19:09:00.025586Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: pdf, docx",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "pdf",
+      "docx"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "azalith-9",
+  "source_url": "https://github.com/azalith-9/hermes-the-firm/blob/main/skills/nda-triage/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/azalith-9/hermes-the-firm/blob/main/skills/nda-triage/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Triage incoming NDAs against a firm playbook. Classify each NDA as red/yellow/green risk, identify non-standard clauses, surface the highest-risk items for human review, and produce a partner-readable triage report. Auto-invokes when the user mentions NDAs, non-disclosure agreements, mutual NDAs, confidentiality agreements, or asks to triage a folder of incoming contracts."
+}

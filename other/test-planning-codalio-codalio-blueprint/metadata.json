@@ -1,0 +1,38 @@
+{
+  "name": "test-planning",
+  "repo": "codalio/codalio-blueprint",
+  "path": "skills/test-planning/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/codalio/codalio-blueprint",
+  "dir_name": "test-planning-codalio-codalio-blueprint",
+  "downloaded_at": "2026-12-15T19:38:10.675685Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=3, devops=3",
+    "score": 3,
+    "runner_up": "devops",
+    "runner_up_score": 3,
+    "signals": [
+      "code",
+      "framework",
+      "compile"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "codalio",
+  "source_url": "https://github.com/codalio/codalio-blueprint/blob/main/skills/test-planning/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/codalio/codalio-blueprint/blob/main/skills/test-planning/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when the user wants to know what to test before shipping \u2014 e.g. \"what tests do I need\", \"what should I test here\", \"is this covered\", \"what's the minimum test suite for this\". Starts from what would fail silently and expensively rather than from coverage, and picks the cheapest tier that can actually catch each risk."
+}

@@ -1,0 +1,38 @@
+{
+  "name": "testing-and-quality",
+  "repo": "dynamics365ninja/d365fo-cli",
+  "path": "skills/anthropic/testing-and-quality/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/dynamics365ninja/d365fo-cli",
+  "dir_name": "testing-and-quality",
+  "downloaded_at": "2026-12-15T20:04:48.870593Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=3, quality=3",
+    "score": 3,
+    "runner_up": "quality",
+    "runner_up_score": 3,
+    "signals": [
+      "code",
+      "build",
+      "compile"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "dynamics365ninja",
+  "source_url": "https://github.com/dynamics365ninja/d365fo-cli/blob/main/skills/anthropic/testing-and-quality/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/dynamics365ninja/d365fo-cli/blob/main/skills/anthropic/testing-and-quality/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Write and run D365FO tests \u2014 SysTestCase unit tests, the ATL acceptance library, and the offline gates (`validate xpp`, `validate references`, `lint`) that catch defects before a build. Invoke when the user asks how to test X++, add a unit test, assert on behaviour, or check code quality without a VM."
+}

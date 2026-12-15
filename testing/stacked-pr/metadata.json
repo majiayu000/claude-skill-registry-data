@@ -1,0 +1,38 @@
+{
+  "name": "stacked-pr",
+  "repo": "anilsoylu/consigliere",
+  "path": "skills/stacked-pr/SKILL.md",
+  "github_branch": "master",
+  "category": "testing",
+  "source": "github.com/anilsoylu/consigliere",
+  "dir_name": "stacked-pr",
+  "downloaded_at": "2026-12-15T18:57:35.226337Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "testing",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for testing: test, qa, integration",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "test",
+      "qa",
+      "integration"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "anilsoylu",
+  "source_url": "https://github.com/anilsoylu/consigliere/blob/master/skills/stacked-pr/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/anilsoylu/consigliere/blob/master/skills/stacked-pr/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Handle dependent/stacked PRs and same-code-on-multiple-bases correctly. Use for a PR stacked on another, or when the same change must land on the default branch plus a release/production branch."
+}

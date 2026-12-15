@@ -1,0 +1,37 @@
+{
+  "name": "me",
+  "repo": "brkomir/anja",
+  "path": ".claude/skills/me/SKILL.md",
+  "github_branch": "main",
+  "category": "context-management",
+  "source": "github.com/brkomir/anja",
+  "dir_name": "me-brkomir-anja",
+  "downloaded_at": "2026-12-15T19:20:28.064762Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "context-management",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for context-management: context, memory",
+    "score": 2,
+    "runner_up": "ai-llm",
+    "runner_up_score": 1,
+    "signals": [
+      "context",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "brkomir",
+  "source_url": "https://github.com/brkomir/anja/blob/main/.claude/skills/me/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/brkomir/anja/blob/main/.claude/skills/me/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Interactive interface to who-the-system-thinks-you-are. Shows user_profile.md + feedback memories, walks you through a review of its claims, captures new working-style preferences mid-session. Read-only `/me` + interactive `/me check` + additive `/me learn <observation>`. Use when checking what the system has codified about your preferences, reviewing the profile, or adding a newly-surfaced preference."
+}
