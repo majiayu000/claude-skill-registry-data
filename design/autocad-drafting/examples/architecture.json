@@ -1,0 +1,15 @@
+{
+  "walls": [
+    {"start": [0, 0], "end": [6000, 0], "thickness": 200, "height": 3300},
+    {"start": [6000, 0], "end": [6000, 4500], "thickness": 200, "height": 3300},
+    {"start": [6000, 4500], "end": [0, 4500], "thickness": 200, "height": 3300},
+    {"start": [0, 4500], "end": [0, 0], "thickness": 200, "height": 3300}
+  ],
+  "openings": [
+    {"wall": 0, "offset": 1600, "kind": "door", "width": 1000, "height": 2200},
+    {"wall": 2, "offset": 3000, "kind": "window", "width": 1800, "height": 1500, "sill": 900},
+    {"wall": 1, "offset": 2100, "kind": "window", "width": 1500, "height": 1400, "sill": 1000}
+  ],
+  "notes": [{"point": [3000, 2250], "text": "会议室", "height": 240}],
+  "dimensions": true
+}

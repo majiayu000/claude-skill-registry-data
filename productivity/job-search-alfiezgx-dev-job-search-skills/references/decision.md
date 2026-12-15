@@ -1,0 +1,47 @@
+# Which application is worth the next hour?
+
+Use the person's actual budget, including urgent deadlines. Return one concrete plan, the best feasible alternative, what each costs and the smallest change that would reverse the choice. If resolving a blocker is more useful than preparing another CV, lead with that. A person can use this workflow without a CLI or a long interview.
+
+## Make the trade-off visible
+
+1. Start with one decision the person actually made and would make again. Reconcile the latest account with the episode, job requirements and employer page. Ask who chose the course of action if sending, recommending and deciding imply different roles. Recheck affected claims, searches and drafts on correction.
+2. Keep job discovery broad. Use [the coverage guide](reach.md) for public listings and imports. Track the number discovered, checked, held, ready and costed separately. Verify local hiring, [work rights wording](work-rights.md), [base pay](pay.md), required proof, availability and previous attempts before spending time. Retire a declined direction from queries too. Retain the reason and what would reopen it.
+3. For each viable job estimate the **remaining** preparation minutes and give a one-line reason for its value to this person. Use small positive whole-number preference points only for an accepted comparison or an explicitly labelled scenario. State who chose them. Treat each point as the same amount of value across the options. If the person only wants one best application, set one slot. If they have only an order of preference, compare plans in words or test more than one plausible weighting. Avoid implying a response probability or expected salary.
+4. Show which option replaces which, time used and spare, the strongest objection, and one condition that flips the result. Test changing a disputed assumption, then restore the recorded facts. An empty plan can be valid. A tie needs an explanation. Mention unpriced options that could change the result. Reuse prepared documents for personal review. Verify uncertain attempts before doing more work.
+5. Check the [final packet](application.md) independently. This planner allocates preparation time. It cannot grant work permission, release a quote, predict an interview or authorise contact. Keep a private comparison of the exact question, choice and visible readback when the person supplies them. A receipt proves receipt, not the content of each field.
+
+**Example.** A fictional candidate has an hour. One job takes 50 minutes and is worth five points to them. Two others take 30 and 25 minutes and are worth three each. Preparing both costs five extra minutes and gains one point. If one employer's ceiling misses a new hard minimum, the 50-minute option wins. If the candidate only distributed a timetable and the job requires choosing the timing, it loses its supporting evidence. Recompute the plan without charging the person for a speculative rewrite.
+
+## Protect the first choice
+
+Separate willingness to apply from priority. Use [the work assessment](assessment-format.md#keep-a-secondary-option) first. Ask which decision the hire would own every week and whether it builds experience the person wants. Preserve promising adjacent roles as secondary. Keep held roles out of both queues. An unresolved mandatory condition always takes precedence.
+
+For example, someone who tests workflow changes may want to own service design. An implementation role could require designing release tests but spend most of the week configuring systems at client sites. If that trade-off is welcome, use a short application based on the tests, and say precisely which integration experience is missing. Give the service design application first call on time. Reconsider if the scope changes or the applicant decides they want implementation work.
+
+## Learn without overreacting
+
+Use [a private history](learning.md) and deduplicate by vacancy. Preserve attempted, sent, confirmed, declined and pending states. If an employer explicitly flags an incorrect eligibility answer, check the exact question and previous readback first. Treat it as a process error to investigate. Never infer a salary problem or a weak CV from it.
+
+Read `feedback.process_checks` before trying the suggested experiment. Follow its note positions back to each original concern, even when a more frequent issue wins the experiment. If the experiment repeats an eligibility check, perform it once before reusing the answer.
+
+For a 21-day and 28-day comparison, use only applications old enough for **both** views. Compare common location and seniority, show invitation counts and denominators, and flag unstable results and groups smaller than ten. Check differences in referral channel, timing and role mix. Silence is still pending. One employer's explicit concern may justify checking the next draft. Record one change, the audience and a review date. Keep the person's boundaries and priorities until they change them. On the next pass, review the result of that change before suggesting another.
+
+## Find a responsibility before it has a title
+
+Describe what changed, who now owns which decision, who pays, what could remove the work and one cheap way to be proven wrong. Check original, dated sources, including contrary evidence. Label syndications with the same origin. Within 180 days look for actual use and committed spending across at least two independent origins. Check the buyer, review date and personal preference first. If these conditions hold, use only generic, manually reviewed terms in a separate discovery pass. Check one employer and one independent source before recommending a direction. A prospect must pass the ordinary vacancy checks to enter a plan. When evidence expires, stop searching that hypothesis until reviewed.
+
+## Optional private run
+
+Create a private JSON session from the evidence already collected. Keep it outside version control. From this skill's directory run the following command using the actual review date.
+
+```sh
+python3 scripts/decide.py PRIVATE.json --as-of YYYY-MM-DD --minutes 60 --slots 2
+```
+
+- Required inputs are [search](format.md), [plan](directions.md), `minutes` and an `actions` list. Each action needs one deduplicated job `key`, positive integer `minutes` and `points`, and a `reason`. Optional `deadline` uses YYYY-MM-DD. Verify a closing time and timezone manually. Optional `slots` limits the number of preparations. CLI values take precedence. Review only small practical budgets.
+- Include current [brief](interview-format.md), [assessments](assessment-format.md) as a list, [pay](pay.md), and [work_rights](work-rights.md) as a list when available. Keep route IDs, job IDs, employer URLs and claims consistent. A supplied check set must cover each costed option. When the applicant checked the full form and found no relevant questions, pair an empty questions list with the dated, job-specific `no_questions_checked` confirmation described in the work-rights guide. An unchecked form still holds. Run a narrower comparison if only some roles have forms to review. Omitted checks stay unassessed. Never omit an applicable restriction to clear a hold. Use the job's access gate for any unresolved eligibility.
+- Keep each claim cited by `pay.roles[].scope_proof` in the current search evidence as well as the pay snapshot. If a cited claim changes, disappears or loses verification, `quote_check.review` returns `refresh-pay-proof`. Recheck the responsibility before using it to justify placement. The employer band and private minimum still apply.
+- Optional `history` uses the dated applications format. Optional `notes` contain exactly `key`, `at`, `source` (employer, generic, guess) and `reason` (ownership, scope, technical, credential, compensation, location, eligibility, other). Use codes only. An explicit employer concern needs an observed interview, offer or rejection by that date. The result cites zero-based note positions. Match it to the private source before acting.
+- Optional `hypotheses` contain one entry per tested route with `route`, `shift`, `buyer` (null if unknown), `decision`, `displaced_by`, `probe`, `review_on` and a list of safe public `terms`. Dated signals live in the plan.
+- Use `actions[].priority` to mark an otherwise viable application `secondary`. Omit it for the default `primary`. Treat a role supported only by routes the candidate is `open` to as secondary. A secondary assessment takes precedence over a primary action. Keep an action-only change local to that time plan. For an ongoing change, update the route or assessment as well. An action alone cannot clear a hold or accept missing evidence. Always include available assessments.
+- Read `queues` for eligible choices and `preparation_order` for the selected jobs in priority order. Read `tasks` for holds, priority reasons and missing core IDs (null if unassessed). Compare `chosen`, `alternative` and `tradeoff`. Under both caps maximise primary points first, then secondary points, then prefer fewer minutes and stable keys. If secondary choices exist, use `points_by_priority` to explain the decision. The raw `extra_points` can be negative. Shared preparation, mutually exclusive choices and tasks that depend on each other require separate scenarios. Inspect `uncosted`, `feedback` and `horizon` before deciding the next step. Keep all output private.
