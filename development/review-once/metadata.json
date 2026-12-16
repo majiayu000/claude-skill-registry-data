@@ -1,0 +1,37 @@
+{
+  "name": "review-once",
+  "repo": "kdy1/kdy1-scripts",
+  "path": "skills/review-once/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/kdy1/kdy1-scripts",
+  "dir_name": "review-once",
+  "downloaded_at": "2026-12-16T12:26:20.198363Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build",
+    "score": 2,
+    "runner_up": "ai-llm",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "kdy1",
+  "source_url": "https://github.com/kdy1/kdy1-scripts/blob/main/skills/review-once/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/kdy1/kdy1-scripts/blob/main/skills/review-once/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Review a change once with four independent subagents (codex/gpt-6.3-astra, codex/gpt-6.2-sol, claudeAgent/claude-opus-5-5, claudeAgent/claude-sonnet-5-5) that each review the diff for defects, then report each verdict and the verified findings in chat. The change is a GitHub PR, or local branch and working-tree changes before a PR exists. Use when the user invokes $review-once or asks to review a PR or local changes with these four independent model subagents. Never posts to GitHub."
+}

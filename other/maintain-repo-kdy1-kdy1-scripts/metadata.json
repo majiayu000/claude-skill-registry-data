@@ -1,0 +1,37 @@
+{
+  "name": "maintain-repo",
+  "repo": "kdy1/kdy1-scripts",
+  "path": "skills/maintain-repo/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/kdy1/kdy1-scripts",
+  "dir_name": "maintain-repo-kdy1-kdy1-scripts",
+  "downloaded_at": "2026-12-16T12:26:20.930005Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: performance=2, productivity=2",
+    "score": 2,
+    "runner_up": "productivity",
+    "runner_up_score": 2,
+    "signals": [
+      "performance",
+      "benchmark"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "kdy1",
+  "source_url": "https://github.com/kdy1/kdy1-scripts/blob/main/skills/maintain-repo/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/kdy1/kdy1-scripts/blob/main/skills/maintain-repo/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Run the maintenance tasks of the GitHub repository in which it is invoked, one time. The tasks are: merge-good-prs (squash-merge every open pull request that a collaborator with write access opened, that Codex approved with a +1 reaction, and on which CodSpeed found no regression, found only regressions that the agent judges unrelated to the changed code, or did not run) and repair-my-prs (run $repair-pr with one claudeAgent/claude-sonnet-5-5 subagent for each of the human's own open pull requests that has a merge conflict, unresolved review feedback, or failing checks). Use only when a human explicitly invokes $maintain-repo or /maintain-repo."
+}

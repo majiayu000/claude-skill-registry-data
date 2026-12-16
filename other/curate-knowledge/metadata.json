@@ -1,0 +1,37 @@
+{
+  "name": "curate-knowledge",
+  "repo": "jingtao-lbl/A2MC",
+  "path": ".claude/skills/curate-knowledge/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/jingtao-lbl/A2MC",
+  "dir_name": "curate-knowledge",
+  "downloaded_at": "2026-12-16T12:12:21.794895Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-ml=2, forensics=2",
+    "score": 2,
+    "runner_up": "forensics",
+    "runner_up_score": 2,
+    "signals": [
+      "ai",
+      "model"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jingtao-lbl",
+  "source_url": "https://github.com/jingtao-lbl/A2MC/blob/main/.claude/skills/curate-knowledge/SKILL.md",
+  "license": "BSD-3-Clause",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jingtao-lbl/A2MC/blob/main/.claude/skills/curate-knowledge/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Review and promote staged Tier-3 knowledge proposals (the human-in-the-loop curation step that pairs with the memory write gate). Use when the user asks to \"review/curate pending knowledge\", \"promote proposals\", \"what did the runs propose to learn\", \"check auto_discovered_pending\", or at session start when staged proposals exist. The autonomous online agent stages auto_learn proposals to auto_discovered_pending.json instead of the curated KB; this skill evaluates each against evidence and promotes the vetted ones (or discards misunderstandings)."
+}

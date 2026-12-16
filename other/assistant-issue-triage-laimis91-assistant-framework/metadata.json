@@ -1,0 +1,38 @@
+{
+  "name": "assistant-issue-triage",
+  "repo": "laimis91/assistant-framework",
+  "path": "plugins/assistant-framework/skills/assistant-issue-triage/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/laimis91/assistant-framework",
+  "dir_name": "assistant-issue-triage-laimis91-assistant-framework",
+  "downloaded_at": "2026-12-16T12:37:36.166904Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=3, forensics=3",
+    "score": 3,
+    "runner_up": "forensics",
+    "runner_up_score": 3,
+    "signals": [
+      "code",
+      "framework",
+      "debug"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "laimis91",
+  "source_url": "https://github.com/laimis91/assistant-framework/blob/main/plugins/assistant-framework/skills/assistant-issue-triage/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/laimis91/assistant-framework/blob/main/plugins/assistant-framework/skills/assistant-issue-triage/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Triages incoming user bug reports, support tickets, app-store reviews and field-failure reports: screens for escalation, gathers missing details, finds duplicates, checks reproduction, sets severity and priority, and drafts the reply and labels. Use when sorting new issues, a support queue or a single report. Not for security vulnerability reports (assistant-advisory-triage), users hurt now (assistant-incident) or diagnosing a confirmed bug (assistant-debugging)."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "flow-next-plan",
+  "repo": "gmickel/flow-next",
+  "path": "plugins/flow-next/skills/flow-next-plan/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/gmickel/flow-next",
+  "dir_name": "flow-next-plan",
+  "downloaded_at": "2026-12-16T11:32:09.017604Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "gmickel",
+  "source_url": "https://github.com/gmickel/flow-next/blob/main/plugins/flow-next/skills/flow-next-plan/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/gmickel/flow-next/blob/main/plugins/flow-next/skills/flow-next-plan/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Task breakdown for a spec, only when a person explicitly asks for a plan or a task breakdown (directly, or relayed in a brief), through /flow-next:plan, or when flow-next-flow routes here. Never for a request to build, implement, deliver or run a spec, whoever sends it: that goes to flow-next-flow."
+}

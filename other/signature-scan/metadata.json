@@ -1,0 +1,37 @@
+{
+  "name": "signature-scan",
+  "repo": "hazcod/appleworm",
+  "path": "skills/signature-scan/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/hazcod/appleworm",
+  "dir_name": "signature-scan",
+  "downloaded_at": "2026-12-16T11:43:58.011020Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: forensics=2, security=2",
+    "score": 2,
+    "runner_up": "security",
+    "runner_up_score": 2,
+    "signals": [
+      "evidence",
+      "triage"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "hazcod",
+  "source_url": "https://github.com/hazcod/appleworm/blob/main/skills/signature-scan/SKILL.md",
+  "license": "GPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/hazcod/appleworm/blob/main/skills/signature-scan/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use to hunt a bug SHAPE across a whole image (kernelcache / dyld-cache dylib / kext) when you have a pattern but no single target \u2014 encode the shape as a masked instruction signature (value+mask over opcode bits, register fields zeroed), anchor the scan on the SINK not the operation, then cheap-triage each hit by SINK/BOUND/GATE/REACH and read the verdict-COLUMN shape. Complements the N-1\u2194N diff and guided fuzzing; a scan hit earns a read, never proves a bug."
+}

@@ -1,0 +1,38 @@
+{
+  "name": "deferred-metadata-trust-inversion",
+  "repo": "hazcod/appleworm",
+  "path": "skills/deferred-metadata-trust-inversion/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/hazcod/appleworm",
+  "dir_name": "deferred-metadata-trust-inversion",
+  "downloaded_at": "2026-12-16T11:44:17.558107Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build, compile",
+    "score": 3,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build",
+      "compile"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "hazcod",
+  "source_url": "https://github.com/hazcod/appleworm/blob/main/skills/deferred-metadata-trust-inversion/SKILL.md",
+  "license": "GPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/hazcod/appleworm/blob/main/skills/deferred-metadata-trust-inversion/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when an offset, start/stuff pair, fixup, or length backpatch that authorizes a LATER write is validated before a transform (header strip or push, decapsulation, re-framing, copy between buffer pools, headroom change) and applied after it. Check and use are separated by pipeline stages, not a thread race, so race-toctou does not cover it. Grounded in the Linux virtio checksum fix 6785011f8b16."
+}

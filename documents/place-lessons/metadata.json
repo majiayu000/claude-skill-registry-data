@@ -1,0 +1,37 @@
+{
+  "name": "place-lessons",
+  "repo": "jtattersall09403/skyrim-argonia",
+  "path": ".claude/skills/place-lessons/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/jtattersall09403/skyrim-argonia",
+  "dir_name": "place-lessons",
+  "downloaded_at": "2026-12-16T12:18:58.496447Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: docs, word",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "docs",
+      "word"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jtattersall09403",
+  "source_url": "https://github.com/jtattersall09403/skyrim-argonia/blob/main/.claude/skills/place-lessons/SKILL.md",
+  "license": "GPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jtattersall09403/skyrim-argonia/blob/main/.claude/skills/place-lessons/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Turn the owner's studio edits of one place, as he goes or finalised, into better place recipes. Reads the save's fault edits and the owner's notes with the changes they cover, finds the patterns behind them, and rewrites the place sub-skill that owns each class (place-people for edits to who a person is, place-stock for edits to what a place holds) so the next place gets each class right first time; taste edits stay that place's preferences. Run headless by the finalise chain and by lessons-now, each edit taught once."
+}

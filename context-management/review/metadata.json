@@ -1,0 +1,37 @@
+{
+  "name": "review",
+  "repo": "kubilaiswf/claude-tutor",
+  "path": ".claude/skills/review/SKILL.md",
+  "github_branch": "main",
+  "category": "context-management",
+  "source": "github.com/kubilaiswf/claude-tutor",
+  "dir_name": "review",
+  "downloaded_at": "2026-12-16T12:35:39.011774Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "context-management",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for context-management: retrieval, memory",
+    "score": 2,
+    "runner_up": "ai-llm",
+    "runner_up_score": 1,
+    "signals": [
+      "retrieval",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "kubilaiswf",
+  "source_url": "https://github.com/kubilaiswf/claude-tutor/blob/main/.claude/skills/review/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/kubilaiswf/claude-tutor/blob/main/.claude/skills/review/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Run a spaced-repetition review session on due cards from the learner's tutor courses \u2014 the daily retention workout. Use when the user asks to review, do their cards/reviews, or when many cards are due."
+}

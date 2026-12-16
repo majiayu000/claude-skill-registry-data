@@ -1,0 +1,38 @@
+{
+  "name": "sub-20us-pcie-roce-and-nvswitch-collectives",
+  "repo": "justinchuby/inference-runtime-skills",
+  "path": ".agents/skills/sub-20us-pcie-roce-and-nvswitch-collectives/SKILL.md",
+  "github_branch": "main",
+  "category": "platform",
+  "source": "github.com/justinchuby/inference-runtime-skills",
+  "dir_name": "sub-20us-pcie-roce-and-nvswitch-collectives",
+  "downloaded_at": "2026-12-16T12:20:04.189010Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "platform",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for platform: platform, device",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "platform",
+      "device"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "justinchuby",
+  "source_url": "https://github.com/justinchuby/inference-runtime-skills/blob/main/.agents/skills/sub-20us-pcie-roce-and-nvswitch-collectives/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/justinchuby/inference-runtime-skills/blob/main/.agents/skills/sub-20us-pcie-roce-and-nvswitch-collectives/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Replace 40-150 us NCCL small-payload latency in Tensor/Expert Parallelism using 64B PCIe cache-line arrival tokens, 4-chunk Copy-Engine DMA rings, NVSwitch multimem.red + Lamport clear, ConnectX-7 RoCE fused NVFP4+AllReduce, and symmetric T_wire rounding.",
+  "content_fingerprint": "1662462513108d976e2c6de0c2606bc40ed97d0b38383dbf804f7fbc2fee53d7"
+}

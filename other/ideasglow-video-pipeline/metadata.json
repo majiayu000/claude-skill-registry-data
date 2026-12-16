@@ -1,0 +1,38 @@
+{
+  "name": "ideasglow-video-pipeline",
+  "repo": "ideasglow/ideasglow-studio",
+  "path": "skills/ideasglow-video-pipeline/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/ideasglow/ideasglow-studio",
+  "dir_name": "ideasglow-video-pipeline",
+  "downloaded_at": "2026-12-16T11:57:05.557406Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-llm=3, bash=3",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 3,
+    "signals": [
+      "ai",
+      "llm",
+      "prompt"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "ideasglow",
+  "source_url": "https://github.com/ideasglow/ideasglow-studio/blob/main/skills/ideasglow-video-pipeline/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/ideasglow/ideasglow-studio/blob/main/skills/ideasglow-video-pipeline/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "End-to-end AI video production workflow for coding agents: lock character consistency tokens, call IdeasGlow's multi-protocol Video/Image API (fal.ai-style /v1/video/generations, OpenAI /v1/*, or Seedance v3) using the user's IDEASGLOW_API_KEY environment variable, assemble clips locally with FFmpeg, and add accurate local-first subtitles with skills/ideasglow-subtitle."
+}

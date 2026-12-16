@@ -1,0 +1,38 @@
+{
+  "name": "ml-repro-audit",
+  "repo": "hassan-wajid/research-skills",
+  "path": "skills/ml-repro-audit/SKILL.md",
+  "github_branch": "main",
+  "category": "ai-ml",
+  "source": "github.com/hassan-wajid/research-skills",
+  "dir_name": "ml-repro-audit",
+  "downloaded_at": "2026-12-16T11:43:32.569913Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "ai-ml",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for ai-ml: ml, model, training",
+    "score": 3,
+    "runner_up": "ai-llm",
+    "runner_up_score": 1,
+    "signals": [
+      "ml",
+      "model",
+      "training"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "hassan-wajid",
+  "source_url": "https://github.com/hassan-wajid/research-skills/blob/main/skills/ml-repro-audit/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/hassan-wajid/research-skills/blob/main/skills/ml-repro-audit/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Pre-submission ML reproducibility, data-leakage, and paper-vs-code integrity auditor. Scans repositories for preprocessing leakage, missing random seeds, hardcoded local paths, exposed secrets, and mismatches between paper claims/tables and actual training/evaluation code. Use before paper submission, camera-ready code release, or publishing research repositories."
+}

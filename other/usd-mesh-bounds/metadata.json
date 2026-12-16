@@ -1,0 +1,36 @@
+{
+  "name": "usd-mesh-bounds",
+  "repo": "hazcod/appleworm",
+  "path": "skills/usd-mesh-bounds/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/hazcod/appleworm",
+  "dir_name": "usd-mesh-bounds",
+  "downloaded_at": "2026-12-16T11:43:58.223672Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "top category ai-ml scored 1, below minimum score 2",
+    "score": 1,
+    "runner_up": "data",
+    "runner_up_score": 1,
+    "signals": [
+      "model"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "hazcod",
+  "source_url": "https://github.com/hazcod/appleworm/blob/main/skills/usd-mesh-bounds/SKILL.md",
+  "license": "GPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/hazcod/appleworm/blob/main/skills/usd-mesh-bounds/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Hunt the USD/ModelIO mesh-tessellation and crate-parser class in libusd_ms.dylib. Use when auditing .usd/.usdc/.usda/.usdz (or ModelIO MDLAsset / QuickLook 3D thumbnails) for OOB writes driven by faceVertexCounts/faceVertexIndices desync, or crate token/section-count uninit reads. Teaches deriving the sibling un-bounded index/tessellation routines (not a fixed list), the 26.4.1->26.5 differential, the ModelIO CPU trigger that reaches the leaf without wedging the headless host, the GATE-0 runtime artifact, and the known walls (happly PLY value-init, NULL-deref-from-failed-resize)."
+}

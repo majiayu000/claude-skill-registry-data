@@ -1,0 +1,37 @@
+{
+  "name": "list-good-prs",
+  "repo": "kdy1/kdy1-scripts",
+  "path": "skills/list-good-prs/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/kdy1/kdy1-scripts",
+  "dir_name": "list-good-prs",
+  "downloaded_at": "2026-12-16T12:26:21.296865Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: api=2, bash=2",
+    "score": 2,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "api",
+      "endpoint"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "kdy1",
+  "source_url": "https://github.com/kdy1/kdy1-scripts/blob/main/skills/list-good-prs/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/kdy1/kdy1-scripts/blob/main/skills/list-good-prs/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "List open pull requests in the current GitHub repository that are CLEAN or UNSTABLE and have a +1 reaction from chatgpt-codex-connector[bot]. Use when the user asks for good or bot-approved PRs; this skill only reports them and never changes repository state."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "manage-stacked-prs",
+  "repo": "kdy1/kdy1-scripts",
+  "path": "skills/manage-stacked-prs/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/kdy1/kdy1-scripts",
+  "dir_name": "manage-stacked-prs",
+  "downloaded_at": "2026-12-16T12:26:25.789609Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, productivity=2",
+    "score": 2,
+    "runner_up": "productivity",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "kdy1",
+  "source_url": "https://github.com/kdy1/kdy1-scripts/blob/main/skills/manage-stacked-prs/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/kdy1/kdy1-scripts/blob/main/skills/manage-stacked-prs/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Modify existing GitHub stacked PRs and restack and verify affected upper layers with gh stack. Apply when editing a PR in an existing stack or repairing its alignment. Preserve unrelated lower PRs; fix a lower layer only when its confirmed defect blocks the requested work. Stack creation and merging remain separate workflows."
+}

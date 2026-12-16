@@ -1,0 +1,39 @@
+{
+  "name": "barristerise",
+  "repo": "lawve-ai/awesome-legal-skills",
+  "path": "skills/barristerise-matei-clej/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/lawve-ai/awesome-legal-skills",
+  "dir_name": "barristerise-matei-clej",
+  "downloaded_at": "2026-12-16T12:39:04.609180Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for documents: doc, pdf, word, docx",
+    "score": 4,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "doc",
+      "pdf",
+      "word",
+      "docx"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "lawve-ai",
+  "source_url": "https://github.com/lawve-ai/awesome-legal-skills/blob/main/skills/barristerise-matei-clej/SKILL.md",
+  "license": "CC-BY-4.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/lawve-ai/awesome-legal-skills/blob/main/skills/barristerise-matei-clej/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Rewrite a piece of legal prose so that it (1) carries no marks of AI drafting and (2) reads as English counsel's work, in the register its document type calls for. Strips the AI vocabulary cluster, stock phrases, mechanical connectives, the 'not X, but Y' frame, em-dash overuse, rhetorical-question clusters and uniform paragraphs; replaces American legal terms and spellings; puts submissions in counsel's voice; puts judgment pinpoints in the form [26]; and replaces timing adverbs with dates already in the material. A standard-library Python locator flags the surface patterns, skipping quoted matter; the agent then reads the text through for cadence, voice and generic statements. Never alters quotations, citations or prescribed wording, never invents a fact or a deadline, never changes the legal substance. Returns the rewritten text and a short change log. Use when the user says 'barristerise', 'de-AI this', 'make this sound like a barrister wrote it', 'scrub the AI tells', or 'put this in counsel's voice'."
+}

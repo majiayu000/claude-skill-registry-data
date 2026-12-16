@@ -1,0 +1,38 @@
+{
+  "name": "flow-next-deps",
+  "repo": "gmickel/flow-next",
+  "path": "plugins/flow-next/skills/flow-next-deps/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/gmickel/flow-next",
+  "dir_name": "flow-next-deps",
+  "downloaded_at": "2026-12-16T11:32:08.307632Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, shell, script",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "shell",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "gmickel",
+  "source_url": "https://github.com/gmickel/flow-next/blob/main/plugins/flow-next/skills/flow-next-deps/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/gmickel/flow-next/blob/main/plugins/flow-next/skills/flow-next-deps/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Show spec dependency graph and execution order. Use when asking 'what's blocking what', 'execution order', 'dependency graph', 'what order should specs run', 'critical path', 'which specs can run in parallel'."
+}

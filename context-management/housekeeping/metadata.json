@@ -1,0 +1,37 @@
+{
+  "name": "housekeeping",
+  "repo": "jubscodes/harness",
+  "path": "skills/housekeeping/SKILL.md",
+  "github_branch": "main",
+  "category": "context-management",
+  "source": "github.com/jubscodes/harness",
+  "dir_name": "housekeeping",
+  "downloaded_at": "2026-12-16T12:19:08.295524Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "context-management",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for context-management: context, memory",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "context",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jubscodes",
+  "source_url": "https://github.com/jubscodes/harness/blob/main/skills/housekeeping/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jubscodes/harness/blob/main/skills/housekeeping/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Git + machine housekeeping. Use whenever the user says \"housekeep\", \"housekeeping time\", \"clean up my branches / worktrees\", \"what can I delete\", \"which branches are merged\", \"free disk space from worktrees\", \"sync my branches with origin\", \"the machine is slow\", \"check my memory / CPU\", \"what is eating RAM\" \u2014 any tidy-up of worktrees, local/remote branches, tags, stash, node_modules, or of the processes left behind by dev sessions (orphaned dev servers, idle agent sessions, browser/Docker memory). Inventories, proves what is merged or superseded, proposes a cleanup table, executes only what the user approves, then syncs everything with origin."
+}

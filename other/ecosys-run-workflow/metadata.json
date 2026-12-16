@@ -1,0 +1,37 @@
+{
+  "name": "ecosys-run-workflow",
+  "repo": "jingtao-lbl/A2MC",
+  "path": ".claude/skills/ecosys-run-workflow/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/jingtao-lbl/A2MC",
+  "dir_name": "ecosys-run-workflow",
+  "downloaded_at": "2026-12-16T12:12:28.041857Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, workflow=2",
+    "score": 2,
+    "runner_up": "workflow",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "shell"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jingtao-lbl",
+  "source_url": "https://github.com/jingtao-lbl/A2MC/blob/main/.claude/skills/ecosys-run-workflow/SKILL.md",
+  "license": "BSD-3-Clause",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jingtao-lbl/A2MC/blob/main/.claude/skills/ecosys-run-workflow/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Run and test ecosys \u2014 the deck-driven, multi-cell-capable sibling of ecosim-run-workflow. Build or derive a deck, probe it on the login node, materialize and validate an ensemble, submit and monitor, read the verdict and score against the case's targets cell by cell. Use for \"run an ecosys experiment/probe/ensemble\", \"build an ecosys deck\", \"set up ecosys cases\", \"submit the ecosys runs\", \"run an ecosys transect\", \"why did my ecosys case fail or go NaN\", \"score the ecosys run\", or any ecosys Phase-0/Phase-5 work. Encodes the traps that cost real compute \u2014 the lateral switch on a multi-cell grid, the closed bottom boundary, a NaN state that exits 0, and a verdict that reads one cell."
+}

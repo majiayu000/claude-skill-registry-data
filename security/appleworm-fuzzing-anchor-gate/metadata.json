@@ -1,0 +1,37 @@
+{
+  "name": "appleworm-fuzzing-anchor-gate",
+  "repo": "hazcod/appleworm",
+  "path": "skills/appleworm-fuzzing-anchor-gate/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/hazcod/appleworm",
+  "dir_name": "appleworm-fuzzing-anchor-gate",
+  "downloaded_at": "2026-12-16T11:44:14.428757Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: audit, fuzzing",
+    "score": 2,
+    "runner_up": "business",
+    "runner_up_score": 1,
+    "signals": [
+      "audit",
+      "fuzzing"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "hazcod",
+  "source_url": "https://github.com/hazcod/appleworm/blob/main/skills/appleworm-fuzzing-anchor-gate/SKILL.md",
+  "license": "GPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/hazcod/appleworm/blob/main/skills/appleworm-fuzzing-anchor-gate/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Mandatory gate before any structure-preserving fuzz campaign. Ensures the campaign has a disassembly anchor, a documented attacker-controlled field, a coverage-gap target, and a structure-preserving mutator strategy. Use whenever the hunter plans to fuzz a parser leaf."
+}

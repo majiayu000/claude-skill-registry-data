@@ -1,0 +1,37 @@
+{
+  "name": "tart-vm-isolation",
+  "repo": "hazcod/appleworm",
+  "path": "skills/tart-vm-isolation/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/hazcod/appleworm",
+  "dir_name": "tart-vm-isolation",
+  "downloaded_at": "2026-12-16T11:43:59.957235Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: build, debug",
+    "score": 2,
+    "runner_up": "bash",
+    "runner_up_score": 1,
+    "signals": [
+      "build",
+      "debug"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "hazcod",
+  "source_url": "https://github.com/hazcod/appleworm/blob/main/skills/tart-vm-isolation/SKILL.md",
+  "license": "GPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/hazcod/appleworm/blob/main/skills/tart-vm-isolation/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Run any kernel / IOKit / driver / panic-class PoC inside a throwaway tart VM so a panic isolates to the VM instead of rebooting the headless host. Use whenever a lead could crash the kernel or wedge the box \u2014 never run panic-class triggers on the bare host. Covers the `${MEM} verify-vm` one-shot wrapper, the base image + what a VM crash does (and does not) prove, the SIP-off caveat, cleanup of orphan clones (now automatic), and manual tart for an interactive VM."
+}

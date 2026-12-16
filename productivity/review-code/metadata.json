@@ -1,0 +1,38 @@
+{
+  "name": "review-code",
+  "repo": "lushly-dev/afd",
+  "path": ".claude/skills/review-code/SKILL.md",
+  "github_branch": "main",
+  "category": "productivity",
+  "source": "github.com/lushly-dev/afd",
+  "dir_name": "review-code",
+  "downloaded_at": "2026-12-16T12:55:17.316394Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "productivity",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for productivity: workflow, task, memory",
+    "score": 3,
+    "runner_up": "security",
+    "runner_up_score": 2,
+    "signals": [
+      "workflow",
+      "task",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "lushly-dev",
+  "source_url": "https://github.com/lushly-dev/afd/blob/main/.claude/skills/review-code/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/lushly-dev/afd/blob/main/.claude/skills/review-code/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Reviews a diff, pull request, spec or proposal as a fresh, read-only reviewer and reports evidence-backed BLOCKER, IMPROVEMENT and PRAISE findings. Use when self-reviewing before a commit, reviewing a PR, briefing an independent reviewer, or reviewing a spec or proposal."
+}

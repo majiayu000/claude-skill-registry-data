@@ -1,0 +1,35 @@
+---
+name: applejpegxl
+description: Component dossier for AppleJPEGXL.framework (= libjxl 0.10.5) — the .jxl 0-click box-UAF surface (CVE-2026-28956 class). Load when hunting JPEG-XL or re-diffing it. 0-click reach is CONFIRMED; the parent UAF is patched but candidate sibling frees are unaudited. Records reach + offsets so you go straight to the unproven siblings.
+---
+
+# AppleJPEGXL — .jxl box state machine (0-click reach CONFIRMED)
+
+**Not the baseline codec:** `AppleJPEGXL.framework` is **libjxl 0.10.5**, NOT the AppleJPEG DCT codec. Different surface entirely.
+
+**0-click reach — CONFIRMED at runtime (proven twice), do NOT re-question it:** ImageIO dlopens `CMPhoto.framework`, which imports the full `JxlDecoder` box API. A `cjxl --container` `.jxl` (JXL `/ftyp/jxlp/brob` boxes) decodes via `qlmanage -t` → `ImageThumbnailExtension.appex` (sandboxed distinct victim; AppleJPEGXL TEXT resident + executing). Box state machine mapped @`0x234219d5c`.
+
+**Parent bug = NEG (don't resubmit):** CVE-2026-28956 is a JXL box UAF. The dup-`jxlc` UAF is Apple-patched; the `jxlp` realloc-UAF is streaming-only and **CMPhoto feeds whole-file** (lldb: `JxlDecoderSetInput` x2 = full-file-size, not chunks) → not 0-click triggerable. Only a recoverable 0-click DoS hang remains there.
+
+**LIVE candidate siblings (static only — NO exploitability asserted, need a distinct-victim crash before any submission):**
+- `jxlp` partial-chain re-append into the growable codestream vector `[x24+0xdb0]` (realloc frees old buf @`0x2341f7048`). **QL-boundary WALL (25F84):** CMPhoto feeds whole-file (`SetInput` x2 = full size), so no streaming re-append fires 0-click. Rounds2-4 clean.
+- size==0 unbounded-consume (clamp-skip @`0x23421d68c`).
+- per-box `[x24+0xde8]` decoder-state free @`0x23421b3f4` (fires under `JXL_DEC_BOX`/`SetDecompressBoxes`). **QL-boundary WALL (25F84, round4 = 14 brob cases all THUMBNAIL_OK):** `ImageThumbnailExtension` decodes only the image codestream and never calls `JxlDecoderSetDecompressBoxes`, so this free path is boundary-unreachable via QuickLook. To reach it, need a DIFFERENT consumer that streams chunks or calls `SetDecompressBoxes(true)` (Mail/Messages metadata preview? Spotlight mdimporter?), not the thumbnail path.
+  **mdimport TESTED (2026-07-02), also WALL:** confirmed via `DYLD_PRINT_LIBRARIES=1 mdimport -t` that `/System/Library/Spotlight/Image.mdimporter` genuinely loads CMPhoto+AppleJPEGXL (distinct code path from QL) — but all 14 round4 cases import clean (0 crash, 57-65 attrs). Image.mdimporter uses the same ImageIO/CGImageSource codestream-only decode as QL, so box-state-free stays unreached. Could NOT dtrace-confirm `SetDecompressBoxes` non-call (root mdimport breaks the per-user mds session: `Nothing returned by server`; non-root dtrace needs root). Next untried consumer: Mail.app/Messages metadata preview (needs GUI+configured account, not testable headless on runtime-host) or a hand-built harness that `dlopen`s AppleJPEGXL directly and calls `JxlDecoderSetDecompressBoxes(true)` itself (proves the primitive in-process; still need a real multi-box-calling Apple consumer for Gate-0).
+  **IN-PROCESS PRIMITIVE FULLY STRESS-TESTED, WALL (2026-07-03, 25F84):** the harness bug from 2026-07-02 (never called `SetBoxBuffer`, so `ProcessInput` re-signalled the SAME `JXL_DEC_BOX` for box #1 forever — a false "clean" result, box scanner never actually advanced) is fixed in `work/jxl_boxfree_harness/harness2.c`: `SetInput`+`JxlDecoderCloseInput` once, then on each `JXL_DEC_BOX` release any still-bound buffer from the prior box (`JxlDecoderReleaseBoxBuffer`) before rebinding a fresh one (`JxlDecoderSetBoxBuffer`) — the correct libjxl 0.10.5 per-box contract. With the loop actually advancing: churned the free path **4100x** via the existing `44_jxlp_then_brob_jxlc_then_jxlp.jxl` (round4 jxlp-storm, ~4300 12-byte `jxlp` boxes) and **3002x** via a new `46_brob_storm_3000.jxl` (3000 back-to-back `brob(Exif, empty-brotli)` boxes) — **zero crash, zero FAR** in both. Also tried extended-size (`size==1`, 64-bit size field) overflow (`0xFFFFFFFFFFFFFFFF`) and underflow (declared total=4 < 16B header) on a `brob` box (`47_ext_size_max64.jxl`, `48_ext_size_underflow.jxl`): both cleanly `JXL_DEC_ERROR` at box #2, rejected before the free path is even reached — the extended-size clamp bounds-checks against remaining-buffer length before any alloc/free. **Root cause / decision rule:** the per-box free at `0x23421b3f4` is 1:1 paired with its alloc regardless of churn count or box type (jxlp vs brob), and Apple's size-field clamp rejects OOB size claims before the free/alloc pair ever runs. This sibling is now closed as a primitive, independent of the still-open QL/mdimport reachability wall above — **do not re-attempt box-count/box-type churn or extended-size over/underflow on this leaf; a new angle would need a genuinely different corruption vector** (e.g. attacking the `SetDecompressBoxes` brotli decompressor itself, not the box-iteration free).
+
+**2026-08-05 25G72 RE-AUDIT (SIP-on local M5-class): both siblings now HARD WALL.**
+Extracted AppleJPEGXL from the 25G72 dyld shared cache; box-state-machine logic intact (per-box free shifted to `0x234afd3f4`). Re-verified CMPhoto feed model with lldb: `JxlDecoderSetInput` gets the **whole file** size, `ProcessInput` loops over that single buffer — no incremental streaming on the QuickLook path. Generated 35 structure-preserving variants (jxlp chains 2–4300 boxes, all-final/none-final/dup-seq, size==0, brob storms 10–3000, extended-size over/underflow, brotli bomb) and delivered via `qlmanage -t` → `ImageThumbnailExtension.appex`:
+- All jxlp-chain + size==0 variants produced thumbnails (`rc=0`).
+- `jxlp_final_then_more` and brob-heavy variants only hung (`rc=124`) = recoverable DoS.
+- ZERO new `AppleJPEGXL`/`ImageThumbnailExtension`/`qlmanage` DiagnosticReports.
+Direct `JxlDecoder` harness stress with `JXL_DEC_BOX` + `SetDecompressBoxes(true)`:
+- `jxlp_chain_4300_final.jxl` × 5000 iters → OK
+- `brob_storm_3000.jxl` × 5000 iters → OK
+- `jxlp_then_brob_3000.jxl` × 5000 iters → OK
+Manual incremental streaming harness (1-byte chunks through 4300 jxlp boxes) × 1000 iters → OK.
+**Verdict on 25G72:** `jxlp-realloc` is whole-file-gated and not 0-click-triggerable; `box-state-free` is reachable in-process but the destructor is 1:1 balanced and survives millions of free/alloc cycles. No submission artifact; do not re-grind these siblings on this build.
+
+**Re-diff trigger:** BinDiff AppleJPEGXL vs pre-26.5 on each bump (the dup-guard `[x24+0x25]=last_codestream_seen` is stock libjxl, not Apple's fix — find Apple's actual added check). Source memory: `project_applejpegxl_cve28956_variant`.
+
+<!-- @inventory QuickLook thumbnails|qlmanage,ImageThumbnailExtension|AppleJPEGXL (libjxl 0.10.5)|jxl|memory-safety-codec|structure-preserving-fuzz|timeout 120 qlmanage -t -s 256 -o /tmp <s.jxl>|0-click reach CONFIRMED via CMPhoto box API; dup-jxlc UAF patched; jxlp-realloc + box-state-free siblings UNaudited. dossier:applejpegxl -->

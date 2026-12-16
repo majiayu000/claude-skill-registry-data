@@ -1,0 +1,38 @@
+{
+  "name": "generate-codebase-wiki",
+  "repo": "jingtao-lbl/A2MC",
+  "path": ".claude/skills/generate-codebase-wiki/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/jingtao-lbl/A2MC",
+  "dir_name": "generate-codebase-wiki",
+  "downloaded_at": "2026-12-16T12:12:31.841893Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: dev, code, build",
+    "score": 3,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "dev",
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jingtao-lbl",
+  "source_url": "https://github.com/jingtao-lbl/A2MC/blob/main/.claude/skills/generate-codebase-wiki/SKILL.md",
+  "license": "BSD-3-Clause",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jingtao-lbl/A2MC/blob/main/.claude/skills/generate-codebase-wiki/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Produce a source-grounded codebase wiki for a model (FATES, ELM, EcoSim, ReSOM, or a new target) by fanning out parallel subagents that read actual source and cite (file:line) \u2014 the foundation every downstream A2MC artifact (RAG vector index, knowledge graph, calibration prompts) is built on. Use when the user asks to \"generate/build a codebase wiki\", \"the deepwiki/cursor wiki is wrong \u2014 rewrite it\", \"audit the wiki against source\", \"bump the wiki to commit X\", \"patch the knowledge base for a fix on top of a round's base binary\", or \"add model Y to A2MC\" (wiki is step 1). Picks Workflow A (greenfield), B (audit-then-rewrite), C (drift refresh for a new base) or P (patch in place), enforces the fabrication/citation gates and commit-pinned output convention. Distilled from docs/a2mc_reference/codebase_wiki_generation_roadmap.md and the FATES/ELM/EcoSIM wiki dev logs."
+}

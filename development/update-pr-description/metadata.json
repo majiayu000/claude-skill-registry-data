@@ -1,0 +1,38 @@
+{
+  "name": "update-pr-description",
+  "repo": "kdy1/kdy1-scripts",
+  "path": "skills/update-pr-description/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/kdy1/kdy1-scripts",
+  "dir_name": "update-pr-description",
+  "downloaded_at": "2026-12-16T12:26:27.190516Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build, refactor",
+    "score": 3,
+    "runner_up": "productivity",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build",
+      "refactor"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "kdy1",
+  "source_url": "https://github.com/kdy1/kdy1-scripts/blob/main/skills/update-pr-description/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/kdy1/kdy1-scripts/blob/main/skills/update-pr-description/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Rewrite the title and body of an existing GitHub pull request so that they describe the PR's actual change accurately, while keeping issue references, images, templates, disclosures, and other required content. Use only when the human explicitly invokes $update-pr-description in T3 Chat or /update-pr-description in Claude Code, or asks to run Update PR Description; never select it automatically from PR creation, repair, or review tasks. Changes only the PR title and body: no code, commits, pushes, comments, or labels."
+}

@@ -1,0 +1,39 @@
+{
+  "name": "serving-loop-admission-and-request-lifetimes",
+  "repo": "justinchuby/inference-runtime-skills",
+  "path": ".agents/skills/serving-loop-admission-and-request-lifetimes/SKILL.md",
+  "github_branch": "main",
+  "category": "performance",
+  "source": "github.com/justinchuby/inference-runtime-skills",
+  "dir_name": "serving-loop-admission-and-request-lifetimes-justinchuby-inference-runtime-sk",
+  "downloaded_at": "2026-12-16T12:20:05.141044Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "performance",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for performance: optimize, latency, benchmark",
+    "score": 3,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "optimize",
+      "latency",
+      "benchmark"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "justinchuby",
+  "source_url": "https://github.com/justinchuby/inference-runtime-skills/blob/main/.agents/skills/serving-loop-admission-and-request-lifetimes/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/justinchuby/inference-runtime-skills/blob/main/.agents/skills/serving-loop-admission-and-request-lifetimes/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Enforce multi-resource credit admission, coalesce streaming SSE deltas after immediate first-token flush, and gate cancel-to-reclaim slot reuse on hardware completion fences.",
+  "content_fingerprint": "672bbee9d688e4a7c12d0d05f1e1f31a7b9edb18867030ca0e9eabf510cfde0b"
+}

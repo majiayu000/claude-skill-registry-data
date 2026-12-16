@@ -1,0 +1,37 @@
+{
+  "name": "app-bundle-sandbox-escape",
+  "repo": "hazcod/appleworm",
+  "path": "skills/app-bundle-sandbox-escape/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/hazcod/appleworm",
+  "dir_name": "app-bundle-sandbox-escape",
+  "downloaded_at": "2026-12-16T11:44:07.909625Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: security, audit",
+    "score": 2,
+    "runner_up": "ai-ml",
+    "runner_up_score": 1,
+    "signals": [
+      "security",
+      "audit"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "hazcod",
+  "source_url": "https://github.com/hazcod/appleworm/blob/main/skills/app-bundle-sandbox-escape/SKILL.md",
+  "license": "GPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/hazcod/appleworm/blob/main/skills/app-bundle-sandbox-escape/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Hunt sandbox escapes where a first-party Apple app bundle (Maps, Mail, Messages, Notes, Safari, etc.) exposes a privileged XPC/entitlement/URL/scheme surface that a malicious sandboxed app can abuse to act outside its container."
+}

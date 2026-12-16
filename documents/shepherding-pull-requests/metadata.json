@@ -1,0 +1,38 @@
+{
+  "name": "shepherding-pull-requests",
+  "repo": "johnnymo87/workstation",
+  "path": "assets/agents/skills/shepherding-pull-requests/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/johnnymo87/workstation",
+  "dir_name": "shepherding-pull-requests",
+  "downloaded_at": "2026-12-16T12:15:28.009324Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: docs, markdown",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "docs",
+      "markdown"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "johnnymo87",
+  "source_url": "https://github.com/johnnymo87/workstation/blob/main/assets/agents/skills/shepherding-pull-requests/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/johnnymo87/workstation/blob/main/assets/agents/skills/shepherding-pull-requests/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Takes a pull request you author from pre-PR checks to merge -- rebase and commit checks, the adversarial diff review, title and description, recording ownership for lgtm-shepherd, auto-merge, replying to and resolving review threads, and re-requesting reviewers. Use when you are about to run `gh pr create`, immediately after it returns, when a shepherd wake arrives about your PR (failing CI, threads waiting on a reply, merge conflicts, a moved base), when you are tempted to watch CI or schedule a wake for your own PR, and before you report a PR as done.",
+  "content_fingerprint": "4773b7aee9d591183bbfb5988f90e83e7a19fb6e92eb0e2c2d8f188a3b408f0e"
+}

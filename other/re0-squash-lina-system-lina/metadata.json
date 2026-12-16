@@ -1,0 +1,37 @@
+{
+  "name": "re0-squash",
+  "repo": "lina-system/lina",
+  "path": "library/skills/re0-squash/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/lina-system/lina",
+  "dir_name": "re0-squash-lina-system-lina",
+  "downloaded_at": "2026-12-16T12:45:59.527248Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: devops=2, security=2",
+    "score": 2,
+    "runner_up": "security",
+    "runner_up_score": 2,
+    "signals": [
+      "ci",
+      "deploy"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "lina-system",
+  "source_url": "https://github.com/lina-system/lina/blob/master/library/skills/re0-squash/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/lina-system/lina/blob/master/library/skills/re0-squash/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Republish a GitHub repository as one signed commit: squash its whole history into one commit with the same tree, then delete the remote and recreate it under the same name and settings, because a force push leaves the old commits reachable by hash, in forks and in pull requests. User-invoked, and the deletion cannot be undone."
+}

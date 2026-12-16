@@ -1,0 +1,37 @@
+{
+  "name": "meta-evolve",
+  "repo": "hazcod/appleworm",
+  "path": "skills/meta-evolve/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/hazcod/appleworm",
+  "dir_name": "meta-evolve",
+  "downloaded_at": "2026-12-16T11:43:56.383171Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: quality=2, security=2",
+    "score": 2,
+    "runner_up": "security",
+    "runner_up_score": 2,
+    "signals": [
+      "quality",
+      "validate"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "hazcod",
+  "source_url": "https://github.com/hazcod/appleworm/blob/main/skills/meta-evolve/SKILL.md",
+  "license": "GPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/hazcod/appleworm/blob/main/skills/meta-evolve/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when the reward trend (appleworm-mem recall) shows the hunt is flat or stuck: mean reward <= 0 over a window, or a surface is a repeated WALL. Improves the SYSTEM in the right medium (refine or author a skill, write a learned heuristic), never by rewriting Go mid-session. Self-improvement gated by the outcome signal, not on a timer."
+}

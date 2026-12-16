@@ -1,0 +1,37 @@
+{
+  "name": "re0-release",
+  "repo": "lina-system/lina",
+  "path": "library/skills/re0-release/SKILL.md",
+  "github_branch": "master",
+  "category": "security",
+  "source": "github.com/lina-system/lina",
+  "dir_name": "re0-release",
+  "downloaded_at": "2026-12-16T12:46:05.760612Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: auth, audit",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "auth",
+      "audit"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "lina-system",
+  "source_url": "https://github.com/lina-system/lina/blob/master/library/skills/re0-release/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/lina-system/lina/blob/master/library/skills/re0-release/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Walk a pending change through this repo's shipping and releasing checklist end to end, then tag and publish once confirmed. User-invoked: run it when you've decided to ship."
+}

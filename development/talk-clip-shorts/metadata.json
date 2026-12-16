@@ -1,0 +1,38 @@
+{
+  "name": "talk-clip-shorts",
+  "repo": "florianrolke/community-resources",
+  "path": "100dreams/talk-clip-shorts/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/florianrolke/community-resources",
+  "dir_name": "talk-clip-shorts",
+  "downloaded_at": "2026-12-16T11:18:45.379379Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build",
+    "score": 2,
+    "runner_up": "ai-ml",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "florianrolke",
+  "source_url": "https://github.com/florianrolke/community-resources/blob/main/100dreams/talk-clip-shorts/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/florianrolke/community-resources/blob/main/100dreams/talk-clip-shorts/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Turn one long landscape talk video (a stage talk, a podcast, a desk video) into vertical 1080 x 1920 shorts with Python and ffmpeg, at $0 and with no video editor. Pick one self-contained moment (strong first sentence, finished last thought, 18 to 32 s of speech, at most 2 jump cuts that never change the meaning), reframe it shot by shot to 9:16 with headroom, put a title on the first frame, add word-timed captions with the spoken word in yellow, a persistent fan-edit label when the video is someone else's, end cards with sourced facts, synthesized swooshes on the title and the end-card cut, and level it to -14 LUFS with a true peak at most -1.5 dBTP. One spec JSON per short; checks before and after the render (preview frames with guides, a 1 fps contact sheet, full-size frames, captions against a fresh transcription, loudness, no burned-in source text, head never cut). Use when someone wants shorts or reels from their own talk or pitch video, wants clips of a talk like the Simon Squibb example, needs a 100 Dreams or 1 Billion Followers Summit end card, or has a talk short whose framing, captions or sound need fixing.",
+  "content_fingerprint": "197a2c52b53ad8af031661054d1edbdbb894316410655a11366cc6333f871635"
+}

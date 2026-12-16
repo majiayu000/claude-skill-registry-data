@@ -1,0 +1,38 @@
+{
+  "name": "create-human-reviewed-pr",
+  "repo": "kdy1/kdy1-scripts",
+  "path": "skills/create-human-reviewed-pr/SKILL.md",
+  "github_branch": "main",
+  "category": "productivity",
+  "source": "github.com/kdy1/kdy1-scripts",
+  "dir_name": "create-human-reviewed-pr",
+  "downloaded_at": "2026-12-16T12:26:28.631336Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "productivity",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for productivity: automation, workflow, task",
+    "score": 3,
+    "runner_up": "ai-ml",
+    "runner_up_score": 2,
+    "signals": [
+      "automation",
+      "workflow",
+      "task"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "kdy1",
+  "source_url": "https://github.com/kdy1/kdy1-scripts/blob/main/skills/create-human-reviewed-pr/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/kdy1/kdy1-scripts/blob/main/skills/create-human-reviewed-pr/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Publish human-reviewed changes as a non-draft GitHub pull request with AI-use disclosure, a human-reviewer mention, and available harness, model, and reasoning-effort details. Use only when the human explicitly invokes $create-human-reviewed-pr; never select it automatically from general PR requests, repository changes, or task similarity, and never start it through another skill, agent, or automation."
+}

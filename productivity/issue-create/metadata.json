@@ -1,0 +1,39 @@
+{
+  "name": "issue-create",
+  "repo": "k8adev/aiwkf",
+  "path": "plugins/linear/skills/issue-create/SKILL.md",
+  "github_branch": "main",
+  "category": "productivity",
+  "source": "github.com/k8adev/aiwkf",
+  "dir_name": "issue-create",
+  "downloaded_at": "2026-12-16T12:21:40.256270Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "productivity",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for productivity: task, planning, memory",
+    "score": 3,
+    "runner_up": "context-management",
+    "runner_up_score": 2,
+    "signals": [
+      "task",
+      "planning",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "k8adev",
+  "source_url": "https://github.com/k8adev/aiwkf/blob/main/plugins/linear/skills/issue-create/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/k8adev/aiwkf/blob/main/plugins/linear/skills/issue-create/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use to create Linear issues: a delivery with its slices, a standalone issue, or a Project with milestones, from a plan or a list the user dictates. Triggers on \"create issues\", \"open a ticket\", \"break this into issues\", \"criar issues no Linear\". Writes titles, bodies, parents, sub-issues, relations and labels using the workspace templates and the team's conventions.",
+  "content_fingerprint": "28b415d2c5241c1eea16fdbe2309b1d035b81ef2105134dbdac77eeb3c0a6d32"
+}

@@ -1,0 +1,37 @@
+{
+  "name": "summarize-calibration-round",
+  "repo": "jingtao-lbl/A2MC",
+  "path": ".claude/skills/summarize-calibration-round/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/jingtao-lbl/A2MC",
+  "dir_name": "summarize-calibration-round",
+  "downloaded_at": "2026-12-16T12:12:34.965189Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: pdf, markdown",
+    "score": 2,
+    "runner_up": "ai-ml",
+    "runner_up_score": 1,
+    "signals": [
+      "pdf",
+      "markdown"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jingtao-lbl",
+  "source_url": "https://github.com/jingtao-lbl/A2MC/blob/main/.claude/skills/summarize-calibration-round/SKILL.md",
+  "license": "BSD-3-Clause",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jingtao-lbl/A2MC/blob/main/.claude/skills/summarize-calibration-round/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Produce a one-round calibration summary for ANY onboarded model \u2014 the whole-ensemble figure per scored target, an evaluation report (best case, number of targets met, per-target simulated vs observed against each target's own band), the round's sensitivity screen, and the round's MECHANISM INVENTORY (what the round established about the SYSTEM, each finding carrying a file:line or artifact citation) \u2014 ending in a markdown + PDF report. Model-agnostic contract; the figure/screen BACKEND is per model (FATES: combined 519-yr + TRANS biomass graphs and Morris \u03bc*; adapter models: the case's own ensemble plot and whatever screen the round actually produced). A REQUIRED step before the ROUND report. Use when the user asks to \"summarize round N\", \"make a report for R5\", \"round N summary/report\", \"how did R3 do\", \"what did this round establish\", \"what did we learn this round\", \"what mechanism did round N find\", or wants the combined+TRANS ensemble figures plus evaluation+sensitivity for a SINGLE round. (For comparing rounds against each other, use compare-calibration-rounds instead.)"
+}

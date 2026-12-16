@@ -1,0 +1,38 @@
+{
+  "name": "video-codec",
+  "repo": "hazcod/appleworm",
+  "path": "skills/video-codec/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/hazcod/appleworm",
+  "dir_name": "video-codec",
+  "downloaded_at": "2026-12-16T11:43:56.744015Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, framework, software",
+    "score": 3,
+    "runner_up": "security",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "framework",
+      "software"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "hazcod",
+  "source_url": "https://github.com/hazcod/appleworm/blob/main/skills/video-codec/SKILL.md",
+  "license": "GPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/hazcod/appleworm/blob/main/skills/video-codec/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Hunt the macOS video demux/decode memory-corruption class \u2014 software video decoders (AppleH264SW / AppleHEVC / AV1 bundles under /System/Library/Video/Plug-Ins), CoreMedia / VideoToolbox / AVFoundation demuxers and sample parsers \u2014 reached 0-click via .mp4/.mov QuickLook MOVIE thumbnails (AudiovisualThumbnailExtension -> VTDecoderXPCService). Use when auditing video containers/codecs for OOB writes driven by an attacker syntax-element COUNT/SIZE that bounds a counted store by the parsed value instead of the destination capacity. Grounded in the confirmed AppleH264SW unbounded-count OOB write."
+}

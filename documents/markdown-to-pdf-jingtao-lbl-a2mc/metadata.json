@@ -1,0 +1,41 @@
+{
+  "name": "markdown-to-pdf",
+  "repo": "jingtao-lbl/A2MC",
+  "path": ".claude/skills/markdown-to-pdf/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/jingtao-lbl/A2MC",
+  "dir_name": "markdown-to-pdf-jingtao-lbl-a2mc",
+  "downloaded_at": "2026-12-16T12:12:21.060824Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for documents: doc, pdf, word, pptx, docx, markdown",
+    "score": 6,
+    "runner_up": "ai-ml",
+    "runner_up_score": 1,
+    "signals": [
+      "doc",
+      "pdf",
+      "word",
+      "pptx",
+      "docx",
+      "markdown"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jingtao-lbl",
+  "source_url": "https://github.com/jingtao-lbl/A2MC/blob/main/.claude/skills/markdown-to-pdf/SKILL.md",
+  "license": "BSD-3-Clause",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jingtao-lbl/A2MC/blob/main/.claude/skills/markdown-to-pdf/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Convert a Markdown document (a log, report, or note) to a shareable PDF or Word (.docx) via pandoc. Use when the user asks to \"convert/render markdown to PDF/Word/docx\", \"render this ana_log/report to PDF\", \"export markdown to a document\", \"make a PDF of this\", \"turn this .md into a docx\". Prose documents, not slide decks (slides go through Marp). Requires pandoc + a LaTeX engine for PDF, and python-docx for round-trip-safe .docx edits. Self-contained repo copy \u2014 depends only on tools the environment provides, not on any user-level skill or ~/.claude workflow."
+}

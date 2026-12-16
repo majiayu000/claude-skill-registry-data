@@ -1,0 +1,38 @@
+{
+  "name": "phase2-screening",
+  "repo": "jingtao-lbl/A2MC",
+  "path": ".claude/skills/phase2-screening/SKILL.md",
+  "github_branch": "main",
+  "category": "productivity",
+  "source": "github.com/jingtao-lbl/A2MC",
+  "dir_name": "phase2-screening",
+  "downloaded_at": "2026-12-16T12:12:23.699902Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "productivity",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for productivity: workflow, task, memory",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "workflow",
+      "task",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jingtao-lbl",
+  "source_url": "https://github.com/jingtao-lbl/A2MC/blob/main/.claude/skills/phase2-screening/SKILL.md",
+  "license": "BSD-3-Clause",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jingtao-lbl/A2MC/blob/main/.claude/skills/phase2-screening/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Run Phase 2 (SCREENING) of the A2MC calibration workflow as the offline agent \u2014 the human-in-the-loop analog of the orchestrator's `_run_screening()` / `reasoning.analyze_screening_results()`. Rank the ensemble against the validation targets (RMSRE, targets-satisfied), find the best / lowest-cost / most-targets cases, read the error/bias patterns, and route the round into Phase 3 diagnosis. Use when the user says \"screen the ensemble\", \"rank against targets\", \"which case is best\", \"run Phase 2\", \"how many targets are met\", after Phase 1 sensitivity."
+}

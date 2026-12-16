@@ -1,0 +1,37 @@
+{
+  "name": "triaging-dependencies",
+  "repo": "h3y6e/agent-skills",
+  "path": "skills/triaging-dependencies/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/h3y6e/agent-skills",
+  "dir_name": "triaging-dependencies",
+  "downloaded_at": "2026-12-16T11:38:09.463115Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, devops=2",
+    "score": 2,
+    "runner_up": "devops",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "h3y6e",
+  "source_url": "https://github.com/h3y6e/agent-skills/blob/main/skills/triaging-dependencies/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/h3y6e/agent-skills/blob/main/skills/triaging-dependencies/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Triages open Renovate and Dependabot pull requests for one owner among the repositories the user owns or recently worked in, judging each set of related updates once and merging or closing only what the user approves. Use when asked to go through, clean up, or decide on pending dependency update pull requests across repositories rather than in one repository."
+}

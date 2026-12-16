@@ -1,0 +1,38 @@
+{
+  "name": "manage-documentation",
+  "repo": "lushly-dev/afd",
+  "path": ".claude/skills/manage-documentation/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/lushly-dev/afd",
+  "dir_name": "manage-documentation",
+  "downloaded_at": "2026-12-16T12:55:21.614779Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=3, documents=3",
+    "score": 3,
+    "runner_up": "documents",
+    "runner_up_score": 3,
+    "signals": [
+      "code",
+      "build",
+      "refactor"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "lushly-dev",
+  "source_url": "https://github.com/lushly-dev/afd/blob/main/.claude/skills/manage-documentation/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/lushly-dev/afd/blob/main/.claude/skills/manage-documentation/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Keeps a repository's documentation true to the code: AGENTS.md as the only instruction file, changelog entries, counts, links and sourced prose. Use when updating docs after a change, auditing them, or editing README, AGENTS.md or a changelog."
+}

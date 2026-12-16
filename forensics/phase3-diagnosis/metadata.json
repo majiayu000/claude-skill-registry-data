@@ -1,0 +1,38 @@
+{
+  "name": "phase3-diagnosis",
+  "repo": "jingtao-lbl/A2MC",
+  "path": ".claude/skills/phase3-diagnosis/SKILL.md",
+  "github_branch": "main",
+  "category": "forensics",
+  "source": "github.com/jingtao-lbl/A2MC",
+  "dir_name": "phase3-diagnosis",
+  "downloaded_at": "2026-12-16T12:12:22.908086Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "forensics",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for forensics: forensic, forensics, evidence",
+    "score": 3,
+    "runner_up": "context-management",
+    "runner_up_score": 2,
+    "signals": [
+      "forensic",
+      "forensics",
+      "evidence"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jingtao-lbl",
+  "source_url": "https://github.com/jingtao-lbl/A2MC/blob/main/.claude/skills/phase3-diagnosis/SKILL.md",
+  "license": "BSD-3-Clause",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jingtao-lbl/A2MC/blob/main/.claude/skills/phase3-diagnosis/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Run Phase 3 (DIAGNOSIS) of the A2MC calibration workflow as the offline agent \u2014 the human-in-the-loop analog of the autonomous orchestrator's `_run_diagnosis()` / `reasoning.diagnose()`. Systematically root-cause WHY the screening round is missing its validation targets \u2014 gather diagnostic data with the phase3 tools, pull RAG + Adaptive Memory context, then reason to a structured diagnosis (failing targets, likely causes, ranked root causes, parameter recommendations, base cases, hypotheses) and hand off to Phase 4. Use when the user says \"diagnose the failing targets\", \"run Phase 3\", \"why aren't the targets calibrating\", \"root-cause this round\", \"what's driving the PFTx miss\", after screening (Phase 2) hands off a ranked ensemble."
+}

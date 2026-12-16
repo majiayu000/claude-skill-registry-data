@@ -1,0 +1,37 @@
+{
+  "name": "auto-settle-t3-thread",
+  "repo": "kdy1/kdy1-scripts",
+  "path": "skills/auto-settle-t3-thread/SKILL.md",
+  "github_branch": "main",
+  "category": "productivity",
+  "source": "github.com/kdy1/kdy1-scripts",
+  "dir_name": "auto-settle-t3-thread",
+  "downloaded_at": "2026-12-16T12:26:27.558767Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "productivity",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for productivity: automation, task",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "automation",
+      "task"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "kdy1",
+  "source_url": "https://github.com/kdy1/kdy1-scripts/blob/main/skills/auto-settle-t3-thread/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/kdy1/kdy1-scripts/blob/main/skills/auto-settle-t3-thread/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Settle the current T3 Code thread when nothing remains for the human to check. Use when a human explicitly invokes $auto-settle-t3-thread in their own message or in the prompt of a scheduled task or automation that the human set up, alone or together with a task, or when another skill's SKILL.md tells you to apply it at the end of its standalone run. Never select it automatically from task similarity, and never treat a request to edit, review, or test this skill as an invocation."
+}

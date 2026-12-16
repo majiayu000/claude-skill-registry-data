@@ -1,0 +1,37 @@
+{
+  "name": "query-knowledge-base",
+  "repo": "jingtao-lbl/A2MC",
+  "path": ".claude/skills/query-knowledge-base/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/jingtao-lbl/A2MC",
+  "dir_name": "query-knowledge-base",
+  "downloaded_at": "2026-12-16T12:12:29.978435Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, forensics=2",
+    "score": 2,
+    "runner_up": "forensics",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jingtao-lbl",
+  "source_url": "https://github.com/jingtao-lbl/A2MC/blob/main/.claude/skills/query-knowledge-base/SKILL.md",
+  "license": "BSD-3-Clause",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jingtao-lbl/A2MC/blob/main/.claude/skills/query-knowledge-base/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Query A2MC's three-tier knowledge base BEFORE reasoning from model source \u2014 Tier 1 technical documents and the commit-pinned codebase wiki, Tier 2 RAG vector search and the two-layer knowledge graph (auto-extracted structure plus the curated parameter-mechanism-output network), Tier 3 the two-layer adaptive memory (model-level and case-level gained knowledge) \u2014 to get the full parameter-mechanism-output picture, then go to source only to CONFIRM. The USE side of the knowledge base, distinct from the skills that build or patch it. Required by Phase 3 (diagnosis), Phase 4 (hypothesis) and Phase 6 (refinement) logs and by any log recording a diagnose-forensics finding, which must name this skill and cite the kb_network artifact. Use when the user says \"what does the KB say about X\", \"query the knowledge base\", \"which parameters reach this output\", \"what controls X\", \"check the KB first\", or whenever diagnosis, hypothesis, forensics or a model change is about to reason about a parameter, mechanism or output."
+}

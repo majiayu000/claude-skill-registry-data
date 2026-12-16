@@ -1,0 +1,37 @@
+{
+  "name": "privileged-sink-gap",
+  "repo": "hazcod/appleworm",
+  "path": "skills/privileged-sink-gap/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/hazcod/appleworm",
+  "dir_name": "privileged-sink-gap",
+  "downloaded_at": "2026-12-16T11:44:01.819712Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, security=2",
+    "score": 2,
+    "runner_up": "security",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "framework"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "hazcod",
+  "source_url": "https://github.com/hazcod/appleworm/blob/main/skills/privileged-sink-gap/SKILL.md",
+  "license": "GPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/hazcod/appleworm/blob/main/skills/privileged-sink-gap/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Hunt the LOGIC class where an attacker-controlled field reaches a privileged sink (URL open / LaunchServices dispatch, PDF/font/image parser, hasEntitlement check) on a path that LACKS the gate a hardened sibling path has. Same security decision (show-alert? allow-scheme? parse-under-Lockdown? has-entitlement?) is made WITH the gate on the main/blessed path and WITHOUT it on a sibling (XPC helper, alternate scheme handler, nil-fallthrough, default-YES, alternate auth_data field). The observable side-effect (the outbound request, the dispatched URI, the returned escrow record, the parsed-under-Lockdown render) IS the Gate-0 artifact. Grounded in: CalendarUI EKUIVirtualConference nil-fallthrough, DiskImages2 AEA URL injection, Lockdown-Mode CGPDFService entitlement gap, cdpd hasEntitlement defaults-YES, rapportd setupBrowseHandlers missing checkPid:hasEntitlement:."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "autofix",
+  "repo": "kdy1/kdy1-scripts",
+  "path": "skills/autofix/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/kdy1/kdy1-scripts",
+  "dir_name": "autofix-kdy1-kdy1-scripts",
+  "downloaded_at": "2026-12-16T12:26:15.745752Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-ml=2, planning=2",
+    "score": 2,
+    "runner_up": "planning",
+    "runner_up_score": 2,
+    "signals": [
+      "ai",
+      "model"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "kdy1",
+  "source_url": "https://github.com/kdy1/kdy1-scripts/blob/main/skills/autofix/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/kdy1/kdy1-scripts/blob/main/skills/autofix/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Fix one GitHub or Linear issue from its URL, run Iterate with Review on the local fix until a clean round, and only then publish a non-draft PR through Create PR with the AI attribution at the bottom of the body. Use only when the human explicitly invokes $autofix or asks to run Autofix; never select it automatically."
+}

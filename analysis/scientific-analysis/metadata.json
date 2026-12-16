@@ -1,0 +1,37 @@
+{
+  "name": "scientific-analysis",
+  "repo": "jingtao-lbl/A2MC",
+  "path": ".claude/skills/scientific-analysis/SKILL.md",
+  "github_branch": "main",
+  "category": "analysis",
+  "source": "github.com/jingtao-lbl/A2MC",
+  "dir_name": "scientific-analysis",
+  "downloaded_at": "2026-12-16T12:12:27.115887Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "analysis",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for analysis: analysis, analyze",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "analysis",
+      "analyze"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jingtao-lbl",
+  "source_url": "https://github.com/jingtao-lbl/A2MC/blob/main/.claude/skills/scientific-analysis/SKILL.md",
+  "license": "BSD-3-Clause",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jingtao-lbl/A2MC/blob/main/.claude/skills/scientific-analysis/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Run a manuscript-supporting scientific investigation that ends in a figure + a log or report \u2014 pose a question, pull ensemble/run data, compute the statistic/mechanism, make a figure, cite evidence, and write a free-style calibration log or report. Use when the user asks to \"investigate whether X\", \"is X correlated with Y\", \"analyze the mechanism of X\", \"make a manuscript figure for X\", \"P-pool / cross-regime / attribution analysis\". For a standardized single-round report use summarize-calibration-round; for cross-round figures use compare-calibration-rounds."
+}

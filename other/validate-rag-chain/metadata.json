@@ -1,0 +1,37 @@
+{
+  "name": "validate-rag-chain",
+  "repo": "jingtao-lbl/A2MC",
+  "path": ".claude/skills/validate-rag-chain/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/jingtao-lbl/A2MC",
+  "dir_name": "validate-rag-chain",
+  "downloaded_at": "2026-12-16T12:12:25.555241Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-ml=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "ai",
+      "model"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jingtao-lbl",
+  "source_url": "https://github.com/jingtao-lbl/A2MC/blob/main/.claude/skills/validate-rag-chain/SKILL.md",
+  "license": "BSD-3-Clause",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jingtao-lbl/A2MC/blob/main/.claude/skills/validate-rag-chain/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Validate the source\u2192wiki\u2192curated-YAML\u2192RAG chain before shipping, using the three A2MC validators in dependency order. Use when the user asks to \"validate the wiki/RAG\", \"check the wiki against source\", \"did the rebuild regress\", \"check for hallucinations before merging the wiki\", \"validate the curated YAML\", or after generating a wiki / editing curated_relationships.yaml / rebuilding the RAG at a new commit. Runs codebase_wiki_validator (wiki\u2194source) \u2192 yaml_wiki_validator (YAML\u2194wiki+param+output) \u2192 rag_diff (profile vs reference), applies the Green/Yellow/Red banding and the fabrication-vs-false-positive triage. Distilled from docs/a2mc_reference/rag_validation_workflow.md."
+}

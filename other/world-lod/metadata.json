@@ -1,0 +1,37 @@
+{
+  "name": "world-lod",
+  "repo": "jtattersall09403/skyrim-argonia",
+  "path": ".claude/skills/world-lod/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/jtattersall09403/skyrim-argonia",
+  "dir_name": "world-lod",
+  "downloaded_at": "2026-12-16T12:18:52.173507Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, devops=2",
+    "score": 2,
+    "runner_up": "devops",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jtattersall09403",
+  "source_url": "https://github.com/jtattersall09403/skyrim-argonia/blob/main/.claude/skills/world-lod/SKILL.md",
+  "license": "GPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jtattersall09403/skyrim-argonia/blob/main/.claude/skills/world-lod/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Build the new world's LOD (far terrain, trees, objects, the map) on the play machine from the world file, running only the steps a change made stale, the small test world first; then check it and deploy. Holds what gets LOD by which mechanism, the rule that LOD is made for our worldspace alone, each step's key and save points, and the machine's care. Use once, at the very end, when the walks are done and place changes have stopped, and for any change to the LOD plan, scripts, settings or tools."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "rebuild-rag",
+  "repo": "jingtao-lbl/A2MC",
+  "path": ".claude/skills/rebuild-rag/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/jingtao-lbl/A2MC",
+  "dir_name": "rebuild-rag",
+  "downloaded_at": "2026-12-16T12:12:16.086587Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: framework, build",
+    "score": 2,
+    "runner_up": "ai-ml",
+    "runner_up_score": 1,
+    "signals": [
+      "framework",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jingtao-lbl",
+  "source_url": "https://github.com/jingtao-lbl/A2MC/blob/main/.claude/skills/rebuild-rag/SKILL.md",
+  "license": "BSD-3-Clause",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jingtao-lbl/A2MC/blob/main/.claude/skills/rebuild-rag/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Rebuild or repair an A2MC RAG/GraphRAG index (ChromaDB vector store + NetworkX knowledge graph) that the ReasoningModule queries before every Claude API call \u2014 for ANY onboarded model, each of which has its OWN build script (FATES `build_rag_index.py`, EcoSIM `build_ecosim_rag.py`, PFLOTRAN `build_pflotran_rag.py`) with different flags. Use when the user asks to \"rebuild the RAG\", \"reindex\", \"rebuild the EcoSIM/PFLOTRAN index\", \"bump the wiki to a new commit\", \"the RAG/index stopped working / returns nothing / returns stale content\", \"I edited the curated YAML \u2014 refresh the graph\", \"add a model to the RAG\", or after any edit to a wiki / CDL / curated_relationships.yaml. Codifies per-model routing, the build pipeline, how to actually COMMIT the result (chroma.sqlite3 carries skip-worktree, so `git add` stages nothing and a rebuild is silently lost), and the footguns (loader pattern-probe symlink trap, --rebuild vs --graph-only, interpreter per machine, dropped curated edges, PFT-count env var)."
+}

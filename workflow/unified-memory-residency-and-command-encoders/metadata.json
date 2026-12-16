@@ -1,0 +1,38 @@
+{
+  "name": "unified-memory-residency-and-command-encoders",
+  "repo": "justinchuby/inference-runtime-skills",
+  "path": ".agents/skills/unified-memory-residency-and-command-encoders/SKILL.md",
+  "github_branch": "main",
+  "category": "workflow",
+  "source": "github.com/justinchuby/inference-runtime-skills",
+  "dir_name": "unified-memory-residency-and-command-encoders",
+  "downloaded_at": "2026-12-16T12:20:05.372824Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "workflow",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for workflow: process, pipeline",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "process",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "justinchuby",
+  "source_url": "https://github.com/justinchuby/inference-runtime-skills/blob/main/.agents/skills/unified-memory-residency-and-command-encoders/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/justinchuby/inference-runtime-skills/blob/main/.agents/skills/unified-memory-residency-and-command-encoders/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Prevent 56x macOS Metal residency thrashing via <=32 sharded MTLResidencySets + default-on idle keepalive, pack varlen ragged batches (3.02x), reorder 64-node byte-range hazards, route bimodal ANE vs GPU ViT, and scale TB5 RDMA (jaccl) MoE/dense clusters.",
+  "content_fingerprint": "2f5550463358f434a3886602fb801594a20e8da95edc19ffaf76e02006f37c40"
+}

@@ -1,0 +1,37 @@
+{
+  "name": "research-comment",
+  "repo": "kdy1/kdy1-scripts",
+  "path": "skills/research-comment/SKILL.md",
+  "github_branch": "main",
+  "category": "ai-ml",
+  "source": "github.com/kdy1/kdy1-scripts",
+  "dir_name": "research-comment",
+  "downloaded_at": "2026-12-16T12:26:25.449488Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "ai-ml",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for ai-ml: ai, model",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "ai",
+      "model"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "kdy1",
+  "source_url": "https://github.com/kdy1/kdy1-scripts/blob/main/skills/research-comment/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/kdy1/kdy1-scripts/blob/main/skills/research-comment/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use only when a human explicitly invokes $research-comment or asks to run Research Comment. Investigate a question and publish the findings as an English GitHub issue or PR comment after human review and approval of the exact text and destination. Include AI research disclosure, the human reviewer's GitHub mention, and the harness and AI model used for the research."
+}

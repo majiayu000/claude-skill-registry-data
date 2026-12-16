@@ -1,0 +1,37 @@
+{
+  "name": "flow-next-visual",
+  "repo": "gmickel/flow-next",
+  "path": "plugins/flow-next/skills/flow-next-visual/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/gmickel/flow-next",
+  "dir_name": "flow-next-visual",
+  "downloaded_at": "2026-12-16T11:32:12.724497Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, documents=2",
+    "score": 2,
+    "runner_up": "documents",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "gmickel",
+  "source_url": "https://github.com/gmickel/flow-next/blob/main/plugins/flow-next/skills/flow-next-visual/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/gmickel/flow-next/blob/main/plugins/flow-next/skills/flow-next-visual/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Restate a spec, a task, a diff, or the current topic visually as a compact markdown digest. Use when asked to 'show me', 'explain this visually', 'restate that', 'digest the plan', 'walk me through the spec', 'walk me through the tasks', 'walk me through the diff', or when the output is too much text and a shape would land faster. Triggers on /flow-next:visual with an optional spec id, task id, git range, or free-form topic."
+}

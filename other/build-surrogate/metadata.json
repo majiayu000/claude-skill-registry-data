@@ -1,0 +1,36 @@
+{
+  "name": "build-surrogate",
+  "repo": "jingtao-lbl/A2MC",
+  "path": ".claude/skills/build-surrogate/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/jingtao-lbl/A2MC",
+  "dir_name": "build-surrogate",
+  "downloaded_at": "2026-12-16T12:12:19.809179Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "top category ai-ml scored 1, below minimum score 2",
+    "score": 1,
+    "runner_up": "bash",
+    "runner_up_score": 1,
+    "signals": [
+      "model"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jingtao-lbl",
+  "source_url": "https://github.com/jingtao-lbl/A2MC/blob/main/.claude/skills/build-surrogate/SKILL.md",
+  "license": "BSD-3-Clause",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jingtao-lbl/A2MC/blob/main/.claude/skills/build-surrogate/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Build, score, interpret and hand over a learned surrogate of a process model from a finished calibration ensemble \u2014 data assembly, a capability audit, the S0/S1/S2/S3 tier ladder in `models/surrogate/` and its gated ascent, architecture comparison, constraints checked against the model's own output, the hold-out design that decides what the numbers MEAN, the attainability of the acceptance bar, attribution, and surrogate proposals verified by running the process model. Use when the user says \"build a surrogate\", \"train an emulator\", \"can we emulate EcoSIM/PFLOTRAN\", \"fit a surrogate on the ensemble\", \"speed up the search with a surrogate\", \"build a KGML emulator\", \"compare emulator architectures\", \"which parameters does the emulator use\", \"why does the surrogate fail acceptance\", \"verify the surrogate's proposals\", or asks whether a finished ensemble can support one. Covers both use modes \u2014 calibration accelerator (`offline_search`) and emulator (`online_inference`) \u2014 which gate on different criteria and are not interchangeable."
+}

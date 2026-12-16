@@ -1,0 +1,38 @@
+{
+  "name": "spoofed-injection",
+  "repo": "hazcod/appleworm",
+  "path": "skills/spoofed-injection/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/hazcod/appleworm",
+  "dir_name": "spoofed-injection",
+  "downloaded_at": "2026-12-16T11:43:59.771837Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: security, auth, audit",
+    "score": 3,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "security",
+      "auth",
+      "audit"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "hazcod",
+  "source_url": "https://github.com/hazcod/appleworm/blob/main/skills/spoofed-injection/SKILL.md",
+  "license": "GPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/hazcod/appleworm/blob/main/skills/spoofed-injection/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Hunt the trust-boundary class where a component accepts a SPOOFABLE identifier or attacker-authored frame/message as authoritative: PID / audit-token / mach_host_self / SecTaskCreateFromSelf-based auth, spoofed wireless/BT/USB frames parsed as trusted, XPC message source spoofing, and format/command/scheme/header INJECTION where attacker bytes become control (a dispatched URI, a smuggled header, an injected argv/SQL/format string). The observable effect \u2014 the privileged action firing on spoofed input, or the injected command/URI taking effect \u2014 IS the artifact. Grounded in the NAN/AWDL frame-injection surface and the CLAUDE.md self-assessed-auth flags."
+}

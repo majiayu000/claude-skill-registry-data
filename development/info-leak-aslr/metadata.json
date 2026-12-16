@@ -1,0 +1,37 @@
+{
+  "name": "info-leak-aslr",
+  "repo": "hazcod/appleworm",
+  "path": "skills/info-leak-aslr/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/hazcod/appleworm",
+  "dir_name": "info-leak-aslr",
+  "downloaded_at": "2026-12-16T11:43:57.638024Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, compile",
+    "score": 2,
+    "runner_up": "context-management",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "compile"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "hazcod",
+  "source_url": "https://github.com/hazcod/appleworm/blob/main/skills/info-leak-aslr/SKILL.md",
+  "license": "GPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/hazcod/appleworm/blob/main/skills/info-leak-aslr/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Hunt information disclosure that defeats ASLR/kASLR or leaks heap/other-process/kernel bytes: an uninitialized buffer, an over-long read (length > populated), a struct with padding/handle/pointer fields copied out, or a size desync that returns slack memory to a less-privileged reader. The leaked bytes the attacker provably could NOT supply (a pointer, a slide, another process's or the kernel's data) ARE the artifact and a chain enabler. Grounded in the USDC _ReadTokens uninit-heap read and the device-served-data anti-pattern (attacker's own bytes are NOT a leak)."
+}

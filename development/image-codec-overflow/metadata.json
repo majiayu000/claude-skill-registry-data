@@ -1,0 +1,37 @@
+{
+  "name": "image-codec-overflow",
+  "repo": "hazcod/appleworm",
+  "path": "skills/image-codec-overflow/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/hazcod/appleworm",
+  "dir_name": "image-codec-overflow",
+  "downloaded_at": "2026-12-16T11:44:02.788654Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, framework",
+    "score": 2,
+    "runner_up": "context-management",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "framework"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "hazcod",
+  "source_url": "https://github.com/hazcod/appleworm/blob/main/skills/image-codec-overflow/SKILL.md",
+  "license": "GPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/hazcod/appleworm/blob/main/skills/image-codec-overflow/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when hunting Apple image-codec memory-corruption on a fresh macOS release. Finds dimension-product integer-overflow OOB-write bugs in ImageIO/libAppleEXR-class decoders by diffing N-1 vs N for a multiply that gained a 64-bit guard, then deriving and testing the unfixed siblings."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "calibration-discipline",
+  "repo": "jingtao-lbl/A2MC",
+  "path": ".claude/skills/calibration-discipline/SKILL.md",
+  "github_branch": "main",
+  "category": "workflow",
+  "source": "github.com/jingtao-lbl/A2MC",
+  "dir_name": "calibration-discipline",
+  "downloaded_at": "2026-12-16T12:12:32.232762Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "workflow",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for workflow: workflow, process",
+    "score": 2,
+    "runner_up": "ai-ml",
+    "runner_up_score": 1,
+    "signals": [
+      "workflow",
+      "process"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jingtao-lbl",
+  "source_url": "https://github.com/jingtao-lbl/A2MC/blob/main/.claude/skills/calibration-discipline/SKILL.md",
+  "license": "BSD-3-Clause",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jingtao-lbl/A2MC/blob/main/.claude/skills/calibration-discipline/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "The per-cycle and per-round DISCIPLINE checklist that keeps a long offline calibration campaign stable \u2014 the \"definition of done\" for each experiment cycle and each round. Use at the start of a multi-cycle offline calibration, and re-check every cycle, to guarantee the stable behaviors happen every cycle, e.g. log each phase with the right skill into log/{stem}.md + a self-documenting phase_results/{stem}/, arm monitors right after every testing-simulation launch (arm-hpc-monitoring for scheduler runs; watch the process + log for local runs), keep the figure script canonical in phase_results (never dev-in-scratch-and-copy), update + validate workflow_state after every phase, write a synthesis report at each cycle end, drive the loop to its limit pausing only at the human gates, and at round end write a round summary that INCLUDES the next-round work plan (param add/remove, bounds, base update). DISTINCT from calibration-goal (the driver LOOP mechanics) and from a single phaseN skill (one phase) \u2014 this is the HABITS layer the driver must honor so performance does not drift across cycles."
+}

@@ -1,0 +1,39 @@
+{
+  "name": "scheduling-wakes",
+  "repo": "johnnymo87/workstation",
+  "path": "assets/agents/skills/scheduling-wakes/SKILL.md",
+  "github_branch": "main",
+  "category": "devops",
+  "source": "github.com/johnnymo87/workstation",
+  "dir_name": "scheduling-wakes",
+  "downloaded_at": "2026-12-16T12:15:23.122095Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "devops",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for devops: ci, deploy, infra",
+    "score": 3,
+    "runner_up": "ai-llm",
+    "runner_up_score": 2,
+    "signals": [
+      "ci",
+      "deploy",
+      "infra"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "johnnymo87",
+  "source_url": "https://github.com/johnnymo87/workstation/blob/main/assets/agents/skills/scheduling-wakes/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/johnnymo87/workstation/blob/main/assets/agents/skills/scheduling-wakes/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Schedules, reads, and cancels future self-wakes with swarm_schedule and swarm_scheduled. Use when you are about to end a turn with something still owed to the future and would need swarm_schedule to return to it — \"check the deploy after the 09:00 run\", \"the rate limit clears in 4h\", \"verify this tomorrow\". Not for a PR you authored (its CI, reviews and merge reach you through lgtm-shepherd; see shepherding-pull-requests). Also use when a scheduled wake arrives (an envelope carrying scheduled_for or delivered_late_ms) and you need to know what it can and cannot be trusted to mean, when your work is gated on someone else's item, or when a claim in an already-queued payload turns out to be wrong. Also use when you are waiting on something checkable (another PR merging, a reply in Slack, WhatsApp or Jira, a PR someone will open, a date): that is registered with `agent-wait add` (on cloudbox, or relayed to it from devbox and macOS), not polled with timed wakes.",
+  "content_fingerprint": "6ee791771e046645c6e59c71b5932851018ca924540d283dc8a5fbbfdf39510c"
+}

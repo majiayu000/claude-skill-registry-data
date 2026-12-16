@@ -1,0 +1,38 @@
+{
+  "name": "macos-re-proof-workflow",
+  "repo": "hazcod/appleworm",
+  "path": "skills/macos-re-proof-workflow/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/hazcod/appleworm",
+  "dir_name": "macos-re-proof-workflow",
+  "downloaded_at": "2026-12-16T11:44:05.430989Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=3, productivity=3",
+    "score": 3,
+    "runner_up": "productivity",
+    "runner_up_score": 3,
+    "signals": [
+      "code",
+      "framework",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "hazcod",
+  "source_url": "https://github.com/hazcod/appleworm/blob/main/skills/macos-re-proof-workflow/SKILL.md",
+  "license": "GPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/hazcod/appleworm/blob/main/skills/macos-re-proof-workflow/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when reversing a macOS app, helper, framework, XPC service, parser, or crash before claiming reachability or impact. Builds compact target profiles from bundle/Mach-O/signature evidence, maps ObjC/Swift/ARM64 behavior, proves hypotheses with LLDB/runtime telemetry, and turns .ips crashes into caller/leaf evidence. Inspired by MacSec Labs macOS RE workflow; it is methodology, not proof by itself."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "verify-on-target",
+  "repo": "hazcod/appleworm",
+  "path": "skills/verify-on-target/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/hazcod/appleworm",
+  "dir_name": "verify-on-target",
+  "downloaded_at": "2026-12-16T11:43:59.414463Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: context-management=2, data=2",
+    "score": 2,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "context",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "hazcod",
+  "source_url": "https://github.com/hazcod/appleworm/blob/main/skills/verify-on-target/SKILL.md",
+  "license": "GPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/hazcod/appleworm/blob/main/skills/verify-on-target/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use to RUN a candidate PoC on the real SIP-on target and judge it honestly with the Gate-0 runtime-artifact rule, then write the outcome back to memory so the hunt compounds. Counters the base model's habit of claiming a finding from static reasoning alone."
+}

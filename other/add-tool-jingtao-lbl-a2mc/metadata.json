@@ -1,0 +1,37 @@
+{
+  "name": "add-tool",
+  "repo": "jingtao-lbl/A2MC",
+  "path": ".claude/skills/add-tool/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/jingtao-lbl/A2MC",
+  "dir_name": "add-tool-jingtao-lbl-a2mc",
+  "downloaded_at": "2026-12-16T12:12:14.137320Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jingtao-lbl",
+  "source_url": "https://github.com/jingtao-lbl/A2MC/blob/main/.claude/skills/add-tool/SKILL.md",
+  "license": "BSD-3-Clause",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jingtao-lbl/A2MC/blob/main/.claude/skills/add-tool/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Add, rename or retire a script \u2014 a tool under tools/, a pipeline under scripts/, a model's template script, or a case's script \u2014 so it is found, reused and indexed instead of written twice. Use when the user or the agent is about to write a new script or checker \u2014 \"add a tool\", \"write a script for X\", \"add a checker / validator\", \"make this reusable\", \"promote this script\", \"rename / retire this tool\" \u2014 and whenever a phase is about to write a script from scratch. Searches the tool index and the case and model templates first, picks the level the script belongs at, writes the summary line and the visibility line the index and the sync read, cites the script from the skill that owns its step, and lets the commit regenerate docs/a2mc_reference/tools_index.md."
+}

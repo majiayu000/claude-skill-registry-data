@@ -1,0 +1,38 @@
+{
+  "name": "positional-encoding-and-numerical-stability",
+  "repo": "justinchuby/inference-runtime-skills",
+  "path": ".agents/skills/positional-encoding-and-numerical-stability/SKILL.md",
+  "github_branch": "main",
+  "category": "context-management",
+  "source": "github.com/justinchuby/inference-runtime-skills",
+  "dir_name": "positional-encoding-and-numerical-stability-justinchuby-inference-runtime-sk",
+  "downloaded_at": "2026-12-16T12:20:03.775436Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "context-management",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for context-management: context, retrieval",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "context",
+      "retrieval"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "justinchuby",
+  "source_url": "https://github.com/justinchuby/inference-runtime-skills/blob/main/.agents/skills/positional-encoding-and-numerical-stability/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/justinchuby/inference-runtime-skills/blob/main/.agents/skills/positional-encoding-and-numerical-stability/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Match NORM vs NEOX RoPE weight permutations, preserve long-context phase precision via FP32/FP64 range reduction, and guard FP16/BF16 overflow, softcapping, and QK-norm boundaries.",
+  "content_fingerprint": "602fc476940a922b4f7e012a59db31c07610d42750025c2b46d5f90626d90dd7"
+}

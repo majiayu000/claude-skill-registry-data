@@ -1,0 +1,38 @@
+{
+  "name": "auto-post-text",
+  "repo": "kdy1/kdy1-scripts",
+  "path": "skills/auto-post-text/SKILL.md",
+  "github_branch": "main",
+  "category": "productivity",
+  "source": "github.com/kdy1/kdy1-scripts",
+  "dir_name": "auto-post-text",
+  "downloaded_at": "2026-12-16T12:26:22.824003Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "productivity",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for productivity: automation, workflow, task",
+    "score": 3,
+    "runner_up": "ai-ml",
+    "runner_up_score": 2,
+    "signals": [
+      "automation",
+      "workflow",
+      "task"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "kdy1",
+  "source_url": "https://github.com/kdy1/kdy1-scripts/blob/main/skills/auto-post-text/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/kdy1/kdy1-scripts/blob/main/skills/auto-post-text/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Post a Markdown text, or a GitHub pull request review with inline comments, that AI wrote and posts without human review, with a GitHub info panel (NOTE alert) at the top. The panel discloses AI use, says that the text was written and posted fully automatically with no human review, and names the workflow, the harness, and the AI agents. Use only when a human explicitly invokes $auto-post-text, or when a fully automatic skill that started as its own SKILL.md allows (for example $auto-review-pr, or $auto-review-pr-strict, directly or in a thread that $auto-review-pr-query launched from a human-configured automation) tells you to post through it. Never select it for ordinary post requests; those use $post-text."
+}

@@ -1,0 +1,38 @@
+{
+  "name": "ecosim-run-workflow",
+  "repo": "jingtao-lbl/A2MC",
+  "path": ".claude/skills/ecosim-run-workflow/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/jingtao-lbl/A2MC",
+  "dir_name": "ecosim-run-workflow",
+  "downloaded_at": "2026-12-16T12:12:27.653689Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, shell, script",
+    "score": 3,
+    "runner_up": "workflow",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "shell",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jingtao-lbl",
+  "source_url": "https://github.com/jingtao-lbl/A2MC/blob/main/.claude/skills/ecosim-run-workflow/SKILL.md",
+  "license": "BSD-3-Clause",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jingtao-lbl/A2MC/blob/main/.claude/skills/ecosim-run-workflow/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Run and test EcoSIM \u2014 the non-CIME analog of offline-testing-workflow. Design a probe or ensemble, materialize cases across EcoSIM's FOUR parameter-file surfaces (plant, management, microbial, soil/grid), validate before submitting, monitor, and score against the target's own reduce. Use for \"run an EcoSIM experiment/probe/ensemble\", \"set up EcoSIM cases\", \"submit the EcoSIM array\", \"why did my EcoSIM cases fail\", \"score the EcoSIM run\", or any EcoSIM Phase-0/Phase-5 work. Encodes the traps that cost real compute \u2014 the 4096-byte namelist buffer, the real Gregorian calendar, multi-surface parameter routing, and sacct COMPLETED not meaning usable output."
+}

@@ -1,0 +1,38 @@
+{
+  "name": "attack-surface-map",
+  "repo": "hazcod/appleworm",
+  "path": "skills/attack-surface-map/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/hazcod/appleworm",
+  "dir_name": "attack-surface-map",
+  "downloaded_at": "2026-12-16T11:44:01.263269Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: documents=3, security=3",
+    "score": 3,
+    "runner_up": "security",
+    "runner_up_score": 3,
+    "signals": [
+      "doc",
+      "docs",
+      "pdf"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "hazcod",
+  "source_url": "https://github.com/hazcod/appleworm/blob/main/skills/attack-surface-map/SKILL.md",
+  "license": "GPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/hazcod/appleworm/blob/main/skills/attack-surface-map/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use at the START of a hunt to choose WHAT to attack by mapping the reachable attack surface at runtime \u2014 prioritizing 0-click delivery boundaries (QuickLook/Spotlight/BlastDoor/Mail/AirDrop) but keeping non-0-click classes (privesc, sandbox escape, TCC, races) in scope \u2014 then mapping the parser behind each boundary (ANY format, ANY location, dyld cache OR on-disk bundle) and handing it to the matching deep-dive skill. Flexible: nothing hardcoded, discover boundaries + parsers live. Counters two failure modes \u2014 a fixed framework target list, and over-focusing on what CHANGED."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "review-pr",
+  "repo": "kdy1/kdy1-scripts",
+  "path": "skills/review-pr/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/kdy1/kdy1-scripts",
+  "dir_name": "review-pr-kdy1-kdy1-scripts",
+  "downloaded_at": "2026-12-16T12:26:16.869201Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "kdy1",
+  "source_url": "https://github.com/kdy1/kdy1-scripts/blob/main/skills/review-pr/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/kdy1/kdy1-scripts/blob/main/skills/review-pr/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Review a GitHub pull request together with a human. The agent does every check it can do itself (reading the diff and context, running builds, tests, and base-vs-head repros, triaging CI failures and open review threads), by default also runs $review-once on the PR and checks its findings, and then gives the human a short, prioritized checklist of what only the human can check. Use when the human invokes $review-pr in T3 Chat or /review-pr in Claude Code, or when the human's own message gives a GitHub PR URL and asks to review it, for example \"<PR_URL> \ub9ac\ubdf0\ud558\uc790\" or \"Let's review <PR_URL>\". Do not use it for a request from another agent or an automatic workflow, for a request for only the independent multi-model reviews ($review-once), or for a fully automatic review ($auto-review-pr, $auto-review-pr-strict, or $auto-review-pr-query). Reports in the language the user writes in, or in English when the request has no natural-language text. Never posts to GitHub unless the user asks. When the human asks to post the review, posts it as one pull request review through $post-text, with the event that a priority policy chooses from the findings and the pull request author: Request Changes for any P0 or P1, and for a P2 from an external contributor; otherwise Approve (approve with changes for a P2 from a team member). The policy is the default: when the human's own message names an event (request changes, approve, or comment), that event is used instead, without changes to the finding priorities. Otherwise the request to post is the request for the policy event."
+}

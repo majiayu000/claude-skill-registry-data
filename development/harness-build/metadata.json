@@ -1,0 +1,40 @@
+{
+  "name": "harness-build",
+  "repo": "hazcod/appleworm",
+  "path": "skills/harness-build/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/hazcod/appleworm",
+  "dir_name": "harness-build",
+  "downloaded_at": "2026-12-16T11:43:57.456492Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for development: code, framework, build, software, compile",
+    "score": 5,
+    "runner_up": "api",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "framework",
+      "build",
+      "software",
+      "compile"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "hazcod",
+  "source_url": "https://github.com/hazcod/appleworm/blob/main/skills/harness-build/SKILL.md",
+  "license": "GPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/hazcod/appleworm/blob/main/skills/harness-build/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "The GENERAL build-your-own-harness playbook \u2014 hunt ANY parser memory-safety bug without a per-format skill. Use when a 0-click boundary path is too stochastic to reach a deep parser, when the leaf lives in an on-disk bundle the dyld cache can't reach, or when you need register/FAR control the boundary victim won't expose. Teaches: reach the leaf headless via its framework software path, dlopen the bundle and call its factory export for an in-process lab, write a format-structure-aware mutator for whatever container you face, and capture FAR/registers in-process on the non-MTE M2. Parser-agnostic and nothing hardcoded; the per-format skills (video-codec, image-codec-overflow, usd-mesh-bounds, device-served-parser) are conveniences layered on top of this."
+}

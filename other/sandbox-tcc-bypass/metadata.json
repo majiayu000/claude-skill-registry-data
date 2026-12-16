@@ -1,0 +1,37 @@
+{
+  "name": "sandbox-tcc-bypass",
+  "repo": "hazcod/appleworm",
+  "path": "skills/sandbox-tcc-bypass/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/hazcod/appleworm",
+  "dir_name": "sandbox-tcc-bypass",
+  "downloaded_at": "2026-12-16T11:44:01.075678Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: context-management=2, data=2",
+    "score": 2,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "context",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "hazcod",
+  "source_url": "https://github.com/hazcod/appleworm/blob/main/skills/sandbox-tcc-bypass/SKILL.md",
+  "license": "GPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/hazcod/appleworm/blob/main/skills/sandbox-tcc-bypass/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Hunt App-Sandbox and App-Store-class paths where a system API or daemon returns TCC- or privacy-protected data without enforcing the caller's per-app permission. Require populated, non-attacker-supplied data plus a same-process denied front-door baseline as the Gate-0 artifact; reject public-capability, empty-result, loopback, and custom-profile false positives. Use for Spotlight/MDQuery, SystemConfiguration, FSEvents, recent-items, recentsd, nehelper, and sibling privacy side channels. This is a logic/privacy class, not a memory-corruption workflow."
+}

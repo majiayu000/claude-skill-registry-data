@@ -1,0 +1,37 @@
+{
+  "name": "lead-brainstorm",
+  "repo": "hazcod/appleworm",
+  "path": "skills/lead-brainstorm/SKILL.md",
+  "github_branch": "main",
+  "category": "context-management",
+  "source": "github.com/hazcod/appleworm",
+  "dir_name": "lead-brainstorm",
+  "downloaded_at": "2026-12-16T11:43:58.437666Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "context-management",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for context-management: context, memory",
+    "score": 2,
+    "runner_up": "ai-llm",
+    "runner_up_score": 1,
+    "signals": [
+      "context",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "hazcod",
+  "source_url": "https://github.com/hazcod/appleworm/blob/main/skills/lead-brainstorm/SKILL.md",
+  "license": "GPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/hazcod/appleworm/blob/main/skills/lead-brainstorm/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use at the START of every hunt to generate several diverse, grounded leads instead of one narrow guess or a hardcoded target. Reads prior learnings from memory first, then brainstorms hypotheses from the live binary diff + corpus. Counters the base model's habit of picking one obvious target and stopping."
+}

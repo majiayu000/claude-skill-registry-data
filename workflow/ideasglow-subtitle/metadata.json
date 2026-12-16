@@ -1,0 +1,38 @@
+{
+  "name": "ideasglow-subtitle",
+  "repo": "ideasglow/ideasglow-studio",
+  "path": "skills/ideasglow-subtitle/SKILL.md",
+  "github_branch": "main",
+  "category": "workflow",
+  "source": "github.com/ideasglow/ideasglow-studio",
+  "dir_name": "ideasglow-subtitle",
+  "downloaded_at": "2026-12-16T11:57:05.182342Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "workflow",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for workflow: workflow, process, pipeline",
+    "score": 3,
+    "runner_up": "ai-ml",
+    "runner_up_score": 2,
+    "signals": [
+      "workflow",
+      "process",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "ideasglow",
+  "source_url": "https://github.com/ideasglow/ideasglow-studio/blob/main/skills/ideasglow-subtitle/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/ideasglow/ideasglow-studio/blob/main/skills/ideasglow-subtitle/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Generate accurate subtitles (SRT/VTT) for a local video file, or burn subtitles into it. Runs entirely on the user's machine through their agent: the video is never uploaded to the model. Use when the user asks to add captions/subtitles to a video, generate SRT/VTT, proofread subtitle typos, or burn subtitles into a video. Suitable for large and long videos because transcription runs as a local background job and the agent only reads small review reports and paged transcript excerpts."
+}

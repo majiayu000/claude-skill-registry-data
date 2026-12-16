@@ -1,0 +1,37 @@
+{
+  "name": "question-tree",
+  "repo": "lawve-ai/awesome-legal-skills",
+  "path": "skills/question-tree-matei-clej/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/lawve-ai/awesome-legal-skills",
+  "dir_name": "question-tree-matei-clej",
+  "downloaded_at": "2026-12-16T12:39:04.951152Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-ml=2, bash=2",
+    "score": 2,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "ai",
+      "model"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "lawve-ai",
+  "source_url": "https://github.com/lawve-ai/awesome-legal-skills/blob/main/skills/question-tree-matei-clej/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/lawve-ai/awesome-legal-skills/blob/main/skills/question-tree-matei-clej/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Question-driven drafting for lawyers. Before a pleading, skeleton argument, advice or substantial letter is written, build a question tree: state the proposition as an answer, generate every material follow-up question (Paul's six Socratic categories, Walton-style critical questions, and the opponent's, the court's and the client's questions), answer each in Toulmin slots (answer, evidence, authority, qualifier, rebuttal), and treat each answer as a new proposition to interrogate until a structural closure test passes. The reviewer approves the rendered tree before any prose is written; the tree is then linearised into the document in answer-first order, with peripheral answers kept as a reserve for oral argument. Stdlib-only Python store with integrity seal, staleness tracking and byte-exact approval. Modes: draft (the AI answers, the lawyer reviews) and tutor (the AI asks, the lawyer answers). Triggers: 'question tree', 'Socratic draft', 'answer every question first'."
+}

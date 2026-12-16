@@ -1,0 +1,36 @@
+{
+  "name": "a2mc-init",
+  "repo": "jingtao-lbl/A2MC",
+  "path": ".claude/skills/a2mc-init/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/jingtao-lbl/A2MC",
+  "dir_name": "a2mc-init",
+  "downloaded_at": "2026-12-16T12:12:14.914238Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "top category agent scored 1, below minimum score 2",
+    "score": 1,
+    "runner_up": "ai-ml",
+    "runner_up_score": 1,
+    "signals": [
+      "agent"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jingtao-lbl",
+  "source_url": "https://github.com/jingtao-lbl/A2MC/blob/main/.claude/skills/a2mc-init/SKILL.md",
+  "license": "BSD-3-Clause",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jingtao-lbl/A2MC/blob/main/.claude/skills/a2mc-init/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "First-run interactive setup for the offline agent \u2014 the per-CLONE half of getting started, run once when A2MC is first used on a machine or in a fresh clone. Greet and gauge the user's experience, verify the model checkout against the RAG milestone registry, offer fork-safe remotes on that checkout, and write the machine config (a2mc_config.sh for a CIME model, a2mc_noncime_config.sh for a standalone one), then ROUTE onward \u2014 to onboard-model for a model A2MC has never seen, or to onboard-case to create the calibration case itself. Use when the user says \"set up A2MC\", \"first time using A2MC\", \"help me get started / onboard me to A2MC\", \"configure A2MC on this machine\", \"wire up my clone\", \"finish the wire-up steps\", \"help me finish setting up\", or introduces themselves as a new user of this clone. DISTINCT from onboard-session (which resumes an ALREADY-configured setup) and from onboard-case (which creates a case and is repeatable)."
+}

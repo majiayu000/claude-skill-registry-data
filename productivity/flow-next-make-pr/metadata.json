@@ -1,0 +1,38 @@
+{
+  "name": "flow-next-make-pr",
+  "repo": "gmickel/flow-next",
+  "path": "plugins/flow-next/skills/flow-next-make-pr/SKILL.md",
+  "github_branch": "main",
+  "category": "productivity",
+  "source": "github.com/gmickel/flow-next",
+  "dir_name": "flow-next-make-pr",
+  "downloaded_at": "2026-12-16T11:32:13.462080Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "productivity",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for productivity: workflow, task, memory",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "workflow",
+      "task",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "gmickel",
+  "source_url": "https://github.com/gmickel/flow-next/blob/main/plugins/flow-next/skills/flow-next-make-pr/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/gmickel/flow-next/blob/main/plugins/flow-next/skills/flow-next-make-pr/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Render a briefing from the aid artifact and open or update a PR via gh, a GitLab merge request via glab, or a Bitbucket Cloud pull request via bkt. Auto-detects the spec from the branch. Supports --draft, --ready, --base, --memory, --dry-run, --update, and mode:autonomous."
+}

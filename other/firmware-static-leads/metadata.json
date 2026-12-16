@@ -1,0 +1,38 @@
+{
+  "name": "firmware-static-leads",
+  "repo": "hazcod/appleworm",
+  "path": "skills/firmware-static-leads/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/hazcod/appleworm",
+  "dir_name": "firmware-static-leads",
+  "downloaded_at": "2026-12-16T11:44:04.134422Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=3, platform=3",
+    "score": 3,
+    "runner_up": "platform",
+    "runner_up_score": 3,
+    "signals": [
+      "dev",
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "hazcod",
+  "source_url": "https://github.com/hazcod/appleworm/blob/main/skills/firmware-static-leads/SKILL.md",
+  "license": "GPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/hazcod/appleworm/blob/main/skills/firmware-static-leads/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Generate APPLEWORM leads from decrypted Apple firmware (IPSW, SystemCryptex, RecoveryOS, iBoot, SEP, SPTM, TXM) by scanning for hardcoded private keys, suspicious certificates, dev/test/local trust roots, and high-value trust-boundary symbols. Use when a new iOS/iPadOS/macOS firmware lands or when a decrypted firmware tree is available. Static secrets are HOLD until a runtime artifact proves a trust path still accepts them."
+}

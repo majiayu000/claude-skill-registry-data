@@ -1,0 +1,38 @@
+{
+  "name": "backlog-grooming",
+  "repo": "frapplive/Frapp",
+  "path": ".claude/skills/backlog-grooming/SKILL.md",
+  "github_branch": "main",
+  "category": "devops",
+  "source": "github.com/frapplive/Frapp",
+  "dir_name": "backlog-grooming",
+  "downloaded_at": "2026-12-16T11:21:56.927201Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "devops",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for devops: deploy, infra, infrastructure",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "deploy",
+      "infra",
+      "infrastructure"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "frapplive",
+  "source_url": "https://github.com/frapplive/Frapp/blob/main/.claude/skills/backlog-grooming/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/frapplive/Frapp/blob/main/.claude/skills/backlog-grooming/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Run the console's Backlog grooming job (#7584): a scheduled job the Frapp console starts on its own, in whichever account has room. Keep every open issue under one of the owner's eight bucket epics, close duplicates, done-but-open and stale issues with a reason, set priority, area and state in the bucket order, return stale claims, fix stale \"Blocked by\" lines, and post one summary with per-bucket counts on the jobs ledger. Use when a console start's get_start names the job `backlog-grooming`, or when asked to groom the backlog the way that job does."
+}

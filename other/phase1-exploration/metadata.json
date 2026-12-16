@@ -1,0 +1,37 @@
+{
+  "name": "phase1-exploration",
+  "repo": "jingtao-lbl/A2MC",
+  "path": ".claude/skills/phase1-exploration/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/jingtao-lbl/A2MC",
+  "dir_name": "phase1-exploration",
+  "downloaded_at": "2026-12-16T12:12:25.187327Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: analysis=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "analysis",
+      "analyze"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jingtao-lbl",
+  "source_url": "https://github.com/jingtao-lbl/A2MC/blob/main/.claude/skills/phase1-exploration/SKILL.md",
+  "license": "BSD-3-Clause",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jingtao-lbl/A2MC/blob/main/.claude/skills/phase1-exploration/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Run Phase 1 (EXPLORATION) of the A2MC calibration workflow as the offline agent \u2014 the human-in-the-loop analog of the orchestrator's `_run_exploration()` / `reasoning.analyze_sensitivity_results()`. Extract the Y matrix from completed simulations, run Morris sensitivity analysis, and interpret \u03bc* to decide what parameters matter for each target/PFT. Use when the user says \"run the sensitivity analysis\", \"extract the Y matrix\", \"which parameters matter\", \"run Phase 1\", \"Morris rankings\", after the Phase 0 ensemble finishes."
+}

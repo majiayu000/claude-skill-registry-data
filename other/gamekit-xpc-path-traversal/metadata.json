@@ -1,0 +1,37 @@
+{
+  "name": "gamekit-xpc-path-traversal",
+  "repo": "hazcod/appleworm",
+  "path": "skills/gamekit-xpc-path-traversal/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/hazcod/appleworm",
+  "dir_name": "gamekit-xpc-path-traversal",
+  "downloaded_at": "2026-12-16T11:44:09.137112Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, security=2",
+    "score": 2,
+    "runner_up": "security",
+    "runner_up_score": 2,
+    "signals": [
+      "framework",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "hazcod",
+  "source_url": "https://github.com/hazcod/appleworm/blob/main/skills/gamekit-xpc-path-traversal/SKILL.md",
+  "license": "GPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/hazcod/appleworm/blob/main/skills/gamekit-xpc-path-traversal/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Static-audit pass for GameKit/GameCenterServices (gamed) XPC handlers that accept caller-supplied path or URL arguments and open/write/delete them from a privileged daemon. Based on CVE-2026-64740: the read/load path may check for \"..\" while the cache/write/delete paths do not, letting a sandboxed caller traverse out of its container. Gate-0 requires captured bytes from a file the caller cannot otherwise read."
+}

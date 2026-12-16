@@ -1,0 +1,38 @@
+{
+  "name": "release-upgrade-safety",
+  "repo": "lina-system/lina",
+  "path": ".agents/skills/release-upgrade-safety/SKILL.md",
+  "github_branch": "master",
+  "category": "data",
+  "source": "github.com/lina-system/lina",
+  "dir_name": "release-upgrade-safety",
+  "downloaded_at": "2026-12-16T12:46:22.007980Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "data",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for data: data, sql, database",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "data",
+      "sql",
+      "database"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "lina-system",
+  "source_url": "https://github.com/lina-system/lina/blob/master/.agents/skills/release-upgrade-safety/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/lina-system/lina/blob/master/.agents/skills/release-upgrade-safety/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Run the pre-release upgrade-safety audit before tagging a v<version> release: verify tag-diff migration immutability, store upgrade and rollback readiness, version and dependency pins, and release-branch discipline."
+}

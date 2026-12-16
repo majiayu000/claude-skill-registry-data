@@ -1,0 +1,38 @@
+{
+  "name": "flow-next-qa",
+  "repo": "gmickel/flow-next",
+  "path": "plugins/flow-next/skills/flow-next-qa/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/gmickel/flow-next",
+  "dir_name": "flow-next-qa",
+  "downloaded_at": "2026-12-16T11:32:06.512739Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: dev, code, build",
+    "score": 3,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "dev",
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "gmickel",
+  "source_url": "https://github.com/gmickel/flow-next/blob/main/plugins/flow-next/skills/flow-next-qa/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/gmickel/flow-next/blob/main/plugins/flow-next/skills/flow-next-qa/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Live-app real-user QA pass derived from the spec. Drives the running app via flow-next-drive, derives scenarios from the spec's AC / R-IDs / boundaries, files structured P0/P1/P2 findings with evidence, and ends with a YES/NO ship verdict receipt. Consumes `.flow/features/` navigation when present. Triggers on /flow-next:qa with a spec id. Runs user-invoked OR as the optional `pipeline.qa` stage of `flow --auto` (default off). Augments \u2014 never replaces \u2014 CI/staging/manual QA. FORBIDDEN from marking PASS by reading source \u2014 the verdict rests on captured evidence from the live app, never on agent narration."
+}

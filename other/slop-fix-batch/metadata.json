@@ -1,0 +1,37 @@
+{
+  "name": "slop-fix-batch",
+  "repo": "kdy1/kdy1-scripts",
+  "path": "skills/slop-fix-batch/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/kdy1/kdy1-scripts",
+  "dir_name": "slop-fix-batch",
+  "downloaded_at": "2026-12-16T12:26:22.463459Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: planning=2, productivity=2",
+    "score": 2,
+    "runner_up": "productivity",
+    "runner_up_score": 2,
+    "signals": [
+      "planning",
+      "plan"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "kdy1",
+  "source_url": "https://github.com/kdy1/kdy1-scripts/blob/main/skills/slop-fix-batch/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/kdy1/kdy1-scripts/blob/main/skills/slop-fix-batch/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Fix a fixed batch of open GitHub or Linear issues selected by human-supplied conditions using parallel subagents and scoped stack executors, group related fixes, publish each verified group immediately in dependency-based PR stacks with scoped lower-layer repairs during construction, and directly manage ongoing repairs and conditional whole-stack merging after verified publication. Start only when the human explicitly invokes $slop-fix-batch in T3 Chat or /slop-fix-batch in Claude Code."
+}

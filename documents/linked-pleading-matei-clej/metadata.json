@@ -1,0 +1,38 @@
+{
+  "name": "linked-pleading",
+  "repo": "lawve-ai/awesome-legal-skills",
+  "path": "skills/linked-pleading-matei-clej/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/lawve-ai/awesome-legal-skills",
+  "dir_name": "linked-pleading-matei-clej",
+  "downloaded_at": "2026-12-16T12:39:06.952137Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: pdf, word, docx",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "pdf",
+      "word",
+      "docx"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "lawve-ai",
+  "source_url": "https://github.com/lawve-ai/awesome-legal-skills/blob/main/skills/linked-pleading-matei-clej/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/lawve-ai/awesome-legal-skills/blob/main/skills/linked-pleading-matei-clej/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Side-by-side verification viewer for legal drafts. Locks a pleading, skeleton argument, advice or evidence summary to its source bundle: the draft on the left, the real bundle PDF on the right (rendered as it is, never re-typeset), and an optional third pane for the authorities bundle. Every proposition carries a verbatim quote of the source it rests on; the compiler finds each quote in the PDF text layer and reports it located, approx (fuzzy), ambiguous (matches more than one place) or unlocated. Nothing unlocated is ever given a highlight. Prev/Next walks the propositions, jumping the bundle to the cited page and highlighting the exact words. Output is a local app and one self-contained offline HTML file. Use to check a draft against its record before filing, to build an evidence summary pinned line by line to the evidence, or to hand a reviewer a draft they can verify. Triggers: 'side by side', 'linked pleading', 'pin the draft to the bundle', 'verify against the bundle'."
+}

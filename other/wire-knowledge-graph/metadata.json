@@ -1,0 +1,37 @@
+{
+  "name": "wire-knowledge-graph",
+  "repo": "jingtao-lbl/A2MC",
+  "path": ".claude/skills/wire-knowledge-graph/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/jingtao-lbl/A2MC",
+  "dir_name": "wire-knowledge-graph",
+  "downloaded_at": "2026-12-16T12:12:29.539965Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, productivity=2",
+    "score": 2,
+    "runner_up": "productivity",
+    "runner_up_score": 2,
+    "signals": [
+      "dev",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jingtao-lbl",
+  "source_url": "https://github.com/jingtao-lbl/A2MC/blob/main/.claude/skills/wire-knowledge-graph/SKILL.md",
+  "license": "BSD-3-Clause",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jingtao-lbl/A2MC/blob/main/.claude/skills/wire-knowledge-graph/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Audit and fix WHICH RELATIONS a model's knowledge graph actually carries from its curated seed, and verify a graph rebuild is purely additive. Each onboarded model has its OWN `build_graph()` (FATES `rag/graph_builder.py`, EcoSIM `scripts/build_ecosim_rag.py`, PFLOTRAN `scripts/build_pflotran_rag.py`) reading its OWN seed field names, so a relation block one builder walks can be one another ignores \u2014 silently, since a field nothing reads produces no error, no skip message and no count change. Use when the user says \"the graph cannot reach X from Y\", \"why does the graph not know about this parameter\", \"is the graph built\", \"add this relation to the graph\", \"audit the graph wiring\", \"does the builder read the whole seed\", or when a Phase 3/4 traversal from a scored output returns nothing. NOT for reindexing or the vector store (use rebuild-rag), NOT for the wiki-to-YAML content chain (use validate-rag-chain)."
+}

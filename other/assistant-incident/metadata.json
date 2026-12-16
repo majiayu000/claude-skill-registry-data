@@ -1,0 +1,38 @@
+{
+  "name": "assistant-incident",
+  "repo": "laimis91/assistant-framework",
+  "path": "skills/assistant-incident/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/laimis91/assistant-framework",
+  "dir_name": "assistant-incident",
+  "downloaded_at": "2026-12-16T12:37:33.900019Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: forensics=3, product=3",
+    "score": 3,
+    "runner_up": "product",
+    "runner_up_score": 3,
+    "signals": [
+      "incident",
+      "evidence",
+      "triage"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "laimis91",
+  "source_url": "https://github.com/laimis91/assistant-framework/blob/main/skills/assistant-incident/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/laimis91/assistant-framework/blob/main/skills/assistant-incident/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Coordinates a live incident (assess impact, mitigate first, keep a timeline, draft status updates) and writes blameless postmortems with tracked actions, for services and offline products such as desktop and mobile apps, games and devices. Use when users are affected now: an outage, a bad release in production, data loss, an urgent user report that the product is broken, or a postmortem or incident review. Not for a failure with no live user impact (assistant-debugging) or a security advisory (assistant-advisory-triage)."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "apple-verify-gates",
+  "repo": "hazcod/appleworm",
+  "path": "skills/apple-verify-gates/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/hazcod/appleworm",
+  "dir_name": "apple-verify-gates",
+  "downloaded_at": "2026-12-16T11:44:00.892714Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: context-management=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "context",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "hazcod",
+  "source_url": "https://github.com/hazcod/appleworm/blob/main/skills/apple-verify-gates/SKILL.md",
+  "license": "GPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/hazcod/appleworm/blob/main/skills/apple-verify-gates/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "The Gate-2 VERIFY checklist (\u00a71\u2013\u00a712) for an Apple finding \u2014 return-code\u2260proof, SIP-on target-version, MTE\u2192reproduce-on-non-MTE-M2, default runtime, zero assumptions, end-to-end + double-verify, confirmation bias, public-API differential, static-reach\u2260reach, oracle validity. Load BEFORE calling any finding verified / ready; memory-safety claims also load apple-verify-memsafety. Lifted verbatim from AGENTS.md Gate 2 so the always-on core stays lean."
+}

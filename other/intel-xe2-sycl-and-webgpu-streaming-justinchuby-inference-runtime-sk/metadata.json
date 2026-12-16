@@ -1,0 +1,38 @@
+{
+  "name": "intel-xe2-sycl-and-webgpu-streaming",
+  "repo": "justinchuby/inference-runtime-skills",
+  "path": "skills/platforms/vulkan-intel-xpu-webgpu/intel-xe2-sycl-and-webgpu-streaming/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/justinchuby/inference-runtime-skills",
+  "dir_name": "intel-xe2-sycl-and-webgpu-streaming-justinchuby-inference-runtime-sk",
+  "downloaded_at": "2026-12-16T12:20:07.938137Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: context-management=2, performance=2",
+    "score": 2,
+    "runner_up": "performance",
+    "runner_up_score": 2,
+    "signals": [
+      "context",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "justinchuby",
+  "source_url": "https://github.com/justinchuby/inference-runtime-skills/blob/main/skills/platforms/vulkan-intel-xpu-webgpu/intel-xe2-sycl-and-webgpu-streaming/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/justinchuby/inference-runtime-skills/blob/main/skills/platforms/vulkan-intel-xpu-webgpu/intel-xe2-sycl-and-webgpu-streaming/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Optimize Intel Arc/Lunar Lake Xe2 SYCL/ESIMD kernels via (rows, heads, slices) L2-hot KV grids, 27-bit DPAS precision contracts, and 16-lane subgroup split-KV, plus browser/native WebGPU via 4 MiB offset-sorted weight streaming and direct EM_ASYNC_JS mapAsync.",
+  "content_fingerprint": "5d843b5ec248f1e07b671307258c9fa8c99354e3bd2618cfd325ae59fbf8fd97"
+}

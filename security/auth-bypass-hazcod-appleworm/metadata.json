@@ -1,0 +1,39 @@
+{
+  "name": "auth-bypass",
+  "repo": "hazcod/appleworm",
+  "path": "skills/auth-bypass/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/hazcod/appleworm",
+  "dir_name": "auth-bypass-hazcod-appleworm",
+  "downloaded_at": "2026-12-16T11:43:56.168829Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: security, auth, crypto, audit",
+    "score": 4,
+    "runner_up": "development",
+    "runner_up_score": 3,
+    "signals": [
+      "security",
+      "auth",
+      "crypto",
+      "audit"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "hazcod",
+  "source_url": "https://github.com/hazcod/appleworm/blob/main/skills/auth-bypass/SKILL.md",
+  "license": "GPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/hazcod/appleworm/blob/main/skills/auth-bypass/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Audit macOS authentication AND authorization boundaries for paths that accept arbitrary credentials, skip credential verification, confuse session state for identity, mishandle crypto-handshake state, or never evaluate an object's access-control list against the caller. Covers local Aqua/session-state auth, keychain ACL / partition-list / securityd ucsp authorization objects, AND network-facing authentication protocols."
+}

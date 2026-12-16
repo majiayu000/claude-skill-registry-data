@@ -1,0 +1,37 @@
+{
+  "name": "write-report",
+  "repo": "jingtao-lbl/A2MC",
+  "path": ".claude/skills/write-report/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/jingtao-lbl/A2MC",
+  "dir_name": "write-report",
+  "downloaded_at": "2026-12-16T12:12:16.833141Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, context-management=2",
+    "score": 2,
+    "runner_up": "context-management",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jingtao-lbl",
+  "source_url": "https://github.com/jingtao-lbl/A2MC/blob/main/.claude/skills/write-report/SKILL.md",
+  "license": "BSD-3-Clause",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jingtao-lbl/A2MC/blob/main/.claude/skills/write-report/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Write a comprehensive, integrated, self-contained report on an arbitrary topic for a human reader (PI / collaborator / reviewer) \u2014 a crash/bug investigation synthesis, a mechanism study, a cross-cutting result write-up. Structures it for a ZERO-context reader (outline \u2192 executive summary \u2192 sectioned narrative \u2192 embedded figures with captions \u2192 provenance), gathers citation-backed facts first, and reconciles contradictions across source logs. Use on \"write a report\", \"write up X for the PI/collaborator\", \"make an integrated report on X\", \"summarize this investigation into a report\", \"document the whole X arc\". NOT the standardized single-round summary (use summarize-calibration-round) and NOT journal-register prose (use manuscript-writing-style)."
+}

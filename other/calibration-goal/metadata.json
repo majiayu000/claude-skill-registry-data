@@ -1,0 +1,37 @@
+{
+  "name": "calibration-goal",
+  "repo": "jingtao-lbl/A2MC",
+  "path": ".claude/skills/calibration-goal/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/jingtao-lbl/A2MC",
+  "dir_name": "calibration-goal",
+  "downloaded_at": "2026-12-16T12:12:22.160948Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: productivity=2, workflow=2",
+    "score": 2,
+    "runner_up": "workflow",
+    "runner_up_score": 2,
+    "signals": [
+      "workflow",
+      "task"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jingtao-lbl",
+  "source_url": "https://github.com/jingtao-lbl/A2MC/blob/main/.claude/skills/calibration-goal/SKILL.md",
+  "license": "BSD-3-Clause",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jingtao-lbl/A2MC/blob/main/.claude/skills/calibration-goal/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "The offline agent's run-to-convergence DRIVER \u2014 the conductor above the phase skills. Use when the user says \"run the calibration\", \"drive it to convergence\", \"keep calibrating until the targets are met\", \"continue the calibration loop / to the goal\", or sets a standing goal to reach the validation targets. Each invocation loads WorkflowStateOffline, resolves the next action, dispatches to the matching phaseN skill, advances + saves state, and repeats across turns + HPC waits until Phase-7 CONVERGED or a loop limit \u2014 pausing ONLY at the four human gates. Harness-neutral (no dependency on any coding-agent's features). DISTINCT from onboard-session (cold-start orient) and a single phaseN skill (one phase)."
+}

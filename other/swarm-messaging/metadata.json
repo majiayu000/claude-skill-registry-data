@@ -1,0 +1,37 @@
+{
+  "name": "swarm-messaging",
+  "repo": "johnnymo87/workstation",
+  "path": "assets/agents/skills/swarm-messaging/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/johnnymo87/workstation",
+  "dir_name": "swarm-messaging",
+  "downloaded_at": "2026-12-16T12:15:21.991242Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "top category agent scored 1, below minimum score 2",
+    "score": 1,
+    "runner_up": "communication",
+    "runner_up_score": 1,
+    "signals": [
+      "agent"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "johnnymo87",
+  "source_url": "https://github.com/johnnymo87/workstation/blob/main/assets/agents/skills/swarm-messaging/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/johnnymo87/workstation/blob/main/assets/agents/skills/swarm-messaging/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Covers the swarm_send/swarm_read/swarm_list protocol between goose sessions and the message-economy rules for when a message is worth sending. Use when sending messages to other goose sessions (on this machine or, where the relay is on, another one), when looking for a session on another machine, when starting a fresh session on another machine (swarm_launch), when you receive a swarm_message envelope as the text of a user-message turn, or when deciding whether a message is worth sending at all. Also covers stall-watch's program coordinators, taking the human's words passed on by one, and why a swarm should not route through a session of its own. For scheduling a message to the future, see the scheduling-wakes skill.",
+  "content_fingerprint": "120dbb93b3566483480b357ce85168a96c1f9d3e6033adec79bcddfbc4007ae7"
+}

@@ -1,0 +1,37 @@
+{
+  "name": "compare-calibration-rounds",
+  "repo": "jingtao-lbl/A2MC",
+  "path": ".claude/skills/compare-calibration-rounds/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/jingtao-lbl/A2MC",
+  "dir_name": "compare-calibration-rounds",
+  "downloaded_at": "2026-12-16T12:12:34.528099Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: data=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "data",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jingtao-lbl",
+  "source_url": "https://github.com/jingtao-lbl/A2MC/blob/main/.claude/skills/compare-calibration-rounds/SKILL.md",
+  "license": "BSD-3-Clause",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jingtao-lbl/A2MC/blob/main/.claude/skills/compare-calibration-rounds/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Compare A2MC calibration rounds (R1, R2, \u2026) for ANY onboarded model \u2014 the CROSS-ROUND PARAMETER LEDGER, i.e. what every round did with each parameter (calibrated, refuted with mechanism, baked into base, never present, bounds still provisional), the CROSS-ROUND MECHANISM LEDGER, i.e. what the CAMPAIGN now knows about the SYSTEM with one row per established mechanism, its evidence and the round that established it, plus best-achievable performance per round against the targets and per-round sensitivity. A REQUIRED step before EVERY round report INCLUDING THE FIRST, where only the cross-round figures are not applicable and the one-column ledger is the baseline later rounds are checked against. Use when the user asks to \"compare rounds\", \"what did earlier rounds do with parameter X\", \"what have we learned about the system across rounds\", \"what mechanisms has this campaign established\", \"why was parameter X refuted\", \"update the multi-round figure\", \"refresh the R1-RN comparison\", \"which round is best\", \"top sensitive parameters per round\", or to regenerate any `multiround_*` / cross-round figure after new cases complete. Codifies the multiround bundle pipeline + the footguns (screening contamination, case-name patterns, \u03bc* ranking, param-set mismatch, partial-ensemble caveats)."
+}

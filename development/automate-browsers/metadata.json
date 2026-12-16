@@ -1,0 +1,37 @@
+{
+  "name": "automate-browsers",
+  "repo": "lushly-dev/afd",
+  "path": ".claude/skills/automate-browsers/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/lushly-dev/afd",
+  "dir_name": "automate-browsers",
+  "downloaded_at": "2026-12-16T12:55:20.831413Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: build, debug",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "build",
+      "debug"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "lushly-dev",
+  "source_url": "https://github.com/lushly-dev/afd/blob/main/.claude/skills/automate-browsers/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/lushly-dev/afd/blob/main/.claude/skills/automate-browsers/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Drives Chromium with botcore's cdp_* commands (botcore.commands.cdp): sessions, shadow DOM selectors, console capture, screenshots and DevTools performance traces. Use when automating or debugging a page with these commands or capturing a Chrome trace."
+}

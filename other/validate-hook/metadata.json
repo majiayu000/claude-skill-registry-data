@@ -1,0 +1,39 @@
+{
+  "name": "validate-hook",
+  "repo": "jeremylongshore/tons-of-skills-marketplace",
+  "path": "skills/.curated/validate-hook/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/jeremylongshore/tons-of-skills-marketplace",
+  "dir_name": "validate-hook",
+  "downloaded_at": "2026-12-16T12:10:04.544287Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=3, quality=3",
+    "score": 3,
+    "runner_up": "quality",
+    "runner_up_score": 3,
+    "signals": [
+      "bash",
+      "shell",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:list"
+    }
+  },
+  "author": "jeremylongshore",
+  "source_url": "https://github.com/jeremylongshore/tons-of-skills-marketplace/blob/main/skills/.curated/validate-hook/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jeremylongshore/tons-of-skills-marketplace/blob/main/skills/.curated/validate-hook/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Validate Claude Code hook configuration, in a plugin's hooks file, a settings file or an\ninline manifest block, against Anthropic's hooks reference. Checks the top-level wrapper,\nthe 35 documented event names, the handler type and its required fields, undocumented\nhandler keys, conditional fields and matcher patterns. Use when reviewing a contributor's\nhooks, auditing a plugin's hooks before release, or finding out why a hook never fires.\nTrigger with \"/validate-hook\", \"validate this hook\", \"check hooks.json\",\n\"why does my hook not run\"."
+}

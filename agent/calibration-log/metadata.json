@@ -1,0 +1,37 @@
+{
+  "name": "calibration-log",
+  "repo": "jingtao-lbl/A2MC",
+  "path": ".claude/skills/calibration-log/SKILL.md",
+  "github_branch": "main",
+  "category": "agent",
+  "source": "github.com/jingtao-lbl/A2MC",
+  "dir_name": "calibration-log",
+  "downloaded_at": "2026-12-16T12:12:20.213458Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "agent",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for agent: agent, autonomous-agent",
+    "score": 2,
+    "runner_up": "ai-ml",
+    "runner_up_score": 1,
+    "signals": [
+      "agent",
+      "autonomous-agent"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jingtao-lbl",
+  "source_url": "https://github.com/jingtao-lbl/A2MC/blob/main/.claude/skills/calibration-log/SKILL.md",
+  "license": "BSD-3-Clause",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jingtao-lbl/A2MC/blob/main/.claude/skills/calibration-log/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Log interactive calibration work for a site under use_cases/{Model}_{Case}/memory/logs/. Two log types \u2014 a PHASE log (a diagnosis, screening, experiment design/result, refinement \u2014 recorded the same way the autonomous agent does, via PhaseLogger, so both modes' logs synthesize together) or a free-form SESSION log (exploratory work that does not map to a specific phase). Use when the user wants to record calibration or exploration work \u2014 \"log this\", \"log this phase / diagnosis / experiment\", \"log this calibration session\", \"write a session log\", \"record what I explored\"."
+}

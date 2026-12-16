@@ -1,0 +1,38 @@
+{
+  "name": "build-rag-from-scratch",
+  "repo": "jingtao-lbl/A2MC",
+  "path": ".claude/skills/build-rag-from-scratch/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/jingtao-lbl/A2MC",
+  "dir_name": "build-rag-from-scratch",
+  "downloaded_at": "2026-12-16T12:12:32.998391Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, framework, build",
+    "score": 3,
+    "runner_up": "ai-ml",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "framework",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jingtao-lbl",
+  "source_url": "https://github.com/jingtao-lbl/A2MC/blob/main/.claude/skills/build-rag-from-scratch/SKILL.md",
+  "license": "BSD-3-Clause",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jingtao-lbl/A2MC/blob/main/.claude/skills/build-rag-from-scratch/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Construct the entire RAG/GraphRAG knowledge layer from scratch when the index AND/OR its inputs don't exist yet \u2014 either reconstructing an existing model's full layer from source (api-31-0 reproducibility / disaster recovery) or bootstrapping a brand-new model (EcoSim, ReSOM, \u2026) into A2MC. This is the orchestrator that sequences the four step-skills (generate-codebase-wiki \u2192 build \u2192 inject-knowledge/curated-YAML \u2192 validate-rag-chain) plus the glue none of them own (loader registration, per-model parsers, separate persist dirs, milestone registration). Use when the user says \"build the RAG/GraphRAG from scratch\", \"set up RAG for a new model\", \"add EcoSim/ReSOM to A2MC\", \"reconstruct the whole knowledge layer\", \"bootstrap the knowledge base from nothing\". For reindexing inputs that already exist, use rebuild-rag instead. Distilled from rag_build_roadmap.md (Recipe 2) + codebase_wiki_generation_roadmap.md (Recipe B3)."
+}

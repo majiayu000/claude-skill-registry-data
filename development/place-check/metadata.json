@@ -1,0 +1,37 @@
+{
+  "name": "place-check",
+  "repo": "jtattersall09403/skyrim-argonia",
+  "path": ".claude/skills/place-check/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/jtattersall09403/skyrim-argonia",
+  "dir_name": "place-check",
+  "downloaded_at": "2026-12-16T12:18:56.604498Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build",
+    "score": 2,
+    "runner_up": "context-management",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jtattersall09403",
+  "source_url": "https://github.com/jtattersall09403/skyrim-argonia/blob/main/.claude/skills/place-check/SKILL.md",
+  "license": "GPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jtattersall09403/skyrim-argonia/blob/main/.claude/skills/place-check/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Verify a drafted place once at the end - draft check, the seat check, the game files with the carried walking mesh, the build's checks (footing among them) with their accepted findings, truth, units and joints, probe --all and --mesh, the playwalk tour, the survey and the owner captures, then the walk in the game (a block forced past by console, place-walk) - each heavy step run under job_guard and the machine-wide lock. Use before hand-over and when a check fails, to find which skill owns the failure."
+}

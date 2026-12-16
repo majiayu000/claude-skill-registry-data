@@ -1,0 +1,38 @@
+{
+  "name": "auto-review-pr-strict",
+  "repo": "kdy1/kdy1-scripts",
+  "path": "skills/auto-review-pr-strict/SKILL.md",
+  "github_branch": "main",
+  "category": "productivity",
+  "source": "github.com/kdy1/kdy1-scripts",
+  "dir_name": "auto-review-pr-strict",
+  "downloaded_at": "2026-12-16T12:26:27.898296Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "productivity",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for productivity: automation, workflow, task",
+    "score": 3,
+    "runner_up": "workflow",
+    "runner_up_score": 2,
+    "signals": [
+      "automation",
+      "workflow",
+      "task"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "kdy1",
+  "source_url": "https://github.com/kdy1/kdy1-scripts/blob/main/skills/auto-review-pr-strict/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/kdy1/kdy1-scripts/blob/main/skills/auto-review-pr-strict/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Automation-safe pull request review. Review one PR with Review Once, and post a review only for P0 or P1 problems that the PR introduces and that a run of the same command on the base and the head shows. Everything else stays out of the PR. Post nothing when no problem passes the gate, skip heads that were already reviewed, and dismiss this workflow's older change requests when a new head is reviewed. Use only when a human explicitly invokes $auto-review-pr-strict <PR URL>, or in a T3 Code thread that $auto-review-pr-query launched for a pull request it selected. Never select it from task similarity."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "arm-local-monitoring",
+  "repo": "jingtao-lbl/A2MC",
+  "path": ".claude/skills/arm-local-monitoring/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/jingtao-lbl/A2MC",
+  "dir_name": "arm-local-monitoring",
+  "downloaded_at": "2026-12-16T12:12:30.337004Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jingtao-lbl",
+  "source_url": "https://github.com/jingtao-lbl/A2MC/blob/main/.claude/skills/arm-local-monitoring/SKILL.md",
+  "license": "BSD-3-Clause",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jingtao-lbl/A2MC/blob/main/.claude/skills/arm-local-monitoring/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Watch an A2MC ensemble running on a WORKSTATION, with no scheduler \u2014 the local counterpart of arm-hpc-monitoring. Arms a Claude `Monitor` on the dispatcher log an `A2MC_EXEC_MODE=local` submission writes, checks liveness from the process table and the filesystem rather than from `squeue`/`sacct`, and says which of the HPC three-layer watcher contract applies off a scheduler and which does not. Use after submitting locally, when resuming a session with local runs in flight, or when someone asks how to monitor a run on their laptop."
+}

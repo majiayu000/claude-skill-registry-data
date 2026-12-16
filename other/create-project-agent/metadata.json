@@ -1,0 +1,37 @@
+{
+  "name": "create-project-agent",
+  "repo": "jingtao-lbl/A2MC",
+  "path": ".claude/skills/create-project-agent/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/jingtao-lbl/A2MC",
+  "dir_name": "create-project-agent",
+  "downloaded_at": "2026-12-16T12:12:29.102841Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-ml=2, generation=2",
+    "score": 2,
+    "runner_up": "generation",
+    "runner_up_score": 2,
+    "signals": [
+      "ai",
+      "model"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jingtao-lbl",
+  "source_url": "https://github.com/jingtao-lbl/A2MC/blob/main/.claude/skills/create-project-agent/SKILL.md",
+  "license": "BSD-3-Clause",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jingtao-lbl/A2MC/blob/main/.claude/skills/create-project-agent/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Stand up a PROJECT AGENT \u2014 an `A2MC-<Name>` repo whose framework half arrives by sync and is replaced on every run, and whose one top-level `<ProjectName>/` folder holds the project's goals, board, logs, scripts, skills, hooks and memory and must survive that sync. Use on \"stand up a project agent\", \"create a project repo from A2MC\", \"turn this into a project folder\", \"organise X as a project in an A2MC repo\", \"set up a downstream project\", \"give this project its own agent\", or when an existing standalone tree must be demoted to a project folder inside an A2MC repo. Serves a project that contains calibration as one part of it or a project not about calibration at all (such as analysis, model-evolution, examining mechanisms with onboarded models, etc.) as equal first-class cases. Declares ownership of every contested path BEFORE the first sync, because the sync is forward-only three ways over \u2014 an exclude does not retract, a .gitignore does not untrack, a merge cannot restore. NOT for wiring a fresh clone of an existing repo (use a2mc-init), NOT for adding a model (use onboard-model), NOT for creating a calibration case (use onboard-case)."
+}

@@ -1,0 +1,40 @@
+{
+  "name": "model-evolution",
+  "repo": "jingtao-lbl/A2MC",
+  "path": ".claude/skills/model-evolution/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/jingtao-lbl/A2MC",
+  "dir_name": "model-evolution",
+  "downloaded_at": "2026-12-16T12:12:20.668071Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for development: dev, code, build, debug, refactor",
+    "score": 5,
+    "runner_up": "productivity",
+    "runner_up_score": 2,
+    "signals": [
+      "dev",
+      "code",
+      "build",
+      "debug",
+      "refactor"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jingtao-lbl",
+  "source_url": "https://github.com/jingtao-lbl/A2MC/blob/main/.claude/skills/model-evolution/SKILL.md",
+  "license": "BSD-3-Clause",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jingtao-lbl/A2MC/blob/main/.claude/skills/model-evolution/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "The general workflow for evolving a MODEL'S SOURCE \u2014 ELM/FATES, EcoSIM, PFLOTRAN, ATS, DVM-DOS-TEM, ecosys or any onboarded model \u2014 for an algorithm/mechanism fix, a structural refactor, debug instrumentation, or a new parameter. Use when changing model code, not calibration params \u2014 \"update the model code\", \"change/modify the FATES/ELM/EcoSIM/PFLOTRAN/ATS/DVM-DOS-TEM/ecosys source\", \"add a mechanism/fix to the model\", \"promote a hardcoded constant to an input parameter\", \"make a structural model change\", \"refactor the phenology/allocation code\", \"instrument the model\". Umbrella that `add-fates-parameter` (the FATES add-a-tunable-knob sub-recipe) routes up to. NOT for parameter-file tuning (that's calibration)."
+}

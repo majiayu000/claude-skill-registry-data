@@ -1,0 +1,36 @@
+{
+  "name": "ecosim-version-drift",
+  "repo": "jingtao-lbl/A2MC",
+  "path": ".claude/skills/ecosim-version-drift/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/jingtao-lbl/A2MC",
+  "dir_name": "ecosim-version-drift",
+  "downloaded_at": "2026-12-16T12:12:30.705230Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "top category ai-ml scored 1, below minimum score 2",
+    "score": 1,
+    "runner_up": "bash",
+    "runner_up_score": 1,
+    "signals": [
+      "model"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jingtao-lbl",
+  "source_url": "https://github.com/jingtao-lbl/A2MC/blob/main/.claude/skills/ecosim-version-drift/SKILL.md",
+  "license": "BSD-3-Clause",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jingtao-lbl/A2MC/blob/main/.claude/skills/ecosim-version-drift/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Get usable calibration data out of a drifted/current EcoSIM checkout \u2014 fixes the two ways a run fails to yield what you need. (A) INPUT DRIFT: the built binary is NEWER than the staged pft input, so it ENDRUNs mid-read (\"ncd_getvar\u2026VAR: Variable not found\") and writes NO tape while Slurm reports COMPLETED \u2014 detect, EVOLVE the input from a newer donor pft table (type-flag analog), re-verify, confirm by run. (B) MISSING OUTPUTS: the run succeeds but a calibration variable (LEAF_C_pft, LEAF_N/P_pft, CAN_GPP_pft, \u2026) is absent from the tape because it is registered default='inactive' \u2014 activate it via hist_fincl1. Use when an EcoSIM run produced no tape, on \"Variable not found\"/\"IEBTYP\" ENDRUN, after rebuilding EcoSIM at a newer commit, when evaluate/extract KeyErrors on a target variable, or before an ensemble on a drifted checkout. EcoSIM-specific (per-PFT table reads + inactive-by-default outputs); NOT for other models."
+}

@@ -1,0 +1,39 @@
+{
+  "name": "appleworm-llm-reverser",
+  "repo": "hazcod/appleworm",
+  "path": "skills/appleworm-llm-reverser/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/hazcod/appleworm",
+  "dir_name": "appleworm-llm-reverser",
+  "downloaded_at": "2026-12-16T11:44:05.024881Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for development: framework, build, software, debug",
+    "score": 4,
+    "runner_up": "forensics",
+    "runner_up_score": 2,
+    "signals": [
+      "framework",
+      "build",
+      "software",
+      "debug"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "hazcod",
+  "source_url": "https://github.com/hazcod/appleworm/blob/main/skills/appleworm-llm-reverser/SKILL.md",
+  "license": "GPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/hazcod/appleworm/blob/main/skills/appleworm-llm-reverser/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use LLMs plus disassembly/decompilation tools to recover source-like structure from Apple binaries. Use when you need to understand a closed-source parser, daemon, or framework leaf and manual reversing would be slow."
+}

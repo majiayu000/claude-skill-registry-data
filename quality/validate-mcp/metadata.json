@@ -1,0 +1,39 @@
+{
+  "name": "validate-mcp",
+  "repo": "jeremylongshore/tons-of-skills-marketplace",
+  "path": "skills/.curated/validate-mcp/SKILL.md",
+  "github_branch": "main",
+  "category": "quality",
+  "source": "github.com/jeremylongshore/tons-of-skills-marketplace",
+  "dir_name": "validate-mcp",
+  "downloaded_at": "2026-12-16T12:10:04.369485Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "quality",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for quality: quality, review, validate",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "quality",
+      "review",
+      "validate"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:list"
+    }
+  },
+  "author": "jeremylongshore",
+  "source_url": "https://github.com/jeremylongshore/tons-of-skills-marketplace/blob/main/skills/.curated/validate-mcp/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jeremylongshore/tons-of-skills-marketplace/blob/main/skills/.curated/validate-mcp/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Validate the MCP server configuration a Claude Code plugin or project declares, in a\n.mcp.json file or an inline mcpServers block, against Anthropic's MCP reference. Checks the\ntransport type and its required fields, entries Claude Code would drop at load time,\nreserved server names, field types and credentials written in plain text. Use when\nreviewing a contributor's MCP configuration, auditing a plugin before release, or finding\nout why a server does not appear. Trigger with \"/validate-mcp\", \"validate this MCP config\",\n\"check .mcp.json\", \"why is my MCP server missing\"."
+}

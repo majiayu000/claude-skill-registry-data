@@ -1,0 +1,37 @@
+{
+  "name": "icp-spotcheck",
+  "repo": "getaero-io/gtm-eng-skills",
+  "path": "skills/icp-spotcheck/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/getaero-io/gtm-eng-skills",
+  "dir_name": "icp-spotcheck",
+  "downloaded_at": "2026-12-16T11:29:25.341218Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-ml=2, bash=2",
+    "score": 2,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "ai",
+      "model"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "getaero-io",
+  "source_url": "https://github.com/getaero-io/gtm-eng-skills/blob/main/skills/icp-spotcheck/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/getaero-io/gtm-eng-skills/blob/main/skills/icp-spotcheck/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Tinder-style ICP spot check for Claude and Codex. Builds a swipe deck (a Claude artifact, or a local page that saves every swipe to Deepline) where each card looks like the top of the person's LinkedIn profile (banner, photo, headline, company logo), with what their company actually does, its size and funding, their role, tenure and seniority, and their About. The reviewer swipes or just talks (\"good fit, RevOps lead at a funded SaaS\" / \"nah, one-person agency\"); Claude reads what they said, swipes for them and keeps the reason. The labels then train the Play's ICP filter. Use for \"/icp-spotcheck\", \"tinder ICP spot check\", \"swipe on these leads\", \"train my ICP filter\", \"spot check my monitor\", or thumbs up / down on any Play that judges people."
+}

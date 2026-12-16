@@ -1,0 +1,37 @@
+{
+  "name": "afd-auth",
+  "repo": "lushly-dev/afd",
+  "path": ".claude/skills/afd-auth/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/lushly-dev/afd",
+  "dir_name": "afd-auth",
+  "downloaded_at": "2026-12-16T12:55:15.780566Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: dev, build",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "dev",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "lushly-dev",
+  "source_url": "https://github.com/lushly-dev/afd/blob/main/.claude/skills/afd-auth/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/lushly-dev/afd/blob/main/.claude/skills/afd-auth/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Adds sign-in to AFD apps with @lushly-dev/afd-auth and Python afd.auth: AuthAdapter, auth middleware, auth-* commands, Mock/Convex/Better Auth, plus TS SessionSync and React hooks. Use when gating commands behind sign-in or writing an adapter."
+}

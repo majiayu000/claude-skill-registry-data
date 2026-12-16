@@ -1,0 +1,38 @@
+{
+  "name": "maintain-device",
+  "repo": "kdy1/kdy1-scripts",
+  "path": "skills/maintain-device/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/kdy1/kdy1-scripts",
+  "dir_name": "maintain-device",
+  "downloaded_at": "2026-12-16T12:26:24.707235Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: productivity=3, workflow=3",
+    "score": 3,
+    "runner_up": "workflow",
+    "runner_up_score": 3,
+    "signals": [
+      "automation",
+      "workflow",
+      "task"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "kdy1",
+  "source_url": "https://github.com/kdy1/kdy1-scripts/blob/main/skills/maintain-device/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/kdy1/kdy1-scripts/blob/main/skills/maintain-device/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Maintain this machine in three parts. Free disk space until at least 50% of the volume's capacity is free (for example 1 TB on a 2 TB volume), or a requested target, by removing regenerable build output from idle agent worktrees and batch runs, safe tool caches and old unused Docker images, idle build output in the user's own projects, and finally old agent worktrees. Remove the Cargo build directories of deleted or idle workspaces from a shared Cargo build-dir root, such as a RAM disk. Archive T3 Code automation threads, which scheduled tasks started, after 48 hours without activity, and other T3 Code threads one week after they were settled. Run without questions and settle the T3 Code thread when all parts are complete. Start only on explicit `$maintain-device` invocation or a direct human request to run Maintain Device, free disk space, clean the RAM disk or Cargo build directories, or archive old automation or settled threads."
+}

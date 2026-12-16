@@ -1,0 +1,38 @@
+{
+  "name": "reading-jsm-portal-requests",
+  "repo": "johnnymo87/workstation",
+  "path": "assets/agents/skills/reading-jsm-portal-requests/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/johnnymo87/workstation",
+  "dir_name": "reading-jsm-portal-requests",
+  "downloaded_at": "2026-12-16T12:15:28.757655Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: word, markdown",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "word",
+      "markdown"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "johnnymo87",
+  "source_url": "https://github.com/johnnymo87/workstation/blob/main/assets/agents/skills/reading-jsm-portal-requests/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/johnnymo87/workstation/blob/main/assets/agents/skills/reading-jsm-portal-requests/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Reads Jira Service Management (JSM) requests that the human raised as a portal customer (IT, security or other help-desk tickets), with their public replies, status and attachments, through the servicedesk customer API. Use when a Jira key answers 404 \"Issue does not exist or you do not have permission to see it\" from the Atlassian MCP, the REST API or nvim :FetchJiraTicket although the human raised it; when given a link containing /servicedesk/customer/portal/; when asked what a help desk replied or wants (\"Waiting for Customer\"); or when about to open such a request in a browser. Also raises a new portal request, adds a public comment to one, or closes or cancels one the human raised, when the human asks to file, reply to or close a help-desk ticket.",
+  "content_fingerprint": "2a3410fe9275df90a8a4c62bca7458cb2be88ea8ad6e67fad1ca6ced4ef6f1d2"
+}

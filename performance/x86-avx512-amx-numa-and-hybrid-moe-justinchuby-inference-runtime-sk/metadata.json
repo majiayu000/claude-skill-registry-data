@@ -1,0 +1,39 @@
+{
+  "name": "x86-avx512-amx-numa-and-hybrid-moe",
+  "repo": "justinchuby/inference-runtime-skills",
+  "path": "skills/platforms/x86-cpu/x86-avx512-amx-numa-and-hybrid-moe/SKILL.md",
+  "github_branch": "main",
+  "category": "performance",
+  "source": "github.com/justinchuby/inference-runtime-skills",
+  "dir_name": "x86-avx512-amx-numa-and-hybrid-moe-justinchuby-inference-runtime-sk",
+  "downloaded_at": "2026-12-16T12:20:04.941778Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "performance",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for performance: performance, optimize, benchmark",
+    "score": 3,
+    "runner_up": "ai-llm",
+    "runner_up_score": 1,
+    "signals": [
+      "performance",
+      "optimize",
+      "benchmark"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "justinchuby",
+  "source_url": "https://github.com/justinchuby/inference-runtime-skills/blob/main/skills/platforms/x86-cpu/x86-avx512-amx-numa-and-hybrid-moe/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/justinchuby/inference-runtime-skills/blob/main/skills/platforms/x86-cpu/x86-avx512-amx-numa-and-hybrid-moe/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Optimize x86-64 CPU, NUMA/CCD, hybrid GPU+CPU MoE, and VLM/PLE inference via M-gated VNNI/AMX dispatch, VPMADDUBSW saturation guards, P-core/CCD barrier pinning, M_e* makespan crossover, WC BAR MOVNTDQA, and AMX-BF16 ViT tiling.",
+  "content_fingerprint": "6b9cf5f73495b3203d4093e5a81d35c2d748995e49755c08c8c1b04bdc5efd83"
+}

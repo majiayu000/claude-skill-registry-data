@@ -1,0 +1,37 @@
+{
+  "name": "setup-umbel",
+  "repo": "lushly-dev/afd",
+  "path": "endpoints/umbel/src/skills/setup-umbel/SKILL.md",
+  "github_branch": "main",
+  "category": "context-management",
+  "source": "github.com/lushly-dev/afd",
+  "dir_name": "setup-umbel",
+  "downloaded_at": "2026-12-16T12:55:22.002124Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "context-management",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for context-management: context, memory",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "context",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "lushly-dev",
+  "source_url": "https://github.com/lushly-dev/afd/blob/main/endpoints/umbel/src/skills/setup-umbel/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/lushly-dev/afd/blob/main/endpoints/umbel/src/skills/setup-umbel/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Sets up a local Umbel instance for one person: a workspace with memory and context, and ideas if they want it, the MCP server in the harness and, if they want it, session capture through umbel-hook. Use when someone asks to set up, install or connect Umbel on their own machine; not for a hosted install."
+}

@@ -1,0 +1,38 @@
+{
+  "name": "parallel-prs",
+  "repo": "kdy1/kdy1-scripts",
+  "path": "skills/parallel-prs/SKILL.md",
+  "github_branch": "main",
+  "category": "quality",
+  "source": "github.com/kdy1/kdy1-scripts",
+  "dir_name": "parallel-prs",
+  "downloaded_at": "2026-12-16T12:26:20.582105Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "quality",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for quality: lint, review, validate",
+    "score": 3,
+    "runner_up": "design",
+    "runner_up_score": 2,
+    "signals": [
+      "lint",
+      "review",
+      "validate"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "kdy1",
+  "source_url": "https://github.com/kdy1/kdy1-scripts/blob/main/skills/parallel-prs/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/kdy1/kdy1-scripts/blob/main/skills/parallel-prs/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Deliver a task's changes as appropriately split PRs: group dependent changes into stacked PRs with gh stack, split independent changes into standalone PRs on the base, and publish each PR through Create PR. Use only when a human writes $parallel-prs in their own message; never select it automatically."
+}
