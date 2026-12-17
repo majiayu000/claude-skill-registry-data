@@ -1,0 +1,37 @@
+{
+  "name": "report-issue",
+  "repo": "rogadev/glance",
+  "path": "skills/report-issue/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/rogadev/glance",
+  "dir_name": "report-issue-rogadev-glance",
+  "downloaded_at": "2026-12-17T06:12:07.113089Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "shell",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "rogadev",
+  "source_url": "https://github.com/rogadev/glance/blob/main/skills/report-issue/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/rogadev/glance/blob/main/skills/report-issue/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Research and file a GitHub issue for glance, the Claude Code plugin that tints the terminal pane while Claude works. Gathers glance's own diagnostics (version, event log, state, the /glance-check report), reads glance's installed source to explain what likely went wrong, rules out expected behavior, unsupported terminals, and duplicates, then shows the user a draft and files it on rogadev/glance only after they approve. Use when the user wants to report a glance bug or request a glance feature, or says something like \"the tint is stuck\", \"glance showed a weird message\", \"glance isn't painting my terminal\", or \"file this with glance\"."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "xr-target",
+  "repo": "manjunani/mstack",
+  "path": "packs/xr/skills/xr-target/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/manjunani/mstack",
+  "dir_name": "xr-target",
+  "downloaded_at": "2026-12-17T04:58:41.244995Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, documents=2",
+    "score": 2,
+    "runner_up": "documents",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "manjunani",
+  "source_url": "https://github.com/manjunani/mstack/blob/main/packs/xr/skills/xr-target/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/manjunani/mstack/blob/main/packs/xr/skills/xr-target/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Finds which VR or AR platform and stack a repository targets (three.js WebXR, A-Frame, Babylon, Unity XR, Quest Android, visionOS, Unreal, Godot) and prints one target record with the evidence lines, then names the skill to use next. Use when starting XR work in an unfamiliar repo or the user asks \"what does this project build for\". Not for testing whether a WebXR page works (use webxr-verify)."
+}

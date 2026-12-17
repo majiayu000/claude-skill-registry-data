@@ -1,0 +1,38 @@
+{
+  "name": "claude-agent-ruby",
+  "repo": "rubycatco/claude-agent-sdk-ruby",
+  "path": "plugins/claude-agent-ruby/skills/claude-agent-ruby/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/rubycatco/claude-agent-sdk-ruby",
+  "dir_name": "claude-agent-ruby",
+  "downloaded_at": "2026-12-17T06:14:32.165474Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build, refactor",
+    "score": 3,
+    "runner_up": "ai-llm",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build",
+      "refactor"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "rubycatco",
+  "source_url": "https://github.com/rubycatco/claude-agent-sdk-ruby/blob/main/plugins/claude-agent-ruby/skills/claude-agent-ruby/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/rubycatco/claude-agent-sdk-ruby/blob/main/plugins/claude-agent-ruby/skills/claude-agent-ruby/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Implement or modify Ruby code using the claude-agent-sdk gem. Covers query() one-shot calls, Client-based interactive sessions, streaming input, all 33 hook events, permission callbacks, SDK MCP servers, structured output, bare mode, full sandbox settings (network + filesystem), all 28 message types (including tool_progress, auth_status, prompt_suggestion, hook lifecycle, compact_boundary, session_state_changed, mirror_error, task_updated), session browsing/mutations, SessionStore transcript mirroring to external storage (S3/Redis/Postgres) with store-backed resume, subagents, file checkpointing, Rails integration, and custom transports. Use this skill whenever the user mentions claude-agent-sdk, Claude Agent Ruby, building AI agents in Ruby, or integrating Claude Code into a Ruby/Rails application."
+}

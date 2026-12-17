@@ -1,0 +1,38 @@
+{
+  "name": "dblab-daily-agent",
+  "repo": "postgres-ai/postgresai",
+  "path": "skills/dblab-daily-agent/SKILL.md",
+  "github_branch": "main",
+  "category": "data",
+  "source": "github.com/postgres-ai/postgresai",
+  "dir_name": "dblab-daily-agent",
+  "downloaded_at": "2026-12-17T05:53:59.136002Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "data",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for data: data, sql, database",
+    "score": 3,
+    "runner_up": "analysis",
+    "runner_up_score": 2,
+    "signals": [
+      "data",
+      "sql",
+      "database"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "postgres-ai",
+  "source_url": "https://github.com/postgres-ai/postgresai/blob/main/skills/dblab-daily-agent/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/postgres-ai/postgresai/blob/main/skills/dblab-daily-agent/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Daily agent work on DBLab 5 thin clones: inspect engine capabilities, manage branches/clones/snapshots/subclones, test migrations safely (static analyze, savepoint, verify, diff, rewind), run continuous logical CDC and PII masking validation/discovery/subsetting, sync snapshots via ZFS pull/push/remotes, enforce governance policies and provenance, optimize slow queries with Joe sessions and evidence bundles, and test Supabase Auth/RLS with Mailpit. Use when changing schema, tuning queries, managing clones/CDC/masking, or testing RLS against prod-like data."
+}

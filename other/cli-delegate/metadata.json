@@ -1,0 +1,38 @@
+{
+  "name": "cli-delegate",
+  "repo": "peterish8/prats-skill-atlas",
+  "path": "skills/other/uncategorized/cli-delegate/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/peterish8/prats-skill-atlas",
+  "dir_name": "cli-delegate",
+  "downloaded_at": "2026-12-17T05:49:16.262910Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, documents=2",
+    "score": 2,
+    "runner_up": "documents",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "peterish8",
+  "source_url": "https://github.com/peterish8/prats-skill-atlas/blob/main/skills/other/uncategorized/cli-delegate/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/peterish8/prats-skill-atlas/blob/main/skills/other/uncategorized/cli-delegate/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Delegates a task, bug, or problem to an external CLI coding agent (Grok CLI or Codex CLI) instead of doing the work in this session. Writes a concise GSD-quick-style plan (problem, scope, do's/don'ts, numbered tasks, acceptance criteria) to a scratch file, hands it to the chosen CLI either headlessly in the background (`codex exec` / `grok -p` on Windows, output captured, nothing visible) or live — primarily via the agent-summoner MCP bridge, which opens the worker in a real terminal tab inside Devin itself; falling back to a standalone terminal window, then a shared tmux session in WSL if that's unavailable — then polls for completion and independently verifies the result before reporting back. Use when the user says \"delegate this to grok/codex\", \"have grok/codex fix this\", \"run this with the grok cli\", \"use codex cli for this\", \"do this in the background with grok/codex\", or invokes /cli-delegate.",
+  "content_fingerprint": "14db3d50c9663fedba53f0082553fcb458654afc8508d0816e41ce0c0bba419c"
+}

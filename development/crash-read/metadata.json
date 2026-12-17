@@ -1,0 +1,38 @@
+{
+  "name": "crash-read",
+  "repo": "manjunani/mstack",
+  "path": "packs/apps/skills/crash-read/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/manjunani/mstack",
+  "dir_name": "crash-read",
+  "downloaded_at": "2026-12-17T04:58:48.623501Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build, debug",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "build",
+      "debug"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "manjunani",
+  "source_url": "https://github.com/manjunani/mstack/blob/main/packs/apps/skills/crash-read/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/manjunani/mstack/blob/main/packs/apps/skills/crash-read/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Reads an Apple crash report (.ips or .crash) and names the failing frame from the app's own code. Use when an iPhone or Mac app crashed and the user points to a crash log, says \"it crashed on launch\" or asks \"what does this crash report mean\". Prints the exception type, crashed thread, whether frames are symbolicated, and checks a dSYM's build id matches before resolving addresses with atos. Not for finding the bug's cause in code (use debug)."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "spc-check",
+  "repo": "manjunani/mstack",
+  "path": "packs/mfg/skills/spc-check/SKILL.md",
+  "github_branch": "main",
+  "category": "quality",
+  "source": "github.com/manjunani/mstack",
+  "dir_name": "spc-check",
+  "downloaded_at": "2026-12-17T04:58:43.702928Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "quality",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for quality: quality, validate",
+    "score": 2,
+    "runner_up": "bash",
+    "runner_up_score": 1,
+    "signals": [
+      "quality",
+      "validate"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "manjunani",
+  "source_url": "https://github.com/manjunani/mstack/blob/main/packs/mfg/skills/spc-check/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/manjunani/mstack/blob/main/packs/mfg/skills/spc-check/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Checks process measurements from a CSV against control limits, computed from the data or given, and the Western Electric run rules, listing each violation with its rule and the points involved. Use when someone asks \"is this process in control\", \"any out-of-control points on this control chart\", \"check these measurements against UCL and LCL\" or exports readings from a gauge or line. Not for bill of materials checks (use bom-check), machine OEE (use oee-report) or plain range rules on any CSV (use data-check)."
+}

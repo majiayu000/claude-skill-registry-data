@@ -1,0 +1,39 @@
+{
+  "name": "melonjs-inspector",
+  "repo": "melonjs/melonJS",
+  "path": "packages/melonjs/skills/melonjs-inspector/SKILL.md",
+  "github_branch": "master",
+  "category": "development",
+  "source": "github.com/melonjs/melonJS",
+  "dir_name": "melonjs-inspector",
+  "downloaded_at": "2026-12-17T05:07:04.182728Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for development: dev, code, build, debug",
+    "score": 4,
+    "runner_up": "testing",
+    "runner_up_score": 2,
+    "signals": [
+      "dev",
+      "code",
+      "build",
+      "debug"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "melonjs",
+  "source_url": "https://github.com/melonjs/melonJS/blob/master/packages/melonjs/skills/melonjs-inspector/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/melonjs/melonJS/blob/master/packages/melonjs/skills/melonjs-inspector/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use this skill to find out why a running melonJS game does not do what its code says: something is not drawn, is in the wrong place, does not collide, a Tiled or LDtk property is not read, an animation or a shader effect does nothing, an event never fires, the game is slow or holds too much memory. Covers @melonjs/inspector-plugin: the editor view of a running scene (scene tree, properties, a view to move, overlays, profiler, events, assets) and its query API, which gives the same as plain data for a script or a coding assistant driving the page. Triggers on: InspectorPlugin, inspector-plugin, inspector, scene tree, inspect a node, why is my sprite not showing, not drawn, invisible, wrong position, $inspector, $me, inspector.query, overview, find, inspect, pick at a point, watch a value, addAction, debug button, cheat, bookmark, event log, did the event fire, draw calls, cost by class, asset memory, what is loaded, tile under the click, shader source, uniform value, animation preview, reload on change."
+}

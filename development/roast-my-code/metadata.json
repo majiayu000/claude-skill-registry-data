@@ -1,0 +1,39 @@
+{
+  "name": "roast-my-code",
+  "repo": "milad-ahmd/agent-skills",
+  "path": "skills/roast-my-code/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/milad-ahmd/agent-skills",
+  "dir_name": "roast-my-code",
+  "downloaded_at": "2026-12-17T05:12:22.230345Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for development: code, build, debug, refactor",
+    "score": 4,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build",
+      "debug",
+      "refactor"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "milad-ahmd",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/main/skills/roast-my-code/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/milad-ahmd/agent-skills/blob/main/skills/roast-my-code/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Roasts a file, folder or function with real metrics (function length, cyclomatic complexity, nesting, magic numbers, naming crimes), crowns its worst function, then plans the fix. Use when asked to roast my code, this file or this function."
+}

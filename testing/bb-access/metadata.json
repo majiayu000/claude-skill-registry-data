@@ -1,0 +1,37 @@
+{
+  "name": "bb-access",
+  "repo": "mdpsec/bug-bounty-hunting-prompts",
+  "path": "skills/bb-access/SKILL.md",
+  "github_branch": "main",
+  "category": "testing",
+  "source": "github.com/mdpsec/bug-bounty-hunting-prompts",
+  "dir_name": "bb-access",
+  "downloaded_at": "2026-12-17T05:06:26.781508Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "testing",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for testing: test, integration",
+    "score": 2,
+    "runner_up": "ai-llm",
+    "runner_up_score": 1,
+    "signals": [
+      "test",
+      "integration"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "mdpsec",
+  "source_url": "https://github.com/mdpsec/bug-bounty-hunting-prompts/blob/main/skills/bb-access/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/mdpsec/bug-bounty-hunting-prompts/blob/main/skills/bb-access/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Phase 1 of the bug bounty hunting pack. Orchestrates researcher-owned test account setup on an authorized target, proves authenticated access, walks the authenticated surface with subagents, builds the resource graph, and sets ACCESS MODE (RICH, PARTIAL or UNAUTH) for the sweep. Use after recon on every run, including unauthenticated ones, because the sweep and close-out require the access contract and inputs it writes."
+}

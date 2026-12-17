@@ -1,0 +1,37 @@
+{
+  "name": "hz-xr-simulator-linux-vm",
+  "repo": "meta-quest/agentic-tools",
+  "path": "skills/hz-xr-simulator-linux-vm/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/meta-quest/agentic-tools",
+  "dir_name": "hz-xr-simulator-linux-vm",
+  "downloaded_at": "2026-12-17T05:08:12.735382Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: agent=2, bash=2",
+    "score": 2,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "agent",
+      "agentic"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "meta-quest",
+  "source_url": "https://github.com/meta-quest/agentic-tools/blob/main/skills/hz-xr-simulator-linux-vm/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/meta-quest/agentic-tools/blob/main/skills/hz-xr-simulator-linux-vm/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Runs OpenXR apps for Meta VR and Horizon OS on Meta XR Simulator on Linux without a GPU or display. Installs with metavr, sets up lavapipe and Xvfb, and enables Meta XR Operator and the Web XRSim browser viewer. Use when running XR Simulator on a Linux host or VM. For Godot games, also use hz-godot-vr-on-xr-simulator."
+}

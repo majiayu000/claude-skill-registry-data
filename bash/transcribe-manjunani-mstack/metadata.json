@@ -1,0 +1,37 @@
+{
+  "name": "transcribe",
+  "repo": "manjunani/mstack",
+  "path": "packs/media/skills/transcribe/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/manjunani/mstack",
+  "dir_name": "transcribe-manjunani-mstack",
+  "downloaded_at": "2026-12-17T04:58:53.792030Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: script, cli",
+    "score": 2,
+    "runner_up": "ai-ml",
+    "runner_up_score": 1,
+    "signals": [
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "manjunani",
+  "source_url": "https://github.com/manjunani/mstack/blob/main/packs/media/skills/transcribe/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/manjunani/mstack/blob/main/packs/media/skills/transcribe/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Makes a word-timed transcript of an audio or video file (JSON with start, end and confidence per word, plus plain text) and checks that it covers all the speech. Use when the user wants a transcript, wants to know what is said in a recording, or another media job needs word timings first (subtitles, cutting by words, show notes). Not for turning a finished transcript into subtitles (use captions)."
+}

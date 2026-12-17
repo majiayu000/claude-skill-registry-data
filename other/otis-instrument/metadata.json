@@ -1,0 +1,37 @@
+{
+  "name": "otis-instrument",
+  "repo": "runotis/agent-skills",
+  "path": "skills/otis-instrument/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/runotis/agent-skills",
+  "dir_name": "otis-instrument",
+  "downloaded_at": "2026-12-17T06:15:34.573688Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: api=2, integration=2",
+    "score": 2,
+    "runner_up": "integration",
+    "runner_up_score": 2,
+    "signals": [
+      "api",
+      "sdk"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "runotis",
+  "source_url": "https://github.com/runotis/agent-skills/blob/main/skills/otis-instrument/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/runotis/agent-skills/blob/main/skills/otis-instrument/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Add Otis SDK instrumentation to the codebase based on analysis recommendations: wrap AI calls, route tool calls through the SDK, and list what still bypasses it. Also declare outcome events and make Otis read a feature flag on every call. Triggers on: \"instrument my code\", \"instrument this agent\", \"add Otis SDK\", \"add instrumentation\", \"outcome events\", \"read the feature flag on every call\", /otis-instrument"
+}

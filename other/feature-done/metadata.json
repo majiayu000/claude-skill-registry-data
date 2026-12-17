@@ -1,0 +1,38 @@
+{
+  "name": "feature-done",
+  "repo": "rulkens/roman-explorer",
+  "path": ".claude/skills/feature-done/skill.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/rulkens/roman-explorer",
+  "dir_name": "feature-done",
+  "downloaded_at": "2026-12-17T06:15:10.156054Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, documents=2",
+    "score": 2,
+    "runner_up": "documents",
+    "runner_up_score": 2,
+    "signals": [
+      "build",
+      "refactor"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "rulkens",
+  "source_url": "https://github.com/rulkens/roman-explorer/blob/main/.claude/skills/feature-done/skill.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/rulkens/roman-explorer/blob/main/.claude/skills/feature-done/skill.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Audit a plan against the Definition-of-Done gate before marking it complete. Use when the user types `/feature-done`, asks to \"verify the plan is done\", \"check DoD on <plan>\", or is about to close out a feature. Runs the static checks (tests, typecheck, TODO scan, modified-file inventory) and reports a pass/fail summary so unfinished business doesn't get rubber-stamped.",
+  "content_fingerprint": "ffd530f361912f8b4fd9ddd44f69c5811f73447c2942c88922430bb48836e1ed"
+}

@@ -1,0 +1,39 @@
+{
+  "name": "penpot-design-to-code-review",
+  "repo": "mahdyarief/openclaude-plugins",
+  "path": "design-kit/skills/penpot-design-to-code-review/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/mahdyarief/openclaude-plugins",
+  "dir_name": "penpot-design-to-code-review",
+  "downloaded_at": "2026-12-17T04:57:12.635513Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: design=3, development=3",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 3,
+    "signals": [
+      "design",
+      "css",
+      "component"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "mahdyarief",
+  "source_url": "https://github.com/mahdyarief/openclaude-plugins/blob/main/design-kit/skills/penpot-design-to-code-review/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/mahdyarief/openclaude-plugins/blob/main/design-kit/skills/penpot-design-to-code-review/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Review a Penpot design against its implemented code (a source component or Storybook story) and emit a structured DRIFT report. Use when an engineer needs to confirm the build matches the design: extract HTML/CSS from a selection, map its tokens/structure/states to the code component, diff them, and list what each side is missing with severity and a reconciliation. Degrades gracefully to a design-system-token check when no code source is supplied. Triggers: 'design to code review', 'does my code match the design', 'design code parity', 'compare Penpot to my component', 'check this against Storybook', 'extract HTML/CSS from this selection', 'find design drift', 'design implementation diff'.",
+  "content_fingerprint": "092b3139aad7cb753bfcde9588f726c514c89701297881faecc388e9f15ef773"
+}

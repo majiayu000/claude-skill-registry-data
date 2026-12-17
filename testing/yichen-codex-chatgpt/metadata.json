@@ -1,0 +1,38 @@
+{
+  "name": "yichen-codex-chatgpt",
+  "repo": "mcncarl/yichen-skills",
+  "path": "yichen-codex-chatgpt/SKILL.md",
+  "github_branch": "main",
+  "category": "testing",
+  "source": "github.com/mcncarl/yichen-skills",
+  "dir_name": "yichen-codex-chatgpt",
+  "downloaded_at": "2026-12-17T05:05:49.557388Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "testing",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for testing: test, playwright",
+    "score": 2,
+    "runner_up": "ai-ml",
+    "runner_up_score": 1,
+    "signals": [
+      "test",
+      "playwright"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "mcncarl",
+  "source_url": "https://github.com/mcncarl/yichen-skills/blob/main/yichen-codex-chatgpt/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/mcncarl/yichen-skills/blob/main/yichen-codex-chatgpt/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use the signed-in ChatGPT website in Chat UI Pro mode, never Work mode, to research, architect, and review one local project through a configured Secure Tunnel and read-only MCP, while Codex alone edits and tests locally. Trigger on explicit $yichen-codex-chatgpt, 让 ChatGPT 设计后由 Codex 写代码, ChatGPT 架构并审查 Codex, or requests for a Codex and ChatGPT collaboration loop. Pure research stays on the official ChatGPT website; code and hybrid work follow ChatGPT PLAN to Codex execution to ChatGPT REVIEW. Website control defaults to in-app browser, then Chrome, then bounded Computer Use. Use a compatible local-only MCP only when the user explicitly requests local-only mode and that optional dependency is configured, never as an automatic fallback.",
+  "content_fingerprint": "1c2f6b818bfddedc060aff1722efdff607620181dddbe6cce43b603ad9f18815"
+}

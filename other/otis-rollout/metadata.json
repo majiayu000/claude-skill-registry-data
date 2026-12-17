@@ -1,0 +1,37 @@
+{
+  "name": "otis-rollout",
+  "repo": "runotis/agent-skills",
+  "path": "skills/otis-rollout/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/runotis/agent-skills",
+  "dir_name": "otis-rollout",
+  "downloaded_at": "2026-12-17T06:15:33.402038Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: integration=2, product=2",
+    "score": 2,
+    "runner_up": "product",
+    "runner_up_score": 2,
+    "signals": [
+      "integration",
+      "connector"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "runotis",
+  "source_url": "https://github.com/runotis/agent-skills/blob/main/skills/otis-rollout/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/runotis/agent-skills/blob/main/skills/otis-rollout/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Read what a merged pull request did once it shipped: its reading on staging or production, and on production its observed change beside the change its benchmark comment predicted. Also take questions about whether a change held, a feature-flag split, a deploy report, forecast accuracy or a change of model by the provider, and say which of these Otis cannot read yet. Triggers on: \"did it hold\", \"did last week's merged pull requests hold\", \"what did this pull request do on staging\", \"has the feature-flag split cleared the floor\", \"rollout\", \"deploy report\", \"forecast accuracy\", \"did the model provider change\", /otis-rollout"
+}

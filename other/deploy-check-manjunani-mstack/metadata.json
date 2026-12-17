@@ -1,0 +1,37 @@
+{
+  "name": "deploy-check",
+  "repo": "manjunani/mstack",
+  "path": "packs/ops/skills/deploy-check/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/manjunani/mstack",
+  "dir_name": "deploy-check-manjunani-mstack",
+  "downloaded_at": "2026-12-17T04:58:52.945381Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: api=2, documents=2",
+    "score": 2,
+    "runner_up": "documents",
+    "runner_up_score": 2,
+    "signals": [
+      "api",
+      "endpoint"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "manjunani",
+  "source_url": "https://github.com/manjunani/mstack/blob/main/packs/ops/skills/deploy-check/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/manjunani/mstack/blob/main/packs/ops/skills/deploy-check/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Confirms that the version now running is the one that was meant to ship and that it answers. Requests the address several times and checks status, the expected commit or version string and response time. Use when a deploy just finished, the user asks \"is it live?\", \"did the new version go out?\" or \"is prod up?\", or a release needs a smoke check. Not for certificates, redirects and security headers of a site (use site-check) or for testing what an API returns (use api-check)."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "retro",
+  "repo": "rogadev/glance",
+  "path": ".claude/skills/retro/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/rogadev/glance",
+  "dir_name": "retro-rogadev-glance",
+  "downloaded_at": "2026-12-17T06:12:07.284293Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "rogadev",
+  "source_url": "https://github.com/rogadev/glance/blob/main/.claude/skills/retro/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/rogadev/glance/blob/main/.claude/skills/retro/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Retrospective on past /orc (or /do) runs in this repo and the /orc-review reviews that followed them. Measures cost, tokens, and active time per closed issue, how much of it went to review and fix-up, and what the reviews found, then reports what to improve, each finding with its evidence, rough cost, and where to change it. Read-only. Use when the user says \"/retro\", \"retro on the last run\", \"how did orc do this week\", \"what does an issue cost\", \"where did the tokens go\", or \"what can orc do better\"."
+}

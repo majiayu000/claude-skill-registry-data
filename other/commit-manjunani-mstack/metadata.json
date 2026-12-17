@@ -1,0 +1,37 @@
+{
+  "name": "commit",
+  "repo": "manjunani/mstack",
+  "path": "packs/dev/skills/commit/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/manjunani/mstack",
+  "dir_name": "commit-manjunani-mstack",
+  "downloaded_at": "2026-12-17T04:58:39.075284Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "shell",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "manjunani",
+  "source_url": "https://github.com/manjunani/mstack/blob/main/packs/dev/skills/commit/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/manjunani/mstack/blob/main/packs/dev/skills/commit/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Turns a mixed working tree into clean commits, one per reason for change. Scans the staged lines for secrets and conflict markers with redacted output, lints each message and warns on the default branch. Use when the user says commit this, commit my changes, split this into commits, or write the commit message. Not for finishing a branch with a merge or a pull request (use land) or for cutting a version (use release)."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "bb-sweep",
+  "repo": "mdpsec/bug-bounty-hunting-prompts",
+  "path": "skills/bb-sweep/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/mdpsec/bug-bounty-hunting-prompts",
+  "dir_name": "bb-sweep",
+  "downloaded_at": "2026-12-17T05:06:26.452022Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: devops=2, security=2",
+    "score": 2,
+    "runner_up": "security",
+    "runner_up_score": 2,
+    "signals": [
+      "infra",
+      "infrastructure"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "mdpsec",
+  "source_url": "https://github.com/mdpsec/bug-bounty-hunting-prompts/blob/main/skills/bb-sweep/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/mdpsec/bug-bounty-hunting-prompts/blob/main/skills/bb-sweep/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Phase 2 of the bug bounty hunting pack. Breadth-first coverage sweep of an authorized target that gives every eligible endpoint shape a relevant verdict across the vulnerability-class matrix (infrastructure, SSRF, access control, auth, business logic, client-side, injection), routed by ACCESS MODE, and files a report for what confirms. Use after bb-access, which runs on unauthenticated runs too and writes the access contract this phase requires."
+}

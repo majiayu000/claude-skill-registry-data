@@ -1,0 +1,39 @@
+{
+  "name": "agent-sdlc-audit",
+  "repo": "ponti-studios/kernel",
+  "path": "skills/agent-sdlc-audit/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/ponti-studios/kernel",
+  "dir_name": "agent-sdlc-audit",
+  "downloaded_at": "2026-12-17T05:53:01.181317Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: dev, code, software, compile",
+    "score": 4,
+    "runner_up": "quality",
+    "runner_up_score": 3,
+    "signals": [
+      "dev",
+      "code",
+      "software",
+      "compile"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "ponti-studios",
+  "source_url": "https://github.com/ponti-studios/kernel/blob/main/skills/agent-sdlc-audit/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/ponti-studios/kernel/blob/main/skills/agent-sdlc-audit/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Reinvent a repository's SDLC so coding agents ship reliably without a human babysitting every attempt: grounded audit of the codebase agents inherit (viral anti-patterns, suppressions, error-prone APIs), hands-and-eyes self-verification paths, selective formal-verification and property-testing targets, agent-rule audit with ablation tests, and one small high-trust feedback loop \u2014 then execution rules that push every recurring correction up the inverted pyramid into architecture, types, lints, and CI. Use when agents keep making the same mistakes, review comments repeat, the repo feels hostile to agents, or someone asks to make the repo agent-ready. Not for one-off cleanup (code-cleanup), gate setup alone (project-quality-gates), or the ongoing evidence loop (agent-knowledge-loops)."
+}

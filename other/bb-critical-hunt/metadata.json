@@ -1,0 +1,37 @@
+{
+  "name": "bb-critical-hunt",
+  "repo": "mdpsec/bug-bounty-hunting-prompts",
+  "path": "skills/bb-critical-hunt/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/mdpsec/bug-bounty-hunting-prompts",
+  "dir_name": "bb-critical-hunt",
+  "downloaded_at": "2026-12-17T05:06:27.678332Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: api=2, testing=2",
+    "score": 2,
+    "runner_up": "testing",
+    "runner_up_score": 2,
+    "signals": [
+      "api",
+      "endpoint"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "mdpsec",
+  "source_url": "https://github.com/mdpsec/bug-bounty-hunting-prompts/blob/main/skills/bb-critical-hunt/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/mdpsec/bug-bounty-hunting-prompts/blob/main/skills/bb-critical-hunt/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Phase 5 of the bug bounty hunting pack, the critical-impact goal cycle. Loads the full program scope, then hunts an authorized target for new critical bugs. One serial authenticated browser walk drives discovery while up to 3-4 background subagents dig stateless server-side leads (SSRF, injection, infra, uploads, API business logic). Reports every confirmed Medium or above. Use after close-out when hunting for critical findings."
+}

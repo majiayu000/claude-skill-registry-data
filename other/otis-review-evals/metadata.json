@@ -1,0 +1,37 @@
+{
+  "name": "otis-review-evals",
+  "repo": "runotis/agent-skills",
+  "path": "skills/otis-review-evals/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/runotis/agent-skills",
+  "dir_name": "otis-review-evals",
+  "downloaded_at": "2026-12-17T06:15:34.757547Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: integration=2, security=2",
+    "score": 2,
+    "runner_up": "security",
+    "runner_up_score": 2,
+    "signals": [
+      "integration",
+      "connector"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "runotis",
+  "source_url": "https://github.com/runotis/agent-skills/blob/main/skills/otis-review-evals/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/runotis/agent-skills/blob/main/skills/otis-review-evals/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Review your hand-written evals against what your users actually ask: what they cover and what they miss. Also write a first eval file where there is none, and, on request, send their results to Otis. Write cases into your own runner, too, and draft fixtures for the tools those cases call. Take requests to audit your scorers against outcomes or to import golden cases as must-pass cases, and say that Otis cannot serve these yet. Putting the Otis benchmark (production evals built from real user requests) in CI is otis-benchmark's job. Triggers on: \"write evals\", \"eval coverage\", \"audit our evals\", \"what does my eval suite miss\", \"set up evals\", \"add evals to CI\", \"write the cases into our runner\", \"draft fixtures\", \"audit our scorers\", \"golden cases\", /otis-review-evals"
+}

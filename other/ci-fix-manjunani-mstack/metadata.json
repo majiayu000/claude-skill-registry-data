@@ -1,0 +1,37 @@
+{
+  "name": "ci-fix",
+  "repo": "manjunani/mstack",
+  "path": "packs/ops/skills/ci-fix/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/manjunani/mstack",
+  "dir_name": "ci-fix-manjunani-mstack",
+  "downloaded_at": "2026-12-17T04:58:38.745086Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "shell",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "manjunani",
+  "source_url": "https://github.com/manjunani/mstack/blob/main/packs/ops/skills/ci-fix/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/manjunani/mstack/blob/main/packs/ops/skills/ci-fix/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Turns a saved log of a failed CI run into the first failing step, the command it ran and the first error lines, then reruns that command locally and says whether the same error came back. Use when CI is red, \"the build failed on GitHub\", a pull request check fails, or the user pastes or saves a CI log and asks why. Not for checking a workflow file before it is pushed (use ci-check) or for tests that fail only sometimes (use flaky-triage)."
+}

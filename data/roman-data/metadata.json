@@ -1,0 +1,40 @@
+{
+  "name": "roman-data",
+  "repo": "rulkens/roman-explorer",
+  "path": ".claude/skills/roman-data/SKILL.md",
+  "github_branch": "main",
+  "category": "data",
+  "source": "github.com/rulkens/roman-explorer",
+  "dir_name": "roman-data",
+  "downloaded_at": "2026-12-17T06:15:09.812893Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "data",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for data: data, database, pipeline, visualization",
+    "score": 4,
+    "runner_up": "workflow",
+    "runner_up_score": 2,
+    "signals": [
+      "data",
+      "database",
+      "pipeline",
+      "visualization"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "rulkens",
+  "source_url": "https://github.com/rulkens/roman-explorer/blob/main/.claude/skills/roman-data/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/rulkens/roman-explorer/blob/main/.claude/skills/roman-data/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "How the Roman Space Telescope team approaches data access, processing and visualisation, distilled from the official roman_notebooks (one reference per notebook) plus facts verified in this project. Use before answering or building anything that touches Roman data — finding or downloading files (MAST, S3, Nexus), reading ASDF/GWCS, L1–L4 products and units, cutouts, mosaics/skycells, catalogs, stretching and colouring images, footprints and visibility, photometry, galaxy shapes, spectra, PSFs, filters, simulations, CRDS reference files — and when deciding what can run in the browser versus a Python prep step.",
+  "content_fingerprint": "e4fd3cb2d86e3cfbf4fc6489b3d96e3b1c28abbc1c59507c74ddb5d7c287ee92"
+}

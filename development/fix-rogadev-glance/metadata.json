@@ -1,0 +1,37 @@
+{
+  "name": "fix",
+  "repo": "rogadev/glance",
+  "path": ".claude/skills/fix/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/rogadev/glance",
+  "dir_name": "fix-rogadev-glance",
+  "downloaded_at": "2026-12-17T06:12:06.684277Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: build, debug",
+    "score": 2,
+    "runner_up": "ai-ml",
+    "runner_up_score": 1,
+    "signals": [
+      "build",
+      "debug"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "rogadev",
+  "source_url": "https://github.com/rogadev/glance/blob/main/.claude/skills/fix/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/rogadev/glance/blob/main/.claude/skills/fix/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Fixes what a review found by running /orc on its findings in this session, committing each fix. \"/fix\" takes the findings worth fixing this round, by best judgement; \"/fix all\" takes every Blocker, Warning, and Nit; \"and push\" at the end also pushes. For example \"/fix\", \"/fix all\", \"/fix and push\", or \"/fix all but leave the debug page\"."
+}

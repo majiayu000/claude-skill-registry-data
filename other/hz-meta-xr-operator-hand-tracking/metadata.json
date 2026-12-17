@@ -1,0 +1,37 @@
+{
+  "name": "hz-meta-xr-operator-hand-tracking",
+  "repo": "meta-quest/agentic-tools",
+  "path": "skills/hz-meta-xr-operator-hand-tracking/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/meta-quest/agentic-tools",
+  "dir_name": "hz-meta-xr-operator-hand-tracking",
+  "downloaded_at": "2026-12-17T05:08:13.488045Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: gaming=2, platform=2",
+    "score": 2,
+    "runner_up": "platform",
+    "runner_up_score": 2,
+    "signals": [
+      "unity",
+      "godot"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "meta-quest",
+  "source_url": "https://github.com/meta-quest/agentic-tools/blob/main/skills/hz-meta-xr-operator-hand-tracking/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/meta-quest/agentic-tools/blob/main/skills/hz-meta-xr-operator-hand-tracking/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Drives the Meta XR Operator synthetic hand in Meta VR and Horizon OS apps via openxr_* MCP tools, in Unity/ISDK scenes or apps that read the OpenXR hand interaction profile (Godot, Unreal, native): poke, pinch, grab, fist, aim, gaze+pinch, microgestures, and custom gestures. Use when a test needs hand gestures instead of controllers, a hand shape that is not built in, or when switching between hands and controllers."
+}

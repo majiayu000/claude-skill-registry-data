@@ -1,0 +1,38 @@
+{
+  "name": "orbit-linear",
+  "repo": "nexu-io/opengame",
+  "path": "library/design/templates/orbit-linear/SKILL.md",
+  "github_branch": "main",
+  "category": "design",
+  "source": "github.com/nexu-io/opengame",
+  "dir_name": "orbit-linear",
+  "downloaded_at": "2026-12-17T05:26:55.890379Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "design",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for design: design, ui, figma",
+    "score": 3,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "design",
+      "ui",
+      "figma"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "nexu-io",
+  "source_url": "https://github.com/nexu-io/opengame/blob/main/library/design/templates/orbit-linear/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/nexu-io/opengame/blob/main/library/design/templates/orbit-linear/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Open Orbit briefing skill \u2014 selected by the Orbit pipeline when\nLinear is the user's only connected connector, or when the user\nexplicitly scopes their daily digest to Linear. Pulls the past 24\nhours of issue movement, status changes, assignments, and cycle\nprogress from the user's authenticated Linear connection and renders\nthe digest in Linear's native Inbox + cycle-progress visual language.\nThis skill should not be triggered manually \u2014 it is invoked by\nOrbit's daily-digest scheduler against live Linear data."
+}

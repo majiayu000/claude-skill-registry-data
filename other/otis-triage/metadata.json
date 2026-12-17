@@ -1,0 +1,37 @@
+{
+  "name": "otis-triage",
+  "repo": "runotis/agent-skills",
+  "path": "skills/otis-triage/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/runotis/agent-skills",
+  "dir_name": "otis-triage",
+  "downloaded_at": "2026-12-17T06:15:33.230252Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, integration=2",
+    "score": 2,
+    "runner_up": "integration",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "runotis",
+  "source_url": "https://github.com/runotis/agent-skills/blob/main/skills/otis-triage/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/runotis/agent-skills/blob/main/skills/otis-triage/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Triage what waits in Otis: issues, whether a judge flagged an agent run or a task failed quietly, the patterns in the comments people leave on agent runs, and failure modes waiting for an answer. Show each one's line from counts and links, open today's flagged turn behind a time-sensitive issue, and say how each can be answered in the Otis app: Watch, Dismiss or Create test case. Also take requests to pin a failure or to draft failure modes from notes. Triage ends at the answer: a failure mode accepted with a code judge then waits for the team to set the code judge up in the Otis app. Building a judge and labelling runs for it are otis-judge's. Triggers on: \"show the errors waiting for triage\", \"open the triage tasks\", \"triage the new quiet-failure issues\", \"open today's flagged turn\", \"a time-sensitive issue\", \"same-day push\", \"issues\", \"quiet failures\", \"patterns in our comments\", \"pin a failure\", \"draft failure modes from my notes\", /otis-triage"
+}

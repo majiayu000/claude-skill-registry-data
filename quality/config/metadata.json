@@ -1,0 +1,37 @@
+{
+  "name": "config",
+  "repo": "miguelbacalhau/orca",
+  "path": "skills/config/SKILL.md",
+  "github_branch": "main",
+  "category": "quality",
+  "source": "github.com/miguelbacalhau/orca",
+  "dir_name": "config",
+  "downloaded_at": "2026-12-17T05:11:32.969571Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "quality",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for quality: review, validate",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "review",
+      "validate"
+    ],
+    "semantic_sources": {
+      "name": "metadata",
+      "description": "frontmatter"
+    }
+  },
+  "author": "miguelbacalhau",
+  "source_url": "https://github.com/miguelbacalhau/orca/blob/main/skills/config/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/miguelbacalhau/orca/blob/main/skills/config/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "View and set per-repository overrides for orca runs \u2014 which Claude model and reasoning effort each stage agent (research for orca:run's interview exploration step; spec, plan, implement, review, fix, commit, merge, integrate for runs) runs with, which independent reviewer (codex or claude) the work loop uses, how orca:review hands deliverables to the human (`editor`, `terminal`), and which seats orca:council convenes (`council`). Writes `.orca/config` at the repo root; orca:run reads it at launch and threads the overrides into every stage agent it spawns, the orca:run interview, orca:review, and orca:council read it per invocation. Use when the user wants runs cheaper (smaller models, lower effort), stronger (bigger models, higher effort), wants to pin or switch the reviewer, wants to pin or opt out of the editor hand-off, or wants to see the current configuration. Does not start a run and never edits the plugin's own agent definitions."
+}

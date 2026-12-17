@@ -1,0 +1,37 @@
+{
+  "name": "postgres-schema-design",
+  "repo": "postgres-ai/postgresai",
+  "path": "plugins/pgai/skills/postgres-schema-design/SKILL.md",
+  "github_branch": "main",
+  "category": "data",
+  "source": "github.com/postgres-ai/postgresai",
+  "dir_name": "postgres-schema-design-postgres-ai-postgresai-2",
+  "downloaded_at": "2026-12-17T05:54:01.307323Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "data",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for data: data, sql",
+    "score": 2,
+    "runner_up": "ai-ml",
+    "runner_up_score": 1,
+    "signals": [
+      "data",
+      "sql"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "postgres-ai",
+  "source_url": "https://github.com/postgres-ai/postgresai/blob/main/plugins/pgai/skills/postgres-schema-design/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/postgres-ai/postgresai/blob/main/plugins/pgai/skills/postgres-schema-design/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Design and review PostgreSQL schemas for OLTP and analytical workloads across PG 17, 18, and 19. Use when modeling new tables and relationships, choosing primary keys (BIGINT identity vs UUIDv7), picking data types (timestamptz vs timestamp, text + CHECK, numeric vs bigint, PG 18 virtual generated columns) or collations, ordering columns for alignment, designing foreign keys or temporal constraints, deciding on table partitioning, avoiding subtransaction and multixact stalls, modeling JSONB, TOAST, or arrays, writing index-friendly Row-Level Security (RLS) policies, or enforcing naming hygiene. Use postgres-migrations when altering busy existing tables, and postgres-testing when proving lock behavior or query plans before deployment."
+}

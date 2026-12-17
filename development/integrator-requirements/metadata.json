@@ -1,0 +1,38 @@
+{
+  "name": "integrator-requirements",
+  "repo": "salemove/android-sdk-widgets",
+  "path": ".claude/skills/integrator-requirements/SKILL.md",
+  "github_branch": "master",
+  "category": "development",
+  "source": "github.com/salemove/android-sdk-widgets",
+  "dir_name": "integrator-requirements",
+  "downloaded_at": "2026-12-17T06:17:12.110774Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build, compile",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build",
+      "compile"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "salemove",
+  "source_url": "https://github.com/salemove/android-sdk-widgets/blob/master/.claude/skills/integrator-requirements/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/salemove/android-sdk-widgets/blob/master/.claude/skills/integrator-requirements/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Check that the Widgets SDK still builds in an integrator's app at the declared minimum toolchain (Gradle, AGP, Kotlin, compileSdk, JDK). Use after changing any dependency version (gradle/libs.versions.toml, the Core or Telemetry version in version.properties, AGP, Kotlin, compileSdk), before a release, or when asked about integrator minimum requirements. Run the metadata scan, offer the template builds; it runs locally, not on CI."
+}

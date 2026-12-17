@@ -1,0 +1,37 @@
+{
+  "name": "spend-check",
+  "repo": "manjunani/mstack",
+  "path": "packs/ai/skills/spend-check/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/manjunani/mstack",
+  "dir_name": "spend-check",
+  "downloaded_at": "2026-12-17T04:58:45.403155Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-llm=2, ai-ml=2",
+    "score": 2,
+    "runner_up": "ai-ml",
+    "runner_up_score": 2,
+    "signals": [
+      "ai",
+      "prompt"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "manjunani",
+  "source_url": "https://github.com/manjunani/mstack/blob/main/packs/ai/skills/spend-check/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/manjunani/mstack/blob/main/packs/ai/skills/spend-check/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Measures the tokens and cost of an AI flow from its own usage log and compares them with a budget, with totals by model or feature tag, the cache read share, and rows without a price kept apart. Use when the user asks \"how much does this agent cost per run?\", \"are we over budget on tokens?\" or \"did caching cut the bill?\", or before a flow goes to production. Not for a cloud or hosting bill (use cost-watch) or for how to set up prompt caching (use the provider's own documentation or skill)."
+}

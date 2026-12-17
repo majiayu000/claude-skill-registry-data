@@ -1,0 +1,39 @@
+{
+  "name": "debug",
+  "repo": "manjunani/mstack",
+  "path": "packs/dev/skills/debug/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/manjunani/mstack",
+  "dir_name": "debug-manjunani-mstack",
+  "downloaded_at": "2026-12-17T04:58:38.577455Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for development: dev, code, build, debug",
+    "score": 4,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "dev",
+      "code",
+      "build",
+      "debug"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "manjunani",
+  "source_url": "https://github.com/manjunani/mstack/blob/main/packs/dev/skills/debug/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/manjunani/mstack/blob/main/packs/dev/skills/debug/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Finds the real cause of a bug before any fix. Keeps a case file with one command that reproduces the failure, each hypothesis with its evidence, and a counter that stops after three failed fixes. Use when a test fails, the app crashes or throws an error, something that worked is now broken, or the user says \"why is this failing\" or \"fix this bug\". Not for a test that fails only sometimes (use flaky-triage), for confirming finished work (use verify) or for judging code that works (use review)."
+}

@@ -1,0 +1,38 @@
+{
+  "name": "review",
+  "repo": "manjunani/mstack",
+  "path": "packs/dev/skills/review/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/manjunani/mstack",
+  "dir_name": "review-manjunani-mstack",
+  "downloaded_at": "2026-12-17T04:58:39.230653Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: dev, code, debug",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "dev",
+      "code",
+      "debug"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "manjunani",
+  "source_url": "https://github.com/manjunani/mstack/blob/main/packs/dev/skills/review/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/manjunani/mstack/blob/main/packs/dev/skills/review/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Finds real bugs in a code change, ranked by severity, and keeps only findings whose file, line and quoted text match the source. Use when the user says \"review my diff for bugs\", \"code review of PR 214\", \"check the last three commits for mistakes\", \"anything wrong with my changes\", wants a branch checked before merge, or got pull request feedback and asks which points are right. Not for running the tests (use verify), a security pass (use secure) or finding why something fails (use debug)."
+}

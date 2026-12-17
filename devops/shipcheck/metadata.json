@@ -1,0 +1,39 @@
+{
+  "name": "shipcheck",
+  "repo": "rogadev/glance",
+  "path": ".claude/skills/shipcheck/SKILL.md",
+  "github_branch": "main",
+  "category": "devops",
+  "source": "github.com/rogadev/glance",
+  "dir_name": "shipcheck",
+  "downloaded_at": "2026-12-17T06:12:08.239894Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "devops",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for devops: ci, deploy, infra, infrastructure",
+    "score": 4,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "ci",
+      "deploy",
+      "infra",
+      "infrastructure"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "rogadev",
+  "source_url": "https://github.com/rogadev/glance/blob/main/.claude/skills/shipcheck/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/rogadev/glance/blob/main/.claude/skills/shipcheck/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Post-push ship check. Waits for CI on the pushed commit and fixes a red run (at most 2 attempts), confirms every secret in .claude/required-secrets.md exists in the target environment, waits until the deployment serves that exact commit, then runs each flow in .claude/smoke-checklist.md (Playwright by default, Claude in Chrome as the fallback) at 390px and 1440px in light and dark mode with a screenshot per step. Stops and names the exact thing to unlock at an SSO, auth, or VPN wall. Turns each regression into a fix branch with a reproducing test, or a GitHub issue with screenshots and a root-cause hypothesis. Use when the user says \"/shipcheck\", \"check the ship\", \"did it deploy\", \"smoke test the deploy\", or \"watch CI and verify prod\" after a push."
+}

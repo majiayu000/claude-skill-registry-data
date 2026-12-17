@@ -1,0 +1,38 @@
+{
+  "name": "ai-glb-to-webgpu",
+  "repo": "maomyu/motion3d-skills",
+  "path": "skills/ai-glb-to-webgpu/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/maomyu/motion3d-skills",
+  "dir_name": "ai-glb-to-webgpu",
+  "downloaded_at": "2026-12-17T04:59:19.929152Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, script, cli",
+    "score": 3,
+    "runner_up": "ai-ml",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "maomyu",
+  "source_url": "https://github.com/maomyu/motion3d-skills/blob/main/skills/ai-glb-to-webgpu/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/maomyu/motion3d-skills/blob/main/skills/ai-glb-to-webgpu/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "End-to-end pipeline (v3.1) turning bloated 15-40MB AI-generated 3D models (Tripo, Meshy, Hunyuan3D, Rodin) into ~1.0MB 60fps mobile-ready WebGPU/WebGL2 studio hero assets: gltf-transform Meshopt + WebP/KTX2 (1024px) compression CLI, A-D mobile budget table, center/ground normalization, rigid-body Precomputed Studio Lighting (.bake multi-bounce radiosity + contact occlusion cache eliminating plastic clay look without runtime raytracing stutter), 5 studio light-tent presets, and Motion3D's zero-login browser GLB viewer/compressor + baker. Use when shipping AI-generated 3D meshes on landing pages or e-commerce stages; not for sculptural CAD modeling."
+}

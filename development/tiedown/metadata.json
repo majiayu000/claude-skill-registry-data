@@ -1,0 +1,38 @@
+{
+  "name": "tiedown",
+  "repo": "rogadev/glance",
+  "path": ".claude/skills/tiedown/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/rogadev/glance",
+  "dir_name": "tiedown",
+  "downloaded_at": "2026-12-17T06:12:08.073916Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: dev, code, build",
+    "score": 3,
+    "runner_up": "productivity",
+    "runner_up_score": 2,
+    "signals": [
+      "dev",
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "rogadev",
+  "source_url": "https://github.com/rogadev/glance/blob/main/.claude/skills/tiedown/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/rogadev/glance/blob/main/.claude/skills/tiedown/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "End-of-session check in three stages. Stage 1 finds every open question and loose end, or says \"We're done.\" when nothing is left. Stage 2 thinks through each open item (what to do, the best option, what an expert would do) with a right-sized subagent per item, and none for obvious ones. Stage 3 presents one final list with a firm recommendation per item, so the user can say \"yes, do all of it\". Read-only; it recommends but never fixes anything. Use only when the user types /tiedown or asks \"are we done?\", \"any loose ends?\", or \"anything else you need from me?\"."
+}

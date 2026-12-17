@@ -1,0 +1,37 @@
+{
+  "name": "bb-browser-walk",
+  "repo": "mdpsec/bug-bounty-hunting-prompts",
+  "path": "skills/bb-browser-walk/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/mdpsec/bug-bounty-hunting-prompts",
+  "dir_name": "bb-browser-walk",
+  "downloaded_at": "2026-12-17T05:06:27.494064Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: forensics=2, integration=2",
+    "score": 2,
+    "runner_up": "integration",
+    "runner_up_score": 2,
+    "signals": [
+      "evidence",
+      "triage"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "mdpsec",
+  "source_url": "https://github.com/mdpsec/bug-bounty-hunting-prompts/blob/main/skills/bb-browser-walk/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/mdpsec/bug-bounty-hunting-prompts/blob/main/skills/bb-browser-walk/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Phase 4 of the bug bounty hunting pack, an optional goal cycle. Loads the full program scope, then walks an authorized target in one logged-in Chrome session end to end, hunting browser-driven bugs (UI-reachable IDOR and access control, OAuth/SAML/SSO flows, DOM XSS, postMessage, CSRF, uploads) and filing a report for every confirmed Medium or above. Use after close-out when a browser-focused pass is wanted."
+}

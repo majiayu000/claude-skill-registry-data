@@ -1,0 +1,37 @@
+{
+  "name": "code-cleanup",
+  "repo": "ponti-studios/kernel",
+  "path": "skills/code-cleanup/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/ponti-studios/kernel",
+  "dir_name": "code-cleanup-ponti-studios-kernel",
+  "downloaded_at": "2026-12-17T05:52:58.200522Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, productivity=2",
+    "score": 2,
+    "runner_up": "productivity",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "refactor"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "ponti-studios",
+  "source_url": "https://github.com/ponti-studios/kernel/blob/main/skills/code-cleanup/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/ponti-studios/kernel/blob/main/skills/code-cleanup/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Clean up existing code without changing behavior: a diff-scoped simplify pass (reuse, quality, efficiency, altitude reviewers; SAFE/CAREFUL/RISKY apply tiers; inline by default, parallel fan-out on large diffs), AI-slop cleanup in quick and full tiers (plan, regression-test behavior lock, delete-first passes, optional reviewer-only --review), Fowler code-smell heuristics, a repo-wide tech-debt and architecture audit with file:line findings, and a read-only repo deletion scan producing a quantified deletion/consolidation ledger. Use for deslop, simplify/clean up my changes, code-health questions, and deletion inventories \u2014 not for bug hunting or new features."
+}

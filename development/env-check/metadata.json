@@ -1,0 +1,38 @@
+{
+  "name": "env-check",
+  "repo": "manjunani/mstack",
+  "path": "packs/ops/skills/env-check/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/manjunani/mstack",
+  "dir_name": "env-check",
+  "downloaded_at": "2026-12-17T04:58:42.680322Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, framework, build",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "framework",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "manjunani",
+  "source_url": "https://github.com/manjunani/mstack/blob/main/packs/ops/skills/env-check/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/manjunani/mstack/blob/main/packs/ops/skills/env-check/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Lists environment variable names the code reads that are not set or not documented, and names that nothing reads, without showing any value. Use when an app crashes on a missing env var, a new variable was added in code, .env.example may be out of date, or the user asks \"are all the env vars set in production?\". Not for finding secrets committed to a repository (use secure) or for checking that a deployed service answers (use deploy-check)."
+}

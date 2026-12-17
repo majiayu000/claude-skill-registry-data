@@ -1,0 +1,37 @@
+{
+  "name": "oee-report",
+  "repo": "manjunani/mstack",
+  "path": "packs/mfg/skills/oee-report/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/manjunani/mstack",
+  "dir_name": "oee-report",
+  "downloaded_at": "2026-12-17T04:58:44.037278Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: documents=2, quality=2",
+    "score": 2,
+    "runner_up": "quality",
+    "runner_up_score": 2,
+    "signals": [
+      "word",
+      "xlsx"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "manjunani",
+  "source_url": "https://github.com/manjunani/mstack/blob/main/packs/mfg/skills/oee-report/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/manjunani/mstack/blob/main/packs/mfg/skills/oee-report/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Works out availability, performance, quality and OEE per machine and shift from shift and downtime logs, and lists impossible values and log gaps. Use when someone asks \"what was our OEE last week\", \"why is line 2's OEE so low\", \"check these machine logs\", sees performance over 100%, or exports shift counts and downtime from an MES. Not for process measurements against control limits (use spc-check), bill of materials checks (use bom-check) or plain rules on any CSV (use data-check)."
+}

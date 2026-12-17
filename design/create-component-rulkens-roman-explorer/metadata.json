@@ -1,0 +1,38 @@
+{
+  "name": "create-component",
+  "repo": "rulkens/roman-explorer",
+  "path": ".claude/skills/create-component/skill.md",
+  "github_branch": "main",
+  "category": "design",
+  "source": "github.com/rulkens/roman-explorer",
+  "dir_name": "create-component-rulkens-roman-explorer",
+  "downloaded_at": "2026-12-17T06:15:11.067254Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "design",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for design: css, component",
+    "score": 2,
+    "runner_up": "context-management",
+    "runner_up_score": 1,
+    "signals": [
+      "css",
+      "component"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "rulkens",
+  "source_url": "https://github.com/rulkens/roman-explorer/blob/main/.claude/skills/create-component/skill.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/rulkens/roman-explorer/blob/main/.claude/skills/create-component/skill.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Create OR change a React component in `packages/explorer/src/components/` following this project's conventions — own folder, `<Name>.tsx` + `<Name>.module.css`, single-component-per-file, `function Name() {}` + `export default Name`, top-level `.root` class, shared vocabulary in a minimal shared module via `composes` (never `:global`). Use when the user types `/create-component`, asks to \"make a component\", \"add a component\", \"extract this into a component\", or \"split this component up\" — and, just as important, load it BEFORE editing, refactoring, restructuring, or restyling ANY existing `packages/explorer/src/components/**` file (changing its props, markup, exports, or CSS), to check the change against the conventions. Also use proactively whenever a component file is growing past ~120 lines or starts handling more than one concern — the *right* time to create a new component is before the parent gets messy, not after.",
+  "content_fingerprint": "8ba9bef8c25e1ec7d3ed97d73ff41a82940c86664b56b3500a535080ff3f72fd"
+}

@@ -1,0 +1,38 @@
+{
+  "name": "new",
+  "repo": "miguelbacalhau/orca",
+  "path": "skills/new/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/miguelbacalhau/orca",
+  "dir_name": "new",
+  "downloaded_at": "2026-12-17T05:11:31.587914Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, shell, script",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "shell",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "metadata",
+      "description": "frontmatter"
+    }
+  },
+  "author": "miguelbacalhau",
+  "source_url": "https://github.com/miguelbacalhau/orca/blob/main/skills/new/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/miguelbacalhau/orca/blob/main/skills/new/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Start an orca objective \u2014 a long-lived, iterable unit of work under `.orca/objectives/` \u2014 from an idea. Creates the objective's files with the idea and its `feature/<slug>` branch at once (a provisional `objective-<h4>` slug when the idea is too vague to name), claims it and arrives in its worktree (`<repo-root>/orca-<slug>`), checks the config and the reviewer \u2014 all of it in a background `orca:objective-open` agent, so none of those verbs' output enters the session \u2014 then provisions the worktree (secrets, `.orca/setup`) in a background `orca:provision` agent, none of the setup output in the session's context either, while a background `orca:research` agent researches the touched code at the objective's base, in that worktree. A session started in a worktree moves into the objective's worktree for as long as it drives the objective. Once research returns, it discusses the idea with the user \u2014 informed reflection, scope pushback, the shapes the idea could take \u2014 writing the outcome, non-goals, and constraints into `objective.md` and every settled question into `decisions.md` as it goes, unsettled ones as open decisions. Once no decision is open it offers to start, and on the user's go it plans the work into reviewed sequential phases, runs them, and verifies the finished branch as a whole \u2014 a regression becoming one more phase; a user who stops first leaves the objective discussing, and `/orca:open` picks it up. Requires the bare-repo-with-worktrees layout; needs no bypass mode."
+}

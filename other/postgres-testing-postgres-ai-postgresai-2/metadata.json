@@ -1,0 +1,37 @@
+{
+  "name": "postgres-testing",
+  "repo": "postgres-ai/postgresai",
+  "path": "plugins/postgres-skills/skills/postgres-testing/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/postgres-ai/postgresai",
+  "dir_name": "postgres-testing-postgres-ai-postgresai-2",
+  "downloaded_at": "2026-12-17T05:54:01.469342Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: data=2, devops=2",
+    "score": 2,
+    "runner_up": "devops",
+    "runner_up_score": 2,
+    "signals": [
+      "data",
+      "sql"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "postgres-ai",
+  "source_url": "https://github.com/postgres-ai/postgresai/blob/main/plugins/postgres-skills/skills/postgres-testing/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/postgres-ai/postgresai/blob/main/plugins/postgres-skills/skills/postgres-testing/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Verify PostgreSQL migrations, DDL lock behavior, and query plans before deployment across PG 17, 18, and 19. Use when proving lock modes and lock_timeout retries, testing new columns across three migration states, running EXPLAIN (ANALYZE, BUFFERS), imitating production planner stats, comparing cold and warm cache runs, diffing pg_stat_statements snapshots, or running reproducible pgbench benchmarks and thin-clone checks. Use for verification and benchmarking; for diagnosing slow queries or rewriting SQL, use postgres-query-tuning."
+}

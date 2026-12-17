@@ -1,0 +1,38 @@
+{
+  "name": "orc",
+  "repo": "rogadev/glance",
+  "path": ".claude/skills/orc/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/rogadev/glance",
+  "dir_name": "orc",
+  "downloaded_at": "2026-12-17T06:12:06.862475Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: dev, code, build",
+    "score": 3,
+    "runner_up": "productivity",
+    "runner_up_score": 2,
+    "signals": [
+      "dev",
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "rogadev",
+  "source_url": "https://github.com/rogadev/glance/blob/main/.claude/skills/orc/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/rogadev/glance/blob/main/.claude/skills/orc/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Works GitHub issues end to end in any repo, one at a time in this session - read, plan, pin the behaviour in tests, build, screenshot UI, update the docs, and commit each issue, with the run shown as a paceline progress bar. Takes one issue, a list, a range, \"next N\" to pick the N most important open issues from the board, or a plain-text request to work as if it were an issue, for example \"/orc 356\", \"/orc 356 357 360\", \"/orc 350-360\", \"/orc next 10\", or \"/orc add a CSV export to the reports page\". `/do` is the same skill under another name, and `/fix` runs it on a review's findings."
+}

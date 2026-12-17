@@ -1,0 +1,38 @@
+{
+  "name": "hz-meta-xr-operator",
+  "repo": "meta-quest/agentic-tools",
+  "path": "skills/hz-meta-xr-operator/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/meta-quest/agentic-tools",
+  "dir_name": "hz-meta-xr-operator",
+  "downloaded_at": "2026-12-17T05:08:11.637372Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, shell, cli",
+    "score": 3,
+    "runner_up": "ai-llm",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "shell",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "meta-quest",
+  "source_url": "https://github.com/meta-quest/agentic-tools/blob/main/skills/hz-meta-xr-operator/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/meta-quest/agentic-tools/blob/main/skills/hz-meta-xr-operator/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Drives Meta VR and Horizon OS XR apps from an agent via the Meta XR Operator OpenXR layer and openxr_* MCP tools: setup, head pose, controller input, runtime checks, and multiplayer runs with one connection per player. Use when an agent must play, test, or verify a running XR app, including a host and a client at once. Start here before the other hz-meta-xr-operator-* skills."
+}

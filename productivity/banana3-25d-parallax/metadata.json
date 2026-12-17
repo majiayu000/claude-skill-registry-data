@@ -1,0 +1,38 @@
+{
+  "name": "banana3-25d-parallax",
+  "repo": "maobao-ai/banana3-25d-parallax",
+  "path": "SKILL.md",
+  "github_branch": "main",
+  "category": "productivity",
+  "source": "github.com/maobao-ai/banana3-25d-parallax",
+  "dir_name": "banana3-25d-parallax",
+  "downloaded_at": "2026-12-17T04:59:16.913214Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "productivity",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for productivity: workflow, task, planning",
+    "score": 3,
+    "runner_up": "ai-llm",
+    "runner_up_score": 2,
+    "signals": [
+      "workflow",
+      "task",
+      "planning"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "maobao-ai",
+  "source_url": "https://github.com/maobao-ai/banana3-25d-parallax/blob/main/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/maobao-ai/banana3-25d-parallax/blob/main/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "End-to-end 2.5D parallax video production workflow from a single flat image using Antigravity's built-in Nano Banana 3 (`image-generator`) with rate-limit-safe batched concurrency (max 3 concurrent calls). Creates an isolated `YYYYMMDD_HHMMSS` working directory per task, dynamically analyzes visual depth planes (3-6 layers) and VFX pitfalls, saves full layer prompts (`prompts.md` and `prompts.json`), splits layers in batches of up to 3 as native 4-channel RGBA PNGs, runs ECC sub-pixel alignment + Original Pixel Grafting + SSIM/diff-heatmap quantitative QA with visual self-repair, and renders a multiprocess-accelerated 60fps multi-plane perspective 2.5D MP4 across 6 cinematic camera presets (`figure8_loop`, `aerial_roll`, `push_in`, `pull_out`, `pan_drift`, `dolly_zoom`) plus smooth Cubic Bezier flight arcs. Use whenever the user sends an image and asks to analyze how to split layers, decompose with Nano Banana 3, or turn one flat image into a 2.5D parallax video."
+}

@@ -1,0 +1,38 @@
+{
+  "name": "anti-spam",
+  "repo": "rdoser13/free-claude-skills",
+  "path": "anti-spam/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/rdoser13/free-claude-skills",
+  "dir_name": "anti-spam",
+  "downloaded_at": "2026-12-17T06:05:01.214538Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: doc, word, markdown",
+    "score": 3,
+    "runner_up": "ai-ml",
+    "runner_up_score": 2,
+    "signals": [
+      "doc",
+      "word",
+      "markdown"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "rdoser13",
+  "source_url": "https://github.com/rdoser13/free-claude-skills/blob/main/anti-spam/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/rdoser13/free-claude-skills/blob/main/anti-spam/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Evergreen pass/fail gate that detects scaled-content and mass-generation signatures in AI-drafted blog posts BEFORE publishing \u2014 the patterns Google spam systems and LLMs actually penalize (templated skeletons, cluster duplication, publish bursts, programmatic footprints). Works for ANY website: point it at the draft plus the site's existing post corpus. Use on every AI-generated blog post and for cluster audits. Trigger phrases: 'anti spam', 'spam check', 'scaled content check', 'will this get penalized', 'mass-generated check'. Do NOT use for style/wording slop (use anti-slop) or fact accuracy (use accuracy-verifier) \u2014 this gate is about scale patterns, not sentences. If you maintain a site-tuned variant of this gate, use that instead when the site matches."
+}

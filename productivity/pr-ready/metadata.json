@@ -1,0 +1,38 @@
+{
+  "name": "pr-ready",
+  "repo": "mattbrailsford/umbraco-devkit",
+  "path": "plugins/umbraco-devkit/skills/pr-ready/SKILL.md",
+  "github_branch": "main",
+  "category": "productivity",
+  "source": "github.com/mattbrailsford/umbraco-devkit",
+  "dir_name": "pr-ready",
+  "downloaded_at": "2026-12-17T05:03:40.285917Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "productivity",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for productivity: workflow, task, memory",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "workflow",
+      "task",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "mattbrailsford",
+  "source_url": "https://github.com/mattbrailsford/umbraco-devkit/blob/main/plugins/umbraco-devkit/skills/pr-ready/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/mattbrailsford/umbraco-devkit/blob/main/plugins/umbraco-devkit/skills/pr-ready/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Finishes a build's open pull request once you've tested it: archives its plan folder, change file or upgrade file in the PR, saves what the plan decided, decides `Closes #N` or `Part of #N` for the source issue, rewrites the PR description and marks the PR ready for review. One yes covers all of it, and the merge too when you ask for it (`--merge`). Works for any build route, including a `quick-fix` PR with no plan, where it only sets `Closes` and marks the PR ready. Use when you've tested a PR's work and want it ready to merge. For a plan whose PR already merged or was closed, use `plan-archive`."
+}

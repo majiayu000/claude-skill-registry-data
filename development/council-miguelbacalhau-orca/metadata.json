@@ -1,0 +1,37 @@
+{
+  "name": "council",
+  "repo": "miguelbacalhau/orca",
+  "path": "skills/council/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/miguelbacalhau/orca",
+  "dir_name": "council-miguelbacalhau-orca",
+  "downloaded_at": "2026-12-17T05:11:33.889918Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, refactor",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "refactor"
+    ],
+    "semantic_sources": {
+      "name": "metadata",
+      "description": "frontmatter"
+    }
+  },
+  "author": "miguelbacalhau",
+  "source_url": "https://github.com/miguelbacalhau/orca/blob/main/skills/council/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/miguelbacalhau/orca/blob/main/skills/council/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Convene a council on one read-only question about the repository \u2014 the same prompt put to several independent agents on different models in parallel (by default Opus, Fable, and Codex on gpt-6-astra), each blind to the others, then merged in this session into one answer with every claim's agreement counted and every contradiction settled against the code. The argument is a question, passed to the seats verbatim, or an instruction that points the council at this conversation (\"validate what we just worked out\"), from which the session composes the question and a labelled context brief for the user's approval. Use for questions, investigations, and design critiques where a second and third opinion from a different model is worth the cost \u2014 \"why does X happen\", \"what breaks if we change Y\", \"is this design sound\". Never edits anything, never persists the result. The roster comes from the `council` key in `.orca/config` (orca:config); not part of a run."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "postgres-operations",
+  "repo": "postgres-ai/postgresai",
+  "path": "plugins/pgai/skills/postgres-operations/SKILL.md",
+  "github_branch": "main",
+  "category": "data",
+  "source": "github.com/postgres-ai/postgresai",
+  "dir_name": "postgres-operations-postgres-ai-postgresai",
+  "downloaded_at": "2026-12-17T05:54:01.005776Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "data",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for data: data, sql",
+    "score": 2,
+    "runner_up": "business",
+    "runner_up_score": 1,
+    "signals": [
+      "data",
+      "sql"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "postgres-ai",
+  "source_url": "https://github.com/postgres-ai/postgresai/blob/main/plugins/pgai/skills/postgres-operations/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/postgres-ai/postgresai/blob/main/plugins/pgai/skills/postgres-operations/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Operate, troubleshoot, and tune PostgreSQL 17, 18, and 19 in production. Use for symptoms like disk full, could not extend file, oldest xmin, connections exhausted, standby stopped replaying, or restore to yesterday. Covers VACUUM and autovacuum tuning, table and index bloat, pg_repack and PG19 REPACK CONCURRENTLY, XID/MultiXact wraparound and xmin horizon blockers, blocking lock trees, wait events, pg_stat_io, PgBouncer connection pooling, WAL growth and checkpoint tuning, streaming and logical replication lag, replication slots, pgBackRest, PITR, backup/restore, data checksums, ad-hoc psql diagnostics, and OLTP memory/kernel baselines."
+}

@@ -1,0 +1,38 @@
+{
+  "name": "build-fix",
+  "repo": "purvanshbhatt/everything-antigravity",
+  "path": "skills/build-fix/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/purvanshbhatt/everything-antigravity",
+  "dir_name": "build-fix-purvanshbhatt-everything-antigravi",
+  "downloaded_at": "2026-12-17T05:57:42.004406Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build, compile",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build",
+      "compile"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "purvanshbhatt",
+  "source_url": "https://github.com/purvanshbhatt/everything-antigravity/blob/main/skills/build-fix/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/purvanshbhatt/everything-antigravity/blob/main/skills/build-fix/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Restores a red build, type-check or lint run with the smallest correct changes: captures the output, groups errors by root cause, fixes the earliest first and re-runs after each fix, without suppressing diagnostics. Covers tsc, eslint, mypy, pyright, ruff, go vet, cargo check/clippy, Gradle and flutter analyze. Use when a build, type-check, lint or CI compile step fails. Invoke with /build-fix."
+}

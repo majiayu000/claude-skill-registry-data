@@ -1,0 +1,38 @@
+{
+  "name": "sql-run",
+  "repo": "manjunani/mstack",
+  "path": "packs/data/skills/sql-run/SKILL.md",
+  "github_branch": "main",
+  "category": "data",
+  "source": "github.com/manjunani/mstack",
+  "dir_name": "sql-run",
+  "downloaded_at": "2026-12-17T04:58:39.907309Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "data",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for data: data, sql, database",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 1,
+    "signals": [
+      "data",
+      "sql",
+      "database"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "manjunani",
+  "source_url": "https://github.com/manjunani/mstack/blob/main/packs/data/skills/sql-run/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/manjunani/mstack/blob/main/packs/data/skills/sql-run/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Runs one SQL query read-only with the limits inside the runner, with a single SELECT or WITH only, the SQLite file opened read-only, a row cap, a time limit, the query plan printed with the rows. Use when the user wants an answer pulled from a database, says \"run this query\", \"how many orders last month\", or asks to look at a SQLite file. For Postgres, MySQL and others it only checks the statement and hands it over. Not for judging a query's plan and risks (use query-review) or changing data."
+}

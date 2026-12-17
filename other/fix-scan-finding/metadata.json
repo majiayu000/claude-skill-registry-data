@@ -1,0 +1,37 @@
+{
+  "name": "fix-scan-finding",
+  "repo": "malloydata/publisher",
+  "path": ".claude/skills/fix-scan-finding/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/malloydata/publisher",
+  "dir_name": "fix-scan-finding",
+  "downloaded_at": "2026-12-17T04:57:48.589394Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, devops=2",
+    "score": 2,
+    "runner_up": "devops",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "malloydata",
+  "source_url": "https://github.com/malloydata/publisher/blob/main/.claude/skills/fix-scan-finding/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/malloydata/publisher/blob/main/.claude/skills/fix-scan-finding/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Fix a CRITICAL Trivy finding that is failing CI in this repo (a vulnerability, misconfiguration, or secret from security-scan.yml or image-scan.yml), or add, review, or retire an entry in .trivyignore.yaml. Drives the decision the gate forces: fix it upstream, or accept it with an expiry. Read it before the first scanner command or security-motivated dependency bump, including on a gate that is already green. Trigger on \"CVE\", \"trivy\", \"trivyignore\", \"code scanning\", \"scan finding\", \"vulnerability\", \"image scan\", or a red Trivy check on a pull request. NOT for choosing what CI scans or for routine dependency bumps with no finding behind them."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "postgres-hacking",
+  "repo": "postgres-ai/postgresai",
+  "path": "plugins/postgres-skills/skills/postgres-hacking/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/postgres-ai/postgresai",
+  "dir_name": "postgres-hacking-postgres-ai-postgresai-2",
+  "downloaded_at": "2026-12-17T05:54:01.651859Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, security=2",
+    "score": 2,
+    "runner_up": "security",
+    "runner_up_score": 2,
+    "signals": [
+      "build",
+      "debug"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "postgres-ai",
+  "source_url": "https://github.com/postgres-ai/postgresai/blob/main/plugins/postgres-skills/skills/postgres-hacking/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/postgres-ai/postgresai/blob/main/plugins/postgres-skills/skills/postgres-hacking/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Build PostgreSQL from source with Meson or autotools and assertions (or ASan/UBSan), write and run regress/isolation/TAP tests and injection points, create minimal bug reproducers, hunt core bugs on master and stable branches, format committer-ready patches with pgindent for cfbot and CommitFest, and follow pgsql-hackers mailing-list etiquette. Use when asked to \"review this PostgreSQL patch\", check \"which stable PostgreSQL branches are affected\", \"draft a pgsql-hackers reply\", debug a PostgreSQL assertion failure, or prepare a core patch."
+}

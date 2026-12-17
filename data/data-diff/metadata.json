@@ -1,0 +1,38 @@
+{
+  "name": "data-diff",
+  "repo": "manjunani/mstack",
+  "path": "packs/data/skills/data-diff/SKILL.md",
+  "github_branch": "main",
+  "category": "data",
+  "source": "github.com/manjunani/mstack",
+  "dir_name": "data-diff",
+  "downloaded_at": "2026-12-17T04:58:47.353110Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "data",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for data: data, database, pipeline",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "data",
+      "database",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "manjunani",
+  "source_url": "https://github.com/manjunani/mstack/blob/main/packs/data/skills/data-diff/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/manjunani/mstack/blob/main/packs/data/skills/data-diff/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Compares two versions of a dataset by key and reports rows added, removed and changed, which columns changed and how often, with before and after values; reordered rows and columns are not counted as changes, and the totals are checked to add up. Use when asking \"what changed between yesterday's export and today's\", after a pipeline or cleaning run, or to prove a refactor left the output the same. Not for a first look at one file (use data-profile) or for code diffs (use git)."
+}

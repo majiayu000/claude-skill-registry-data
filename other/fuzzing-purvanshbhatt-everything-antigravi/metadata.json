@@ -1,0 +1,39 @@
+{
+  "name": "fuzzing",
+  "repo": "purvanshbhatt/everything-antigravity",
+  "path": "skills/fuzzing/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/purvanshbhatt/everything-antigravity",
+  "dir_name": "fuzzing-purvanshbhatt-everything-antigravi",
+  "downloaded_at": "2026-12-17T05:57:39.030226Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=4, security=4",
+    "score": 4,
+    "runner_up": "security",
+    "runner_up_score": 4,
+    "signals": [
+      "code",
+      "build",
+      "software",
+      "compile"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "purvanshbhatt",
+  "source_url": "https://github.com/purvanshbhatt/everything-antigravity/blob/main/skills/fuzzing/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/purvanshbhatt/everything-antigravity/blob/main/skills/fuzzing/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Sets up coverage-guided fuzzing for code the user owns or is authorized to test: harnesses for libFuzzer, AFL++, cargo-fuzz, Atheris and Jazzer, seed corpus and dictionaries, sanitizers, crash triage and CI integration. Use when adding a fuzz target for a parser or decoder, when a fuzzer stops finding coverage, when triaging fuzzer crashes, or when wiring fuzzing into continuous integration."
+}

@@ -1,0 +1,38 @@
+{
+  "name": "three-verify",
+  "repo": "manjunani/mstack",
+  "path": "packs/3d/skills/three-verify/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/manjunani/mstack",
+  "dir_name": "three-verify",
+  "downloaded_at": "2026-12-17T04:58:48.126753Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: dev, code, software",
+    "score": 3,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "dev",
+      "code",
+      "software"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "manjunani",
+  "source_url": "https://github.com/manjunani/mstack/blob/main/packs/3d/skills/three-verify/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/manjunani/mstack/blob/main/packs/3d/skills/three-verify/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Proves a three.js or React Three Fiber scene renders and reports fps or frame time, draw calls, triangles and a memory leak test when scenes are switched. Use when the canvas is black, after bumping three to a new version, or asked \"does the scene work\", \"how many fps\", \"how heavy is it\" or whether old APIs like outputEncoding still work. Checks code against the installed three version and screenshots per camera pose. Not for one model file (use gltf-gate) or a WebXR session (use webxr-verify)."
+}

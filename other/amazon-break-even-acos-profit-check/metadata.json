@@ -1,0 +1,37 @@
+{
+  "name": "amazon-break-even-acos-profit-check",
+  "repo": "nospicyplease/amazon-ppc-advanced-skills",
+  "path": "amazon-break-even-acos-profit-check/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/nospicyplease/amazon-ppc-advanced-skills",
+  "dir_name": "amazon-break-even-acos-profit-check",
+  "downloaded_at": "2026-12-17T05:31:10.803072Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: forensics=2, marketing=2",
+    "score": 2,
+    "runner_up": "marketing",
+    "runner_up_score": 2,
+    "signals": [
+      "evidence",
+      "triage"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "nospicyplease",
+  "source_url": "https://github.com/nospicyplease/amazon-ppc-advanced-skills/blob/main/amazon-break-even-acos-profit-check/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/nospicyplease/amazon-ppc-advanced-skills/blob/main/amazon-break-even-acos-profit-check/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Work out break-even ACoS and true profit after ads per SKU for an Amazon seller, from the settlement report (Flat File V2 or a payments export), ad spend per SKU, and the seller's unit costs (COGS, inbound shipping). Separates Amazon fees, refunds, promotions, and taxes from product sales, computes contribution before ads, break-even ACoS, TACoS, and profit after ads, then says which SKUs make money, which lose money because of ads, and which lose money before ads. Use when an operator asks what their break-even ACoS is, whether their target ACoS is profitable, which products lose money on ads, or what they actually earn after ad spend. Produces planning rows only (keep, review_target_acos, route_bid_check, fix_unit_economics, launch_hold, investigate, NEEDS_DATA) and never changes an account; bid and budget changes go to the bid, budget, and waste skills with the computed break-even."
+}

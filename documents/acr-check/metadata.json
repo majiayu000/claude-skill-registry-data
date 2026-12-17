@@ -1,0 +1,38 @@
+{
+  "name": "acr-check",
+  "repo": "manjunani/mstack",
+  "path": "packs/public/skills/acr-check/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/manjunani/mstack",
+  "dir_name": "acr-check",
+  "downloaded_at": "2026-12-17T04:58:51.849149Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: pdf, word, docx",
+    "score": 3,
+    "runner_up": "security",
+    "runner_up_score": 2,
+    "signals": [
+      "pdf",
+      "word",
+      "docx"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "manjunani",
+  "source_url": "https://github.com/manjunani/mstack/blob/main/packs/public/skills/acr-check/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/manjunani/mstack/blob/main/packs/public/skills/acr-check/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Checks that an Accessibility Conformance Report (VPAT, .md or .csv) lists each WCAG 2.1 or 2.2 criterion for its level once, with an allowed status and a remark where not Supports. Use when someone asks \"is our VPAT complete\", \"check this ACR before it goes to procurement\", or which success criteria are missing or listed twice. Not for testing the site itself (use a11y-audit), plain-language reading level (use reading-level) or records retention (use retention-check)."
+}

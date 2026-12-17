@@ -1,0 +1,40 @@
+{
+  "name": "differential-review",
+  "repo": "ratnesh-maurya/cursor-claude-personas",
+  "path": ".claude/skills/differential-review/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/ratnesh-maurya/cursor-claude-personas",
+  "dir_name": "differential-review-ratnesh-maurya-cursor-claude-person",
+  "downloaded_at": "2026-12-17T06:03:48.426557Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for security: security, auth, crypto, vulnerability, audit",
+    "score": 5,
+    "runner_up": "development",
+    "runner_up_score": 3,
+    "signals": [
+      "security",
+      "auth",
+      "crypto",
+      "vulnerability",
+      "audit"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "ratnesh-maurya",
+  "source_url": "https://github.com/ratnesh-maurya/cursor-claude-personas/blob/main/.claude/skills/differential-review/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/ratnesh-maurya/cursor-claude-personas/blob/main/.claude/skills/differential-review/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Performs security-focused differential review of code changes (PRs, commits, diffs). Adapts analysis depth to codebase size, uses git history for context, calculates blast radius, checks test coverage, and generates comprehensive markdown reports. Automatically..."
+}

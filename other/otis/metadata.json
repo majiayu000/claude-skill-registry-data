@@ -1,0 +1,37 @@
+{
+  "name": "otis",
+  "repo": "runotis/agent-skills",
+  "path": "skills/otis/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/runotis/agent-skills",
+  "dir_name": "otis",
+  "downloaded_at": "2026-12-17T06:15:32.530455Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: data=2, integration=2",
+    "score": 2,
+    "runner_up": "integration",
+    "runner_up_score": 2,
+    "signals": [
+      "data",
+      "analytics"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "runotis",
+  "source_url": "https://github.com/runotis/agent-skills/blob/main/skills/otis/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/runotis/agent-skills/blob/main/skills/otis/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Consult Otis \u2014 this project's product-intelligence agent \u2014 about product usage, user behavior, metrics/analytics, surfaced insights, or saved knowledge. Otis holds the telemetry-derived insights, analytics, knowledge base, and project memory this coding agent doesn't; it returns a distilled answer plus a link to the Otis app. For the Otis benchmark use otis-benchmark, to compare versions of the agent or change its model otis-bakeoff, for errors waiting for triage otis-triage, for judges, their labels and failure-mode rates otis-judge, for the request map otis-requests, and for whether a shipped change held otis-rollout. To get started with Otis, see whether setup is done or what's next, use otis-status. Triggers on: \"ask Otis\", \"what are users doing\", \"why are users...\", \"what does the data say\", \"biggest problem this week\", \"what do we know about...\", /otis"
+}

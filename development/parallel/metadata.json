@@ -1,0 +1,38 @@
+{
+  "name": "parallel",
+  "repo": "manjunani/mstack",
+  "path": "packs/dev/skills/parallel/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/manjunani/mstack",
+  "dir_name": "parallel",
+  "downloaded_at": "2026-12-17T04:58:40.073004Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: dev, code, build",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "dev",
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "manjunani",
+  "source_url": "https://github.com/manjunani/mstack/blob/main/packs/dev/skills/parallel/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/manjunani/mstack/blob/main/packs/dev/skills/parallel/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Runs independent tasks at the same time with separate agents, one git worktree each, then merges the results in order and runs the suite on the merged tree; refuses when two tasks' files overlap. Use when the user says \"run these tasks in parallel\", \"with separate agents\", \"fan them out\", \"at the same time\" or \"in worktrees\" for tasks that do not depend on each other. Not for tasks that share files or build on each other (use build), for turning a request into tasks (use plan) or for parallel code such as thread pools."
+}

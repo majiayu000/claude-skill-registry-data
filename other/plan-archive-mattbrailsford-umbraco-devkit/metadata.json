@@ -1,0 +1,36 @@
+{
+  "name": "plan-archive",
+  "repo": "mattbrailsford/umbraco-devkit",
+  "path": "plugins/umbraco-devkit/skills/plan-archive/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/mattbrailsford/umbraco-devkit",
+  "dir_name": "plan-archive-mattbrailsford-umbraco-devkit",
+  "downloaded_at": "2026-12-17T05:03:40.987599Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "top category bash scored 1, below minimum score 2",
+    "score": 1,
+    "runner_up": "context-management",
+    "runner_up_score": 1,
+    "signals": [
+      "bash"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "mattbrailsford",
+  "source_url": "https://github.com/mattbrailsford/umbraco-devkit/blob/main/plugins/umbraco-devkit/skills/plan-archive/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/mattbrailsford/umbraco-devkit/blob/main/plugins/umbraco-devkit/skills/plan-archive/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Archives a plan with no open PR to carry the move: a plan folder, change file or upgrade file that was dropped or replaced, or that shipped but was never archived (its PR merged and `pr-ready` wasn't run). A merged PR gives a `Shipped` status line with no question; otherwise it asks why it ended. Saves any lasting decision and archives it on a short-lived branch with a PR (or locally when it was never committed). A dropped plan's source issue stays open unless you say otherwise; a shipped plan's can be closed as completed. Use when you drop, abandon or replace a plan, or to archive one whose PR already merged. For a plan with an open PR, use `pr-ready`."
+}

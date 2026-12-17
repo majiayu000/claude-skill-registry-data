@@ -1,0 +1,38 @@
+{
+  "name": "r-review",
+  "repo": "rbe/dashboard",
+  "path": ".claude/skills/r-review/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/rbe/dashboard",
+  "dir_name": "r-review",
+  "downloaded_at": "2026-12-17T06:04:14.957961Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, planning=2",
+    "score": 2,
+    "runner_up": "planning",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "rbe",
+  "source_url": "https://github.com/rbe/dashboard/blob/master/.claude/skills/r-review/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/rbe/dashboard/blob/master/.claude/skills/r-review/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Checks a change after implementation and before it ships. Runs the gates and each check row in docs/skill-index.toon, checks the change against the accepted ADRs, and writes findings through r-record, then pushes the branch and opens the pull request. Use after r-develop and before r-release.",
+  "content_fingerprint": "b6ece22e6b3945c7700c85479fb1abd3d7bfc05a327a1ae71edf3f12bb858d6b"
+}

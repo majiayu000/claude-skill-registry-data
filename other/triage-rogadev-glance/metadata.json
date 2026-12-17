@@ -1,0 +1,37 @@
+{
+  "name": "triage",
+  "repo": "rogadev/glance",
+  "path": ".claude/skills/triage/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/rogadev/glance",
+  "dir_name": "triage-rogadev-glance",
+  "downloaded_at": "2026-12-17T06:12:07.702715Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, forensics=2",
+    "score": 2,
+    "runner_up": "forensics",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "rogadev",
+  "source_url": "https://github.com/rogadev/glance/blob/main/.claude/skills/triage/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/rogadev/glance/blob/main/.claude/skills/triage/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Audits every open issue on a repo's GitHub board against today's code, history, and direction rather than its labels or milestones, finding what is already done, obsolete after a pivot, duplicated, covered by closed work, or in need of a rewrite or split, and each issue's real priority. Then proposes milestones, a build order that `/orc next N` follows, and a backlog track for catch-up days; asks the owner every call only they can make; and applies what they approve, running `/issues` for rewrites and new issues. Use whenever the user says \"/triage\", \"triage the board\", \"audit our issues\", \"clean up the backlog\", \"groom the backlog\", \"what should we build next\", \"prioritize the issues\", \"which issues are already done\", \"set up milestones\", or \"give me a build order\". For one issue or one idea, use `/issues` instead."
+}

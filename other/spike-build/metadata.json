@@ -1,0 +1,37 @@
+{
+  "name": "spike-build",
+  "repo": "mattbrailsford/umbraco-devkit",
+  "path": "plugins/umbraco-devkit/skills/spike-build/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/mattbrailsford/umbraco-devkit",
+  "dir_name": "spike-build",
+  "downloaded_at": "2026-12-17T05:03:40.800021Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, documents=2",
+    "score": 2,
+    "runner_up": "documents",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "mattbrailsford",
+  "source_url": "https://github.com/mattbrailsford/umbraco-devkit/blob/main/plugins/umbraco-devkit/skills/spike-build/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/mattbrailsford/umbraco-devkit/blob/main/plugins/umbraco-devkit/skills/spike-build/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Starts and ends the code side of a team spike. Start: a `spike/<slug>` branch and worktree, one empty commit, and a draft PR with the Spikes label and a `Part of` line for its idea, before any spike code. End: an `## Outcome` in the PR body. Use when asked to start, begin, open, end or finish a spike, or to \"spike\" a question that only throwaway code can answer. Not for checking a design assumption, which is `feature-design`'s probe. Not for tracking a spike's stage or deciding what happens to it after."
+}

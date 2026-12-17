@@ -1,0 +1,37 @@
+{
+  "name": "ha-beta-check",
+  "repo": "rhizomatics/hq",
+  "path": ".claude/skills/ha-beta-check/SKILL.md",
+  "github_branch": "main",
+  "category": "workflow",
+  "source": "github.com/rhizomatics/hq",
+  "dir_name": "ha-beta-check",
+  "downloaded_at": "2026-12-17T06:09:23.046024Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "workflow",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for workflow: workflow, process",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "workflow",
+      "process"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "rhizomatics",
+  "source_url": "https://github.com/rhizomatics/hq/blob/main/.claude/skills/ha-beta-check/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/rhizomatics/hq/blob/main/.claude/skills/ha-beta-check/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Daily check of the Home Assistant components' ha-beta issues (tests failing on the newest Home Assistant, beta included) \u2014 once one has had more than two red runs, fixes it in a PR or raises it with the maintainer."
+}

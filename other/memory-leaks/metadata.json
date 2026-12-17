@@ -1,0 +1,37 @@
+{
+  "name": "memory-leaks",
+  "repo": "purvanshbhatt/everything-antigravity",
+  "path": "skills/memory-leaks/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/purvanshbhatt/everything-antigravity",
+  "dir_name": "memory-leaks",
+  "downloaded_at": "2026-12-17T05:57:53.139779Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: performance=2, productivity=2",
+    "score": 2,
+    "runner_up": "productivity",
+    "runner_up_score": 2,
+    "signals": [
+      "performance",
+      "latency"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "purvanshbhatt",
+  "source_url": "https://github.com/purvanshbhatt/everything-antigravity/blob/main/skills/memory-leaks/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/purvanshbhatt/everything-antigravity/blob/main/skills/memory-leaks/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Finds and fixes memory leaks: telling leaks from caches and fragmentation, three-snapshot heap diffs, retainer paths and dominator trees, with tools per runtime (DevTools heap snapshots for Node.js and browsers, tracemalloc and memray for Python, pprof and goleak for Go, jcmd and Eclipse MAT for the JVM, dotnet-gcdump, ASan and Valgrind). Use when memory grows until OOM, pods restart with OOMKilled, or RSS climbs over days."
+}

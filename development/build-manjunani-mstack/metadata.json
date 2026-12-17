@@ -1,0 +1,39 @@
+{
+  "name": "build",
+  "repo": "manjunani/mstack",
+  "path": "packs/dev/skills/build/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/manjunani/mstack",
+  "dir_name": "build-manjunani-mstack",
+  "downloaded_at": "2026-12-17T04:58:38.408667Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for development: dev, code, build, debug",
+    "score": 4,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "dev",
+      "code",
+      "build",
+      "debug"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "manjunani",
+  "source_url": "https://github.com/manjunani/mstack/blob/main/packs/dev/skills/build/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/manjunani/mstack/blob/main/packs/dev/skills/build/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Carries out a plan task by task, each task of a longer plan in a fresh agent so the main session stays small, and keeps a ledger in which a task is logged complete only when its own test command passes and no file outside its list changed. Use when a plan or a clear multi-step request is ready and the user says implement it, build it, start on task 1 or continue the plan. Not for writing the plan (use plan), finding why something fails (use debug) or a one-line edit that needs no ledger."
+}

@@ -1,0 +1,36 @@
+{
+  "name": "malloy-define-workflow",
+  "repo": "malloydata/publisher",
+  "path": "skills/malloy-define-workflow/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/malloydata/publisher",
+  "dir_name": "malloy-define-workflow",
+  "downloaded_at": "2026-12-17T04:57:47.997435Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "top category agent scored 1, below minimum score 2",
+    "score": 1,
+    "runner_up": "ai-ml",
+    "runner_up_score": 1,
+    "signals": [
+      "agent"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "malloydata",
+  "source_url": "https://github.com/malloydata/publisher/blob/main/skills/malloy-define-workflow/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/malloydata/publisher/blob/main/skills/malloy-define-workflow/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Define a package's skill sets (named folders of skills, including `default`, the package's own skills) and workflows (a named job with instructions that lists skill sets), declared in a package's publisher.json. Use when the user asks to create, add, change, fix or migrate a workflow or skill set in a package, to give a package its own skills, or to turn an old package agent into workflows. Not for running a workflow that already exists (that is malloy-run-workflow), and not for a one-off question, which you just answer."
+}

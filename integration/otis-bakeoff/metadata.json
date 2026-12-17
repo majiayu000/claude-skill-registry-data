@@ -1,0 +1,37 @@
+{
+  "name": "otis-bakeoff",
+  "repo": "runotis/agent-skills",
+  "path": "skills/otis-bakeoff/SKILL.md",
+  "github_branch": "main",
+  "category": "integration",
+  "source": "github.com/runotis/agent-skills",
+  "dir_name": "otis-bakeoff",
+  "downloaded_at": "2026-12-17T06:15:33.788040Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "integration",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for integration: integration, connector",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "integration",
+      "connector"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "runotis",
+  "source_url": "https://github.com/runotis/agent-skills/blob/main/skills/otis-bakeoff/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/runotis/agent-skills/blob/main/skills/otis-bakeoff/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Run a bake-off on the Otis benchmark: compare two to four versions of the agent, such as the current model and a new release, on the same cases for quality and cost. Declare the arms, read the harness parameters an arm sets, open the pull request that runs it, and explain its estimate and its report. Also open a pull request that swaps the agent's model. Take requests to label the blind draw or record the pick, and say Otis cannot serve these yet. Putting the benchmark in CI and explaining a pull request's benchmark comment are otis-benchmark's; whether a shipped change held is otis-rollout's. Triggers on: \"run a bake-off\", \"compare two models on the Otis benchmark\", \"the bake-off report\", \"record the pick\", \"label the blind draw for the bake-off\", \"swap the agent's model\", \"change the model to the new release\", /otis-bakeoff"
+}

@@ -1,0 +1,37 @@
+{
+  "name": "orc-review",
+  "repo": "rogadev/glance",
+  "path": ".claude/skills/orc-review/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/rogadev/glance",
+  "dir_name": "orc-review",
+  "downloaded_at": "2026-12-17T06:12:08.584836Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: dev, code",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "dev",
+      "code"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "rogadev",
+  "source_url": "https://github.com/rogadev/glance/blob/main/.claude/skills/orc-review/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/rogadev/glance/blob/main/.claude/skills/orc-review/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Read-only deep review of a branch, range, pull request, or uncommitted work, sized to the change. Runs only the reviewer lanes whose surface the change touches, verifies the findings, and returns a plain-language report with a verdict. Reads the repo's project profile (risk map, architecture, known non-issues) from .claude/skills/deep-review/SKILL.md; `/orc-review init` drafts it and `/orc-review update` brings the project's pack and profile up to date. Use when the user says \"/orc-review\", \"review my branch\", \"review dev before the PR\", \"is this ready to merge\", \"set up deep review for this project\", or \"update deep review\"."
+}

@@ -1,0 +1,38 @@
+{
+  "name": "dev",
+  "repo": "rulkens/roman-explorer",
+  "path": ".claude/skills/dev/skill.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/rulkens/roman-explorer",
+  "dir_name": "dev-rulkens-roman-explorer",
+  "downloaded_at": "2026-12-17T06:15:08.553844Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "shell"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "rulkens",
+  "source_url": "https://github.com/rulkens/roman-explorer/blob/main/.claude/skills/dev/skill.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/rulkens/roman-explorer/blob/main/.claude/skills/dev/skill.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Start or stop the roman-explorer Vite dev server in the current worktree. Use when the user types `/dev` or `/dev-stop`, or asks to \"start the dev server\", \"spin up dev\", \"kill the dev server\", or similar. Backgrounds `npm run dev` and reports the URL; reuses the running server if one exists in this session.",
+  "content_fingerprint": "d8775f2597a44996e0d37c6d10ec322b44634685af49c2d93af8d7d1b37c55bb"
+}

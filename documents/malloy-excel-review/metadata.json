@@ -1,0 +1,38 @@
+{
+  "name": "malloy-excel-review",
+  "repo": "malloydata/publisher",
+  "path": "skills/malloy-excel-review/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/malloydata/publisher",
+  "dir_name": "malloy-excel-review",
+  "downloaded_at": "2026-12-17T04:57:46.005177Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: docs, excel, xlsx",
+    "score": 3,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "docs",
+      "excel",
+      "xlsx"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "malloydata",
+  "source_url": "https://github.com/malloydata/publisher/blob/main/skills/malloy-excel-review/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/malloydata/publisher/blob/main/skills/malloy-excel-review/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Move an Excel workbook (.xlsx or .xlsm) onto Malloy - recover the model hiding in its cells, translate its formulas and pivots, and prove the numbers match against the values the file already stores. Use when a workbook is present, when a user wants to migrate or switch off a spreadsheet, and whenever a specific formula has to become Malloy - SUMIFS, COUNTIF, SUMPRODUCT, VLOOKUP, XLOOKUP, INDEX/MATCH, pivot tables, assumption cells, roll-forwards, circular references, Monte Carlo, or a Power Pivot model. Carries worked recipes, each labelled executed or semantics-cited in place, and states what each port costs. Works with or without a database connection."
+}

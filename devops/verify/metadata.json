@@ -1,0 +1,39 @@
+{
+  "name": "verify",
+  "repo": "matty/terraform-registry",
+  "path": ".claude/skills/verify/SKILL.md",
+  "github_branch": "master",
+  "category": "devops",
+  "source": "github.com/matty/terraform-registry",
+  "dir_name": "verify",
+  "downloaded_at": "2026-12-17T05:04:43.612838Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "devops",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for devops: ci, cd, docker",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "ci",
+      "cd",
+      "docker"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "matty",
+  "source_url": "https://github.com/matty/terraform-registry/blob/master/.claude/skills/verify/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/matty/terraform-registry/blob/master/.claude/skills/verify/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Verify a change in terraform-registry before pushing or opening a PR - picks targeted .NET, frontend and supply-chain checks from what the diff touches. Use before claiming work is done.",
+  "content_fingerprint": "cc06f13b475de75d48f18a8fab623de01bea6184a335589c228244b7f5da7691"
+}

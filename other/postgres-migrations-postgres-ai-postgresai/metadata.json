@@ -1,0 +1,37 @@
+{
+  "name": "postgres-migrations",
+  "repo": "postgres-ai/postgresai",
+  "path": "plugins/pgai/skills/postgres-migrations/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/postgres-ai/postgresai",
+  "dir_name": "postgres-migrations-postgres-ai-postgresai",
+  "downloaded_at": "2026-12-17T05:54:00.853032Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: forensics=2, quality=2",
+    "score": 2,
+    "runner_up": "quality",
+    "runner_up_score": 2,
+    "signals": [
+      "incident",
+      "triage"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "postgres-ai",
+  "source_url": "https://github.com/postgres-ai/postgresai/blob/main/plugins/pgai/skills/postgres-migrations/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/postgres-ai/postgresai/blob/main/plugins/pgai/skills/postgres-migrations/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Plan, write, review, and troubleshoot zero-downtime schema changes, ORM migrations (Rails, Prisma, Alembic, Flyway), and major upgrades on existing production PostgreSQL tables across PG 17, 18, and 19. Use for constraints, foreign keys, concurrent indexes, DETACH PARTITION CONCURRENTLY, column drops or renames, int4-to-int8 PK swaps, type changes, batched backfills, lock timeout retries, blocking DDL triage, ADD COLUMN ANALYZE traps, and pg_upgrade or physical-to-logical upgrades. Use postgres-schema-design for new schema modeling and postgres-testing to prove locks or plans on a clone."
+}

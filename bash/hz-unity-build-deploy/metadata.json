@@ -1,0 +1,38 @@
+{
+  "name": "hz-unity-build-deploy",
+  "repo": "meta-quest/agentic-tools",
+  "path": "skills/hz-unity-build-deploy/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/meta-quest/agentic-tools",
+  "dir_name": "hz-unity-build-deploy",
+  "downloaded_at": "2026-12-17T05:08:11.866585Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, script, cli",
+    "score": 3,
+    "runner_up": "platform",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "meta-quest",
+  "source_url": "https://github.com/meta-quest/agentic-tools/blob/main/skills/hz-unity-build-deploy/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/meta-quest/agentic-tools/blob/main/skills/hz-unity-build-deploy/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Builds, installs, and launches a Unity APK on Meta VR and Horizon OS devices from Unity CLI or batchmode, outside the Editor UI, with a logcat loop. Use when batchmode fails while the Editor has the project open, or for Unity build or Editor.log errors."
+}

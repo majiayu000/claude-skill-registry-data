@@ -1,0 +1,37 @@
+{
+  "name": "bb-triage-gate",
+  "repo": "mdpsec/bug-bounty-hunting-prompts",
+  "path": "skills/bb-triage-gate/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/mdpsec/bug-bounty-hunting-prompts",
+  "dir_name": "bb-triage-gate",
+  "downloaded_at": "2026-12-17T05:06:27.305883Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: devops=2, forensics=2",
+    "score": 2,
+    "runner_up": "forensics",
+    "runner_up_score": 2,
+    "signals": [
+      "infra",
+      "infrastructure"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "mdpsec",
+  "source_url": "https://github.com/mdpsec/bug-bounty-hunting-prompts/blob/main/skills/bb-triage-gate/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/mdpsec/bug-bounty-hunting-prompts/blob/main/skills/bb-triage-gate/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Brutally honest bug bounty triage gate for one of the researcher's own finding reports, deciding PASS, REJECTED or NEEDS-EVIDENCE. Applies researcher submission floors, prerequisite and attacker-delivery proof, business-intent research, exact platform classification and severity, fresh live reproduction, and triage-replicability checks. Works as Phase 9 of the hunting pack or standalone on any draft report. Use when a researcher asks whether their bug bounty report is worth submitting, wants it checked before submission, or runs the Phase 9 gate. Not for program-side triage of inbound reports, and not for batch triage of a hunt's reports (bb-triage)."
+}

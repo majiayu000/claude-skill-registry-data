@@ -1,0 +1,37 @@
+{
+  "name": "reconcile",
+  "repo": "manjunani/mstack",
+  "path": "packs/finance/skills/reconcile/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/manjunani/mstack",
+  "dir_name": "reconcile-manjunani-mstack",
+  "downloaded_at": "2026-12-17T04:58:55.604028Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, documents=2",
+    "score": 2,
+    "runner_up": "documents",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "framework"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "manjunani",
+  "source_url": "https://github.com/manjunani/mstack/blob/main/packs/finance/skills/reconcile/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/manjunani/mstack/blob/main/packs/finance/skills/reconcile/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Reconciles a bank statement to the books line by line (reference, amount, date window, batched deposits) and explains the balance difference to zero. Use when someone asks \"reconcile the bank account\", \"why doesn't the bank match our books\", \"do a bank rec for November\", or wants outstanding cheques, deposits in transit or items on one side only listed. Not for debits equal credits or a trial balance (use ledger-balance) or any two CSV exports compared by key (use data-diff)."
+}

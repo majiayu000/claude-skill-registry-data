@@ -1,0 +1,38 @@
+{
+  "name": "yichen-wechat-local-vault",
+  "repo": "mcncarl/yichen-skills",
+  "path": "yichen-wechat-local-vault/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/mcncarl/yichen-skills",
+  "dir_name": "yichen-wechat-local-vault",
+  "downloaded_at": "2026-12-17T05:05:50.801135Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: script, cli",
+    "score": 2,
+    "runner_up": "communication",
+    "runner_up_score": 1,
+    "signals": [
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "mcncarl",
+  "source_url": "https://github.com/mcncarl/yichen-skills/blob/main/yichen-wechat-local-vault/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/mcncarl/yichen-skills/blob/main/yichen-wechat-local-vault/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "微信本地数字资产库：支持 macOS 与 Windows 的本地全量/增量解析及对齐的查询工作流，包括全库采集、认证解密、会话/未读/新增消息、联系人与群成员、聊天记录读取/全局搜索/统计/导出、收藏与朋友圈正文、漏看/待回复检查、转账多币种汇总、群聊摘要素材包及图片附件定位解码。Mac 默认微信1，微信2须明确指定。Windows 本机采集走 windows（支持 --scope chat|all 与 --mode full|incremental），离线与快照分析走 snapshot，不触发 Mac 配置或流程。依赖最新聊天时必须先刷新相应来源，不能拿旧记录代替目标。Windows 实机验证范围及功能边界见本机采集参考。",
+  "content_fingerprint": "a3437fdb6c6e377e801efca430d143705b45e5982d825a5e0f3d5d6ddf0e4fe6"
+}

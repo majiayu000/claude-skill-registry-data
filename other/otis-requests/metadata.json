@@ -1,0 +1,37 @@
+{
+  "name": "otis-requests",
+  "repo": "runotis/agent-skills",
+  "path": "skills/otis-requests/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/runotis/agent-skills",
+  "dir_name": "otis-requests",
+  "downloaded_at": "2026-12-17T06:15:33.974519Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: integration=2, product=2",
+    "score": 2,
+    "runner_up": "product",
+    "runner_up_score": 2,
+    "signals": [
+      "integration",
+      "connector"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "runotis",
+  "source_url": "https://github.com/runotis/agent-skills/blob/main/skills/otis-requests/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/runotis/agent-skills/blob/main/skills/otis-requests/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Read one agent's request map in production: what its users ask for, each request type's share, trend and outcomes, and what changed. Also show what our agent can do, each request type's severity class and who decides, and the weakest request type from the weekly readout. Take a question about a saturated request type, explore the request map around a feature, and give a progress summary to report upwards. Take a request-map what-if or a request to predict what users will ask, and say Otis cannot serve these yet. Judges are otis-judge's, triage otis-triage's, benchmark runs otis-benchmark's, suite coverage otis-review-evals' and what's next otis-status's. Triggers on: \"show the request map\", \"what changed in our request map\", \"what our agent can do\", \"severity classes\", \"rank request types\", \"who decides\", \"weakest request type\", \"a saturated request type\", \"explore the request map\", \"a request-map what-if\", \"a progress summary from the request map\", \"predict what users will ask\", /otis-requests"
+}

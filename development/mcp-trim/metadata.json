@@ -1,0 +1,37 @@
+{
+  "name": "mcp-trim",
+  "repo": "manjunani/mstack",
+  "path": "packs/lean/skills/mcp-trim/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/manjunani/mstack",
+  "dir_name": "mcp-trim",
+  "downloaded_at": "2026-12-17T04:58:43.201703Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build",
+    "score": 2,
+    "runner_up": "bash",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "manjunani",
+  "source_url": "https://github.com/manjunani/mstack/blob/main/packs/lean/skills/mcp-trim/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/manjunani/mstack/blob/main/packs/lean/skills/mcp-trim/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Lists the MCP servers Claude Code loads and counts how often each one's tools were really called in past transcripts, then prints the exact command or setting to turn off the idle ones. Use when the user asks \"which MCP servers do I actually use?\", \"can I drop some MCP tools?\" or wants fewer tools loaded in every session. Changes nothing itself. Not for testing an MCP server you are building (use mcp-check) or for sizing everything else that loads at the start (use context-audit)."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "number-trace",
+  "repo": "manjunani/mstack",
+  "path": "packs/data/skills/number-trace/SKILL.md",
+  "github_branch": "main",
+  "category": "data",
+  "source": "github.com/manjunani/mstack",
+  "dir_name": "number-trace",
+  "downloaded_at": "2026-12-17T04:58:54.809844Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "data",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for data: data, sql",
+    "score": 2,
+    "runner_up": "ai-llm",
+    "runner_up_score": 1,
+    "signals": [
+      "data",
+      "sql"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "manjunani",
+  "source_url": "https://github.com/manjunani/mstack/blob/main/packs/data/skills/number-trace/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/manjunani/mstack/blob/main/packs/data/skills/number-trace/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Ties every number in a report to the query or file aggregate that produced it, re-runs each one, and lists numbers that match, do not match, or have no source. Use when a report, memo, slide text or README quotes figures and someone asks \"where does this number come from\", \"are these numbers still right\", or before sending a report with data in it. Not for checking quotes and claims against saved web sources (use cite-check) or for checking a chart's drawing (use chart-check)."
+}

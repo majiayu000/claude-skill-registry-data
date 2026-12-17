@@ -1,0 +1,37 @@
+{
+  "name": "skill-check",
+  "repo": "manjunani/mstack",
+  "path": "packs/core/skills/skill-check/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/manjunani/mstack",
+  "dir_name": "skill-check",
+  "downloaded_at": "2026-12-17T04:58:53.482800Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: shell, script",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "shell",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "manjunani",
+  "source_url": "https://github.com/manjunani/mstack/blob/main/packs/core/skills/skill-check/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/manjunani/mstack/blob/main/packs/core/skills/skill-check/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Reads a third-party skill, plugin or skills repository before install and reports what could harm the user, such as downloads piped into a shell, credential reads, hidden text and instructions aimed at the agent. Never runs what it reads. Use when the user wants to install, add or try a skill or plugin from someone else, or asks whether one is safe. Not for reviewing the user's own code changes (use review or secure)."
+}

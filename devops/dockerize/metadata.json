@@ -1,0 +1,39 @@
+{
+  "name": "dockerize",
+  "repo": "purvanshbhatt/everything-antigravity",
+  "path": "skills/dockerize/SKILL.md",
+  "github_branch": "main",
+  "category": "devops",
+  "source": "github.com/purvanshbhatt/everything-antigravity",
+  "dir_name": "dockerize",
+  "downloaded_at": "2026-12-17T05:57:41.844741Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "devops",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for devops: ci, docker, kubernetes, deploy",
+    "score": 4,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "ci",
+      "docker",
+      "kubernetes",
+      "deploy"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "purvanshbhatt",
+  "source_url": "https://github.com/purvanshbhatt/everything-antigravity/blob/main/skills/dockerize/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/purvanshbhatt/everything-antigravity/blob/main/skills/dockerize/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Containerizes an application end to end: records its runtime contract, writes a multi-stage Dockerfile with a pinned slim or distroless base, non-root user and cache-friendly layers, adds .dockerignore, a healthcheck and a Compose file for local dependencies, then builds, scans, runs and smoke-tests the container. Use when the user asks to dockerize or containerize a project or add Docker or Compose. Invoke with /dockerize."
+}

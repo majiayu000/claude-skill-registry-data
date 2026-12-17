@@ -1,0 +1,37 @@
+{
+  "name": "release",
+  "repo": "rogadev/glance",
+  "path": ".claude/skills/release/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/rogadev/glance",
+  "dir_name": "release-rogadev-glance",
+  "downloaded_at": "2026-12-17T06:12:07.893513Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: dev, code",
+    "score": 2,
+    "runner_up": "ai-ml",
+    "runner_up_score": 1,
+    "signals": [
+      "dev",
+      "code"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "rogadev",
+  "source_url": "https://github.com/rogadev/glance/blob/main/.claude/skills/release/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/rogadev/glance/blob/main/.claude/skills/release/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Release glance from dev. Ships dev to main with the maintainer's global /ship (push, /pr, /land), confirms release.yml published the version CI's version job committed, then makes sure this machine runs that release (the plugin loaded from this repo folder, or a marketplace install). Use only when the user types /release."
+}

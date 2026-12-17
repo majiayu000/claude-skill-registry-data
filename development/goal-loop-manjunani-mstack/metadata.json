@@ -1,0 +1,39 @@
+{
+  "name": "goal-loop",
+  "repo": "manjunani/mstack",
+  "path": "packs/evolve/skills/goal-loop/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/manjunani/mstack",
+  "dir_name": "goal-loop-manjunani-mstack",
+  "downloaded_at": "2026-12-17T04:58:50.464476Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for development: dev, code, build, debug",
+    "score": 4,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "dev",
+      "code",
+      "build",
+      "debug"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "manjunani",
+  "source_url": "https://github.com/manjunani/mstack/blob/main/packs/evolve/skills/goal-loop/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/manjunani/mstack/blob/main/packs/evolve/skills/goal-loop/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Carries one goal through plan, do, check and replan rounds until fixed done-checks pass or a round or replan limit stops it, with a ledger that records every step, failure and check result. Use when the user says keep going until the tests pass, loop until it's done, don't stop till X works, or hands over a goal with a command that proves it is finished. Not for writing a plan only (use plan), carrying out an approved plan task by task (use build), proving a done claim once (use verify) or finding why a check fails (use debug)."
+}

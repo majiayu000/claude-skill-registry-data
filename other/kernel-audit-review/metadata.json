@@ -1,0 +1,38 @@
+{
+  "name": "kernel-audit-review",
+  "repo": "ponti-studios/kernel",
+  "path": "skills/kernel-audit-review/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/ponti-studios/kernel",
+  "dir_name": "kernel-audit-review",
+  "downloaded_at": "2026-12-17T05:53:03.000360Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: quality=3, security=3",
+    "score": 3,
+    "runner_up": "security",
+    "runner_up_score": 3,
+    "signals": [
+      "quality",
+      "lint",
+      "review"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "ponti-studios",
+  "source_url": "https://github.com/ponti-studios/kernel/blob/main/skills/kernel-audit-review/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/ponti-studios/kernel/blob/main/skills/kernel-audit-review/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Review finished work \u2014 a staged diff, a PR, or any completed artifact \u2014 and deliver a clear verdict: approve, approve with changes, or needs rework, with findings prioritised must-fix / should-fix / consider across correctness, completeness, quality, security, performance, and standards. Includes a pre-commit mode for your own changes: static security scan, baseline-aware test/lint comparison (a single green run is not a clean baseline), an independent fail-closed reviewer subagent, and a capped auto-fix-and-reverify loop before committing. Evaluation and recommendation only unless fixes are authorised."
+}

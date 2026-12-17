@@ -1,0 +1,37 @@
+{
+  "name": "otis-status",
+  "repo": "runotis/agent-skills",
+  "path": "skills/otis-status/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/runotis/agent-skills",
+  "dir_name": "otis-status",
+  "downloaded_at": "2026-12-17T06:15:33.043378Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: integration=2, productivity=2",
+    "score": 2,
+    "runner_up": "productivity",
+    "runner_up_score": 2,
+    "signals": [
+      "integration",
+      "connector"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "runotis",
+  "source_url": "https://github.com/runotis/agent-skills/blob/main/skills/otis-status/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/runotis/agent-skills/blob/main/skills/otis-status/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Say what's next for you: your tasks, then open work, alerts and numbers, and what is new since you last asked (graded benchmark runs, new tools and kinds of request, the weekly readout), on request, each morning or as a reminder at a set time. Also say where things stand: the project's open work, each piece with its state, its next step and who it waits on, what is in flight for one agent, and whether onboarding is done. Take questions about whether the agent is ready to release or about the launch readiness checklist, and say Otis cannot answer these yet. Give the instrumentation status; whether it is correct is otis-verify's. Triggers on: \"what's next\", \"where do things stand\", \"where does everything stand\", \"what's in flight\", \"are we done onboarding\", \"get started with Otis\", \"what does Otis need from me\", \"my Otis items\", \"what's new on Otis\", \"show my new Otis items each morning\", \"remind me of my Otis work at a set time\", \"is the agent ready to release\", \"launch readiness checklist\", /otis-status"
+}
