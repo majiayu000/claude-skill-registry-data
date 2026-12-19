@@ -1,0 +1,39 @@
+{
+  "name": "context-manager",
+  "repo": "zhaog100/openclaw-skills",
+  "path": "skills/context-manager-v2/SKILL.md",
+  "github_branch": "main",
+  "category": "context-management",
+  "source": "github.com/zhaog100/openclaw-skills",
+  "dir_name": "context-manager-v2",
+  "downloaded_at": "2026-12-19T13:19:41.186097Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "context-management",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for context-management: context, compaction, memory",
+    "score": 3,
+    "runner_up": "ai-llm",
+    "runner_up_score": 2,
+    "signals": [
+      "context",
+      "compaction",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "zhaog100",
+  "source_url": "https://github.com/zhaog100/openclaw-skills/blob/main/skills/context-manager-v2/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/zhaog100/openclaw-skills/blob/main/skills/context-manager-v2/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Auto context management with seamless session switching. Monitors usage, triggers at 70% threshold (proactive check every 10 tool calls), automatically creates new session with loaded memory. Zero user intervention required. Trigger on \"context\", \"memory\", \"session management\", \"context limit\", \"memory transfer\".",
+  "content_fingerprint": "beaa5691f8ba7045f7acf8f06bccd2daf0340019e6d005eb745dc5c5143a14e5"
+}
