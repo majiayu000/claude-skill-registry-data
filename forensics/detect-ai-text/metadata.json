@@ -1,0 +1,39 @@
+{
+  "name": "detect-ai-text",
+  "repo": "salimipuria-blip/MegaSkillClaude",
+  "path": "library/github-skills/detect-ai-text/SKILL.md",
+  "github_branch": "main",
+  "category": "forensics",
+  "source": "github.com/salimipuria-blip/MegaSkillClaude",
+  "dir_name": "detect-ai-text",
+  "downloaded_at": "2026-12-19T10:22:51.583790Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "forensics",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for forensics: forensic, forensics, triage",
+    "score": 3,
+    "runner_up": "ai-ml",
+    "runner_up_score": 2,
+    "signals": [
+      "forensic",
+      "forensics",
+      "triage"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:list"
+    }
+  },
+  "author": "salimipuria-blip",
+  "source_url": "https://github.com/salimipuria-blip/MegaSkillClaude/blob/main/library/github-skills/detect-ai-text/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/salimipuria-blip/MegaSkillClaude/blob/main/library/github-skills/detect-ai-text/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Estimate whether a document's prose was written by AI, with the linguistic tells and honest abstention on non-prose. Use when the user asks whether an essay, report, CV, submission, or article was AI-generated \u2014 for triage, not proof."
+}

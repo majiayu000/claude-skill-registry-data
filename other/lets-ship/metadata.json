@@ -1,0 +1,37 @@
+{
+  "name": "lets-ship",
+  "repo": "seropaski/lets-build",
+  "path": "skills/lets-ship/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/seropaski/lets-build",
+  "dir_name": "lets-ship",
+  "downloaded_at": "2026-12-19T10:38:10.923717Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, documents=2",
+    "score": 2,
+    "runner_up": "documents",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "refactor"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "seropaski",
+  "source_url": "https://github.com/seropaski/lets-build/blob/main/skills/lets-ship/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/seropaski/lets-build/blob/main/skills/lets-ship/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Commit the current changes and open a merge request, with a conventional message, a secrets check, a push, and an MR via GitLab push options or a PR via gh, chosen from the origin remote. Closes the task's plan once the MR exists. Use to finish a task or checkpoint work; say \"commit only\" to skip the push and the MR."
+}

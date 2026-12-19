@@ -1,0 +1,39 @@
+{
+  "name": "quantized-export",
+  "repo": "salimipuria-blip/MegaSkillClaude",
+  "path": "library/github-skills/quantized-export/SKILL.md",
+  "github_branch": "main",
+  "category": "local-ai-infrastructure",
+  "source": "github.com/salimipuria-blip/MegaSkillClaude",
+  "dir_name": "quantized-export-salimipuria-blip-megaskillclaude",
+  "downloaded_at": "2026-12-19T10:25:03.537347Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "local-ai-infrastructure",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for local-ai-infrastructure: llama-cpp, gguf, vllm",
+    "score": 3,
+    "runner_up": "context-management",
+    "runner_up_score": 2,
+    "signals": [
+      "llama-cpp",
+      "gguf",
+      "vllm"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "salimipuria-blip",
+  "source_url": "https://github.com/salimipuria-blip/MegaSkillClaude/blob/main/library/github-skills/quantized-export/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/salimipuria-blip/MegaSkillClaude/blob/main/library/github-skills/quantized-export/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Export a promoted fine-tuned model in the right deployment format — merged safetensors, LoRA-only, GGUF with imatrix, or FP8. Use after a checkpoint passes promotion, when choosing a quantization format for a target device, or when an exported model fails its smoke test.",
+  "content_fingerprint": "d73a41eb11197fd2805c6ddaed377e5acdaefcc2740938a1afbaccfec73e64e5"
+}

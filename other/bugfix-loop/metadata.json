@@ -1,0 +1,37 @@
+{
+  "name": "bugfix-loop",
+  "repo": "shurutech/goated-skills-pack",
+  "path": "skills/bugfix-loop/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/shurutech/goated-skills-pack",
+  "dir_name": "bugfix-loop",
+  "downloaded_at": "2026-12-19T10:43:43.322531Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: data=2, design=2",
+    "score": 2,
+    "runner_up": "design",
+    "runner_up_score": 2,
+    "signals": [
+      "data",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "shurutech",
+  "source_url": "https://github.com/shurutech/goated-skills-pack/blob/main/skills/bugfix-loop/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/shurutech/goated-skills-pack/blob/main/skills/bugfix-loop/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Work tracker-assigned bugs one at a time, end to end - pull issues assigned to the user (Linear, Jira, GitHub Issues), rank them, branch per issue off a fresh default branch, fix, verify by actually exercising the fix (browser click-through for UI, real authenticated request for an API), open a PR, move the issue to In Review, then repeat. Covers frontend, backend and issues that span both repos, spun-off bugs found while verifying, and \"is ticket X done?\" checks. Use for \"find my issues and fix them\", \"pick up the next issue\", \"what's left\", \"continue with the next ticket\", \"is ENG-123 done?\"."
+}

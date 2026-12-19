@@ -1,0 +1,40 @@
+{
+  "name": "verify-agent-action",
+  "repo": "salimipuria-blip/MegaSkillClaude",
+  "path": "library/github-skills/verify-agent-action/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/salimipuria-blip/MegaSkillClaude",
+  "dir_name": "verify-agent-action",
+  "downloaded_at": "2026-12-19T10:26:05.390049Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for security: security, auth, crypto, audit",
+    "score": 4,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "security",
+      "auth",
+      "crypto",
+      "audit"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "salimipuria-blip",
+  "source_url": "https://github.com/salimipuria-blip/MegaSkillClaude/blob/main/library/github-skills/verify-agent-action/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/salimipuria-blip/MegaSkillClaude/blob/main/library/github-skills/verify-agent-action/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Review a proposed AI-agent action or human-approval packet before execution. Use when an agent wants to run a consequential tool, command, deployment, message, purchase, credential operation, or data mutation; when checking whether approval still matches the exact action; or when auditing action evidence for forged results, parameter swaps, replay, correlated reviewers, missing evidence, expiry, or stale monitoring. Produce an evidence-based review only—never execute or authorize the action.",
+  "content_fingerprint": "1c01d72b4ab00085d7a5f66785afe9639dce68566a211838e2537ebfa9d37b0a"
+}

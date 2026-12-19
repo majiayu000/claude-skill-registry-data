@@ -1,0 +1,38 @@
+{
+  "name": "ghidra",
+  "repo": "xaccefy/artex-oc",
+  "path": "skills/ghidra/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/xaccefy/artex-oc",
+  "dir_name": "ghidra-xaccefy-artex-oc",
+  "downloaded_at": "2026-12-19T11:45:25.753574Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=3, productivity=3",
+    "score": 3,
+    "runner_up": "productivity",
+    "runner_up_score": 3,
+    "signals": [
+      "code",
+      "compile",
+      "debug"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "xaccefy",
+  "source_url": "https://github.com/xaccefy/artex-oc/blob/main/skills/ghidra/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/xaccefy/artex-oc/blob/main/skills/ghidra/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Static reverse engineering of native binaries through a self-hosted Ghidra sidecar: decompile functions, rank attack surface, extract strings and imports. Invoke when a task has a compiled artifact (ELF, PE, Mach-O, .so/.dll inside an APK or JAR) and needs to know what it does, which functions parse untrusted input, or where secrets and endpoints are embedded."
+}

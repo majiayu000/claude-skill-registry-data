@@ -1,0 +1,37 @@
+{
+  "name": "hack-email-header-injection",
+  "repo": "xaccefy/artex-oc",
+  "path": "skills/hack-email-header-injection/SKILL.md",
+  "github_branch": "main",
+  "category": "ai-ml",
+  "source": "github.com/xaccefy/artex-oc",
+  "dir_name": "hack-email-header-injection",
+  "downloaded_at": "2026-12-19T11:45:31.671561Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "ai-ml",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for ai-ml: ai, model",
+    "score": 2,
+    "runner_up": "ai-llm",
+    "runner_up_score": 1,
+    "signals": [
+      "ai",
+      "model"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "xaccefy",
+  "source_url": "https://github.com/xaccefy/artex-oc/blob/main/skills/hack-email-header-injection/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/xaccefy/artex-oc/blob/main/skills/hack-email-header-injection/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Email header injection and spoofing playbook. Use when testing contact forms, email APIs, password reset flows, or any feature that constructs SMTP messages with user-controlled fields. Covers CRLF injection in headers, SPF/DKIM/DMARC bypass, and phishing amplification."
+}

@@ -1,0 +1,38 @@
+{
+  "name": "audit-verification",
+  "repo": "sublimecoder/aios",
+  "path": "skills/audit-verification/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/sublimecoder/aios",
+  "dir_name": "audit-verification",
+  "downloaded_at": "2026-12-19T10:58:35.887575Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: security, auth, audit",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "security",
+      "auth",
+      "audit"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "sublimecoder",
+  "source_url": "https://github.com/sublimecoder/aios/blob/main/skills/audit-verification/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/sublimecoder/aios/blob/main/skills/audit-verification/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "When an automated audit tool or multi-agent pipeline produces findings, verify each one against the actual code state before reporting or remediating. Use whenever audits drive a remediation task \u2014 they have non-trivial false-positive rates."
+}

@@ -1,0 +1,39 @@
+{
+  "name": "presubmit",
+  "repo": "scdenney/open-science-skills",
+  "path": "archive/claude/presubmit/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/scdenney/open-science-skills",
+  "dir_name": "presubmit-scdenney-open-science-skills",
+  "downloaded_at": "2026-12-19T10:33:11.254215Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, shell, cli",
+    "score": 3,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "shell",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "scdenney",
+  "source_url": "https://github.com/scdenney/open-science-skills/blob/main/archive/claude/presubmit/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/scdenney/open-science-skills/blob/main/archive/claude/presubmit/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Launches and configures the standalone presubmit CLI, an API-driven adversarial peer-review pipeline with more than 30 stages, including Red Team finders, Blue Team defence, proportionality, verification cascade, reference check, legal pass, and copyedit, producing one consolidated report on disk. Verifies installation and API key, chooses the output location and smoke, standard, or custom mode, launches the run, and reports the result path. Use when the user asks to run presubmit, wants a deep unattended pre-submission audit, or needs a math or replication-code audit. Everyday self-audits go to paper-review-lite, and external refereeing to journal-review.",
+  "content_fingerprint": "d797bd817740de19986e0fb32983b358b9c6f782b677894c2e88a55d4b51d6aa"
+}

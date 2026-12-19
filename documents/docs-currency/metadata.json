@@ -1,0 +1,38 @@
+{
+  "name": "docs-currency",
+  "repo": "showmethebots/chuck",
+  "path": ".claude/skills/docs-currency/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/showmethebots/chuck",
+  "dir_name": "docs-currency",
+  "downloaded_at": "2026-12-19T10:43:07.630154Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: doc, docs, documentation",
+    "score": 3,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "doc",
+      "docs",
+      "documentation"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "showmethebots",
+  "source_url": "https://github.com/showmethebots/chuck/blob/main/.claude/skills/docs-currency/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/showmethebots/chuck/blob/main/.claude/skills/docs-currency/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Find the documentation a change invalidated and reconcile it in the same change: the rules source, the project profile, vendored skills, and every doc that restates a canonical file. Use when asked to \"check the docs are current\", \"is anything stale\", \"docs currency\", \"what docs does this change invalidate\", or \"update the docs for this change\", when a fact like a renamed variable or a changed default just moved, or when another skill invokes docs-currency."
+}

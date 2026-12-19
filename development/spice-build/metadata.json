@@ -1,0 +1,39 @@
+{
+  "name": "spice-build",
+  "repo": "spicelang/spice",
+  "path": ".claude/skills/spice-build/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/spicelang/spice",
+  "dir_name": "spice-build",
+  "downloaded_at": "2026-12-19T10:54:10.407938Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for development: dev, build, compile, debug",
+    "score": 4,
+    "runner_up": "performance",
+    "runner_up_score": 2,
+    "signals": [
+      "dev",
+      "build",
+      "compile",
+      "debug"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "spicelang",
+  "source_url": "https://github.com/spicelang/spice/blob/main/.claude/skills/spice-build/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/spicelang/spice/blob/main/.claude/skills/spice-build/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Build the Spice compiler (`spice`) from its Spice sources in `src/` with the stage0 compiler. Use when the user wants to compile/rebuild the compiler, produce a release/debug build, bootstrap the compiler to a fixed point, or set up the environment before running or testing."
+}

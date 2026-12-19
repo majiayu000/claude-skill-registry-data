@@ -1,0 +1,37 @@
+{
+  "name": "skills-adopt",
+  "repo": "showmethebots/chuck",
+  "path": ".claude/skills/skills-adopt/SKILL.md",
+  "github_branch": "main",
+  "category": "quality",
+  "source": "github.com/showmethebots/chuck",
+  "dir_name": "skills-adopt",
+  "downloaded_at": "2026-12-19T10:43:07.370628Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "quality",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for quality: review, validate",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "review",
+      "validate"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "showmethebots",
+  "source_url": "https://github.com/showmethebots/chuck/blob/main/.claude/skills/skills-adopt/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/showmethebots/chuck/blob/main/.claude/skills/skills-adopt/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Vendor these shared skills into a repo that does not have them yet, and maintain the vendoring afterwards: survey the repo, write the project profile from what is already true of it, verify the pinned ref ships what its docs describe, run the sync, and record every place the ref landed. Use when asked to \"adopt the skills\", \"set up agent-skills in this repo\", \"vendor the skills\", \"add a skill\", or \"bump the skills ref\"."
+}

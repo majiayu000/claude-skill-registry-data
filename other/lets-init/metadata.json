@@ -1,0 +1,38 @@
+{
+  "name": "lets-init",
+  "repo": "seropaski/lets-build",
+  "path": "skills/lets-init/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/seropaski/lets-build",
+  "dir_name": "lets-init",
+  "downloaded_at": "2026-12-19T10:38:10.673574Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: design=3, development=3",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 3,
+    "signals": [
+      "design",
+      "ui",
+      "component"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "seropaski",
+  "source_url": "https://github.com/seropaski/lets-build/blob/main/skills/lets-init/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/seropaski/lets-build/blob/main/skills/lets-init/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Set up a repository for the spec-driven workflow. Analyzes the project (stack, structure, domain vocabulary), interviews the human about product goals, users, domain areas, and open gaps, then writes AGENTS.md, the README, and the docs tree (glossary, design, ADR, RFC, conventions, plans) from both. The tree's root is docs, or the folder named with --docs-dir when docs is taken; AGENTS.md records it. Run once per project, and again after major stack changes."
+}

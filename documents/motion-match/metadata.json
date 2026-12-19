@@ -1,0 +1,37 @@
+{
+  "name": "motion-match",
+  "repo": "wrg32786/aigent-talking-head",
+  "path": "skills/motion-match/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/wrg32786/aigent-talking-head",
+  "dir_name": "motion-match",
+  "downloaded_at": "2026-12-19T11:43:24.853778Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: docs, word",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 1,
+    "signals": [
+      "docs",
+      "word"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "wrg32786",
+  "source_url": "https://github.com/wrg32786/aigent-talking-head/blob/main/skills/motion-match/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/wrg32786/aigent-talking-head/blob/main/skills/motion-match/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Prove that a render moves the way its reference reel moves, frame by frame, and keep going until it does. Use after a Recreate draft or render, when the person says match it exactly, make it move like the reference, the timing is off, or asks is it the same. It measures when each piece of text comes in and goes out against the reference (within 0.08 s), shows reference, render and difference side by side, and says which pieces are off and by how much. It judges the text, not the face or the room."
+}

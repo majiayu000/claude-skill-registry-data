@@ -1,0 +1,37 @@
+{
+  "name": "image-watermark",
+  "repo": "scarletkc/agents",
+  "path": "skills/image-watermark/SKILL.md",
+  "github_branch": "main",
+  "category": "marketing",
+  "source": "github.com/scarletkc/agents",
+  "dir_name": "image-watermark",
+  "downloaded_at": "2026-12-19T10:33:03.908251Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "marketing",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for marketing: content, brand",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "content",
+      "brand"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "scarletkc",
+  "source_url": "https://github.com/scarletkc/agents/blob/main/skills/image-watermark/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/scarletkc/agents/blob/main/skills/image-watermark/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Add a text or logo watermark, such as an X (Twitter) @handle or a signature, to images at a preset position without lowering image quality. Use when the user asks to watermark, sign, or brand photos or screenshots (\u52a0\u6c34\u5370\u3001\u6253\u6c34\u5370\u3001\u7ed9\u56fe\u7247\u6253\u4e0a\u8d26\u53f7\u6216\u7b7e\u540d), including batches and reusable watermark styles. The bundled Python script keeps size, format and metadata, writes PNG and WebP losslessly, re-encodes JPEG with its original quantization tables, and reports how much changed outside the watermark. Not for blurring or pixelating regions."
+}

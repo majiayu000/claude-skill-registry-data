@@ -1,0 +1,37 @@
+{
+  "name": "profile-refresh",
+  "repo": "showmethebots/chuck",
+  "path": ".claude/skills/profile-refresh/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/showmethebots/chuck",
+  "dir_name": "profile-refresh",
+  "downloaded_at": "2026-12-19T10:43:08.191665Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, quality=2",
+    "score": 2,
+    "runner_up": "quality",
+    "runner_up_score": 2,
+    "signals": [
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "showmethebots",
+  "source_url": "https://github.com/showmethebots/chuck/blob/main/.claude/skills/profile-refresh/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/showmethebots/chuck/blob/main/.claude/skills/profile-refresh/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Re-derive an existing project profile against the current state of the repo and report or fix each drift, section by section. Use when asked to \"refresh the profile\", \"is the project profile still accurate\", \"the profile is stale\", \"re-derive the profile\", or \"check the profile against the repo\", and after a large refactor, migration, or rewrite merges \u2014 that is what invalidates a profile wholesale."
+}

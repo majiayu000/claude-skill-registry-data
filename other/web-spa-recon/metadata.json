@@ -1,0 +1,37 @@
+{
+  "name": "web-spa-recon",
+  "repo": "xaccefy/artex-oc",
+  "path": "skills/web-spa-recon/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/xaccefy/artex-oc",
+  "dir_name": "web-spa-recon",
+  "downloaded_at": "2026-12-19T11:45:26.910948Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: api=2, design=2",
+    "score": 2,
+    "runner_up": "design",
+    "runner_up_score": 2,
+    "signals": [
+      "api",
+      "endpoint"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "xaccefy",
+  "source_url": "https://github.com/xaccefy/artex-oc/blob/main/skills/web-spa-recon/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/xaccefy/artex-oc/blob/main/skills/web-spa-recon/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "SPA front-end recon \u2014 extract the real API attack surface from a Vue/React single-page app. Recognise SPA fallback, pull JS chunks to extract endpoint definitions/baseURL/staging addresses, separate AUTH from unauthenticated endpoints, and mine the auth endpoint surface (login/SSO/OAuth). Use when the target is a modern front-end/back-end split site."
+}

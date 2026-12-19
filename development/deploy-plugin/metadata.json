@@ -1,0 +1,38 @@
+{
+  "name": "deploy-plugin",
+  "repo": "squaredup/plugins",
+  "path": ".claude/skills/deploy-plugin/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/squaredup/plugins",
+  "dir_name": "deploy-plugin",
+  "downloaded_at": "2026-12-19T10:54:25.518371Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: dev, build, debug",
+    "score": 3,
+    "runner_up": "ai-llm",
+    "runner_up_score": 2,
+    "signals": [
+      "dev",
+      "build",
+      "debug"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "squaredup",
+  "source_url": "https://github.com/squaredup/plugins/blob/main/.claude/skills/deploy-plugin/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/squaredup/plugins/blob/main/.claude/skills/deploy-plugin/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Validates and deploys a SquaredUp plugin using the squaredup CLI. Use when validating plugin files, deploying to a SquaredUp tenant, or determining the correct version bump for a plugin change."
+}

@@ -1,0 +1,38 @@
+{
+  "name": "serve-docs",
+  "repo": "seqeralabs/nf-metro",
+  "path": ".claude/skills/serve-docs/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/seqeralabs/nf-metro",
+  "dir_name": "serve-docs",
+  "downloaded_at": "2026-12-19T10:35:47.661806Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: docs, markdown, documentation",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "docs",
+      "markdown",
+      "documentation"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "seqeralabs",
+  "source_url": "https://github.com/seqeralabs/nf-metro/blob/main/.claude/skills/serve-docs/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/seqeralabs/nf-metro/blob/main/.claude/skills/serve-docs/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Spin up the Astro / Starlight documentation site locally for live preview, optionally for a specific nf-metro branch. Use when the user wants to run, serve, preview, or develop the docs site (website/) - phrases like \"serve the docs\", \"spin up the site\", \"run the docs locally\", \"preview the website\", \"start the astro server\", \"preview the docs for branch X / this PR\", or when iterating on docs content, theme/layout overrides, or the gallery/pipelines/playground pages and wanting to see changes in a browser. Wraps scripts/serve_docs.sh, which generates the git-ignored dynamic content (gallery, pipelines, playground manifest) before starting the dev server, and with --branch checks the branch out into an isolated worktree and installs its nf_metro so the renders reflect that branch."
+}

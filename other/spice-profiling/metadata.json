@@ -1,0 +1,39 @@
+{
+  "name": "spice-profiling",
+  "repo": "spicelang/spice",
+  "path": ".claude/skills/spice-profiling/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/spicelang/spice",
+  "dir_name": "spice-profiling",
+  "downloaded_at": "2026-12-19T10:54:10.522145Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=4, performance=4",
+    "score": 4,
+    "runner_up": "performance",
+    "runner_up_score": 4,
+    "signals": [
+      "code",
+      "build",
+      "compile",
+      "debug"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "spicelang",
+  "source_url": "https://github.com/spicelang/spice/blob/main/.claude/skills/spice-profiling/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/spicelang/spice/blob/main/.claude/skills/spice-profiling/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Profile and benchmark the Spice compiler (the `spice` program, itself written in Spice) and the native binaries it emits from `.spice` files \u2014 using the built-in per-stage timers and external tools (perf, valgrind/callgrind, flamegraph, hyperfine). Covers the preferred build/compile settings for representative profiling of each layer. Use when the user wants to find where compile time or runtime is spent, benchmark a change, or chase a performance regression."
+}

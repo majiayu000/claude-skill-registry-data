@@ -1,0 +1,38 @@
+{
+  "name": "finetuning-method-selection",
+  "repo": "salimipuria-blip/MegaSkillClaude",
+  "path": "library/github-skills/finetuning-method-selection/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/salimipuria-blip/MegaSkillClaude",
+  "dir_name": "finetuning-method-selection",
+  "downloaded_at": "2026-12-19T10:23:12.630590Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-llm=2, ai-ml=2",
+    "score": 2,
+    "runner_up": "ai-ml",
+    "runner_up_score": 2,
+    "signals": [
+      "prompt",
+      "prompting"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "salimipuria-blip",
+  "source_url": "https://github.com/salimipuria-blip/MegaSkillClaude/blob/main/library/github-skills/finetuning-method-selection/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/salimipuria-blip/MegaSkillClaude/blob/main/library/github-skills/finetuning-method-selection/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Decide whether to fine-tune at all, and route to the right method (SFT, DPO/ORPO/KTO, GRPO/RLVR, continued pretraining) and base model. Use when starting any fine-tuning effort, when unsure whether RAG or prompting would suffice, or when choosing between preference-optimization and reinforcement methods.",
+  "content_fingerprint": "3a4992aea5f172c36e0ee61660989ca4349100cdcd64d8f1c85b8bf80739e2a6"
+}

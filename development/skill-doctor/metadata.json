@@ -1,0 +1,38 @@
+{
+  "name": "skill-doctor",
+  "repo": "skillnest-dev/skill-doctor",
+  "path": "skills/skill-doctor/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/skillnest-dev/skill-doctor",
+  "dir_name": "skill-doctor",
+  "downloaded_at": "2026-12-19T10:47:01.391383Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, framework, debug",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "framework",
+      "debug"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "skillnest-dev",
+  "source_url": "https://github.com/skillnest-dev/skill-doctor/blob/main/skills/skill-doctor/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/skillnest-dev/skill-doctor/blob/main/skills/skill-doctor/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Diagnoses why Claude Code skills don't load or don't trigger, fixes them, and improves a skill by benchmarking it against similar published skills. Use when the user says a skill isn't working, isn't loading, isn't triggering or is being ignored, asks to check, lint, audit, validate, debug, improve or benchmark their skills or a SKILL.md, wants to know if a skill is safe to publish, or has just written or installed a skill. Scans personal, project and plugin skills for silent failures such as a misnamed SKILL.md, broken YAML frontmatter, typo'd keys, missing trigger phrases and overlapping skills, then rewrites weak descriptions."
+}

@@ -1,0 +1,38 @@
+{
+  "name": "ara-research-manager",
+  "repo": "salimipuria-blip/MegaSkillClaude",
+  "path": "library/github-skills/ara-research-manager/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/salimipuria-blip/MegaSkillClaude",
+  "dir_name": "ara-research-manager",
+  "downloaded_at": "2026-12-19T10:21:43.066465Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: auth, audit",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "auth",
+      "audit"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:list"
+    }
+  },
+  "author": "salimipuria-blip",
+  "source_url": "https://github.com/salimipuria-blip/MegaSkillClaude/blob/main/library/github-skills/ara-research-manager/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/salimipuria-blip/MegaSkillClaude/blob/main/library/github-skills/ara-research-manager/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Records research provenance as a post-task epilogue, scanning conversation history at the end of a coding or research session to extract decisions, experiments, dead ends, claims, heuristics, and pivots, and writing them into the ara/ directory with user-vs-AI provenance tags. Use as a session epilogue \u2014 never during execution \u2014 to maintain a faithful, auditable trace of how a research project actually evolved."
+}

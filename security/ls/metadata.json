@@ -1,0 +1,37 @@
+{
+  "name": "ls",
+  "repo": "shivamchopra7/claude-skill-directory",
+  "path": "skills/system/ls/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/shivamchopra7/claude-skill-directory",
+  "dir_name": "ls",
+  "downloaded_at": "2026-12-19T10:42:38.875371Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: auth, audit",
+    "score": 2,
+    "runner_up": "bash",
+    "runner_up_score": 1,
+    "signals": [
+      "auth",
+      "audit"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "shivamchopra7",
+  "source_url": "https://github.com/shivamchopra7/claude-skill-directory/blob/main/skills/system/ls/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/shivamchopra7/claude-skill-directory/blob/main/skills/system/ls/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Deterministic directory state inspection. Converts natural language intent into an explicit, auditable plan and executes bounded enumeration/stat/ranking with optional git status mapping."
+}

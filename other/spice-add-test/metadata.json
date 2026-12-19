@@ -1,0 +1,38 @@
+{
+  "name": "spice-add-test",
+  "repo": "spicelang/spice",
+  "path": ".claude/skills/spice-add-test/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/spicelang/spice",
+  "dir_name": "spice-add-test",
+  "downloaded_at": "2026-12-19T10:54:11.373785Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=3, workflow=3",
+    "score": 3,
+    "runner_up": "workflow",
+    "runner_up_score": 3,
+    "signals": [
+      "code",
+      "compile",
+      "debug"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "spicelang",
+  "source_url": "https://github.com/spicelang/spice/blob/main/.claude/skills/spice-add-test/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/spicelang/spice/blob/main/.claude/skills/spice-add-test/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Add a reference/integration test case under test/test-files for the Spice compiler. Covers the directory layout (flat vs grouped suites), the exact reference filenames the runner compares against, control/skip marker files, platform-specific variants, and the --update-refs workflow to generate expected output. Use when adding or modifying compiler test cases."
+}

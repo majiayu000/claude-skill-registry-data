@@ -1,0 +1,38 @@
+{
+  "name": "rails-structural-analysis",
+  "repo": "shubhamtaywade82/agentic-rails-pack",
+  "path": "skills/rails-structural-analysis/SKILL.md",
+  "github_branch": "main",
+  "category": "quality",
+  "source": "github.com/shubhamtaywade82/agentic-rails-pack",
+  "dir_name": "rails-structural-analysis",
+  "downloaded_at": "2026-12-19T10:43:33.985552Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "quality",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for quality: quality, lint, review",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "quality",
+      "lint",
+      "review"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "shubhamtaywade82",
+  "source_url": "https://github.com/shubhamtaywade82/agentic-rails-pack/blob/main/skills/rails-structural-analysis/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/shubhamtaywade82/agentic-rails-pack/blob/main/skills/rails-structural-analysis/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Detect structural code problems that line-based linters miss \u2014 Flay for AST duplication (the copy-paste tripwire), Reek for OO design smells (Feature Envy, Long Parameter List, Data Clump), Flog for ABC complexity pain, unified through RubyCritic with branch-delta CI gating. Use when detecting duplicated code blocks, object-oriented smells, unreadable method complexity, or setting up structural analysis in a Rails project's CI."
+}

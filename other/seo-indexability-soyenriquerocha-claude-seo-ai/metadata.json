@@ -1,0 +1,37 @@
+{
+  "name": "seo-indexability",
+  "repo": "soyenriquerocha/claude-seo-ai",
+  "path": "skills/seo-indexability/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/soyenriquerocha/claude-seo-ai",
+  "dir_name": "seo-indexability-soyenriquerocha-claude-seo-ai",
+  "downloaded_at": "2026-12-19T10:53:27.098563Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-ml=2, bash=2",
+    "score": 2,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "ai",
+      "model"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "soyenriquerocha",
+  "source_url": "https://github.com/soyenriquerocha/claude-seo-ai/blob/main/skills/seo-indexability/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/soyenriquerocha/claude-seo-ai/blob/main/skills/seo-indexability/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Audit a page's indexability and site health \u2014 canonical presence/validity (self vs cross-domain vs chain, canonical to redirect/404, and the genuinely lethal canonical+noindex pair where the canonical points elsewhere), robots meta and X-Robots-Tag noindex/nofollow, duplicate clusters, pagination signals, plus redirect chains/loops, 4xx/5xx and soft-404 internal links, mixed content, HTTP-to-HTTPS enforcement, user-agent content divergence (cloaking), orphan pages and click-depth \u2014 and generate self-referential canonical / noindex-removal fixes. Module M2 (covers M3 site health). Feeds the Search SEO score."
+}

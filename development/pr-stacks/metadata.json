@@ -1,0 +1,37 @@
+{
+  "name": "pr-stacks",
+  "repo": "showmethebots/chuck",
+  "path": ".claude/skills/pr-stacks/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/showmethebots/chuck",
+  "dir_name": "pr-stacks",
+  "downloaded_at": "2026-12-19T10:43:06.656577Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "showmethebots",
+  "source_url": "https://github.com/showmethebots/chuck/blob/main/.claude/skills/pr-stacks/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/showmethebots/chuck/blob/main/.claude/skills/pr-stacks/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Ship several related pieces of work as a GitHub native stack of pull requests (each PR based on the one below it, reviewed as its own layer, merged together from the top) instead of parallel PRs that conflict, and keep that stack mergeable without force pushes or needless lost approvals. Use when one change builds on another that is not merged yet, when two planned PRs would edit the same code, when splitting a large change into reviewable layers, or when asked to \"stack the PRs\", \"make these a stack\", \"stacked PRs\", \"this depends on my other PR\", \"put this on top of that PR\", or \"why do my PRs keep conflicting\"."
+}

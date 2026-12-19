@@ -1,0 +1,37 @@
+{
+  "name": "hound",
+  "repo": "yandy-r/ystack",
+  "path": ".agents-plugin/skills/hound/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/yandy-r/ystack",
+  "dir_name": "hound-yandy-r-ystack",
+  "downloaded_at": "2026-12-19T11:50:57.436525Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, productivity=2",
+    "score": 2,
+    "runner_up": "productivity",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "refactor"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "yandy-r",
+  "source_url": "https://github.com/yandy-r/ystack/blob/main/.agents-plugin/skills/hound/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/yandy-r/ystack/blob/main/.agents-plugin/skills/hound/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Hunts verified bugs in a repository and files or updates issues in Linear, Jira, GitHub, Forgejo, or GitLab. Read-only toward the code. Use when bug-hunting a project, auditing code for defects, or turning found bugs into tracker issues."
+}

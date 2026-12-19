@@ -1,0 +1,38 @@
+{
+  "name": "mss",
+  "repo": "transcendr/slopware-skills",
+  "path": "plugins/mss/skills/mss/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/transcendr/slopware-skills",
+  "dir_name": "mss",
+  "downloaded_at": "2026-12-19T11:18:28.138125Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: platform=2, product=2",
+    "score": 2,
+    "runner_up": "product",
+    "runner_up_score": 2,
+    "signals": [
+      "platform",
+      "device"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "transcendr",
+  "source_url": "https://github.com/transcendr/slopware-skills/blob/main/plugins/mss/skills/mss/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/transcendr/slopware-skills/blob/main/plugins/mss/skills/mss/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Apply the Minimum Sufficient Structure (MSS) principle through the MSS Kernel to keep architectural ownership clean across changes and compression passes. Bind scope to the facts touched or the named region, give each fact one canonical owner placed where its inputs are first all known, verify every reader observes a fresh value for the current state across transitions, and prove output unchanged (or split out any discovered defect). Use when designing or refactoring systems, unifying duplicated predicates or variants, eliminating stale carried state across modes, or running a structural compression pass. Also use when the user says MSS, Minimum Sufficient Structure, unify ownership, remove duplication, or run a compression pass.",
+  "content_fingerprint": "3b0e3ca6e00d3d248b5d6ad75fa09eeeb447cce42be43acc0da324f33e42d53a"
+}

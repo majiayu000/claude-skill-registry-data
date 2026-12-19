@@ -1,0 +1,37 @@
+{
+  "name": "lets-review",
+  "repo": "seropaski/lets-build",
+  "path": "skills/lets-review/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/seropaski/lets-build",
+  "dir_name": "lets-review",
+  "downloaded_at": "2026-12-19T10:38:11.056496Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, documents=2",
+    "score": 2,
+    "runner_up": "documents",
+    "runner_up_score": 2,
+    "signals": [
+      "dev",
+      "code"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "seropaski",
+  "source_url": "https://github.com/seropaski/lets-build/blob/main/skills/lets-review/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/seropaski/lets-build/blob/main/skills/lets-review/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Review a change before it merges. First checks it against the task's spec, plan, and ADRs, then looks for real risks in the code (security holes, wrong behavior, unsafe data changes, slow paths, logic it duplicated or left behind). Reports first and changes nothing until the human chooses what to fix. Takes an optional scope (staged, unpushed, branch, a commit, or a PR) and by default reviews the uncommitted changes."
+}

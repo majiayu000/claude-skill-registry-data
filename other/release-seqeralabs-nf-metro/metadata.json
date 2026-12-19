@@ -1,0 +1,37 @@
+{
+  "name": "release",
+  "repo": "seqeralabs/nf-metro",
+  "path": ".claude/skills/release/skill.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/seqeralabs/nf-metro",
+  "dir_name": "release-seqeralabs-nf-metro",
+  "downloaded_at": "2026-12-19T10:35:47.393310Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, devops=2",
+    "score": 2,
+    "runner_up": "devops",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "seqeralabs",
+  "source_url": "https://github.com/seqeralabs/nf-metro/blob/main/.claude/skills/release/skill.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/seqeralabs/nf-metro/blob/main/.claude/skills/release/skill.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "End-to-end release workflow for nf-metro. Checks the bioconda recipe for missing deps and bumps its build number if needed, bumps version in pyproject.toml and __init__.py, drafts a docs/releases/<version>.md page from the git log since the last tag (with illustrations where relevant), adds the releases index row and the condensed CHANGELOG.md section, then opens a PR. After merge, reminds you to create the GitHub Release. Trigger on phrases like \"cut a release\", \"release X.Y.Z\", \"prepare release\", \"bump version to X.Y.Z\"."
+}

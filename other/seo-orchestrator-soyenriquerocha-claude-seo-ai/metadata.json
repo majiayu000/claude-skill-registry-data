@@ -1,0 +1,37 @@
+{
+  "name": "seo-orchestrator",
+  "repo": "soyenriquerocha/claude-seo-ai",
+  "path": "skills/seo-orchestrator/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/soyenriquerocha/claude-seo-ai",
+  "dir_name": "seo-orchestrator-soyenriquerocha-claude-seo-ai",
+  "downloaded_at": "2026-12-19T10:53:27.200046Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-llm=2, ai-ml=2",
+    "score": 2,
+    "runner_up": "ai-ml",
+    "runner_up_score": 2,
+    "signals": [
+      "ai",
+      "prompt"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "soyenriquerocha",
+  "source_url": "https://github.com/soyenriquerocha/claude-seo-ai/blob/main/skills/seo-orchestrator/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/soyenriquerocha/claude-seo-ai/blob/main/skills/seo-orchestrator/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Orchestrates a full SEO + AI-search audit \u2014 acquires the site with the bundled scripts (crawl/snapshot), detects platform and vertical, runs the deterministic checks, dispatches the read-only specialist subagents in parallel with a dispatch envelope, merges their findings into a persisted report, and presents the two scores. Invoked by the `audit` and `geo` commands; not called directly."
+}

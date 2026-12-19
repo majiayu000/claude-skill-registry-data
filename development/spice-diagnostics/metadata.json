@@ -1,0 +1,37 @@
+{
+  "name": "spice-diagnostics",
+  "repo": "spicelang/spice",
+  "path": ".claude/skills/spice-diagnostics/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/spicelang/spice",
+  "dir_name": "spice-diagnostics",
+  "downloaded_at": "2026-12-19T10:54:10.878157Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, compile",
+    "score": 2,
+    "runner_up": "bash",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "compile"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "spicelang",
+  "source_url": "https://github.com/spicelang/spice/blob/main/.claude/skills/spice-diagnostics/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/spicelang/spice/blob/main/.claude/skills/spice-diagnostics/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Locate or add a Spice compiler diagnostic \u2014 errors (semantic, parser, lexer, compiler-internal, linker, CLI) and warnings. Covers the diagnostics catalog (diagnostics.def, generated codes.spice), the Diagnostic and DiagnosticEngine in src/diag, how to report a diagnostic from a stage, the policies for when the compilation stops, and the matching test convention (exception.out / warning.out). Use when adding a new error/warning or tracking down where a message comes from."
+}

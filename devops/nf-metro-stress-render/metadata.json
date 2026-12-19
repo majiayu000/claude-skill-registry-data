@@ -1,0 +1,37 @@
+{
+  "name": "nf-metro-stress-render",
+  "repo": "seqeralabs/nf-metro",
+  "path": ".claude/skills/nf-metro-stress-render/SKILL.md",
+  "github_branch": "main",
+  "category": "devops",
+  "source": "github.com/seqeralabs/nf-metro",
+  "dir_name": "nf-metro-stress-render",
+  "downloaded_at": "2026-12-19T10:35:49.473038Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "devops",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for devops: ci, infra",
+    "score": 2,
+    "runner_up": "data",
+    "runner_up_score": 1,
+    "signals": [
+      "ci",
+      "infra"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "seqeralabs",
+  "source_url": "https://github.com/seqeralabs/nf-metro/blob/main/.claude/skills/nf-metro-stress-render/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/seqeralabs/nf-metro/blob/main/.claude/skills/nf-metro-stress-render/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Stress-test the nf-metro layout engine by composing a brand-new, deliberately complex pipeline metro map, rendering it, and hunting for layout bugs the way a real never-seen-before pipeline would surface them. Use this whenever the user wants to fuzz / stress / probe the layout engine, find new layout bugs, check robustness against novelty, \"throw a weird pipeline at it\", generate a novel test render, or run an ad-hoc bug-hunting pass. Each run invents ONE novel topology (braiding structural axes that have not been combined before), renders it, runs the programmatic layout validator, and PRESENTS the render for you to eyeball the aesthetic bugs a validator can't see. Every candidate defect - whether the validator flagged it or you reported it by eye - is CONFIRMED against the laid-out geometry (exact coordinates, off-trunk drags, off-track gaps, inter-row gaps) and understood at the mechanism level before anything is filed; reports are never filed on eyeball alone. Confirmed bugs are FILED as GitHub issues (after dedup + your confirmation) AND wired with regression infra - a fixture in examples/topologies/, a gallery render so CI's render-diff tracks it, and a strict-xfail test that reds CI when the bug is fixed - so the defect can't silently return. Trigger on \"stress test the layout\", \"fuzz nf-metro\", \"find layout bugs\", \"try a novel/complex render\", \"probe the engine for robustness\", \"what breaks if we render something new\", \"confirm and file these layout bugs\". This is the operational answer to issues"
+}

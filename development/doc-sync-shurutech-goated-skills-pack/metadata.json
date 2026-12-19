@@ -1,0 +1,39 @@
+{
+  "name": "doc-sync",
+  "repo": "shurutech/goated-skills-pack",
+  "path": "skills/doc-sync/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/shurutech/goated-skills-pack",
+  "dir_name": "doc-sync-shurutech-goated-skills-pack",
+  "downloaded_at": "2026-12-19T10:43:43.180358Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: dev, code, build, refactor",
+    "score": 4,
+    "runner_up": "documents",
+    "runner_up_score": 3,
+    "signals": [
+      "dev",
+      "code",
+      "build",
+      "refactor"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "shurutech",
+  "source_url": "https://github.com/shurutech/goated-skills-pack/blob/main/skills/doc-sync/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/shurutech/goated-skills-pack/blob/main/skills/doc-sync/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Keep docs true after a code change. Finds every product doc, agent-context note (AGENTS.md, CLAUDE.md, docs/) and agent memory that cites the changed files, has one agent update them, has a second independent agent check the result against the code, and loops until the checker finds nothing (at most 2 rounds). Use whenever a branch changes behaviour, labels, access, routes or side effects, or moves, renames or deletes files - before review, so the docs ride in the same PR. Runs inside plan-contract (verify), the feature builders, bugfix-loop and ship-pr. Also use for \"update the docs\", \"docs are stale\", \"sync the docs\"."
+}

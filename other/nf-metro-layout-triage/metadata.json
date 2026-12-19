@@ -1,0 +1,37 @@
+{
+  "name": "nf-metro-layout-triage",
+  "repo": "seqeralabs/nf-metro",
+  "path": ".claude/skills/nf-metro-layout-triage/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/seqeralabs/nf-metro",
+  "dir_name": "nf-metro-layout-triage",
+  "downloaded_at": "2026-12-19T10:35:49.353359Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, testing=2",
+    "score": 2,
+    "runner_up": "testing",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "seqeralabs",
+  "source_url": "https://github.com/seqeralabs/nf-metro/blob/main/.claude/skills/nf-metro-layout-triage/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/seqeralabs/nf-metro/blob/main/.claude/skills/nf-metro-layout-triage/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Build a self-contained HTML triage page for failing/xfailing layout-invariant tests in nf-metro (test_label_x_anchored_to_station_marker_on_horizontal_runs, test_visual_stack_station_xs_share_column, test_row_trunk_marker_cy_consistent, test_no_kink_at_section_boundary, test_symfan_pairs_share_y, test_lines_dont_cross_non_consumer_markers, test_topological_siblings_share_y_or_symmetric, test_section_bbox_has_bottom_padding, test_off_track_inputs_above_consumer). Each row pairs the rendered fixture SVG with a red-bbox overlay on the offending element, a plain-English \"Supposed issue\" + \"What to check\" explanation, and bug / not-a-bug / ambiguous triage buttons whose state is saved in localStorage and exported as JSON. Use when the user asks to \"triage layout invariants\", \"review xfails\", \"review failing layout tests\", \"build the triage page\", or generally wants to triage the layout-invariant test suite by eye."
+}

@@ -1,0 +1,38 @@
+{
+  "name": "security-review",
+  "repo": "showmethebots/chuck",
+  "path": ".claude/skills/security-review/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/showmethebots/chuck",
+  "dir_name": "security-review-showmethebots-chuck",
+  "downloaded_at": "2026-12-19T10:43:07.903370Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: devops=3, security=3",
+    "score": 3,
+    "runner_up": "security",
+    "runner_up_score": 3,
+    "signals": [
+      "ci",
+      "infra",
+      "infrastructure"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "showmethebots",
+  "source_url": "https://github.com/showmethebots/chuck/blob/main/.claude/skills/security-review/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/showmethebots/chuck/blob/main/.claude/skills/security-review/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Security review gate. Run when a change touches the project's trust boundary \u2014 data authorization, auth and session handling, secrets, client data handling, CI and dependencies \u2014 or the infrastructure the project runs on: machine provisioning, infrastructure as code, configuration management, cloud firewalls, and what is reachable from the internet. Also run as a full sweep before any release or store submission. Use when asked to \"security review\", \"check RLS\", \"can users touch each other's data\", \"audit auth\", \"review the provisioning script\", \"audit our infrastructure as code\", \"check cloud firewall exposure\", \"is this server hardened\", \"what is exposed to the internet\", or \"pre-launch security check\"."
+}

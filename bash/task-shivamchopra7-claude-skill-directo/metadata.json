@@ -1,0 +1,38 @@
+{
+  "name": "task",
+  "repo": "shivamchopra7/claude-skill-directory",
+  "path": "skills/bash/task/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/shivamchopra7/claude-skill-directory",
+  "dir_name": "task-shivamchopra7-claude-skill-directo",
+  "downloaded_at": "2026-12-19T10:42:39.123940Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, shell, cli",
+    "score": 3,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "bash",
+      "shell",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "metadata",
+      "description": "frontmatter"
+    }
+  },
+  "author": "shivamchopra7",
+  "source_url": "https://github.com/shivamchopra7/claude-skill-directory/blob/main/skills/bash/task/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/shivamchopra7/claude-skill-directory/blob/main/skills/bash/task/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Turn a natural-language description into one or more coder-eval task YAML files \u2014 minimal prompts, weighted success criteria that check output content, validated with `coder-eval plan`. Use when the user wants to write, add, or generate an evaluation task."
+}

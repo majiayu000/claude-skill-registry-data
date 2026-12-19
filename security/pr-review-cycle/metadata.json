@@ -1,0 +1,37 @@
+{
+  "name": "pr-review-cycle",
+  "repo": "showmethebots/chuck",
+  "path": ".claude/skills/pr-review-cycle/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/showmethebots/chuck",
+  "dir_name": "pr-review-cycle",
+  "downloaded_at": "2026-12-19T10:43:08.053812Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: security, auth",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "security",
+      "auth"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "showmethebots",
+  "source_url": "https://github.com/showmethebots/chuck/blob/main/.claude/skills/pr-review-cycle/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/showmethebots/chuck/blob/main/.claude/skills/pr-review-cycle/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Drive a PR you built from \"opened\" to \"ready for the maintainer\" without the maintainer shepherding any step: every new head gets a fresh-session pr-review with security-review included, this session fixes what it finds, and the loop repeats until a review is clean and CI is green, then hands off to pr-handoff. Use right after opening a PR or pushing new commits to one, or when asked to \"run the review cycle on PR <n>\", \"get PR <n> reviewed until it's clean\", \"keep reviewing until it passes\", or \"don't bring it to me until the review passes\"."
+}

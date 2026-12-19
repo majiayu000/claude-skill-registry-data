@@ -1,0 +1,38 @@
+{
+  "name": "dependency-refresh",
+  "repo": "showmethebots/chuck",
+  "path": ".claude/skills/dependency-refresh/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/showmethebots/chuck",
+  "dir_name": "dependency-refresh",
+  "downloaded_at": "2026-12-19T10:43:08.329350Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=3, security=3",
+    "score": 3,
+    "runner_up": "security",
+    "runner_up_score": 3,
+    "signals": [
+      "dev",
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "showmethebots",
+  "source_url": "https://github.com/showmethebots/chuck/blob/main/.claude/skills/dependency-refresh/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/showmethebots/chuck/blob/main/.claude/skills/dependency-refresh/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Update and audit a project's dependencies: find every manifest and lockfile, read the ecosystem's own advisories, and decide whether a bump is safe to take. Use when asked to \"update dependencies\", \"bump dependencies\", \"check for vulnerable packages\", \"audit dependencies\", \"are our deps out of date\", or to respond to a \"dependency advisory\", and before a release whose tree has not been refreshed."
+}

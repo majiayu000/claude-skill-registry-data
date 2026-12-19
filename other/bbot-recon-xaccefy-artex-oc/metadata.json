@@ -1,0 +1,37 @@
+{
+  "name": "bbot-recon",
+  "repo": "xaccefy/artex-oc",
+  "path": "skills/bbot-recon/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/xaccefy/artex-oc",
+  "dir_name": "bbot-recon-xaccefy-artex-oc",
+  "downloaded_at": "2026-12-19T11:45:26.497084Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: api=2, security=2",
+    "score": 2,
+    "runner_up": "security",
+    "runner_up_score": 2,
+    "signals": [
+      "api",
+      "endpoint"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "xaccefy",
+  "source_url": "https://github.com/xaccefy/artex-oc/blob/main/skills/bbot-recon/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/xaccefy/artex-oc/blob/main/skills/bbot-recon/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Invoke this skill when a hunt task needs breadth-first recon on an authorized target: subdomain enumeration, subdomain-takeover surface, archived URLs, parameter mining, IP/ASN enrichment, or when one-shot tools (subfinder, httpx, nuclei) would need manual piping between steps. Runs bbot (recursive event-graph scanner, installed in the image) under hard program-policy gates: passive zero-touch mode when scanners are banned, active modules only when the program allows them."
+}

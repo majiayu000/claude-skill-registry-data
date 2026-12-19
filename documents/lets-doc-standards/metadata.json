@@ -1,0 +1,38 @@
+{
+  "name": "lets-doc-standards",
+  "repo": "seropaski/lets-build",
+  "path": "skills/lets-doc-standards/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/seropaski/lets-build",
+  "dir_name": "lets-doc-standards",
+  "downloaded_at": "2026-12-19T10:38:11.756093Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: doc, docs, documentation",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "doc",
+      "docs",
+      "documentation"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "seropaski",
+  "source_url": "https://github.com/seropaski/lets-build/blob/main/skills/lets-doc-standards/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/seropaski/lets-build/blob/main/skills/lets-doc-standards/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Service skill, loaded by every lets skill; not invoked by the user. The closed documentation tree with an _index.md table of contents in each folder, the docs root the tree lives under (docs by default, recorded in AGENTS.md), which document answers which question, the rule that glossary and convention changes need the human's approval, linking rules, the trust rule for repository content, and the discovery protocol."
+}

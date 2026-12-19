@@ -1,0 +1,37 @@
+{
+  "name": "verify-claim",
+  "repo": "shurutech/goated-skills-pack",
+  "path": "skills/verify-claim/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/shurutech/goated-skills-pack",
+  "dir_name": "verify-claim",
+  "downloaded_at": "2026-12-19T10:43:43.743079Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: documents=2, quality=2",
+    "score": 2,
+    "runner_up": "quality",
+    "runner_up_score": 2,
+    "signals": [
+      "doc",
+      "word"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "shurutech",
+  "source_url": "https://github.com/shurutech/goated-skills-pack/blob/main/skills/verify-claim/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/shurutech/goated-skills-pack/blob/main/skills/verify-claim/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when the user asks to verify, double-check, re-check, confirm, or validate something you or a subagent said earlier, or pushes back on a prior statement (\"are you sure?\", \"is that right?\", \"check that again\", \"that doesn't sound right\", \"prove it\"). Also use to review a pull request's own claims against its diff, by hand or when the `pr-claim-review` hook fires. Runs an authorship-stripped, isolated re-verification instead of re-reading your own message, which is what produces the flip-flopping."
+}

@@ -1,0 +1,38 @@
+{
+  "name": "rails-executable-architecture",
+  "repo": "shubhamtaywade82/agentic-rails-pack",
+  "path": "skills/rails-executable-architecture/SKILL.md",
+  "github_branch": "main",
+  "category": "devops",
+  "source": "github.com/shubhamtaywade82/agentic-rails-pack",
+  "dir_name": "rails-executable-architecture",
+  "downloaded_at": "2026-12-19T10:43:34.962319Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "devops",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for devops: ci, infra, infrastructure",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "ci",
+      "infra",
+      "infrastructure"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "shubhamtaywade82",
+  "source_url": "https://github.com/shubhamtaywade82/agentic-rails-pack/blob/main/skills/rails-executable-architecture/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/shubhamtaywade82/agentic-rails-pack/blob/main/skills/rails-executable-architecture/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Establish machine-verifiable architecture constraints in a Rails project using ArchSpec.rb for vertical layer boundaries (cannot_use, must_be_empty, cannot_reference_constants, can_only_use rules with archspec_todo.yml ratcheted baselines) and Packwerk for horizontal domain boundaries (packs with enforce_dependencies, public API enforcement, constant-reference checks). Use when setting up architecture specifications, layer rules, domain package boundaries, or architecture drift prevention."
+}

@@ -1,0 +1,38 @@
+{
+  "name": "nf-metro-layout-fix",
+  "repo": "seqeralabs/nf-metro",
+  "path": ".claude/skills/nf-metro-layout-fix/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/seqeralabs/nf-metro",
+  "dir_name": "nf-metro-layout-fix",
+  "downloaded_at": "2026-12-19T10:35:48.804892Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build, debug",
+    "score": 3,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build",
+      "debug"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "seqeralabs",
+  "source_url": "https://github.com/seqeralabs/nf-metro/blob/main/.claude/skills/nf-metro-layout-fix/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/seqeralabs/nf-metro/blob/main/.claude/skills/nf-metro-layout-fix/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Drive code-level fixes to nf-metro when a real pipeline render exposes a layout bug that isn't a mmd mistake, without regressing pipelines that already ship metro maps. Use when working in nf-metro's src/ (layout engine, routing, parser) to fix kinks, station overlaps, breeze-past, asymmetric fans, bypass routing, or bbox overflow on a real pipeline diagram. Covers the savepoint tag pattern, the invariant-test-first-then-fix-then-runtime-validator loop, gallery regression vetting with build_gallery and build_render_diff, converting global fixes to conditional ones so other renders aren't pushed around, and the additive-commits-only PR chain workflow. If the work starts from a filed GitHub issue, use `fix-issue` instead: it covers this same invariant-test-first and gallery-vetting loop, and adds the diagnostic gates, worker tiering, and PR discipline. Use this skill for a bad render with no issue behind it. For authoring the mmd content itself (deciding lines, stations, sections), see the `pipeline-metro-diagram` skill. For routine gallery regression testing of nf-metro, see `render-topologies`."
+}

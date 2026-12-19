@@ -1,0 +1,37 @@
+{
+  "name": "pipeline-metro-setup",
+  "repo": "seqeralabs/nf-metro",
+  "path": ".claude/skills/pipeline-metro-setup/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/seqeralabs/nf-metro",
+  "dir_name": "pipeline-metro-setup",
+  "downloaded_at": "2026-12-19T10:35:49.084768Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, documents=2",
+    "score": 2,
+    "runner_up": "documents",
+    "runner_up_score": 2,
+    "signals": [
+      "dev",
+      "code"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "seqeralabs",
+  "source_url": "https://github.com/seqeralabs/nf-metro/blob/main/.claude/skills/pipeline-metro-setup/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/seqeralabs/nf-metro/blob/main/.claude/skills/pipeline-metro-setup/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Wire an nf-metro diagram into an nf-core (or any Nextflow) pipeline repo - the mechanical pipeline-side setup, not the authoring of the .mmd itself. Use whenever the user wants to add nf-metro tooling to a pipeline (assets/metro_map.mmd, docs/dev/metro_map.md, the rendered SVG/PNG/animated assets, README image swap, CHANGELOG entry), replace an existing workflow.png/svg with a metro map, mirror the nf-core/rnaseq setup on a new pipeline, or pin nf-metro to a named branch of a fork while waiting for upstream fixes to land. Trigger on phrases like \"set up nf-metro on pipeline X\", \"wire the metro map into the repo\", \"replace workflow.png with a metro map\", \"ship the metro diagram in pipeline Y\", \"pin nf-metro to my fork branch while we wait for the fixes\", \"what assets do I need in docs/images for the metro map\"."
+}

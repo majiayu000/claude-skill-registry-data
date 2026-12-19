@@ -1,0 +1,38 @@
+{
+  "name": "spice-architecture",
+  "repo": "spicelang/spice",
+  "path": ".claude/skills/spice-architecture/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/spicelang/spice",
+  "dir_name": "spice-architecture",
+  "downloaded_at": "2026-12-19T10:54:11.011484Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build, compile",
+    "score": 3,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build",
+      "compile"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "spicelang",
+  "source_url": "https://github.com/spicelang/spice/blob/main/.claude/skills/spice-architecture/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/spicelang/spice/blob/main/.claude/skills/spice-architecture/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Orientation map of the Spice compiler codebase \u2014 the layers (base, source, diag, syntax, modules, sema, codegen, link, tools, driver), the compilation pipeline (loader \u2192 collector \u2192 preparer \u2192 body checker \u2192 SIR \u2192 code generator \u2192 optimizer \u2192 object emitter \u2192 linker), the key file for each stage and the rules for imports between layers. Use when navigating the compiler, deciding where a change belongs, or understanding how a stage feeds the next."
+}

@@ -1,0 +1,38 @@
+{
+  "name": "kb-handoff",
+  "repo": "thomascasali/memoteca",
+  "path": "adapters/codex/skills/kb-handoff/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/thomascasali/memoteca",
+  "dir_name": "kb-handoff",
+  "downloaded_at": "2026-12-19T11:11:03.353498Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: docs, markdown, documentation",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 1,
+    "signals": [
+      "docs",
+      "markdown",
+      "documentation"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "thomascasali",
+  "source_url": "https://github.com/thomascasali/memoteca/blob/main/adapters/codex/skills/kb-handoff/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/thomascasali/memoteca/blob/main/adapters/codex/skills/kb-handoff/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Record a lesson learned during the work (a decision, a trap solved, a procedure, a change of project state) as a handoff note in the project repository, to be folded into the knowledge base later. Use at the end of a job when you learned something that cannot be derived from the code, or when the user asks to note or pass a lesson to the KB."
+}

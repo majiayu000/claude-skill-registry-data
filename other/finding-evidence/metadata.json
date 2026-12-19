@@ -1,0 +1,37 @@
+{
+  "name": "finding-evidence",
+  "repo": "xaccefy/artex-oc",
+  "path": "skills/finding-evidence/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/xaccefy/artex-oc",
+  "dir_name": "finding-evidence",
+  "downloaded_at": "2026-12-19T11:45:27.823638Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: forensics=2, security=2",
+    "score": 2,
+    "runner_up": "security",
+    "runner_up_score": 2,
+    "signals": [
+      "evidence",
+      "triage"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "xaccefy",
+  "source_url": "https://github.com/xaccefy/artex-oc/blob/main/skills/finding-evidence/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/xaccefy/artex-oc/blob/main/skills/finding-evidence/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Invoke when recording, reporting, or verifying a vulnerability finding in ARTEX, or when proving a goal. Require verbatim evidence bound to real captured HTTP traffic: use record_fact for exploration, report_finding only for confirmed vulns, bind_finding_traffic + update_finding_report with exact evidence quotes, prove_goal with verified provenance; keep third-party intel separate; never fabricate traffic ids, quotes, or reproducible proof; honor evidence_version."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "code-review",
+  "repo": "showmethebots/chuck",
+  "path": ".claude/skills/code-review/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/showmethebots/chuck",
+  "dir_name": "code-review-showmethebots-chuck",
+  "downloaded_at": "2026-12-19T10:43:07.086960Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "showmethebots",
+  "source_url": "https://github.com/showmethebots/chuck/blob/main/.claude/skills/code-review/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/showmethebots/chuck/blob/main/.claude/skills/code-review/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Review a change for bugs and project-rule violations, filtering low-confidence findings before reporting. Works on the local branch diff (the default, used by pr-preflight before a PR exists, and by pr-review in a worktree of an open PR's head) or on an open PR given its number. Use when asked to \"code review\", \"review this change\", \"review PR <n>\", or when another skill invokes code-review."
+}

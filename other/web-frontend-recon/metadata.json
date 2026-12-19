@@ -1,0 +1,37 @@
+{
+  "name": "web-frontend-recon",
+  "repo": "xaccefy/artex-oc",
+  "path": "skills/web-frontend-recon/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/xaccefy/artex-oc",
+  "dir_name": "web-frontend-recon",
+  "downloaded_at": "2026-12-19T11:45:28.608676Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: api=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "api",
+      "endpoint"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "xaccefy",
+  "source_url": "https://github.com/xaccefy/artex-oc/blob/main/skills/web-frontend-recon/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/xaccefy/artex-oc/blob/main/skills/web-frontend-recon/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Front-end JS recon and API-surface extraction \u2014 SPA fallback detection, webpack chunk endpoint extraction, uniform auth signature recognition, OAuth/SSO config leak recon, outsourced staging environment discovery. Load when the target is a Vue/React SPA or you need to mine API endpoints/hidden config from JS."
+}

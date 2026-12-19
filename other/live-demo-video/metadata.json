@@ -1,0 +1,38 @@
+{
+  "name": "live-demo-video",
+  "repo": "seqeralabs/nf-metro",
+  "path": ".claude/skills/live-demo-video/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/seqeralabs/nf-metro",
+  "dir_name": "live-demo-video",
+  "downloaded_at": "2026-12-19T10:35:48.322973Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=3, testing=3",
+    "score": 3,
+    "runner_up": "testing",
+    "runner_up_score": 3,
+    "signals": [
+      "bash",
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "seqeralabs",
+  "source_url": "https://github.com/seqeralabs/nf-metro/blob/main/.claude/skills/live-demo-video/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/seqeralabs/nf-metro/blob/main/.claude/skills/live-demo-video/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Re-record the embedded live-progress demo clip (website/public/assets/live_demo.mp4, shown near the top of docs/live.mdx). Use when the video looks stale (old overlay style, old theme, a layout/label fix it doesn't reflect yet), or when asked to \"update the live demo video\", \"re-record the demo gif/video\", \"refresh the live progress clip\", or similar. Covers the micromamba env with Nextflow + an editable nf-metro install, the two-process (server + pipeline) Playwright recording setup, the SSE/networkidle and light-dark/colorScheme gotchas, and converting the recorded webm to the committed mp4 without needing system ffmpeg."
+}

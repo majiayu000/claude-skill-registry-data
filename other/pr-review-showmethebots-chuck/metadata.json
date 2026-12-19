@@ -1,0 +1,37 @@
+{
+  "name": "pr-review",
+  "repo": "showmethebots/chuck",
+  "path": ".claude/skills/pr-review/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/showmethebots/chuck",
+  "dir_name": "pr-review-showmethebots-chuck",
+  "downloaded_at": "2026-12-19T10:43:06.508352Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, security=2",
+    "score": 2,
+    "runner_up": "security",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "showmethebots",
+  "source_url": "https://github.com/showmethebots/chuck/blob/main/.claude/skills/pr-review/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/showmethebots/chuck/blob/main/.claude/skills/pr-review/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Run the whole pre-push review set against a PR that is already open, and post the result as one consolidated comment that review-sweep can triage: code review, the project's review focus and secrets policy, security review for the trust boundary, action versions for CI files, and docs currency. Use when asked to \"pr-review <n>\", \"run the full review on PR <n>\", \"run every review on PR <n>\", \"run the preflight review on an open PR\", or to review a PR that was opened without preflight, by someone else, or by a bot."
+}
