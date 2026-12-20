@@ -1,0 +1,37 @@
+{
+  "name": "security",
+  "repo": "ilang-ai/autocode",
+  "path": "plugin/skills/security/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/ilang-ai/autocode",
+  "dir_name": "security-ilang-ai-autocode",
+  "downloaded_at": "2026-12-20T04:15:57.155870Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: documents=2, security=2",
+    "score": 2,
+    "runner_up": "security",
+    "runner_up_score": 2,
+    "signals": [
+      "word",
+      "markdown"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "ilang-ai",
+  "source_url": "https://github.com/ilang-ai/autocode/blob/main/plugin/skills/security/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/ilang-ai/autocode/blob/main/plugin/skills/security/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Auto-apply security basics and block deploys that would leak secrets. Never ask the user about security choices \u2014 just do it, and run a real secret scan before going live."
+}

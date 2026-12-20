@@ -1,0 +1,38 @@
+{
+  "name": "repo-health",
+  "repo": "dgtldept/claude-marketing",
+  "path": "skills/repo-health/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/dgtldept/claude-marketing",
+  "dir_name": "repo-health-dgtldept-claude-marketing",
+  "downloaded_at": "2026-12-20T04:12:41.668292Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=3, security=3",
+    "score": 3,
+    "runner_up": "security",
+    "runner_up_score": 3,
+    "signals": [
+      "bash",
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "dgtldept",
+  "source_url": "https://github.com/dgtldept/claude-marketing/blob/main/skills/repo-health/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/dgtldept/claude-marketing/blob/main/skills/repo-health/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "One-command GitHub repository health audit. Checks for missing standard files, GitHub configuration, branch protection, documentation quality, and code hygiene. Produces a scored health report with prioritized fix recommendations."
+}

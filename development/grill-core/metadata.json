@@ -1,0 +1,37 @@
+{
+  "name": "grill-core",
+  "repo": "gosuda/The-Dalcom-Skills",
+  "path": "plugins/dstack-core/skills/grill-core/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/gosuda/The-Dalcom-Skills",
+  "dir_name": "grill-core",
+  "downloaded_at": "2026-12-20T04:15:02.915881Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, compile",
+    "score": 2,
+    "runner_up": "ai-llm",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "compile"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "gosuda",
+  "source_url": "https://github.com/gosuda/The-Dalcom-Skills/blob/main/plugins/dstack-core/skills/grill-core/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/gosuda/The-Dalcom-Skills/blob/main/plugins/dstack-core/skills/grill-core/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when a plain-language request names an existing contract that is observably broken (a named failing test or verifier, a crash, a traceback, a compiler error) and asks for it to be fixed, diagnosing an unknown failure, traceback, or recurring fault class, fixing a known local bug or failing verifier, implementing an already-adjudicated local repair including a pasted FIX: block, executing root-cause repairs routed from resolve or resolve-pr-comments, adjudicating a single PR/MR, one member of an explicitly named native GitHub PR Stack, or local feedback batch, or auto-fetching open or merged PRs and MRs to resolve in parallel (merged via follow-up PRs). Not for an explicit autoshot invocation for the fix, full delivery of a named failure or a bounded change to the required behavior (use autoshot), repeated review loops (use review-fix-loop), CI-only failures (use ci-fix), merge conflicts (use resolve-merge-conflicts), or greenfield features."
+}

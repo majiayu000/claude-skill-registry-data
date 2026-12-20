@@ -1,0 +1,38 @@
+{
+  "name": "how",
+  "repo": "gosuda/The-Dalcom-Skills",
+  "path": "plugins/dstack-research/skills/how/SKILL.md",
+  "github_branch": "main",
+  "category": "performance",
+  "source": "github.com/gosuda/The-Dalcom-Skills",
+  "dir_name": "how",
+  "downloaded_at": "2026-12-20T04:14:57.829323Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "performance",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for performance: performance, latency, benchmark",
+    "score": 3,
+    "runner_up": "forensics",
+    "runner_up_score": 2,
+    "signals": [
+      "performance",
+      "latency",
+      "benchmark"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "gosuda",
+  "source_url": "https://github.com/gosuda/The-Dalcom-Skills/blob/main/plugins/dstack-research/skills/how/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/gosuda/The-Dalcom-Skills/blob/main/plugins/dstack-research/skills/how/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when the user asks \"how does X work\" and wants an architecture walkthrough of the code path or subsystem, including its gotchas, or asks why code, a design choice, a data-backed threshold, or a regression works a certain way and wants cited decisions and tradeoffs from commits, pull requests, issues, and design records. Don't use for tasks that require source or remote-system changes."
+}
