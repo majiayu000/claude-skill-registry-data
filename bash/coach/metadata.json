@@ -1,0 +1,38 @@
+{
+  "name": "coach",
+  "repo": "GenvidTechnologies/claude-code-plugin-gvt-fleet",
+  "path": "plugin/skills/coach/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/GenvidTechnologies/claude-code-plugin-gvt-fleet",
+  "dir_name": "coach",
+  "downloaded_at": "2026-12-20T09:45:41.937013Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, script, cli",
+    "score": 3,
+    "runner_up": "ai-llm",
+    "runner_up_score": 1,
+    "signals": [
+      "bash",
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "GenvidTechnologies",
+  "source_url": "https://github.com/GenvidTechnologies/claude-code-plugin-gvt-fleet/blob/main/plugin/skills/coach/SKILL.md",
+  "license": "MIT-0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/GenvidTechnologies/claude-code-plugin-gvt-fleet/blob/main/plugin/skills/coach/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Runs the coach's overview of a gvt-fleet workspace (workers that need you, wrap-up candidates, Now issues, untriaged issues per repository, Next counts), keeps a watch on the running workers so that a worker that starts to wait reaches the coach as an event, offers a triage pass over the repositories the coach picks, lists or sets an issue's class when the coach asks, dispatches one issue the coach names (after it checks the issue's links to the running workers' issues and to the other issues named for dispatch, and the coach settles one worker or a versioned ownership list for a linked group; with the coordinator's prompt for one integration branch per worker, a poll of each side pull request, a retro before the finish turn and a finish turn, when the coach gives no prompt), tells a worker that its side pull request merged, and sends it its finish turn, when the user says so, reads a worker's last messages and the release status of the base clones, starts a task worker with no issue in a repository the coach names, starts a triage task or a release task in a repository the coach names, merges a pull request the user names, merges a worker's final pull request and wraps the worker on the user's word, and wraps up a finished worker or task, then reports the branches and worktree the worker left and offers to file its follow-ups and to pull the main checkout. Use only in a gvt-fleet workspace, when the coach types /gvt-fleet:coach, optionally with \"dispatch <ref> [prompt]\", \"task <repo> <slug> [prompt]\", \"task <repo> triage <n,n,\u2026>\", \"task <repo> release <vX.Y.Z> [notes]\", \"wrap <ref | task id> [<pr>]\" or \"merge <owner/name> <pr>\"."
+}

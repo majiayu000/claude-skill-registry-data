@@ -1,0 +1,36 @@
+{
+  "name": "cut-review",
+  "repo": "0xsline/OpenChatCut",
+  "path": "src/agent/skills/cut-review/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/0xsline/OpenChatCut",
+  "dir_name": "cut-review",
+  "downloaded_at": "2026-12-20T08:44:27.093595Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "top category agent scored 1, below minimum score 2",
+    "score": 1,
+    "runner_up": "ai-llm",
+    "runner_up_score": 1,
+    "signals": [
+      "agent"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "0xsline",
+  "source_url": "https://github.com/0xsline/OpenChatCut/blob/main/src/agent/skills/cut-review/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/0xsline/OpenChatCut/blob/main/src/agent/skills/cut-review/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "AI \u5ba1\u7247\u5de5\u4f5c\u6d41\uff1a\u7528\u6210\u7247\u62bd\u5e27\u3001\u53ef\u9009\u7684\u97f3\u9891\u8bd5\u542c\u4e0e\u5bfc\u51fa QA\uff0c\u5bf9\u5f53\u524d\u65f6\u95f4\u7ebf\u505a\u6709\u8bc1\u636e\u7684\u5ba1\u7247\uff0c\u5e76\u628a\u53ef\u6267\u884c\u4fee\u6539\u843d\u6210\u7f16\u8f91\u64cd\u4f5c\u3002Use when the user asks to \u5ba1\u7247 / review the cut / check the edit / \u6210\u7247\u8d28\u68c0 / QA the video / \u4ea4\u4ed8\u524d\u68c0\u67e5, or wants a second pass over a finished or nearly finished timeline with captions, motion graphics, transitions, colour or audio. Uses view_timeline_frames, view_asset_frames, listen_media, transcript/caption reads and verify_export."
+}

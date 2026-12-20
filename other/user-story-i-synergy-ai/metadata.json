@@ -1,0 +1,37 @@
+{
+  "name": "user-story",
+  "repo": "I-Synergy/AI",
+  "path": ".ai/skills/user-story/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/I-Synergy/AI",
+  "dir_name": "user-story-i-synergy-ai",
+  "downloaded_at": "2026-12-20T09:55:04.590621Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: documents=2, testing=2",
+    "score": 2,
+    "runner_up": "testing",
+    "runner_up_score": 2,
+    "signals": [
+      "docs",
+      "markdown"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "I-Synergy",
+  "source_url": "https://github.com/I-Synergy/AI/blob/main/.ai/skills/user-story/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/I-Synergy/AI/blob/main/.ai/skills/user-story/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Drafts and finalizes user stories with Gherkin acceptance criteria for bounded contexts. Use when acceptance criteria for a feature are agreed during design sessions, or to extract stories from existing documents. Trigger whenever the user says \"user story\", \"as a user\", \"acceptance criteria\", or asks to define what a feature needs to do. Validates stories against INVEST criteria. Outputs structured stories with Gherkin to docs/bounded-contexts/{Domain}/user-stories.md."
+}

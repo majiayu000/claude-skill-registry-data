@@ -1,0 +1,38 @@
+{
+  "name": "aws-databricks-job-compute-starter",
+  "repo": "AltimateAI/data-engineering-skills",
+  "path": "skills/databricks/aws-databricks-job-compute-starter/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/AltimateAI/data-engineering-skills",
+  "dir_name": "aws-databricks-job-compute-starter",
+  "downloaded_at": "2026-12-20T08:59:37.014332Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: data=3, workflow=3",
+    "score": 3,
+    "runner_up": "workflow",
+    "runner_up_score": 3,
+    "signals": [
+      "data",
+      "sql",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "AltimateAI",
+  "source_url": "https://github.com/AltimateAI/data-engineering-skills/blob/main/skills/databricks/aws-databricks-job-compute-starter/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/AltimateAI/data-engineering-skills/blob/main/skills/databricks/aws-databricks-job-compute-starter/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Recommend a starter Databricks on AWS job cluster configuration (access mode, Databricks Runtime version, Photon, CPU vs GPU, driver and worker instance families and sizes, worker count, autoscaling, spot) for a notebook or job that does not have one yet. Scans the code (with permission) or asks a short set of questions, checks data volume, and applies a documented rule set. Use when someone asks what cluster, compute, node type, runtime or Photon setting to use for a new job or notebook, or says they don't know how to configure a job cluster."
+}

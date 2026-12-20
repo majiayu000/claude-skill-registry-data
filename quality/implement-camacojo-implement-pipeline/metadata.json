@@ -1,0 +1,39 @@
+{
+  "name": "implement",
+  "repo": "Camacojo/implement-pipeline",
+  "path": "skills/implement/SKILL.md",
+  "github_branch": "main",
+  "category": "quality",
+  "source": "github.com/Camacojo/implement-pipeline",
+  "dir_name": "implement-camacojo-implement-pipeline",
+  "downloaded_at": "2026-12-20T09:15:55.927257Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "quality",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for quality: quality, lint, review",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "quality",
+      "lint",
+      "review"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Camacojo",
+  "source_url": "https://github.com/Camacojo/implement-pipeline/blob/main/skills/implement/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Camacojo/implement-pipeline/blob/main/skills/implement/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "End-to-end delivery of a functional change in any codebase — from a ticket (Jira, GitLab, GitHub issue, …) or a description, through specification with acceptance criteria, optional visual design, technical plan and plan review, tests-first where the interface is known, implementation, code review, verification with evidence, to a PR the user approves. Orchestrates the phase skills implement-spec, implement-plan, implement-build, implement-review, implement-verify and implement-deliver; project conventions come from the project's own agent docs (CLAUDE.md). Resumable via a state directory. Triggers on \"implement <ticket or description>\", \"/implement <ticket or description>\" and their equivalents in the user's language (e.g. \"implementeer\", \"bouw\").",
+  "content_fingerprint": "33aa93dfd35598c27f68d522a6bb5f10aee2168cdac7375784d6d51d8c6d157f"
+}

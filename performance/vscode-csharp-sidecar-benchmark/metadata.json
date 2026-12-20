@@ -1,0 +1,39 @@
+{
+  "name": "vscode-csharp-sidecar-benchmark",
+  "repo": "I-Synergy/AI",
+  "path": ".ai/skills/vscode-csharp-sidecar-benchmark/SKILL.md",
+  "github_branch": "main",
+  "category": "performance",
+  "source": "github.com/I-Synergy/AI",
+  "dir_name": "vscode-csharp-sidecar-benchmark",
+  "downloaded_at": "2026-12-20T09:55:11.480504Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "performance",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for performance: performance, latency, speed, benchmark",
+    "score": 4,
+    "runner_up": "productivity",
+    "runner_up_score": 3,
+    "signals": [
+      "performance",
+      "latency",
+      "speed",
+      "benchmark"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "I-Synergy",
+  "source_url": "https://github.com/I-Synergy/AI/blob/main/.ai/skills/vscode-csharp-sidecar-benchmark/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/I-Synergy/AI/blob/main/.ai/skills/vscode-csharp-sidecar-benchmark/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Benchmark a VS Code extension's TypeScript implementation against its .NET sidecar (C#) for time AND memory \u2014 parse latency, allocation per operation, retained heap, sidecar process RSS, wire round-trip \u2014 and report the trade honestly. USE FOR: \"is the C# port faster or lighter than the TypeScript it replaced\", comparing an extension host path with a sidecar process, validating or refuting a perf claim about a `postMessage`/NDJSON RPC migration, recovering the deleted TypeScript baseline from git history to measure against, explaining why a release that \"feels snappier\" still uses more memory, deciding whether a sidecar earns its footprint. DO NOT USE FOR: profiling inside one runtime, UI jank or render performance, writing tests for a port, designing the sidecar protocol itself, or planning the conversion (use vscode-ts-to-csharp-migration)."
+}

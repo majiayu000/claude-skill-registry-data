@@ -1,0 +1,40 @@
+{
+  "name": "diagnose-postgres",
+  "repo": "AndrewDryga/emisar",
+  "path": "packs/postgres/skills/diagnose-postgres/SKILL.md",
+  "github_branch": "main",
+  "category": "forensics",
+  "source": "github.com/AndrewDryga/emisar",
+  "dir_name": "diagnose-postgres",
+  "downloaded_at": "2026-12-20T09:01:25.251705Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "forensics",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for forensics: forensic, forensics, incident, evidence",
+    "score": 4,
+    "runner_up": "data",
+    "runner_up_score": 3,
+    "signals": [
+      "forensic",
+      "forensics",
+      "incident",
+      "evidence"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "AndrewDryga",
+  "source_url": "https://github.com/AndrewDryga/emisar/blob/main/packs/postgres/skills/diagnose-postgres/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/AndrewDryga/emisar/blob/main/packs/postgres/skills/diagnose-postgres/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Investigate PostgreSQL incidents through an authenticated Emisar connection. Use for slow databases, memory growth, blocking, replication lag, WAL growth, plan regressions, and checking whether an authorized intervention helped.",
+  "content_fingerprint": "e965ea2f9a8a241df13b5ba2b7bbd7e1780d3b2808fab0b384fb127415808f96"
+}

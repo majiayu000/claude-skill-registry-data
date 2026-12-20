@@ -1,0 +1,39 @@
+{
+  "name": "implement-spec",
+  "repo": "Camacojo/implement-pipeline",
+  "path": "skills/implement-spec/SKILL.md",
+  "github_branch": "main",
+  "category": "quality",
+  "source": "github.com/Camacojo/implement-pipeline",
+  "dir_name": "implement-spec",
+  "downloaded_at": "2026-12-20T09:15:56.071852Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "quality",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for quality: quality, lint, review",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "quality",
+      "lint",
+      "review"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Camacojo",
+  "source_url": "https://github.com/Camacojo/implement-pipeline/blob/main/skills/implement-spec/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Camacojo/implement-pipeline/blob/main/skills/implement-spec/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Phases 0–3 of the implement pipeline — project-knowledge check of the agent docs, intake of a ticket (Jira, GitLab, GitHub issue, …) or description with size triage, specification with material questions, assumptions and testable acceptance criteria, and an optional visual design round. Usable standalone to produce only a specification (\"write the spec / acceptance criteria for <ticket>\", or the same in the user's language). Triggers on \"/implement-spec <ticket or description>\".",
+  "content_fingerprint": "53ceee08ecce4068d2e85b39b695c18bf979da52541211c7894279cd4bd21533"
+}

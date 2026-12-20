@@ -1,0 +1,38 @@
+{
+  "name": "agentic-local-llm",
+  "repo": "23blocks-OS/ai-maestro-plugins",
+  "path": "plugins/ai-maestro/skills/agentic-local-llm/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/23blocks-OS/ai-maestro-plugins",
+  "dir_name": "agentic-local-llm",
+  "downloaded_at": "2026-12-20T08:47:33.764007Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-llm=3, productivity=3",
+    "score": 3,
+    "runner_up": "productivity",
+    "runner_up_score": 3,
+    "signals": [
+      "ai",
+      "llm",
+      "prompt"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "23blocks-OS",
+  "source_url": "https://github.com/23blocks-OS/ai-maestro-plugins/blob/main/plugins/ai-maestro/skills/agentic-local-llm/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/23blocks-OS/ai-maestro-plugins/blob/main/plugins/ai-maestro/skills/agentic-local-llm/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use a small local AI model through an OpenAI-style gateway for cheap, private, simple jobs, such as sorting short text into labels, pulling fields out of text as JSON, short summaries, quick questions and describing an image. Use when a task is small and a hosted model would be overkill, when text should stay on your own network, or to save paid tokens. Not for long documents, code, tool use or anything where a wrong answer is costly."
+}

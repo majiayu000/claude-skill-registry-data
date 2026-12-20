@@ -1,0 +1,37 @@
+{
+  "name": "preview-release",
+  "repo": "CalCOFI/workflows",
+  "path": ".claude/skills/preview-release/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/CalCOFI/workflows",
+  "dir_name": "preview-release",
+  "downloaded_at": "2026-12-20T09:15:39.979109Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: data=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "data",
+      "database"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "CalCOFI",
+  "source_url": "https://github.com/CalCOFI/workflows/blob/main/.claude/skills/preview-release/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/CalCOFI/workflows/blob/main/.claude/skills/preview-release/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "The private-preview pathway for a held dataset \u2014 staged (in_release: false, parquet to the private bucket), a candidate release per dataset into gs://calcofi-preview (scripts/preview_candidate.sh), the preview build and link (scripts/build_preview.sh), the provider's decision in the form \u2192 consent/ record \u2192 the consent question in questions.csv and the provider's Sheet (scripts/pull_preview_consent.R) \u2192 check_dataset_consent() gating the public release \u2192 un-hold. Load before staging a provider's new dataset, running or debugging a candidate, building a preview, or changing anything about consent."
+}

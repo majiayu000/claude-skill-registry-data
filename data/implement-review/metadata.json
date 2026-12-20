@@ -1,0 +1,39 @@
+{
+  "name": "implement-review",
+  "repo": "Camacojo/implement-pipeline",
+  "path": "skills/implement-review/SKILL.md",
+  "github_branch": "main",
+  "category": "data",
+  "source": "github.com/Camacojo/implement-pipeline",
+  "dir_name": "implement-review",
+  "downloaded_at": "2026-12-20T09:15:56.628336Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "data",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for data: data, database, pipeline",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "data",
+      "database",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Camacojo",
+  "source_url": "https://github.com/Camacojo/implement-pipeline/blob/main/skills/implement-review/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Camacojo/implement-pipeline/blob/main/skills/implement-review/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Phase 8 of the implement pipeline — code review of the change by the built-in code-review skill plus a fresh, read-only reviewer agent working from the project's review checklist; findings are classified blocking/non-blocking, blocking ones go back to the developer, maximum two rounds, no user involvement. Usable standalone on any branch or PR (\"review this branch/PR against the project guidelines\", or the same in the user's language). Triggers on \"/implement-review <slug | branch | PR>\".",
+  "content_fingerprint": "ecbca488ae3c8f5686c9c5d147a5964461f8a06d909e9eb127c63a223e04db23"
+}

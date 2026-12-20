@@ -1,0 +1,38 @@
+{
+  "name": "groom",
+  "repo": "GenvidTechnologies/claude-code-plugin-gvt-fleet",
+  "path": "plugin/skills/groom/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/GenvidTechnologies/claude-code-plugin-gvt-fleet",
+  "dir_name": "groom",
+  "downloaded_at": "2026-12-20T09:45:41.725080Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, script, cli",
+    "score": 3,
+    "runner_up": "planning",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "GenvidTechnologies",
+  "source_url": "https://github.com/GenvidTechnologies/claude-code-plugin-gvt-fleet/blob/main/plugin/skills/groom/SKILL.md",
+  "license": "MIT-0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/GenvidTechnologies/claude-code-plugin-gvt-fleet/blob/main/plugin/skills/groom/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Grooms the open issues of a gvt-fleet workspace's GitHub projects. It reads every open issue of a project, groups the issues into road blocks (larger goals with a done-when) with read-only agents, checks the backlog for mechanical problems (duplicates, missing links, issues missing from their project, issues with no road block, untriaged issues), starts a triage task for the untriaged issues of one repository, and reports. On the user's yes for each batch, it saves the road blocks to the project, sets the Next goal, promotes the iteration, splits or regroups road blocks, and moves a repository to another project. It can also start the Next-goal or after-promote grooming as a task worker, after the user's yes. Use for a planning or grooming session, or when the user asks which goals the open issues serve, in a session started at the root of a gvt-fleet workspace, when the user types /gvt-fleet:groom."
+}
