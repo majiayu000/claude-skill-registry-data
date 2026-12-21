@@ -1,0 +1,38 @@
+{
+  "name": "emem-tokenise-files",
+  "repo": "Vortx-AI/emem",
+  "path": "plugins/emem/skills/emem-tokenise-files/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/Vortx-AI/emem",
+  "dir_name": "emem-tokenise-files",
+  "downloaded_at": "2026-12-21T05:35:19.657243Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: dev, code, build",
+    "score": 3,
+    "runner_up": "security",
+    "runner_up_score": 2,
+    "signals": [
+      "dev",
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Vortx-AI",
+  "source_url": "https://github.com/Vortx-AI/emem/blob/main/plugins/emem/skills/emem-tokenise-files/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Vortx-AI/emem/blob/main/plugins/emem/skills/emem-tokenise-files/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Turns a file into signed, resolvable tokens with emem. Cuts the file into units (markdown sections, or byte ranges). Commits the BLAKE3 of every unit under one Merkle root, in a pointer.v1 index note that the agent signs with its own key. Hands out emem:tree tokens that name the whole file or one unit. Resolves a unit's audit path from GET /v1/tree, and states the hash rules to check it offline, also against the bytes of the source. Use when an agent must cite one section, page or tensor of a large file without shipping the file. Also use to prove later that a unit was part of a document as published. It also hands a document to another agent as checkable parts. The agent hashes each unit with its own BLAKE3 tool, or has emem hash a unit at a public URL. This plugin ships no code."
+}

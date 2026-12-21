@@ -1,0 +1,38 @@
+{
+  "name": "embpy-entity-embeddings",
+  "repo": "MaybeBio/Daily-Code-Agent-VirtualCell",
+  "path": "code/theislab__embpy/code/skills/embpy-entity-embeddings/SKILL.md",
+  "github_branch": "main",
+  "category": "productivity",
+  "source": "github.com/MaybeBio/Daily-Code-Agent-VirtualCell",
+  "dir_name": "embpy-entity-embeddings",
+  "downloaded_at": "2026-12-21T04:35:56.434661Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "productivity",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for productivity: workflow, memory",
+    "score": 2,
+    "runner_up": "ai-ml",
+    "runner_up_score": 1,
+    "signals": [
+      "workflow",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "MaybeBio",
+  "source_url": "https://github.com/MaybeBio/Daily-Code-Agent-VirtualCell/blob/main/code/theislab__embpy/code/skills/embpy-entity-embeddings/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/MaybeBio/Daily-Code-Agent-VirtualCell/blob/main/code/theislab__embpy/code/skills/embpy-entity-embeddings/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Compute embeddings for genes, perturbation labels, DNA sequences, proteins, small molecules (SMILES or names), free text or microscopy morphology with the embpy MCP tools, reading the inputs from a chosen AnnData column and checking that each model fits the modality. Use when the user wants gene, protein, molecule, DNA, text or perturbation embeddings (e.g. ESM-2, Morgan fingerprints, ChemBERTa, GenePT, HyenaDNA, MiniLM, SubCell) stored in an .h5ad file, or asks which embedding model to use for an entity type.",
+  "content_fingerprint": "fd09ecc45ff27582fbd122a8aca1bbfda7e62359ac5b6695291bc8a41ecb26d7"
+}

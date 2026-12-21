@@ -1,0 +1,37 @@
+{
+  "name": "canister-audit",
+  "repo": "aeonfun/diel-cloud",
+  "path": "skills/canister-audit/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/aeonfun/diel-cloud",
+  "dir_name": "canister-audit",
+  "downloaded_at": "2026-12-21T05:52:32.764007Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: agent=2, bash=2",
+    "score": 2,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "agent",
+      "agentic"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "aeonfun",
+  "source_url": "https://github.com/aeonfun/diel-cloud/blob/main/skills/canister-audit/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/aeonfun/diel-cloud/blob/main/skills/canister-audit/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Deep security audit of an Internet Computer Rust canister repo - detect an ic-cdk canister, model its invariants and trust boundaries first, run a Semgrep IC ruleset plus cargo-audit/osv (best-effort), then a bounded agentic pass that hunts a path breaking each invariant against the 12 canister-security pitfalls, triage, adversarially refute, prove a confirmed HIGH/CRITICAL with a PocketIC reproduction through the shared PoC gate, and route each finding through the shared responsible-disclosure machinery. The IC sibling of sc-audit; Rust canisters only."
+}

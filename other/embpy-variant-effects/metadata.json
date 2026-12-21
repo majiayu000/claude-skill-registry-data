@@ -1,0 +1,38 @@
+{
+  "name": "embpy-variant-effects",
+  "repo": "MaybeBio/Daily-Code-Agent-VirtualCell",
+  "path": "code/theislab__embpy/code/skills/embpy-variant-effects/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/MaybeBio/Daily-Code-Agent-VirtualCell",
+  "dir_name": "embpy-variant-effects",
+  "downloaded_at": "2026-12-21T04:35:55.873733Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: context-management=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "context",
+      "context-window"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "MaybeBio",
+  "source_url": "https://github.com/MaybeBio/Daily-Code-Agent-VirtualCell/blob/main/code/theislab__embpy/code/skills/embpy-variant-effects/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/MaybeBio/Daily-Code-Agent-VirtualCell/blob/main/code/theislab__embpy/code/skills/embpy-variant-effects/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Score single-nucleotide variants with DNA language models in embpy - fetch the genomic context around a SNP, embed reference and alternate alleles with HyenaDNA, Nucleotide Transformer, Caduceus or Enformer, and use the embedding change (delta norm) as a variant-effect signal; also batch variants from a VCF. Use when the user asks for the effect of a SNP or mutation on DNA embeddings, wants to compare variants, embed a VCF, or prioritize variants with a genomic foundation model.",
+  "content_fingerprint": "eb216e55717090dc4b071dfe9d952a68b03e3ff8d74bc33095be7b92b9a37d5a"
+}

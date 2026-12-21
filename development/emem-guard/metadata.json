@@ -1,0 +1,40 @@
+{
+  "name": "selfhost-emem-guard",
+  "repo": "Vortx-AI/emem",
+  "path": "crates/emem-guard/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/Vortx-AI/emem",
+  "dir_name": "emem-guard",
+  "downloaded_at": "2026-12-21T05:35:18.472992Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for development: dev, code, framework, build, compile",
+    "score": 5,
+    "runner_up": "ai-llm",
+    "runner_up_score": 2,
+    "signals": [
+      "dev",
+      "code",
+      "framework",
+      "build",
+      "compile"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Vortx-AI",
+  "source_url": "https://github.com/Vortx-AI/emem/blob/main/crates/emem-guard/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Vortx-AI/emem/blob/main/crates/emem-guard/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Stand up an emem-guard verdict server, check it with the conformance suite, and point any agent at it. Use it to self-host emem-guard or to add a grounding gate to an agent on any model or framework. Also use it to wire a checkpoint into Claude Code, Claude Enterprise or MCP. Or use it to run a signed allow/deny server for physical-world claims."
+}

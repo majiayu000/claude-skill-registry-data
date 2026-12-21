@@ -1,0 +1,40 @@
+{
+  "name": "gitops-promotion",
+  "repo": "VilnaCRM-Org/claude-plugins",
+  "path": "plugins/devops-sdlc/skills/gitops-promotion/SKILL.md",
+  "github_branch": "main",
+  "category": "devops",
+  "source": "github.com/VilnaCRM-Org/claude-plugins",
+  "dir_name": "gitops-promotion",
+  "downloaded_at": "2026-12-21T05:32:24.469224Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "devops",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for devops: devops, ci, cd, deploy",
+    "score": 4,
+    "runner_up": "ai-ml",
+    "runner_up_score": 2,
+    "signals": [
+      "devops",
+      "ci",
+      "cd",
+      "deploy"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "VilnaCRM-Org",
+  "source_url": "https://github.com/VilnaCRM-Org/claude-plugins/blob/main/plugins/devops-sdlc/skills/gitops-promotion/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/VilnaCRM-Org/claude-plugins/blob/main/plugins/devops-sdlc/skills/gitops-promotion/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when a change must reach test or prod, a pull request touches deploy files, values, flag files or a platform add-on pin, or a run ends with the release still pending. Use progressive-delivery for the canary and feature-flags for exposure.",
+  "content_fingerprint": "5135e1995d00170d9c68e63f2d8f01969d74b6eb0e53d7a42bb385e162836420"
+}

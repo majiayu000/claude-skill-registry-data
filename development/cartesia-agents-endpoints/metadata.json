@@ -1,0 +1,38 @@
+{
+  "name": "cartesia-agents-endpoints",
+  "repo": "RobStrayer/voice-agent-skills",
+  "path": "skills/cartesia/cartesia-agents-endpoints/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/RobStrayer/voice-agent-skills",
+  "dir_name": "cartesia-agents-endpoints",
+  "downloaded_at": "2026-12-21T05:04:02.863014Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: dev, code, build",
+    "score": 3,
+    "runner_up": "ai-llm",
+    "runner_up_score": 2,
+    "signals": [
+      "dev",
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "RobStrayer",
+  "source_url": "https://github.com/RobStrayer/voice-agent-skills/blob/main/skills/cartesia/cartesia-agents-endpoints/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/RobStrayer/voice-agent-skills/blob/main/skills/cartesia/cartesia-agents-endpoints/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Design and build the HTTPS endpoints behind a Cartesia Managed Agent's webhook tools, and stand up test endpoints the agent can reach. Use when an agent's tool needs an endpoint that doesn't exist yet; when a tool's arguments or responses need converting between the agent and another API; when a decision, a required order of steps, or a limit should be enforced outside the prompt; when context has to survive a transfer to another agent; when an agent's instructions should change mid-call; or when the user needs a mock or tunnel to test a tool. Define the tool itself with the cartesia-agents-tools skill."
+}

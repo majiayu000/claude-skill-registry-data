@@ -1,0 +1,38 @@
+{
+  "name": "alert-path",
+  "repo": "VilnaCRM-Org/claude-plugins",
+  "path": "plugins/devops-sdlc/skills/alert-path/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/VilnaCRM-Org/claude-plugins",
+  "dir_name": "alert-path",
+  "downloaded_at": "2026-12-21T05:32:23.119350Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: devops=2, product=2",
+    "score": 2,
+    "runner_up": "product",
+    "runner_up_score": 2,
+    "signals": [
+      "devops",
+      "cd"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "VilnaCRM-Org",
+  "source_url": "https://github.com/VilnaCRM-Org/claude-plugins/blob/main/plugins/devops-sdlc/skills/alert-path/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/VilnaCRM-Org/claude-plugins/blob/main/plugins/devops-sdlc/skills/alert-path/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when the alert-bridge, the flag-kill.yml workflow, the k6 probe Jobs, the Better Stack and Slack routes or the out-of-cluster watchdog change (C-24, C-28). NOT for the metrics, logs and rule stack that the alerts read (use observability-stack), nor for flag files and the ladder (use feature-flags).",
+  "content_fingerprint": "2b6be7fae4baf8a205a582a659961168fdf5e81c6a18b7650268d501697554b7"
+}

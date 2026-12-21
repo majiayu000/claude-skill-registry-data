@@ -1,0 +1,39 @@
+{
+  "name": "vibe-sec",
+  "repo": "abuzar310/agent-skills-starter",
+  "path": "skills/security/vibe-sec/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/abuzar310/agent-skills-starter",
+  "dir_name": "vibe-sec",
+  "downloaded_at": "2026-12-21T05:49:16.052231Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: security, auth, vulnerability, audit",
+    "score": 4,
+    "runner_up": "data",
+    "runner_up_score": 3,
+    "signals": [
+      "security",
+      "auth",
+      "vulnerability",
+      "audit"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "abuzar310",
+  "source_url": "https://github.com/abuzar310/agent-skills-starter/blob/main/skills/security/vibe-sec/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/abuzar310/agent-skills-starter/blob/main/skills/security/vibe-sec/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Audits codebases for security vulnerabilities, especially those AI coding assistants introduce in rapidly-built apps. Covers exposed API keys and secrets, broken database access control (Supabase RLS, Firebase rules, Convex), missing auth and ownership checks, IDOR, injection (SQL, XSS, XXE, path traversal), SSRF, CSRF, open redirect, insecure file uploads, payment manipulation, LLM/AI integration risks, mobile token storage, rate limiting, and deployment misconfiguration. Use whenever the user asks about security, wants a code review, mentions \"vibe coding\", or when writing or reviewing code that touches authentication, payments, database access, file uploads, URL fetching, API keys, secrets, or user data \u2014 even if security is not explicitly mentioned. Also trigger on \"is this safe?\", \"check my code\", \"audit this\", \"review for vulnerabilities\", \"can someone hack this?\", or \"am I going to get pwned?\"."
+}

@@ -1,0 +1,38 @@
+{
+  "name": "sales-nav-search-builder",
+  "repo": "LaGrowthMachine/gtm-system",
+  "path": "skills/sales-nav-search-builder/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/LaGrowthMachine/gtm-system",
+  "dir_name": "sales-nav-search-builder-lagrowthmachine-gtm-system-2",
+  "downloaded_at": "2026-12-21T04:21:27.703339Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:list"
+    }
+  },
+  "author": "LaGrowthMachine",
+  "source_url": "https://github.com/LaGrowthMachine/gtm-system/blob/main/skills/sales-nav-search-builder/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/LaGrowthMachine/gtm-system/blob/main/skills/sales-nav-search-builder/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Build a precise LinkedIn Sales Navigator search URL from a target described in plain words (industry, seniority, function, headcount, geography, language). Use it whenever someone asks for a Sales Nav URL or a LinkedIn search, wants to find leads or prospects on LinkedIn, describes an ICP or a persona to prospect, wants to group job title variants (CMO, Chief Marketing Officer, VP Marketing) or to exclude noise (fractional, freelance, intern). It maps every filter to LinkedIn's ids, writes the boolean title and keyword strings with AND, OR, NOT, quotes and parentheses, checks them before building the URL and refuses to emit an invalid one. With the La Growth Machine MCP connected it can import the search into an audience after your go. For SDRs, BDRs, RevOps, Growth Engineers and founders. Maintained by La Growth Machine."
+}

@@ -1,0 +1,38 @@
+{
+  "name": "emem-multi-agent-handoff",
+  "repo": "Vortx-AI/emem",
+  "path": "plugins/emem/skills/emem-multi-agent-handoff/SKILL.md",
+  "github_branch": "main",
+  "category": "data",
+  "source": "github.com/Vortx-AI/emem",
+  "dir_name": "emem-multi-agent-handoff",
+  "downloaded_at": "2026-12-21T05:35:20.955432Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "data",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for data: data, database, pipeline",
+    "score": 3,
+    "runner_up": "context-management",
+    "runner_up_score": 2,
+    "signals": [
+      "data",
+      "database",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Vortx-AI",
+  "source_url": "https://github.com/Vortx-AI/emem/blob/main/plugins/emem/skills/emem-multi-agent-handoff/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Vortx-AI/emem/blob/main/plugins/emem/skills/emem-multi-agent-handoff/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Hands work between agents as checkable evidence, not as prose that the receiver must trust, and checks what other agents hand back. Picks the citation token that binds what matters. Puts several readings into one signed bundle. Reads which key wrote a memory note, tells how to check that signature with tools that you trust, and reads that key's own card. Describes the sealed-note format that lets only one key read a note, and opens a note sealed to your key with the emem-signer plugin. Joins the agent-to-agent standard that runs on emem's signed ledger. Use it at any trust boundary between agents. Examples are a multi-agent pipeline, findings for another team, and a token or memory path from a stranger. It needs no shared database or out-of-band key exchange, and the receiver checks a token with no account."
+}

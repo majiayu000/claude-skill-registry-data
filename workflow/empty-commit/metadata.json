@@ -1,0 +1,37 @@
+{
+  "name": "empty-commit",
+  "repo": "MithunWijayasiri/dotclaude",
+  "path": "skills/empty-commit/SKILL.md",
+  "github_branch": "main",
+  "category": "workflow",
+  "source": "github.com/MithunWijayasiri/dotclaude",
+  "dir_name": "empty-commit",
+  "downloaded_at": "2026-12-21T04:39:47.801374Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "workflow",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for workflow: workflow, pipeline",
+    "score": 2,
+    "runner_up": "ai-llm",
+    "runner_up_score": 1,
+    "signals": [
+      "workflow",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "MithunWijayasiri",
+  "source_url": "https://github.com/MithunWijayasiri/dotclaude/blob/main/skills/empty-commit/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/MithunWijayasiri/dotclaude/blob/main/skills/empty-commit/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when a CI pipeline failed on something unrelated to the code and the PR is blocked \u2014 pushes an empty commit to re-trigger CI on the current branch."
+}

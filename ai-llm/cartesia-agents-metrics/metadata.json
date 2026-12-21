@@ -1,0 +1,38 @@
+{
+  "name": "cartesia-agents-metrics",
+  "repo": "RobStrayer/voice-agent-skills",
+  "path": "skills/cartesia/cartesia-agents-metrics/SKILL.md",
+  "github_branch": "main",
+  "category": "ai-llm",
+  "source": "github.com/RobStrayer/voice-agent-skills",
+  "dir_name": "cartesia-agents-metrics",
+  "downloaded_at": "2026-12-21T05:04:02.515066Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "ai-llm",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for ai-llm: ai, llm, prompt",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "ai",
+      "llm",
+      "prompt"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "RobStrayer",
+  "source_url": "https://github.com/RobStrayer/voice-agent-skills/blob/main/skills/cartesia/cartesia-agents-metrics/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/RobStrayer/voice-agent-skills/blob/main/skills/cartesia/cartesia-agents-metrics/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Measure how a Cartesia Managed Agent performs across many calls with evaluation metrics, through the Cartesia MCP server. Use when the user wants to know how often an agent does something right (books the appointment, confirms details, transfers when it should), turn success criteria into scores, compare an agent before and after a change, or read and export metric results. Build the agent itself with the cartesia-agents skill, and test changes with cartesia-agents-testing."
+}

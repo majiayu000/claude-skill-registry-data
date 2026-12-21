@@ -1,0 +1,37 @@
+{
+  "name": "release-verification",
+  "repo": "O2eg/prompt-and-agent-engineering",
+  "path": "skills/release-verification/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/O2eg/prompt-and-agent-engineering",
+  "dir_name": "release-verification",
+  "downloaded_at": "2026-12-21T04:50:12.935440Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: data=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "data",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "O2eg",
+  "source_url": "https://github.com/O2eg/prompt-and-agent-engineering/blob/main/skills/release-verification/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/O2eg/prompt-and-agent-engineering/blob/main/skills/release-verification/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Verify a release candidate across local checks, CI and staging, identify the build that handled a request, or assess a canary or rollback. Use for delivery evidence and release decisions."
+}

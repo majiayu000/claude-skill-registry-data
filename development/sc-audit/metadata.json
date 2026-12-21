@@ -1,0 +1,38 @@
+{
+  "name": "sc-audit",
+  "repo": "aeonfun/diel-cloud",
+  "path": "skills/sc-audit/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/aeonfun/diel-cloud",
+  "dir_name": "sc-audit",
+  "downloaded_at": "2026-12-21T05:52:24.414773Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: dev, build, compile",
+    "score": 3,
+    "runner_up": "agent",
+    "runner_up_score": 2,
+    "signals": [
+      "dev",
+      "build",
+      "compile"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "aeonfun",
+  "source_url": "https://github.com/aeonfun/diel-cloud/blob/main/skills/sc-audit/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/aeonfun/diel-cloud/blob/main/skills/sc-audit/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Deep security audit of a smart-contract repo OR a live on-chain contract by address - detect Solidity, model the protocol invariants and trust boundaries first, run Slither (best-effort) plus a bounded agentic pass that hunts for a path breaking each invariant, triage, adversarially verify, prove with a fuzzer, and drive each finding through the shared responsible-disclosure routing. The dedicated contract arm split out of vuln-scanner."
+}

@@ -1,0 +1,36 @@
+{
+  "name": "emem-field-signals",
+  "repo": "Vortx-AI/emem",
+  "path": "plugins/emem/skills/emem-field-signals/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/Vortx-AI/emem",
+  "dir_name": "emem-field-signals",
+  "downloaded_at": "2026-12-21T05:35:19.215934Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "top category api scored 1, below minimum score 2",
+    "score": 1,
+    "runner_up": "bash",
+    "runner_up_score": 1,
+    "signals": [
+      "api"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Vortx-AI",
+  "source_url": "https://github.com/Vortx-AI/emem/blob/main/plugins/emem/skills/emem-field-signals/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Vortx-AI/emem/blob/main/plugins/emem/skills/emem-field-signals/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Answers agronomy questions about one farm field with signed evidence from emem. It gets the boundary polygons of the field. It checks for crop-residue burns over a date window (Sentinel-2 NBR and NDTI plus MODIS burned area). It sums actual evapotranspiration over a season (MODIS MOD16). It fetches a true-colour Sentinel-2 picture of the plot. Use when the user asks whether a field burned or how much water a crop used. Also use it for the look of a plot or its edges, when the user wants per-cell fact ids behind the answer."
+}

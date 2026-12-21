@@ -1,0 +1,37 @@
+{
+  "name": "embpy-layer-selection",
+  "repo": "MaybeBio/Daily-Code-Agent-VirtualCell",
+  "path": "code/theislab__embpy/code/skills/embpy-layer-selection/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/MaybeBio/Daily-Code-Agent-VirtualCell",
+  "dir_name": "embpy-layer-selection",
+  "downloaded_at": "2026-12-21T04:35:56.010773Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "top category ai-ml scored 1, below minimum score 2",
+    "score": 1,
+    "runner_up": "data",
+    "runner_up_score": 1,
+    "signals": [
+      "model"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "MaybeBio",
+  "source_url": "https://github.com/MaybeBio/Daily-Code-Agent-VirtualCell/blob/main/code/theislab__embpy/code/skills/embpy-layer-selection/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/MaybeBio/Daily-Code-Agent-VirtualCell/blob/main/code/theislab__embpy/code/skills/embpy-layer-selection/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Choose which layer of a transformer model (ESM-2, ProtT5, Nucleotide Transformer, HyenaDNA, text models) gives the most useful embedding for a task with embpy - embed every layer, score each with a cross-validated probe against the user's labels and compare layers structurally, then embed with the chosen layer. Use when the user asks which layer to use, says final-layer embeddings perform poorly, or wants intermediate-layer embeddings.",
+  "content_fingerprint": "ac62e086876c1c1b03da568453ca0f588b0c0e52c559dbf02eb904d80664aecb"
+}

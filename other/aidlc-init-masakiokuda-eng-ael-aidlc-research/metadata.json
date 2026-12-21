@@ -1,0 +1,37 @@
+{
+  "name": "aidlc-init",
+  "repo": "MASAKIOKUDA-eng/ael-aidlc-research",
+  "path": ".claude/skills/aidlc-init/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/MASAKIOKUDA-eng/ael-aidlc-research",
+  "dir_name": "aidlc-init-masakiokuda-eng-ael-aidlc-research",
+  "downloaded_at": "2026-12-21T04:30:41.407329Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-ml=2, bash=2",
+    "score": 2,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "ai",
+      "model"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "MASAKIOKUDA-eng",
+  "source_url": "https://github.com/MASAKIOKUDA-eng/ael-aidlc-research/blob/main/.claude/skills/aidlc-init/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/MASAKIOKUDA-eng/ael-aidlc-research/blob/main/.claude/skills/aidlc-init/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Start an AI-DLC workflow - run the whole Initialization phase (mint the intent, detect the workspace, build state) in one step, without typing a stage. The engine normally auto-creates the first intent; this is opt-in packaging over that move. Pass `--scope <name>` to seed the initial scope. A freeform description without a scope first gets the same plan offer as `/aidlc`, then continues as `/aidlc` does."
+}

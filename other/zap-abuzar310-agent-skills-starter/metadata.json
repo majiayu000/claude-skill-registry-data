@@ -1,0 +1,38 @@
+{
+  "name": "zap",
+  "repo": "abuzar310/agent-skills-starter",
+  "path": "skills/dev-tools/zap/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/abuzar310/agent-skills-starter",
+  "dir_name": "zap-abuzar310-agent-skills-starter",
+  "downloaded_at": "2026-12-21T05:49:11.655776Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=3, development=3",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 3,
+    "signals": [
+      "bash",
+      "shell",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "abuzar310",
+  "source_url": "https://github.com/abuzar310/agent-skills-starter/blob/main/skills/dev-tools/zap/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/abuzar310/agent-skills-starter/blob/main/skills/dev-tools/zap/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Token-saving shell wrapper. Run noisy commands (git status/diff/log, ls, find, test runners, build tools, verbose scripts) through zap.py to dedupe, collapse, and truncate their output before it reaches the model. Use for any Bash command likely to print more than ~40 lines."
+}

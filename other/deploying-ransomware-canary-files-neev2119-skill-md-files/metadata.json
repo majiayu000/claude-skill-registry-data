@@ -1,0 +1,39 @@
+{
+  "name": "deploying-ransomware-canary-files",
+  "repo": "Neev2119/Skill.md-Files",
+  "path": "Skills/Anthropic-Cybersecurity-Skills/deploying-ransomware-canary-files/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/Neev2119/Skill.md-Files",
+  "dir_name": "deploying-ransomware-canary-files-neev2119-skill-md-files",
+  "downloaded_at": "2026-12-21T04:46:29.119870Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: business=3, data=3",
+    "score": 3,
+    "runner_up": "data",
+    "runner_up_score": 3,
+    "signals": [
+      "business",
+      "operations",
+      "strategy"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:list"
+    }
+  },
+  "author": "Neev2119",
+  "source_url": "https://github.com/Neev2119/Skill.md-Files/blob/main/Skills/Anthropic-Cybersecurity-Skills/deploying-ransomware-canary-files/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Neev2119/Skill.md-Files/blob/main/Skills/Anthropic-Cybersecurity-Skills/deploying-ransomware-canary-files/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Deploys and monitors ransomware canary files using Python's watchdog library, placing decoy files mimicking high-value targets (financial records, credentials, database exports) where ransomware enumerates first, and alerting via email, Slack, or syslog on any read/modify/rename/delete. Use for early-warning ransomware detection on file servers, NAS, or endpoints, or to supplement EDR where agents can't be deployed."
+}

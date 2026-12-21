@@ -1,0 +1,37 @@
+{
+  "name": "smlib-kernel-operations",
+  "repo": "NVIDIA-Omniverse/usd-brep",
+  "path": ".agents/skills/smlib-kernel-operations/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/NVIDIA-Omniverse/usd-brep",
+  "dir_name": "smlib-kernel-operations",
+  "downloaded_at": "2026-12-21T04:44:04.570457Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "NVIDIA-Omniverse",
+  "source_url": "https://github.com/NVIDIA-Omniverse/usd-brep/blob/main/.agents/skills/smlib-kernel-operations/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/NVIDIA-Omniverse/usd-brep/blob/main/.agents/skills/smlib-kernel-operations/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Diagnose failed SMLib operations across `_omni_solid`, `SM_API`, and `source/SMLib` when errors, invalid topology, or unexpected geometry appear. Use for general or cross-cutting kernel failures; prefer the operation-specific skill (`smlib-kernel-booleans`, `smlib-kernel-fillets`, `smlib-kernel-tessellation`, `smlib-kernel-drop-curve`, `smlib-kernel-healing`) when the failure clearly belongs to one of those, and do not use for API/binding maintenance."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "emem-verify-receipt",
+  "repo": "Vortx-AI/emem",
+  "path": "plugins/emem/skills/emem-verify-receipt/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/Vortx-AI/emem",
+  "dir_name": "emem-verify-receipt",
+  "downloaded_at": "2026-12-21T05:35:19.368798Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: dev, code",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "dev",
+      "code"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Vortx-AI",
+  "source_url": "https://github.com/Vortx-AI/emem/blob/main/plugins/emem/skills/emem-verify-receipt/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Vortx-AI/emem/blob/main/plugins/emem/skills/emem-verify-receipt/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Verifies the Ed25519 signature of an emem receipt. It checks the receipt through the emem_verify_receipt tool. It also states the canonical BLAKE3 preimage (v1 or v2) and the published key of the responder, so that anyone can check the signature again offline with tools that they already trust. Use when the user pastes a receipt or an emem response and asks if it is authentic. Also use it when an agent must prove that the responder signed a fact, or must check a cached answer later. The server check is fast but is not independent. The offline check needs no trust in the responder and no new call to it."
+}

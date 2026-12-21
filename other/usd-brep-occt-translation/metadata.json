@@ -1,0 +1,37 @@
+{
+  "name": "usd-brep-occt-translation",
+  "repo": "NVIDIA-Omniverse/usd-brep",
+  "path": ".agents/skills/usd-brep-occt-translation/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/NVIDIA-Omniverse/usd-brep",
+  "dir_name": "usd-brep-occt-translation",
+  "downloaded_at": "2026-12-21T04:44:05.092830Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "shell",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "NVIDIA-Omniverse",
+  "source_url": "https://github.com/NVIDIA-Omniverse/usd-brep/blob/main/.agents/skills/usd-brep-occt-translation/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/NVIDIA-Omniverse/usd-brep/blob/main/.agents/skills/usd-brep-occt-translation/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Debug and modify OpenCASCADE `.brep` import/export through `source/OCCT_BREP_IMPORT`, `source/OCCT_BREP_EXPORT`, USD PrelimBrep, and SMLib. Use for topology orientation, analytic or NURBS geometry, parameter ranges, periodic seams, pcurves, tolerances, open or mixed components, and OCCT round trips. Do not use for generic PrelimBrep schema serialization or confirmed kernel tessellation defects."
+}

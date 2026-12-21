@@ -1,0 +1,38 @@
+{
+  "name": "vuln-scanner",
+  "repo": "aeonfun/diel-cloud",
+  "path": "skills/vuln-scanner/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/aeonfun/diel-cloud",
+  "dir_name": "vuln-scanner-aeonfun-diel-cloud",
+  "downloaded_at": "2026-12-21T05:52:30.175168Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: security, vulnerability, audit",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "security",
+      "vulnerability",
+      "audit"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "aeonfun",
+  "source_url": "https://github.com/aeonfun/diel-cloud/blob/main/skills/vuln-scanner/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/aeonfun/diel-cloud/blob/main/skills/vuln-scanner/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Audit trending repos for real security vulnerabilities and disclose responsibly - scan and route findings (PVR / dependency PR), re-submit queued advisories, and send armed email disclosures"
+}

@@ -1,0 +1,38 @@
+{
+  "name": "obscura",
+  "repo": "abuzar310/agent-skills-starter",
+  "path": "skills/dev-tools/obscura/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/abuzar310/agent-skills-starter",
+  "dir_name": "obscura",
+  "downloaded_at": "2026-12-21T05:49:16.883513Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: pdf, word, markdown",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "pdf",
+      "word",
+      "markdown"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "abuzar310",
+  "source_url": "https://github.com/abuzar310/agent-skills-starter/blob/main/skills/dev-tools/obscura/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/abuzar310/agent-skills-starter/blob/main/skills/dev-tools/obscura/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Read and search the web with Obscura, a small open-source headless browser (Rust + V8) that runs a page's JavaScript and returns clean text, markdown, links, a screenshot or a PDF. Use it FIRST for any web lookup \u2014 \"search the web for X\", \"look this up\", \"read this page/URL\", \"what does this site say\", \"get the links from\", \"scrape this page\", \"screenshot this site\", checking a live deploy \u2014 before WebFetch or a browser pane. Web search = fetch a search results page and read it. Not for logging in, posting, or anything behind a sign-in."
+}

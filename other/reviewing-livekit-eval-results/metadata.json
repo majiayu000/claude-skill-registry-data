@@ -1,0 +1,37 @@
+{
+  "name": "reviewing-livekit-eval-results",
+  "repo": "RobStrayer/voice-agent-skills",
+  "path": "skills/livekit/reviewing-livekit-eval-results/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/RobStrayer/voice-agent-skills",
+  "dir_name": "reviewing-livekit-eval-results",
+  "downloaded_at": "2026-12-21T05:04:03.037008Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: documents=2, product=2",
+    "score": 2,
+    "runner_up": "product",
+    "runner_up_score": 2,
+    "signals": [
+      "docs",
+      "documentation"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "RobStrayer",
+  "source_url": "https://github.com/RobStrayer/voice-agent-skills/blob/main/skills/livekit/reviewing-livekit-eval-results/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/RobStrayer/voice-agent-skills/blob/main/skills/livekit/reviewing-livekit-eval-results/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Reads LiveKit Evals results for a LiveKit agent's production sessions and decides what to do about them: triages failing sessions, finds their cause in the agent code, checks that a fix worked after deploy, and audits which evals to fix or retire. Use when the user says \"why are my evals failing\", \"which sessions are failing my evals\", \"why is the X eval failing so much this week\", \"our pass rate dropped\", \"what's going wrong with my agent in prod\", \"did my fix work in production\", or \"review all my evals\". To create or change an eval, or to find new labels in sessions labeled Other, use writing-livekit-evals. To run triage and fixes automatically on a schedule, use improving-livekit-agents. Not for logs, crashes, latency spikes or deploys, which go to operating-livekit-agents, or simulation results, which go to running-livekit-simulations."
+}

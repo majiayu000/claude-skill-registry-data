@@ -1,0 +1,37 @@
+{
+  "name": "aidlc-issue-report",
+  "repo": "MASAKIOKUDA-eng/ael-aidlc-research",
+  "path": ".claude/skills/aidlc-issue-report/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/MASAKIOKUDA-eng/ael-aidlc-research",
+  "dir_name": "aidlc-issue-report",
+  "downloaded_at": "2026-12-21T04:30:43.873038Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, communication=2",
+    "score": 2,
+    "runner_up": "communication",
+    "runner_up_score": 2,
+    "signals": [
+      "shell",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "MASAKIOKUDA-eng",
+  "source_url": "https://github.com/MASAKIOKUDA-eng/ael-aidlc-research/blob/main/.claude/skills/aidlc-issue-report/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/MASAKIOKUDA-eng/ael-aidlc-research/blob/main/.claude/skills/aidlc-issue-report/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "When something went wrong while running AI-DLC, gather what the run left behind on this machine (AI-DLC's audit record and state, hook health, AI-DLC doctor, the chat logs of Kiro, Claude Code, Codex or Copilot for this project) into one folder, with personal, company and project details replaced by labels, for the person to send to the AI-DLC team, who analyse it. It does not diagnose anything itself. Use it when the person says \"\uc774\uc288 \ubcf4\uace0\uc11c \ub9cc\ub4e4\uc5b4\uc918\", \"AI-DLC \uac00 \uc774\uc0c1\ud588\uc5b4 \uc815\ub9ac\ud574\uc918\", \"aidlc \ubb38\uc81c \ub9ac\ud3ec\ud2b8\", \"\uc5d0\ub7ec \ub09c \uac70 \ubaa8\uc544\uc918\", \"report an AI-DLC issue\", \"AI-DLC bug report\", \"what went wrong with aidlc\", even long after the run and even when they cannot say what the problem was."
+}

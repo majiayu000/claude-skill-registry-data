@@ -1,0 +1,37 @@
+{
+  "name": "emem-urban",
+  "repo": "Vortx-AI/emem",
+  "path": "plugins/emem/skills/emem-urban/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/Vortx-AI/emem",
+  "dir_name": "emem-urban",
+  "downloaded_at": "2026-12-21T05:35:18.645903Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: dev, build",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "dev",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Vortx-AI",
+  "source_url": "https://github.com/Vortx-AI/emem/blob/main/plugins/emem/skills/emem-urban/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Vortx-AI/emem/blob/main/plugins/emem/skills/emem-urban/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Answers urban-analysis questions with signed emem facts and says what each number measures. It covers Overture buildings, places, road length and road bearing, and WorldPop population density. It also covers the Sentinel-2 built-up index (NDBI), the ESA WorldCover built-up class, JRC surface-water recurrence and DMSP night lights. For each band it gives the source, release, resolution and failure modes. Use when the user asks how built-up, dense, connected or lit a neighbourhood is, or compares districts. Also use it when the user needs street and building evidence that another agent can verify, or an honest area total from sampled cells."
+}

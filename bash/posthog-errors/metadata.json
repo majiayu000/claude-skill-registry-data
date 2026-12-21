@@ -1,0 +1,38 @@
+{
+  "name": "posthog-errors",
+  "repo": "aeonfun/diel-cloud",
+  "path": "skills/posthog-errors/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/aeonfun/diel-cloud",
+  "dir_name": "posthog-errors",
+  "downloaded_at": "2026-12-21T05:52:32.635774Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, shell, script",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "shell",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "aeonfun",
+  "source_url": "https://github.com/aeonfun/diel-cloud/blob/main/skills/posthog-errors/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/aeonfun/diel-cloud/blob/main/skills/posthog-errors/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Weekly cross-project error overview from PostHog - enumerates every project the OAuth grant covers, pulls the last 7 days of error-tracking issues per project, ranks them by impact, flags what's new vs ongoing, and sends one digest with per-project totals, the top issues, and a clickable link to a full committed report of every issue."
+}

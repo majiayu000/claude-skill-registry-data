@@ -1,0 +1,38 @@
+{
+  "name": "fork-fleet",
+  "repo": "aeonfun/diel-cloud",
+  "path": "skills/fork-fleet/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/aeonfun/diel-cloud",
+  "dir_name": "fork-fleet",
+  "downloaded_at": "2026-12-21T05:52:26.554306Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: dev, code, build",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "dev",
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "aeonfun",
+  "source_url": "https://github.com/aeonfun/diel-cloud/blob/main/skills/fork-fleet/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/aeonfun/diel-cloud/blob/main/skills/fork-fleet/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Fork divergence monitor - tracks where the fleet's active forks diverge in CODE (unique commits, new/modified skills) and CONFIG (enable/var/model/schedule vs upstream), gated on real change."
+}

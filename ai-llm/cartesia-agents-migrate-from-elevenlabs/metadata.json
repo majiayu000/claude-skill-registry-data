@@ -1,0 +1,38 @@
+{
+  "name": "cartesia-agents-migrate-from-elevenlabs",
+  "repo": "RobStrayer/voice-agent-skills",
+  "path": "skills/cartesia/cartesia-agents-migrate-from-elevenlabs/SKILL.md",
+  "github_branch": "main",
+  "category": "ai-llm",
+  "source": "github.com/RobStrayer/voice-agent-skills",
+  "dir_name": "cartesia-agents-migrate-from-elevenlabs",
+  "downloaded_at": "2026-12-21T05:04:03.167462Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "ai-llm",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for ai-llm: ai, prompt, prompting",
+    "score": 3,
+    "runner_up": "ai-ml",
+    "runner_up_score": 2,
+    "signals": [
+      "ai",
+      "prompt",
+      "prompting"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "RobStrayer",
+  "source_url": "https://github.com/RobStrayer/voice-agent-skills/blob/main/skills/cartesia/cartesia-agents-migrate-from-elevenlabs/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/RobStrayer/voice-agent-skills/blob/main/skills/cartesia/cartesia-agents-migrate-from-elevenlabs/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Move an ElevenLabs Conversational AI agent to a Cartesia Managed Agent through the Cartesia MCP server. Use when the user wants to migrate, port, or switch an ElevenLabs agent to Cartesia, pastes an ElevenLabs agent JSON config (with `conversation_config`, `workflow`, or `platform_settings`), or asks what an ElevenLabs agent feature becomes on Cartesia. Build the new agent with the cartesia-agents skill, and test it with cartesia-agents-testing."
+}

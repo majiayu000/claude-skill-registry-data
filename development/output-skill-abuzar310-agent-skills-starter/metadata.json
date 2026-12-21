@@ -1,0 +1,37 @@
+{
+  "name": "full-output-enforcement",
+  "repo": "abuzar310/agent-skills-starter",
+  "path": "skills/video/output-skill/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/abuzar310/agent-skills-starter",
+  "dir_name": "output-skill-abuzar310-agent-skills-starter",
+  "downloaded_at": "2026-12-21T05:49:18.670138Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build",
+    "score": 2,
+    "runner_up": "ai-llm",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "abuzar310",
+  "source_url": "https://github.com/abuzar310/agent-skills-starter/blob/main/skills/video/output-skill/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/abuzar310/agent-skills-starter/blob/main/skills/video/output-skill/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Overrides default LLM truncation behavior. Enforces complete code generation, bans placeholder patterns, and handles token-limit splits cleanly. Apply to any task requiring exhaustive, unabridged output."
+}

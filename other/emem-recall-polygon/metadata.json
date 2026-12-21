@@ -1,0 +1,36 @@
+{
+  "name": "emem-recall-polygon",
+  "repo": "Vortx-AI/emem",
+  "path": "plugins/emem/skills/emem-recall-polygon/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/Vortx-AI/emem",
+  "dir_name": "emem-recall-polygon",
+  "downloaded_at": "2026-12-21T05:35:19.511174Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "top category agent scored 1, below minimum score 2",
+    "score": 1,
+    "runner_up": "api",
+    "runner_up_score": 1,
+    "signals": [
+      "agent"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Vortx-AI",
+  "source_url": "https://github.com/Vortx-AI/emem/blob/main/plugins/emem/skills/emem-recall-polygon/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Vortx-AI/emem/blob/main/plugins/emem/skills/emem-recall-polygon/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Recalls signed Earth-observation facts at sampled cells inside an area in one call. The area is a named region, a bounding box or a GeoJSON boundary. Use when the user asks about an extent rather than a point. Examples are \"average NDVI inside this watershed\" and \"precipitation across the Western Ghats\". Returns facts and an Ed25519 receipt for each cell. Also returns the sampling that the call did, so the agent can state the coverage honestly."
+}

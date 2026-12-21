@@ -1,0 +1,38 @@
+{
+  "name": "SQL 查询编写",
+  "repo": "acosmi/CrabCode-Plugin",
+  "path": "plugins/crabwork-data/skills/write-query/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/acosmi/CrabCode-Plugin",
+  "dir_name": "write-query-acosmi-crabcode-plugin",
+  "downloaded_at": "2026-12-21T05:49:58.481297Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: data=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "data",
+      "sql"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "acosmi",
+  "source_url": "https://github.com/acosmi/CrabCode-Plugin/blob/main/plugins/crabwork-data/skills/write-query/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/acosmi/CrabCode-Plugin/blob/main/plugins/crabwork-data/skills/write-query/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Write an optimized SQL query from a natural-language description, tuned to the user's dialect. Use when the user says \"write a query\", \"give me the SQL for\", \"how do I query\", \"I need a query that\", or describes data to pull (counts, joins, aggregations, cohort retention, funnels, top-N). Triggers on building multi-CTE queries with window functions, optimizing slow SQL on large partitioned tables, and getting dialect-specific syntax for Snowflake, BigQuery, Postgres, Redshift, Databricks, MySQL, SQL Server, DuckDB, or SQLite.",
+  "content_fingerprint": "4386afcba226721c8629ede03628dabc9392ae57c126ce24a643cd9c979fc396"
+}

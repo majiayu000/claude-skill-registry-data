@@ -1,0 +1,38 @@
+{
+  "name": "edge-gateway",
+  "repo": "VilnaCRM-Org/claude-plugins",
+  "path": "plugins/devops-sdlc/skills/edge-gateway/SKILL.md",
+  "github_branch": "main",
+  "category": "devops",
+  "source": "github.com/VilnaCRM-Org/claude-plugins",
+  "dir_name": "edge-gateway",
+  "downloaded_at": "2026-12-21T05:32:23.731269Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "devops",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for devops: devops, cd",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "devops",
+      "cd"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "VilnaCRM-Org",
+  "source_url": "https://github.com/VilnaCRM-Org/claude-plugins/blob/main/plugins/devops-sdlc/skills/edge-gateway/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/VilnaCRM-Org/claude-plugins/blob/main/plugins/devops-sdlc/skills/edge-gateway/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when the edge gateway with Gateway API routes and Coraza, or cert-manager with the DNS-01 solver and its issuers, change (C-14, C-15). NOT for the Cloudflare zones, Tunnel and Access (use cloudflare-edge), nor for the Argo CD applications that deliver these add-ons (use gitops-platform).",
+  "content_fingerprint": "250bc569964de2d8c47d8a43f954872305f1c12fd6905f1fc41f6e2b7b17538b"
+}

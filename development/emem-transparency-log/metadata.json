@@ -1,0 +1,38 @@
+{
+  "name": "emem-transparency-log",
+  "repo": "Vortx-AI/emem",
+  "path": "plugins/emem/skills/emem-transparency-log/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/Vortx-AI/emem",
+  "dir_name": "emem-transparency-log",
+  "downloaded_at": "2026-12-21T05:35:20.086042Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: dev, code, build",
+    "score": 3,
+    "runner_up": "context-management",
+    "runner_up_score": 1,
+    "signals": [
+      "dev",
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Vortx-AI",
+  "source_url": "https://github.com/Vortx-AI/emem/blob/main/plugins/emem/skills/emem-transparency-log/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Vortx-AI/emem/blob/main/plugins/emem/skills/emem-transparency-log/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Audits emem's append-only transparency log, an RFC 6962 tree built with BLAKE3. Gets a signed tree head, and a proof that a log entry or a memory note is committed under it. Gets a proof that a later head extends an earlier one without rewriting history, and reads which independent witnesses countersigned. States the hash and signature rules to check each proof offline in the user's own code, because a proof that the responder checks for itself is not an audit. Use when the question is \"could this responder have shown someone else a different history\", not \"is this fact signed\". Also use when you pin evidence for an audit, or before you rely on a note whose deletion or rewrite would matter. This plugin ships no code."
+}

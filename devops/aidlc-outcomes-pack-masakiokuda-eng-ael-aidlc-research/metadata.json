@@ -1,0 +1,38 @@
+{
+  "name": "aidlc-outcomes-pack",
+  "repo": "MASAKIOKUDA-eng/ael-aidlc-research",
+  "path": ".claude/skills/aidlc-outcomes-pack/SKILL.md",
+  "github_branch": "main",
+  "category": "devops",
+  "source": "github.com/MASAKIOKUDA-eng/ael-aidlc-research",
+  "dir_name": "aidlc-outcomes-pack-masakiokuda-eng-ael-aidlc-research",
+  "downloaded_at": "2026-12-21T04:30:44.706503Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "devops",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for devops: deploy, infra, infrastructure",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "deploy",
+      "infra",
+      "infrastructure"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "MASAKIOKUDA-eng",
+  "source_url": "https://github.com/MASAKIOKUDA-eng/ael-aidlc-research/blob/main/.claude/skills/aidlc-outcomes-pack/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/MASAKIOKUDA-eng/ael-aidlc-research/blob/main/.claude/skills/aidlc-outcomes-pack/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Generate a comprehensive handover document at workflow close so the team can own, operate, and continue the system without re-running the workflow. Stage/phase/learning counts come from `aidlc engine runtime summary`; prose comes from the artefacts. Writes OUTCOMES.md but never mutates workflow state or emits audit events."
+}

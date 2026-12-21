@@ -1,0 +1,38 @@
+{
+  "name": "embpy-fasta-embeddings",
+  "repo": "MaybeBio/Daily-Code-Agent-VirtualCell",
+  "path": "code/theislab__embpy/code/skills/embpy-fasta-embeddings/SKILL.md",
+  "github_branch": "main",
+  "category": "data",
+  "source": "github.com/MaybeBio/Daily-Code-Agent-VirtualCell",
+  "dir_name": "embpy-fasta-embeddings",
+  "downloaded_at": "2026-12-21T04:35:56.161167Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "data",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for data: data, visualization",
+    "score": 2,
+    "runner_up": "ai-ml",
+    "runner_up_score": 1,
+    "signals": [
+      "data",
+      "visualization"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "MaybeBio",
+  "source_url": "https://github.com/MaybeBio/Daily-Code-Agent-VirtualCell/blob/main/code/theislab__embpy/code/skills/embpy-fasta-embeddings/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/MaybeBio/Daily-Code-Agent-VirtualCell/blob/main/code/theislab__embpy/code/skills/embpy-fasta-embeddings/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Embed every protein or DNA sequence in a FASTA or FASTQ file (plain or gzipped) with embpy - ESM-2, ProtT5 and other protein language models, or HyenaDNA, Nucleotide Transformer and other DNA models - into an AnnData with one row per sequence, keeping IDs, lengths and header annotations. Use when the user has a .fasta, .fa, .faa, .fna or .fastq file, or sequences rather than gene names, and wants embeddings, similarity, clustering or a classifier on them.",
+  "content_fingerprint": "656435a3bd344ee29d29479a68a96d02b3b09bc3cc121af595073511407998e0"
+}

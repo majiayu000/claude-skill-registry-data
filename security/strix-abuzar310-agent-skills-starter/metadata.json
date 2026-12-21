@@ -1,0 +1,39 @@
+{
+  "name": "strix",
+  "repo": "abuzar310/agent-skills-starter",
+  "path": "skills/productivity/strix/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/abuzar310/agent-skills-starter",
+  "dir_name": "strix-abuzar310-agent-skills-starter",
+  "downloaded_at": "2026-12-21T05:49:17.950727Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: security, auth, owasp, pentest",
+    "score": 4,
+    "runner_up": "development",
+    "runner_up_score": 3,
+    "signals": [
+      "security",
+      "auth",
+      "owasp",
+      "pentest"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "abuzar310",
+  "source_url": "https://github.com/abuzar310/agent-skills-starter/blob/main/skills/productivity/strix/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/abuzar310/agent-skills-starter/blob/main/skills/productivity/strix/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Run authorized Strix AI security scans on the user's own app, then patch findings. Use when the user says use strix, strix, pentest, security scan, vuln scan, OWASP check, or asks to stress-test/hack-test their own codebase, staging URL, API, or repo. Do not use for third-party sites or writing exploits."
+}

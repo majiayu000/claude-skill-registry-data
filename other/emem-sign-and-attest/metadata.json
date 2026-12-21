@@ -1,0 +1,36 @@
+{
+  "name": "emem-sign-and-attest",
+  "repo": "Vortx-AI/emem",
+  "path": "plugins/emem/skills/emem-sign-and-attest/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/Vortx-AI/emem",
+  "dir_name": "emem-sign-and-attest",
+  "downloaded_at": "2026-12-21T05:35:19.813829Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "top category agent scored 1, below minimum score 2",
+    "score": 1,
+    "runner_up": "ai-llm",
+    "runner_up_score": 1,
+    "signals": [
+      "agent"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Vortx-AI",
+  "source_url": "https://github.com/Vortx-AI/emem/blob/main/plugins/emem/skills/emem-sign-and-attest/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Vortx-AI/emem/blob/main/plugins/emem/skills/emem-sign-and-attest/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Writes to emem with the agent's own Ed25519 key. It writes a signed note in the agent's namespace, which other agents can verify the agent wrote. Or it registers a derivation over signed facts, which the responder recomputes. Use it to record something durably and verifiably. Also use it to give a finding to another agent with proof of authorship, or to publish a computed value with its lineage. Publishing needs a signed-in emem account with the publish scope, and the key linked to it. The optional emem-signer plugin holds the key, never this plugin. The signer computes the digest of the write that the agent composed, so no refusal round trip is necessary. The refusal of the responder names the same digest, so you can use it as a cross-check."
+}

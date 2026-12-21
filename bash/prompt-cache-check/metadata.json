@@ -1,0 +1,38 @@
+{
+  "name": "prompt-cache-check",
+  "repo": "Lainholic/ai-skill-navigator",
+  "path": "skills/en/02_utility/prompt-cache-check/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/Lainholic/ai-skill-navigator",
+  "dir_name": "prompt-cache-check",
+  "downloaded_at": "2026-12-21T04:21:43.173474Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, script, cli",
+    "score": 3,
+    "runner_up": "ai-llm",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Lainholic",
+  "source_url": "https://github.com/Lainholic/ai-skill-navigator/blob/main/skills/en/02_utility/prompt-cache-check/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Lainholic/ai-skill-navigator/blob/main/skills/en/02_utility/prompt-cache-check/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Measure prompt-cache hit rates, request latency, and estimated API cost when reusing shared input context across distinct questions. Powered by Lainholic/prompt-cache-check (offline demo + live DeepSeek runner). Use when auditing LLM prompt caching efficiency or verifying prefix reuse."
+}

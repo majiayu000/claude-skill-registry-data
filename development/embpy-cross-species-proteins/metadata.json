@@ -1,0 +1,38 @@
+{
+  "name": "embpy-cross-species-proteins",
+  "repo": "MaybeBio/Daily-Code-Agent-VirtualCell",
+  "path": "code/theislab__embpy/code/skills/embpy-cross-species-proteins/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/MaybeBio/Daily-Code-Agent-VirtualCell",
+  "dir_name": "embpy-cross-species-proteins",
+  "downloaded_at": "2026-12-21T04:35:56.787131Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build",
+    "score": 2,
+    "runner_up": "ai-llm",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "MaybeBio",
+  "source_url": "https://github.com/MaybeBio/Daily-Code-Agent-VirtualCell/blob/main/code/theislab__embpy/code/skills/embpy-cross-species-proteins/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/MaybeBio/Daily-Code-Agent-VirtualCell/blob/main/code/theislab__embpy/code/skills/embpy-cross-species-proteins/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Compare orthologous proteins across species with embpy - resolve one-to-one orthologs (Ensembl Compara), embed their sequences with a protein language model such as ESM-2, and relate embedding similarity to sequence identity per gene family. Use when the user asks how conserved a protein's representation is between human, mouse, zebrafish or other species, wants cross-species protein embeddings, or wants to check whether a protein model captures evolutionary relationships.",
+  "content_fingerprint": "af8c193e9b5b8545465d49a67c7cb26bff7241ca65b6960229065aa2abca4987"
+}

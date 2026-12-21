@@ -1,0 +1,40 @@
+{
+  "name": "gitops-platform",
+  "repo": "VilnaCRM-Org/claude-plugins",
+  "path": "plugins/devops-sdlc/skills/gitops-platform/SKILL.md",
+  "github_branch": "main",
+  "category": "devops",
+  "source": "github.com/VilnaCRM-Org/claude-plugins",
+  "dir_name": "gitops-platform",
+  "downloaded_at": "2026-12-21T05:32:24.334936Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "devops",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for devops: devops, ci, cd, deploy",
+    "score": 4,
+    "runner_up": "quality",
+    "runner_up_score": 2,
+    "signals": [
+      "devops",
+      "ci",
+      "cd",
+      "deploy"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "VilnaCRM-Org",
+  "source_url": "https://github.com/VilnaCRM-Org/claude-plugins/blob/main/plugins/devops-sdlc/skills/gitops-platform/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/VilnaCRM-Org/claude-plugins/blob/main/plugins/devops-sdlc/skills/gitops-platform/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when Argo CD core, its AppProjects, the app-of-apps root and the ApplicationSets, or the umbrella chart and the pin file `platform/versions.yaml`, change (C-16, C-17). NOT for the release, flag and deploy-ref write path of the services (use gitops-promotion), nor for the library chart of the services (use helm-chart-conventions).",
+  "content_fingerprint": "231af785fcb9d5b025f0ae20148b4e1893b5c75ff204868953713afc526c1a91"
+}

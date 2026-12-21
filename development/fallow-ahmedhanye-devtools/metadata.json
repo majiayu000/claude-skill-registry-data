@@ -1,0 +1,40 @@
+{
+  "name": "fallow",
+  "repo": "ahmedhanye/devtools",
+  "path": ".agents/skills/fallow/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/ahmedhanye/devtools",
+  "dir_name": "fallow-ahmedhanye-devtools",
+  "downloaded_at": "2026-12-21T05:56:40.830452Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for development: code, build, compile, debug, refactor",
+    "score": 5,
+    "runner_up": "bash",
+    "runner_up_score": 3,
+    "signals": [
+      "code",
+      "build",
+      "compile",
+      "debug",
+      "refactor"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "ahmedhanye",
+  "source_url": "https://github.com/ahmedhanye/devtools/blob/main/.agents/skills/fallow/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/ahmedhanye/devtools/blob/main/.agents/skills/fallow/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Keep TypeScript and JavaScript codebases clean without reading every line. Catches changed-code PR risk, dead code, duplication, architecture rule violations, import cycles, complexity hotspots, styling drift, feature flags, and opt-in security candidates. Opt-in mutation testing reports the code changes that no test detects. Optional local similar-code discovery finds functions that may implement the same intent despite different syntax. Runtime coverage can merge production execution data. Use when asked to audit PR risk, find unused code or dependencies, compare semantically similar functions, detect duplicates, inspect architecture boundaries, merge runtime coverage, improve or check the tests of a change, auto-fix supported issues, send feedback or a feature request to the Fallow maintainers with fallow feedback, or run fallow."
+}

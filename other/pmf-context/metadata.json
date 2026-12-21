@@ -1,0 +1,37 @@
+{
+  "name": "pmf-context",
+  "repo": "adidacta/pmf-detective",
+  "path": "claude-directory/skills/pmf-context/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/adidacta/pmf-detective",
+  "dir_name": "pmf-context",
+  "downloaded_at": "2026-12-21T05:51:13.876380Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: documents=2, product=2",
+    "score": 2,
+    "runner_up": "product",
+    "runner_up_score": 2,
+    "signals": [
+      "word",
+      "markdown"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "adidacta",
+  "source_url": "https://github.com/adidacta/pmf-detective/blob/main/claude-directory/skills/pmf-context/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/adidacta/pmf-detective/blob/main/claude-directory/skills/pmf-context/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Entry point for PMF Detective and the product's market context. Use when the user mentions \"PMF\", \"product market fit\", \"PMF context\", \"PMF Detective\", or asks who their customer is or how to position the product without naming a specific step. Also use before building anything customer-facing (copy, a landing page, a feature) when a pmf/ folder exists, to read what is known."
+}

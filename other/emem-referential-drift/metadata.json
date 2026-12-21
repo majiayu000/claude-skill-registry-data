@@ -1,0 +1,37 @@
+{
+  "name": "emem-referential-drift",
+  "repo": "Vortx-AI/emem",
+  "path": "plugins/emem/skills/emem-referential-drift/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/Vortx-AI/emem",
+  "dir_name": "emem-referential-drift",
+  "downloaded_at": "2026-12-21T05:35:20.513741Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: context-management=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "context",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Vortx-AI",
+  "source_url": "https://github.com/Vortx-AI/emem/blob/main/plugins/emem/skills/emem-referential-drift/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Vortx-AI/emem/blob/main/plugins/emem/skills/emem-referential-drift/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Stops two agents, or one agent in two sessions, from reporting different numbers for the same reading. Pins a value to a citation token that another party resolves to the same signed bytes. Grades a value that you are about to say against the signed value. Asks why a number moved when the words did not. Finds where the corpus disagrees with itself. Use it when a figure moves between contexts. Use it when two sources give different values for one place. Use it when a number changed and nobody can say why. Use it before you publish a number that you did not read from a token in this turn."
+}
