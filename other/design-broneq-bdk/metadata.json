@@ -1,0 +1,37 @@
+{
+  "name": "design",
+  "repo": "broneq/bdk",
+  "path": "plugins/bdk/skills/design/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/broneq/bdk",
+  "dir_name": "design-broneq-bdk",
+  "downloaded_at": "2026-12-22T06:27:27.580408Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: design=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "design",
+      "ui"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "broneq",
+  "source_url": "https://github.com/broneq/bdk/blob/main/plugins/bdk/skills/design/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/broneq/bdk/blob/main/plugins/bdk/skills/design/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Runs the design stage of a BDK Change, from its name, a tracker issue or an intent - opens the Change with intake, maps the code and the product, designs the user experience of a UI Change, grills the acceptance criteria when missing or vague, drafts the scenarios and key decisions, verifies them, then publishes the design as the BDK design comment of the issue (creates the issue for an intent, never rewrites its body) and creates the sub-issues of a split. Resumes from the run files. Use when a vague issue or an idea needs a design, when asked to \"design\" a Change or issue #N."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "fcode-ui-triggers",
+  "repo": "factorialco/factorial-code-skills",
+  "path": "skills/fcode-ui-triggers/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/factorialco/factorial-code-skills",
+  "dir_name": "fcode-ui-triggers",
+  "downloaded_at": "2026-12-22T07:23:29.526146Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: design=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "ui",
+      "component"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "factorialco",
+  "source_url": "https://github.com/factorialco/factorial-code-skills/blob/main/skills/fcode-ui-triggers/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/factorialco/factorial-code-skills/blob/main/skills/fcode-ui-triggers/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Surface a Factorial Code process as a button inside the Factorial product UI \u2014 the `factorial.uiTrigger` settings in a process's metadata.json (location id, label, icon; `awaitResult` at the block's top level) and the legacy `uiTrigger` block they replace, what the process receives when a user clicks, what a synchronous trigger returns, form-backed triggers and their file uploads, i18n labels, the icon allowlist, and how Factorial's `FactorialCodeTrigger` component renders them. Use when an app process should appear as an action button on a Factorial page, or when wiring the button entry point of a Factorial Action (\"Trigger from Factorial\" in the console)."
+}

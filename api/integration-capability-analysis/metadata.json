@@ -1,0 +1,38 @@
+{
+  "name": "integration-capability-analysis",
+  "repo": "factorialco/factorial-code-skills",
+  "path": "skills/integration-capability-analysis/SKILL.md",
+  "github_branch": "main",
+  "category": "api",
+  "source": "github.com/factorialco/factorial-code-skills",
+  "dir_name": "integration-capability-analysis",
+  "downloaded_at": "2026-12-22T07:23:33.021630Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "api",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for api: api, endpoint, openapi",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "api",
+      "endpoint",
+      "openapi"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "factorialco",
+  "source_url": "https://github.com/factorialco/factorial-code-skills/blob/main/skills/integration-capability-analysis/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/factorialco/factorial-code-skills/blob/main/skills/integration-capability-analysis/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Analyses a third-party system's API or file specification against Factorial's integrations framework and produces a detailed integration mapping document \u2014 the integration domain (payroll or finance), every capability in that domain with its verdict (fully, partially or not supported), the vendor endpoints to use for each, and the field-by-field mapping between Factorial's API and the vendor's. Use whenever someone shares a vendor API spec, OpenAPI/Swagger file, developer-portal link, integration guide or file layout and wants to know what we could build against it, how to map it, whether an integration is feasible, or asks for integration scoping, a fit-gap assessment or a field mapping. Use it even for informal asks (\"can we integrate with this?\", \"how would new hires map to their API?\") and partial specs."
+}

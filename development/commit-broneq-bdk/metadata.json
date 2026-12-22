@@ -1,0 +1,37 @@
+{
+  "name": "commit",
+  "repo": "broneq/bdk",
+  "path": "plugins/bdk/skills/commit/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/broneq/bdk",
+  "dir_name": "commit-broneq-bdk",
+  "downloaded_at": "2026-12-22T06:27:28.042964Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: build, refactor",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "build",
+      "refactor"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "broneq",
+  "source_url": "https://github.com/broneq/bdk/blob/main/plugins/bdk/skills/commit/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/broneq/bdk/blob/main/plugins/bdk/skills/commit/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Commits the user's changes with a message in the project's own convention (commitlint, CONTRIBUTING.md, history; Conventional Commits otherwise), staging only what belongs to the change and keeping secrets and local files out. Use whenever the user asks to commit, to commit their changes or work, or for a commit message, and when another BDK skill needs a commit made."
+}

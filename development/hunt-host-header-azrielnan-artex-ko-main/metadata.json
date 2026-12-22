@@ -1,0 +1,39 @@
+{
+  "name": "hunt-host-header",
+  "repo": "azrielnan/artex-ko-main",
+  "path": "skills/hunt-host-header/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/azrielnan/artex-ko-main",
+  "dir_name": "hunt-host-header-azrielnan-artex-ko-main",
+  "downloaded_at": "2026-12-22T06:16:20.639557Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, framework, build",
+    "score": 3,
+    "runner_up": "integration",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "framework",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:list"
+    }
+  },
+  "author": "azrielnan",
+  "source_url": "https://github.com/azrielnan/artex-ko-main/blob/main/skills/hunt-host-header/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/azrielnan/artex-ko-main/blob/main/skills/hunt-host-header/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "\u4e2d\u6587\u89e6\u53d1\uff1aHost \u5934\u6ce8\u5165\u3001\u5bc6\u7801\u91cd\u7f6e\u6295\u6bd2 \uff5c Hunt Host Header Injection \u2014 password reset poisoning \u2192 ATO, web cache poisoning via unkeyed Host/X-Forwarded-Host, routing-based SSRF (Host picks upstream \u2192 cloud metadata/internal services), path-override SSRF/ACL-bypass (X-Original-URL/X-Rewrite-URL), OAuth redirect_uri/issuer poisoning, and absolute-URL link poisoning in emails. High to Critical when it reaches ATO or mass cache poisoning. Built on public Host-header research (PortSwigger\u2026"
+}

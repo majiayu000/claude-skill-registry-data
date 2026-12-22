@@ -1,0 +1,40 @@
+{
+  "name": "security-review",
+  "repo": "dennidalpos/SecondBrain",
+  "path": ".agents/skills/security-review/SKILL.md",
+  "github_branch": "master",
+  "category": "security",
+  "source": "github.com/dennidalpos/SecondBrain",
+  "dir_name": "security-review-dennidalpos-secondbrain-2",
+  "downloaded_at": "2026-12-22T07:00:10.467845Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: security, auth, crypto, audit, owasp",
+    "score": 5,
+    "runner_up": "development",
+    "runner_up_score": 4,
+    "signals": [
+      "security",
+      "auth",
+      "crypto",
+      "audit",
+      "owasp"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "dennidalpos",
+  "source_url": "https://github.com/dennidalpos/SecondBrain/blob/master/.agents/skills/security-review/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/dennidalpos/SecondBrain/blob/master/.agents/skills/security-review/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Reviews code and configuration for security issues, organised on the OWASP Top 10:2025 and ASVS 5.0. Use when asked for a security review, or when changing authentication, input handling, secrets, dependencies, file or network access."
+}

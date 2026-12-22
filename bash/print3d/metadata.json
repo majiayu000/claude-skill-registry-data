@@ -1,0 +1,37 @@
+{
+  "name": "print3d",
+  "repo": "filippolmt/skills",
+  "path": "skills/print3d/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/filippolmt/skills",
+  "dir_name": "print3d",
+  "downloaded_at": "2026-12-22T07:27:34.598288Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, cli",
+    "score": 2,
+    "runner_up": "ai-ml",
+    "runner_up_score": 1,
+    "signals": [
+      "bash",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "filippolmt",
+  "source_url": "https://github.com/filippolmt/skills/blob/main/skills/print3d/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/filippolmt/skills/blob/main/skills/print3d/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Gets a part 3D printed - slices an .stl, .3mf or .obj into G-code with OrcaSlicer and, for a Bambu Lab printer, hands it to Bambu's own app. Use when the person wants a model sliced, printed or sent to their printer (Prusa, Bambu Lab, Creality, Voron and most FDM printers). Whether a part will print well is the cad skill's check."
+}

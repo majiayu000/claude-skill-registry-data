@@ -1,0 +1,37 @@
+{
+  "name": "splunk-aws-ta-setup",
+  "repo": "chambear2809/splunk-cisco-skills",
+  "path": "skills/splunk-aws-ta-setup/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/chambear2809/splunk-cisco-skills",
+  "dir_name": "splunk-aws-ta-setup",
+  "downloaded_at": "2026-12-22T06:36:49.042908Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, product=2",
+    "score": 2,
+    "runner_up": "product",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "chambear2809",
+  "source_url": "https://github.com/chambear2809/splunk-cisco-skills/blob/main/skills/splunk-aws-ta-setup/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/chambear2809/splunk-cisco-skills/blob/main/skills/splunk-aws-ta-setup/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when the user asks about Splunk_TA_aws, the Splunk Add-on for AWS, CloudTrail, AWS Config, or GuardDuty log ingestion, SQS-based S3 inputs, or a manual AWS TA configuration alternative to Data Manager. Install, render, configure, and validate the Splunk Add-on for AWS (Splunk_TA_aws, Splunkbase 1876) as the manual TA path that complements splunk-cloud-data-manager-setup. Renders real inputs.conf stanzas for CloudTrail and GuardDuty via the SQS-based S3 input and AWS Config via the aws_config input, emits an IAM-role or access-key account-setup runbook, creates the aws index, maps source types to CIM, and validates ingestion."
+}

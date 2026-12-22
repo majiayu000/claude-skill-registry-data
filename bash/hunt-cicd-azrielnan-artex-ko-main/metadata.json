@@ -1,0 +1,40 @@
+{
+  "name": "hunt-cicd",
+  "repo": "azrielnan/artex-ko-main",
+  "path": "skills/hunt-cicd/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/azrielnan/artex-ko-main",
+  "dir_name": "hunt-cicd-azrielnan-artex-ko-main",
+  "downloaded_at": "2026-12-22T06:16:05.631139Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, shell, script, cli",
+    "score": 4,
+    "runner_up": "development",
+    "runner_up_score": 3,
+    "signals": [
+      "bash",
+      "shell",
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:list"
+    }
+  },
+  "author": "azrielnan",
+  "source_url": "https://github.com/azrielnan/artex-ko-main/blob/main/skills/hunt-cicd/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/azrielnan/artex-ko-main/blob/main/skills/hunt-cicd/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "\u4e2d\u6587\u89e6\u53d1\uff1aCI/CD \u653b\u51fb\u3001GitHub Actions\u3001Jenkins \uff5c Hunt CI/CD pipeline vulnerabilities \u2014 GitHub Actions workflow injection (pull_request_target Pwnrequest + ${{ }}-into-shell), self-hosted runner poisoning, OIDC trust-policy abuse, Jenkins script-console RCE and CVE-2024-23897 file read, GitLab CI runner-token registration, Terraform state file leakage, artifact/log secret leakage, pipeline env-var disclosure. Use when target has a public GitHub/GitLab org, exposed CI dashboar\u2026"
+}

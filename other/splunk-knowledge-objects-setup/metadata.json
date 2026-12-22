@@ -1,0 +1,37 @@
+{
+  "name": "splunk-knowledge-objects-setup",
+  "repo": "chambear2809/splunk-cisco-skills",
+  "path": "skills/splunk-knowledge-objects-setup/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/chambear2809/splunk-cisco-skills",
+  "dir_name": "splunk-knowledge-objects-setup",
+  "downloaded_at": "2026-12-22T06:37:02.853946Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, quality=2",
+    "score": 2,
+    "runner_up": "quality",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "chambear2809",
+  "source_url": "https://github.com/chambear2809/splunk-cisco-skills/blob/main/skills/splunk-knowledge-objects-setup/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/chambear2809/splunk-cisco-skills/blob/main/skills/splunk-knowledge-objects-setup/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when the user asks to create or govern saved searches, scheduled searches, alerts, macros, lookups, eventtypes, tags, or to set knowledge-object permissions, ownership, or app sharing. Not for Enterprise Security detections, which live in splunk-enterprise-security-config. Render, validate, and apply governance for Splunk knowledge objects: saved searches and alerts, search macros, CSV and KV Store lookups (with automatic lookup binding), eventtypes, and tags, plus sharing and ownership (ACL) governance across user, app, and global scopes. This does not implement fields.conf, field extractions, FIELDALIAS, calculated fields, bulk inventory, or arbitrary ACL endpoints."
+}

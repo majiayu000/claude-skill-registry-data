@@ -1,0 +1,38 @@
+{
+  "name": "pwn-chain",
+  "repo": "anhducad1111/skills",
+  "path": "reverse-engineering/pwn-chain/SKILL.md",
+  "github_branch": "main",
+  "category": "data",
+  "source": "github.com/anhducad1111/skills",
+  "dir_name": "pwn-chain-anhducad1111-skills",
+  "downloaded_at": "2026-12-22T06:04:27.345483Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "data",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for data: data, database",
+    "score": 2,
+    "runner_up": "bash",
+    "runner_up_score": 1,
+    "signals": [
+      "data",
+      "database"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "anhducad1111",
+  "source_url": "https://github.com/anhducad1111/skills/blob/main/reverse-engineering/pwn-chain/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/anhducad1111/skills/blob/main/reverse-engineering/pwn-chain/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "从逆向走到可用利用 (Working Exploit) 的全链路工程化方法。\n适用场景：拿到了二进制 + 漏洞点 + 目标环境，需要写出一个能稳定打通的 exploit（不是只能本地复现一下、远程一打就崩的脚本）。\n覆盖三大方向：栈溢出 / 堆利用 / 内核 pwn。强调\"CTF 本地通 → 真实远程稳定打通\"的工程差距：libc 版本错配、堆喷射时序、SMEP/SMAP/KASLR、栈对齐、远程缓冲。\n核心工具链：pwntools + GEF/pwndbg + ROPgadget/Ropper + one_gadget + libc-database + qemu-system 内核调试。\n触发关键词：pwn、栈溢出、堆溢出、ROP、ret2libc、ret2csu、one_gadget、libc-database、堆利用、tcache、fastbin、unsorted bin、kernel pwn、kROP、SMEP、SMAP、KASLR、modprobe_path、pwntools、GEF、pwndbg。",
+  "content_fingerprint": "ccf9c6d8aee02ea088aa9879892238f67bce8e91c6c47af196f3c4f83757d375"
+}

@@ -1,0 +1,37 @@
+{
+  "name": "aps-auth",
+  "repo": "autodesk-platform-services/skills",
+  "path": "skills/aps-auth/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/autodesk-platform-services/skills",
+  "dir_name": "aps-auth",
+  "downloaded_at": "2026-12-22T06:13:51.761533Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: api=2, context-management=2",
+    "score": 2,
+    "runner_up": "context-management",
+    "runner_up_score": 2,
+    "signals": [
+      "api",
+      "endpoint"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "autodesk-platform-services",
+  "source_url": "https://github.com/autodesk-platform-services/skills/blob/main/skills/aps-auth/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/autodesk-platform-services/skills/blob/main/skills/aps-auth/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Authenticate with Autodesk Platform Services (APS). Use when the user needs to choose between 2-legged OAuth, 3-legged OAuth (authorization code or PKCE), and Secure Service Accounts (SSA), write code that gets, caches, or refreshes APS access tokens, or debug token errors (invalid assertion, invalid grant, rejected scopes, callback and PKCE failures). Also covers replacing x-user-id impersonation with SSA, provisioning an app on a customer's hub (custom integrations, hub not visible), and the token to give the browser Viewer. Includes token helpers for Node.js/TypeScript, Python, and .NET/C#."
+}

@@ -1,0 +1,39 @@
+{
+  "name": "comment-audit",
+  "repo": "broneq/bdk",
+  "path": "plugins/bdk/skills/comment-audit/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/broneq/bdk",
+  "dir_name": "comment-audit-broneq-bdk",
+  "downloaded_at": "2026-12-22T06:27:32.267127Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: doc, docs, word, documentation",
+    "score": 4,
+    "runner_up": "bash",
+    "runner_up_score": 3,
+    "signals": [
+      "doc",
+      "docs",
+      "word",
+      "documentation"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "broneq",
+  "source_url": "https://github.com/broneq/bdk/blob/main/plugins/bdk/skills/comment-audit/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/broneq/bdk/blob/main/plugins/bdk/skills/comment-audit/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Audits the comments a BDK review round adds against the rule BDK-CQ-4 and logs each disallowed one with its fix (a name, an extracted function, a pattern or an ADR). Not for users: run by the bdk:comment-auditor agent in every round of /bdk:auto-review. Use when that agent is started with a round directory."
+}

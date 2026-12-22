@@ -1,0 +1,38 @@
+{
+  "name": "port-database-layer",
+  "repo": "boracomet/go-anything",
+  "path": "skills/port-database-layer/SKILL.md",
+  "github_branch": "main",
+  "category": "data",
+  "source": "github.com/boracomet/go-anything",
+  "dir_name": "port-database-layer",
+  "downloaded_at": "2026-12-22T06:25:31.401849Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "data",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for data: data, sql, database",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "data",
+      "sql",
+      "database"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "boracomet",
+  "source_url": "https://github.com/boracomet/go-anything/blob/main/skills/port-database-layer/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/boracomet/go-anything/blob/main/skills/port-database-layer/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Port ORM models, repositories and SQL queries to Go database/sql while preserving NULL semantics, transactions and row ordering. Use when replacing SQLAlchemy, Prisma, ActiveRecord, Eloquent or JPA data access with Go."
+}

@@ -1,0 +1,38 @@
+{
+  "name": "verify-file-state",
+  "repo": "boracomet/go-anything",
+  "path": "skills/verify-file-state/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/boracomet/go-anything",
+  "dir_name": "verify-file-state",
+  "downloaded_at": "2026-12-22T06:25:30.781201Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: data=3, development=3",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 3,
+    "signals": [
+      "data",
+      "sql",
+      "database"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "boracomet",
+  "source_url": "https://github.com/boracomet/go-anything/blob/main/skills/verify-file-state/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/boracomet/go-anything/blob/main/skills/verify-file-state/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Port and verify code that persists local files, caches, configs or JSON state with atomic saves, case-insensitive filesystem safety and schema upgrades. Use when a ported tool reads, writes or migrates files on disk."
+}

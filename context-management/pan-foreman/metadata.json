@@ -1,0 +1,37 @@
+{
+  "name": "pan-foreman",
+  "repo": "eltmon/overdeck",
+  "path": "sync-sources/skills/pan-foreman/SKILL.md",
+  "github_branch": "main",
+  "category": "context-management",
+  "source": "github.com/eltmon/overdeck",
+  "dir_name": "pan-foreman",
+  "downloaded_at": "2026-12-22T07:15:42.170594Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "context-management",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for context-management: context, context-window",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "context",
+      "context-window"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "eltmon",
+  "source_url": "https://github.com/eltmon/overdeck/blob/main/sync-sources/skills/pan-foreman/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/eltmon/overdeck/blob/main/sync-sources/skills/pan-foreman/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "The work-agent protocol for an issue whose xBRIEF plan has parallel waves. The foreman is the issue's work agent: it dispatches same-family workers as in-harness subagents in worktrees and cross-family workers as terminal-backend panes via `pan spawn`, has every worker commit on its own item branch and hand back, integrates each item onto the feature branch and runs `pan task done` for it, and runs `pan done` once at the end."
+}

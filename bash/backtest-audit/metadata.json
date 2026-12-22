@@ -1,0 +1,37 @@
+{
+  "name": "backtest-audit",
+  "repo": "aperiodic-io/quant-skills",
+  "path": "plugins/quant-foundations/skills/backtest-audit/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/aperiodic-io/quant-skills",
+  "dir_name": "backtest-audit",
+  "downloaded_at": "2026-12-22T06:06:40.965099Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, script",
+    "score": 2,
+    "runner_up": "ai-llm",
+    "runner_up_score": 1,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "aperiodic-io",
+  "source_url": "https://github.com/aperiodic-io/quant-skills/blob/main/plugins/quant-foundations/skills/backtest-audit/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/aperiodic-io/quant-skills/blob/main/plugins/quant-foundations/skills/backtest-audit/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Audits a backtest before anyone believes it: a 12-point checklist (fill timing, look-ahead, survivorship, fees and spread, perp funding with its sign, liquidation on the bar's high/low, capacity, PnL accounting, metrics, selection, out of sample, data), an independent PnL recomputation, the break-even cost per trade and a verdict. Use when someone shares or asks for a backtest, a strategy PnL, an equity curve or a Sharpe, or asks whether a trading idea works."
+}

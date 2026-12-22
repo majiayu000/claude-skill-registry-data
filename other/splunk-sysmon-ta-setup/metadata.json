@@ -1,0 +1,37 @@
+{
+  "name": "splunk-sysmon-ta-setup",
+  "repo": "chambear2809/splunk-cisco-skills",
+  "path": "skills/splunk-sysmon-ta-setup/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/chambear2809/splunk-cisco-skills",
+  "dir_name": "splunk-sysmon-ta-setup",
+  "downloaded_at": "2026-12-22T06:36:51.308332Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, product=2",
+    "score": 2,
+    "runner_up": "product",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "chambear2809",
+  "source_url": "https://github.com/chambear2809/splunk-cisco-skills/blob/main/skills/splunk-sysmon-ta-setup/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/chambear2809/splunk-cisco-skills/blob/main/skills/splunk-sysmon-ta-setup/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when the user asks to onboard, configure, render, or validate Microsoft Sysmon data in Splunk. Install, render, configure, and validate the Splunk Add-on for Microsoft Sysmon (Splunk_TA_microsoft_sysmon, Splunkbase 5709). Renders package-backed endpoint or Windows Event Collector WinEventLog inputs from extracted defaults, prevents duplicate direct-plus-WEC ingestion, hands off Universal Forwarder rollout, constrains readiness to the Sysmon source, and validates XmlWinEventLog Sysmon data. Use for Sysmon, WEC Sysmon, Microsoft Sysinternals Sysmon, or Splunk_TA_microsoft_sysmon onboarding."
+}

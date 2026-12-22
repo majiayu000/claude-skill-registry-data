@@ -1,0 +1,37 @@
+{
+  "name": "auto-review",
+  "repo": "broneq/bdk",
+  "path": "plugins/bdk/skills/auto-review/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/broneq/bdk",
+  "dir_name": "auto-review-broneq-bdk",
+  "downloaded_at": "2026-12-22T06:27:30.452519Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: planning=2, testing=2",
+    "score": 2,
+    "runner_up": "testing",
+    "runner_up_score": 2,
+    "signals": [
+      "planning",
+      "plan"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "broneq",
+  "source_url": "https://github.com/broneq/bdk/blob/main/plugins/bdk/skills/auto-review/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/broneq/bdk/blob/main/plugins/bdk/skills/auto-review/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Runs the review stage of a Change - review rounds (group reviews, checks, E2E, integration, judge), triage, a fix pass, then a next round on the fixes - until nothing is left to fix or the round budget is spent. Resumes from the round files. Use when a Change is built and should be reviewed, when asked to \"review\" a Change or its branch until it is clean."
+}

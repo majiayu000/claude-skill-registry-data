@@ -1,0 +1,38 @@
+{
+  "name": "pan-catch-up",
+  "repo": "eltmon/overdeck",
+  "path": "sync-sources/skills/pan-catch-up/SKILL.md",
+  "github_branch": "main",
+  "category": "workflow",
+  "source": "github.com/eltmon/overdeck",
+  "dir_name": "pan-catch-up",
+  "downloaded_at": "2026-12-22T07:15:45.008607Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "workflow",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for workflow: workflow, process, pipeline",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "workflow",
+      "process",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "eltmon",
+  "source_url": "https://github.com/eltmon/overdeck/blob/main/sync-sources/skills/pan-catch-up/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/eltmon/overdeck/blob/main/sync-sources/skills/pan-catch-up/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Workflow: catch up and consolidate only the conversation you are in and the conversations, workers, issues and pull requests it started. Maps the tree with pan conv tree, leaves running nodes alone, verifies each child's open commitments against live state, drops finished work or continues it, archives finished children and reports a ledger. Use pan-consolidate-conversations for the whole project."
+}

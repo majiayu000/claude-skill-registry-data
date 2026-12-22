@@ -1,0 +1,38 @@
+{
+  "name": "dotnet-remote-testing",
+  "repo": "codebeltnet/agentic",
+  "path": "skills/dotnet-remote-testing/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/codebeltnet/agentic",
+  "dir_name": "dotnet-remote-testing",
+  "downloaded_at": "2026-12-22T06:45:11.435501Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=3, devops=3",
+    "score": 3,
+    "runner_up": "devops",
+    "runner_up_score": 3,
+    "signals": [
+      "code",
+      "build",
+      "refactor"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "codebeltnet",
+  "source_url": "https://github.com/codebeltnet/agentic/blob/main/skills/dotnet-remote-testing/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/codebeltnet/agentic/blob/main/skills/dotnet-remote-testing/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when the user wants to run, list, or plan .NET tests in Docker remote-test environments, including `testenvironments.json` or a requested SDK/container. Do not use to write or refactor tests, create Dockerfiles, use WSL/SSH, or run tests on the host."
+}

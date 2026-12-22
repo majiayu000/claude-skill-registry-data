@@ -1,0 +1,38 @@
+{
+  "name": "overfitting-control",
+  "repo": "aperiodic-io/quant-skills",
+  "path": "plugins/quant-foundations/skills/overfitting-control/SKILL.md",
+  "github_branch": "main",
+  "category": "ai-ml",
+  "source": "github.com/aperiodic-io/quant-skills",
+  "dir_name": "overfitting-control",
+  "downloaded_at": "2026-12-22T06:06:41.586721Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "ai-ml",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for ai-ml: ml, model, training",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "ml",
+      "model",
+      "training"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "aperiodic-io",
+  "source_url": "https://github.com/aperiodic-io/quant-skills/blob/main/plugins/quant-foundations/skills/overfitting-control/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/aperiodic-io/quant-skills/blob/main/plugins/quant-foundations/skills/overfitting-control/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Says whether the best of many backtests is real and validates time-series models without leakage: Deflated Sharpe Ratio on per-period Sharpe and raw kurtosis, PBO by CSCV, MinTRL, an honest trial count, and purged, embargoed K-fold and combinatorial purged CV for overlapping labels. Use when someone tried several parameter sets, signals or models and asks if the winner is real, or cross-validates a model on financial time series."
+}

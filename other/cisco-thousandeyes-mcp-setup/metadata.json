@@ -1,0 +1,38 @@
+{
+  "name": "cisco-thousandeyes-mcp-setup",
+  "repo": "chambear2809/splunk-cisco-skills",
+  "path": "skills/cisco-thousandeyes-mcp-setup/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/chambear2809/splunk-cisco-skills",
+  "dir_name": "cisco-thousandeyes-mcp-setup",
+  "downloaded_at": "2026-12-22T06:37:00.021436Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=3, integration=3",
+    "score": 3,
+    "runner_up": "integration",
+    "runner_up_score": 3,
+    "signals": [
+      "bash",
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "chambear2809",
+  "source_url": "https://github.com/chambear2809/splunk-cisco-skills/blob/main/skills/cisco-thousandeyes-mcp-setup/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/chambear2809/splunk-cisco-skills/blob/main/skills/cisco-thousandeyes-mcp-setup/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when the user asks to register the ThousandEyes MCP, set up TE in Cursor/Claude/Codex/VS Code/Kiro, configure the Cisco ThousandEyes Cursor plugin, or pair an AI assistant with TE. Render and (optionally) apply Model Context Protocol client configurations for the official ThousandEyes MCP Server (https://api.thousandeyes.com/mcp, GA per docs.thousandeyes.com/.../thousandeyes-mcp-server). Supports Cursor, Claude Code, Codex, VS Code, and AWS Kiro clients with both OAuth Bearer and OAuth2 flows. Surfaces TE rate limits, the unit-consumption warning for Instant Tests, and gates the write/Instant- Test tool group behind an explicit acknowledgement."
+}

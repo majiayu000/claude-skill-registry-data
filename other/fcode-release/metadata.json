@@ -1,0 +1,37 @@
+{
+  "name": "fcode-release",
+  "repo": "factorialco/factorial-code-skills",
+  "path": "skills/fcode-release/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/factorialco/factorial-code-skills",
+  "dir_name": "fcode-release",
+  "downloaded_at": "2026-12-22T07:23:28.784002Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, quality=2",
+    "score": 2,
+    "runner_up": "quality",
+    "runner_up_score": 2,
+    "signals": [
+      "dev",
+      "code"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "factorialco",
+  "source_url": "https://github.com/factorialco/factorial-code-skills/blob/main/skills/fcode-release/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/factorialco/factorial-code-skills/blob/main/skills/fcode-release/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Release a Factorial Code app to production \u2014 validate it, then request the release with `fcode app:releases:request` (or the console's Request release dialog), which tags a candidate on the dev workspace for review until a second person promotes a candidate into prod. Use when releasing, promoting, or deploying a Factorial Code (fcode) app's dev workspace to production, requesting, updating, discarding or checking a release, or pushing a dev- workspace's code to its prod- counterpart."
+}

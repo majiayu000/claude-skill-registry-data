@@ -1,0 +1,89 @@
+---
+name: app-platform-adaptation
+description: "Adapt native app and mini-program experiences to iOS and iPadOS, Android and Material 3, HarmonyOS, Samsung One UI, Xiaomi HyperOS, and WeChat mini-program conventions, thresholds, system behaviors, and device differences."
+metadata:
+  author: "devcui"
+  version: "1.0.0"
+---
+
+# App platform adaptation
+
+Use this fragment to choose platform conventions and check local requirements. It covers native and mini-program surfaces; full PC Web and H5 behavior belongs to the relevant `web-*` skills, including `web-responsive-and-input` and `web-accessibility-and-themes`. General gestures, haptics, and motion belong to `gesture-haptics-and-sound` and `interaction-motion`; the platform-specific transition expectations below are kept here so a platform adaptation does not erase them.
+
+Platform guidance here is based on the official sources listed at the end. No authoritative conclusions are made for platforms not actually inspected, such as Alipay mini programs; do not add them from memory without current official evidence. Where a platform requirement is a hard rule it is cited as official. Where a recommendation is a team synthesis or progressive target, it is labeled as such.
+
+## Platform quick comparison
+
+| Dimension | iOS / iPadOS (Apple HIG) | Android / Material 3 | HarmonyOS | Samsung One UI / Xiaomi HyperOS |
+|---|---|---|---|---|
+| Navigation core | Tab bar, adaptable to a sidebar on wider screens; navigation bar provides hierarchy back; iPadOS uses sidebar/split view for multiple columns. | Bottom navigation bar when compact; rail on medium/large screens; FAB for one highest-priority action; app bar for title and actions; predictive back. | Human-centered, adaptive across devices; every screen supports system back; full-screen secondary pages retain back, close, or cancel. | One UI builds on Android and emphasizes large-screen/foldable continuity. HyperOS changes the bottom bar to a rail or drawer on large screens and keeps at most two columns on tablets. |
+| Modal / back | Sheet can dismiss by swiping down; Cancel abandons and Done commits; alert has at most three buttons; popover points to an anchor. | Alert becomes a dialog; action sheet becomes a bottom sheet; edge swipe and system back show a destination preview. | Prefer system transitions and spring curves; hierarchy pages move laterally, search shares a search field, creation moves vertically. | One UI uses gesture navigation/system back and avoids conflict with custom gestures; Xiaomi requires that edge back, corner back, and bottom gestures are not blocked. |
+| Touch / readability | 44×44pt targets; Dynamic Type; semantic system colors; support Increase Contrast and Reduce Motion. | 48×48dp targets with 8dp spacing; `sp` text scaling; edge-to-edge inset handling; Material color roles. | Recommended 48×48vp, minimum 40×40vp; body contrast >4.5:1; type scales with the system. | One UI uses 24dp side margins; HyperOS large screens respond to larger fonts; dark mode follows the system and meets contrast requirements. |
+| Characteristic features | Liquid Glass, SF Symbols, Dynamic Type, Live Activities, widgets, Apple Pencil, keyboard and pointer input. | Expressive type, shapes, and motion; dynamic color; M3 adaptive panes; edge-to-edge; predictive back. | One–Harmonious–Universe; unity with intentional difference; multi-device continuity; features such as Live Window. | One UI: Flex mode, split-screen continuity, wide-screen multi-column layouts. HyperOS: large-screen adaptation, hover and zoning, widget standards. |
+
+## iOS and iPadOS
+
+- **iOS:** the screen is viewed from roughly 1–2 feet, held in one or both hands, with multi-touch, keyboard, or voice input. Short, frequent sessions coexist with long immersive ones. Use widgets, Home Screen quick actions, Spotlight, Shortcuts, and activity views as entry extensions, but do not hide core actions outside the system surfaces. Prioritize core content and reachability; adapt to appearance, orientation, Dynamic Type, and permission-gated system data.
+- **iPadOS:** the large screen is often placed or held at about 3 feet; touch, keyboard, pointer, Apple Pencil, and voice combine. Multitasking and drag-and-drop are normal. Elevate content, reduce full-screen modals, keep controls easy to reach without being obtrusive, and adapt across multitasking window sizes.
+- **Continuously updated pages:** current HIG already includes Liquid Glass and iPhone Duo. For new OS appearances and window shapes, follow the latest HIG. Keep foundational hierarchy, readability, accessibility, and platform familiarity; do not freeze old screenshots.
+- **Apple modal hierarchy:** alerts carry critical, actionable information and have at most three buttons. Sheets handle small tasks tied to the current context, pairing Cancel with Done or Back. Popovers have an arrow pointing to their source. Action sheets present user-triggered option sets, with destructive actions prominent. Mobile back uses the native navigation button and edge gesture; custom interactions must not steal system back.
+
+## Android and Material 3
+
+- **Window size classes:** choose width first, then height. Compact (<600dp) uses a single pane. Medium (600–839dp) may use two panes or a rail. Expanded and above use multiple panes and a rail/sidebar. Large and Extra-large must reconsider density and information exposure, not merely stretch the compact layout.
+- **Navigation:** a phone bottom navigation bar holds 3–5 peer destinations. Medium and large screens use rail or expanded rail. Current Material 3 makes an expanded navigation rail the large-screen first choice, replacing the old drawer. The FAB carries only one highest-priority action; an extended FAB may include a label. Tabs switch peer content views; never use a tab as a submit or filter button.
+- **Edge-to-edge and system bars:** UI extends beneath system bars, while text, buttons, and tap/drag regions avoid gesture and cutout insets. Keep status-bar icon contrast clear. Scrollable content can flow naturally under the bars. For new targets on Android 16, an app with minimum width ≥600dp cannot evade adaptation with fixed orientation, aspect ratio, or resizability restrictions.
+- **Material 3 expression:** five type roles are Display, Headline, Title, Body, and Label. Twenty-six color roles fall into six groups — primary, secondary, tertiary, error, surface, and outline — including containers, `on-` roles, and variants. State layers express hover, focus, pressed, and dragged states; disabled is not a state layer. Expressive motion uses spring physics instead of only easing plus duration; it may bounce or remain restrained. Component dimensions, state layers, and token semantics belong to the target platform and this design guidance. A light visual-direction skill such as the relevant `toc-*` skill supplies visual reference only; for token ownership and machine-readable export, follow [Visual role and token handoff](../../../../README.md#visual-role-and-token-handoff) rather than maintaining a competing set of values.
+- **Predictive back:** an edge swipe back previews the destination. Do not surprise users with an unexpected back animation or an irreversible implicit exit; they can cancel mid-gesture.
+- **Android accessibility:** core descriptions state purpose; decorative images are not announced; do not repeat the control role. Interactive targets are at least 48×48dp. Text contrast meets WCAG-equivalent requirements. Important actions support keyboard and switch access. Follow the Android foundations accessibility guide cited below and current platform guidance.
+
+## HarmonyOS
+
+- **Design philosophy:** **One** is human-centered, grounded in ergonomics, clear legible typography, precise icons, comfortable color, fluid motion, and intuitive operation. **Harmonious** derives digital expressions from light, shadow, materials, and experience in the physical world. **Universe** adapts across devices, keeping consistency while respecting device differences. For native HarmonyOS adaptation, build on system standards and components; do not skin an iOS layout.
+- **General app UX experience standard (V31, 2026-10-28):** executable thresholds and checks are:
+  - Every full-screen page except top-level pages offers back, close, or cancel; every interface supports system back.
+  - Touch hit regions are recommended at 48×48vp and must not be smaller than 40×40vp.
+  - Body text contrast is >4.5:1; titles and icons are >3:1.
+  - Long press is about 500ms, adjustable within 400–650ms; a double-tap interval of 70–400ms is the reference for custom gestures only.
+  - The touch height of a sliding control is at least 20% of screen height.
+  - Font sizes on phones and tablets are recommended ≥12vp with an absolute floor of 8vp. The floor is a compliance limit, not a design target.
+  - Important controls avoid cutouts and must not create large asymmetric whitespace.
+- **Transitions and system features:** hierarchy pages move horizontally, search uses a shared element, and creation pages move vertically. On wide screens select by the operation's position: bottom actions move vertically and side actions fade. Prefer system transitions and spring curves; avoid single-frame hard cuts. For navigation bars, notifications, Live Window, multi-window, dark mode, status bars, and immersive modes, check the current standard feature by feature. General motion craft is owned by `interaction-motion`.
+- **Multiple devices:** make the same interaction behave consistently where it is the same, but intentionally differentiate where input, screen, audience, or context differs. Do not stretch one phone UI proportionally onto a tablet, watch, or smart screen; watches and smart screens have separate requirements for hit areas, contrast, and font size.
+
+## Samsung One UI
+
+- **Four principles:** focus on the current task, use natural interaction, provide visual comfort, and adapt responsively. Put primary content high and primary actions low to shrink one-handed blind spots. Provide clear, continuous animation so touch feels immediate, without obstructing operation.
+- **Large screens and foldables:** use layouts suited to different sizes, aspect ratios, and orientations. Preserve scroll position, text input, media progress, and state across unfolding, folding, and dual-screen switches. In Flex mode, content stays above and controls below; entering and leaving Flex mode uses clear animation; controls must not cross the crease. Leave inherently stable pages such as settings lists stable — do not fold things merely because the device can fold.
+- **Grid and margins:** consider phones, tablets, foldables, DeX, and split screen. Keep left and right padding of at least 24dp to protect curved edges. Never place critical actions in the Reject or Grip zones. Avoid camera cutouts in every orientation. One UI is Samsung's experience layer over Android: follow the Android/Material base as well as One UI device features, and do not treat it as a standalone replacement for all Android guidance.
+
+## Xiaomi HyperOS
+
+- **Large-screen app UX experience standard (2025-07-31, L1–L3):** distinguish adaptation levels and deliver progressively: basic usability, full adaptation, then advanced features. At minimum, fill the screen without clipping or abnormal black bars; support at least one portrait and two landscape orientations; keep state continuous; avoid conflict with system gestures; make external keyboard and mouse usable. Advanced work includes responsive density, columns, maximum width, foldable hinge avoidance, hover zones, light/dark mode, focus and shortcuts, picture-in-picture, TalkBack, font scaling, and at least Chinese and English following system language. This is a **large-screen specialization**, not a general phone HIG; do not extrapolate it to every HyperOS phone interface.
+- **HyperOS widget design standard (2025-03-28):** widgets serve glance-and-act use. Make hierarchy and reading order clear and adapt density to each widget size. Do not make a button whose only job is opening the app, and do not use the app icon as the main visual. Support dark mode and accessibility: TalkBack reads by module, enlarged text is not truncated, and important information and buttons receive separate focus. Cover offline, no-data, unauthorized, signed-out, and empty states. Do not put input fields or required swiping in widgets. This standard governs widgets, not ordinary app pages.
+
+## WeChat mini-programs
+
+- **Four principles** from the current WeChat Open Docs page (updated 2026-04-20): friendly and courteous, clear and explicit, convenient and elegant, unified and stable.
+- **Navigation:** every page makes the current position, possible destinations, and back action clear. Subpages return from the top left; iOS supports edge swipe from the right and Android supports system back. WeChat's fixed menu capsule sits at the top right; never cover or imitate it. Custom navigation bars must avoid it and keep hierarchy and back behavior clear. Native navigation bars, tab bars, and custom navigation must be consistent. Tabs are best kept to 2–5 items, and action buttons do not belong in the primary tab view.
+- **Feedback and loading:** a splash screen is brand presentation only and carries no complex logic or marketing. Prefer local loading. Long waits show progress or cancellation. At most one loading animation appears per screen. A local Toast auto-dismisses after about 1.5s by default and suits only light success or non-critical tips, never errors. Modal loading is only for globally necessary work. Errors explain the cause and a solution. Reduce input by preferring selection, camera, OCR, and location; avoid hit regions so small or dense that they cause mistaps; keep controls and wording consistent. For the general feedback hierarchy see `app-feedback-and-states`.
+- **Host differences:** iOS and Android hosts can differ in native back, capsule position, system font, and permission capabilities. Design only capabilities actually supported by the WeChat host; never assume arbitrary H5 or native APIs are available. Recheck after WeChat visual or base-library updates.
+
+## Related skills
+
+- **App entry and review:** `app-experience-foundations` is the entry for scope and flows; `app-review-and-handoff` covers review, evidence, and source routing.
+- **App neighbors:** `app-layout-and-touch` covers targets, safe areas, and window classes; `app-visual-roles-and-icons` owns visual roles and fallback; `app-privacy-and-accessibility` covers permissions and accessibility acceptance; `app-feedback-and-states` covers platform-neutral feedback.
+- **Cross-family:** `gesture-haptics-and-sound` and `interaction-motion` own gestures, haptics, sound, and motion; `web-responsive-and-input` and `web-accessibility-and-themes` cover browser H5; `toc-visual-review` supplies optional light-brand guidance only.
+- **Implementation:** use `code-change-practices`.
+
+## Sources and provenance
+
+Official guidance consulted for the **2026-12-18 (Asia/Shanghai)** baseline:
+
+- Apple HIG: [Designing for iOS](https://developer.apple.com/design/human-interface-guidelines/designing-for-ios), [Designing for iPadOS](https://developer.apple.com/design/human-interface-guidelines/designing-for-ipados), [Modality](https://developer.apple.com/design/human-interface-guidelines/modality), [Navigation and search](https://developer.apple.com/design/human-interface-guidelines/navigation-and-search), [Tab bars](https://developer.apple.com/design/human-interface-guidelines/tab-bars), [Sheets](https://developer.apple.com/design/human-interface-guidelines/sheets), [Alerts](https://developer.apple.com/design/human-interface-guidelines/alerts), [Action sheets](https://developer.apple.com/design/human-interface-guidelines/action-sheets).
+- Google: [Material 3 — Layout overview](https://m3.material.io/foundations/layout/understanding-layout/overview), [Accessibility — Designing](https://m3.material.io/foundations/designing/structure); Android: [Support different display sizes](https://developer.android.com/develop/adaptive-apps/guides/support-different-display-sizes), [Use window size classes](https://developer.android.com/develop/ui/compose/layouts/adaptive/use-window-size-classes), [App orientation, aspect ratio, and resizability](https://developer.android.com/develop/ui/compose/layouts/adaptive/app-orientation-aspect-ratio-resizability), [Predictive back design](https://developer.android.com/design/ui/mobile/guides/patterns/predictive-back), [Accessibility foundations](https://developer.android.com/design/ui/mobile/guides/foundations/accessibility).
+- Huawei: [Design concepts](https://developer.huawei.com/consumer/cn/doc/doccenter-ux-design/design-concepts-0000001795698445), [General app UX experience standard V31, updated 2026-10-28](https://developer.huawei.com/consumer/cn/doc/design-guides/ux-guidelines-general-0000001760708152).
+- Samsung: [One UI overview](https://developer.samsung.com/one-ui/index.html), [Designing for foldables](https://developer.samsung.com/one-ui/largescreen-and-foldable/designing_for_foldable.html); Xiaomi: [Large-screen app UX experience standard, updated 2025-07-31](https://dev.mi.com/xiaomihyperos/documentation/detail?pId=2040); [HyperOS widget design standard, updated 2025-03-28](https://dev.mi.com/xiaomihyperos/documentation/detail?pId=1664).
+- Tencent: [WeChat Mini Program Design Guide, updated 2026-04-20](https://developers.weixin.qq.com/miniprogram/design/?lang=en).
+
+Platform names, rules, thresholds, window breakpoints, and OS behaviors are official claims of their cited owners. The quick comparison, cross-platform synthesis, and guidance on token ownership are team baseline. No claim is made here for an uninspected platform or an unlisted platform surface.

@@ -1,0 +1,36 @@
+{
+  "name": "execute",
+  "repo": "broneq/bdk",
+  "path": "plugins/bdk/skills/execute/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/broneq/bdk",
+  "dir_name": "execute-broneq-bdk",
+  "downloaded_at": "2026-12-22T06:27:28.400387Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "top category agent scored 1, below minimum score 2",
+    "score": 1,
+    "runner_up": "ai-llm",
+    "runner_up_score": 1,
+    "signals": [
+      "agent"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "broneq",
+  "source_url": "https://github.com/broneq/bdk/blob/main/plugins/bdk/skills/execute/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/broneq/bdk/blob/main/plugins/bdk/skills/execute/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Runs the execute stage of a Change - one bdk:lead agent builds every part of the verified plan test-first, wave by wave, a commit per part - and passes its result or a blocker on. Use when a whole Change or its whole plan should be built, when asked to \"execute\", \"build\" or \"implement\" a Change or its plan. Not for one part: implement-part builds a single part."
+}

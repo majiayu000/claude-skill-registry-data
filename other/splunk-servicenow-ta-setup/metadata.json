@@ -1,0 +1,37 @@
+{
+  "name": "splunk-servicenow-ta-setup",
+  "repo": "chambear2809/splunk-cisco-skills",
+  "path": "skills/splunk-servicenow-ta-setup/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/chambear2809/splunk-cisco-skills",
+  "dir_name": "splunk-servicenow-ta-setup",
+  "downloaded_at": "2026-12-22T06:36:56.615854Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, forensics=2",
+    "score": 2,
+    "runner_up": "forensics",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "chambear2809",
+  "source_url": "https://github.com/chambear2809/splunk-cisco-skills/blob/main/skills/splunk-servicenow-ta-setup/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/chambear2809/splunk-cisco-skills/blob/main/skills/splunk-servicenow-ta-setup/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when the user asks about Splunk_TA_snow, the Splunk Add-on for ServiceNow, ServiceNow incident or change or CMDB ingestion, snow:// inputs, or ITSM data onboarding in Splunk. Install, render, configure, and validate the Splunk Add-on for ServiceNow (Splunk_TA_snow, Splunkbase 1928). Renders real per-table snow:// inputs.conf stanzas (incident, change_request, problem, em_event, sys_user, cmdb_ci, and more) with the correct account, table, timefield, and id_field, emits a basic-auth or OAuth account runbook, creates the snow index, maps tables to snow:<table> source types, and validates ingestion."
+}

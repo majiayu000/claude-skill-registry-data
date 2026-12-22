@@ -1,0 +1,36 @@
+{
+  "name": "verify-plan",
+  "repo": "broneq/bdk",
+  "path": "plugins/bdk/skills/verify-plan/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/broneq/bdk",
+  "dir_name": "verify-plan",
+  "downloaded_at": "2026-12-22T06:27:30.639645Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "top category agent scored 1, below minimum score 2",
+    "score": 1,
+    "runner_up": "ai-llm",
+    "runner_up_score": 1,
+    "signals": [
+      "agent"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "broneq",
+  "source_url": "https://github.com/broneq/bdk/blob/main/plugins/bdk/skills/verify-plan/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/broneq/bdk/blob/main/plugins/bdk/skills/verify-plan/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Checks one share of the plan of a BDK Change before execute - a group of parts against the code, the whole plan across its parts, or only the places a fix changed - and writes the remarks the plan judge rates. Use when a Change has plan parts and they should be checked before implementing, or when asked to check or verify a plan."
+}

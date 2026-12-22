@@ -1,0 +1,37 @@
+{
+  "name": "openwa-t3",
+  "repo": "broomva/skills",
+  "path": "skills/messaging/openwa-t3/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/broomva/skills",
+  "dir_name": "openwa-t3",
+  "downloaded_at": "2026-12-22T06:27:47.279865Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: communication=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "messaging",
+      "chat"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "broomva",
+  "source_url": "https://github.com/broomva/skills/blob/main/skills/messaging/openwa-t3/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/broomva/skills/blob/main/skills/messaging/openwa-t3/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Wire an existing T3 agent thread to one WhatsApp chat through OpenWA signed webhooks and its existing MCP bridge. USE WHEN asked to connect WhatsApp to T3, configure OpenWA thread replies, enable owner invocations or debug a webhook wake with no message. NOT FOR sending a single WhatsApp message, bulk messaging, account pairing or unrelated webhooks."
+}

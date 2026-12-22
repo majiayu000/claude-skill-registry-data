@@ -1,0 +1,37 @@
+{
+  "name": "pr-review",
+  "repo": "faizkhairi/claude-code-blueprint",
+  "path": "skills/pr-review/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/faizkhairi/claude-code-blueprint",
+  "dir_name": "pr-review-faizkhairi-claude-code-blueprin",
+  "downloaded_at": "2026-12-22T07:24:20.091412Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, framework",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "framework"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "faizkhairi",
+  "source_url": "https://github.com/faizkhairi/claude-code-blueprint/blob/main/skills/pr-review/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/faizkhairi/claude-code-blueprint/blob/main/skills/pr-review/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Review and post feedback on a GitHub or Gitea pull request end-to-end: fetch the PR diff, run a multi-agent code review, and auto-post the verdict as a real PR review (approve/request-changes/comment) via the platform's API. Triggers on: 'review this PR', 'review PR #N', 'check this pull request', 'post a PR review', 'do a PR review on <url>'. For local uncommitted changes or a branch diff with no open PR, use review-full instead."
+}

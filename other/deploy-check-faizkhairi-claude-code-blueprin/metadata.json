@@ -1,0 +1,38 @@
+{
+  "name": "deploy-check",
+  "repo": "faizkhairi/claude-code-blueprint",
+  "path": "skills/deploy-check/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/faizkhairi/claude-code-blueprint",
+  "dir_name": "deploy-check-faizkhairi-claude-code-blueprin",
+  "downloaded_at": "2026-12-22T07:24:22.292341Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=3, security=3",
+    "score": 3,
+    "runner_up": "security",
+    "runner_up_score": 3,
+    "signals": [
+      "dev",
+      "build",
+      "debug"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "faizkhairi",
+  "source_url": "https://github.com/faizkhairi/claude-code-blueprint/blob/main/skills/deploy-check/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/faizkhairi/claude-code-blueprint/blob/main/skills/deploy-check/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "MUST use before any git push to main/master/production, or when user mentions 'deploy', 'going live', 'push to prod', 'ready to ship', 'merge to main', 'release'. Also trigger before any npm publish for CLI tools, or on 'audit', 'check vulnerabilities', 'are our deps safe?', 'npm audit', 'yarn audit'. Performs: test suite validation, dev-artifact scan (`console.log`, `TODO`/`FIXME`, hardcoded secrets like `password:` / `token:` / API keys), dependency audit (npm audit, pip-audit, bundle audit, cargo audit, govulncheck, etc.), build verification, ORM/schema safety check, auth-middleware coverage on new endpoints. Verdict: GO / NO-GO with per-check checklist."
+}

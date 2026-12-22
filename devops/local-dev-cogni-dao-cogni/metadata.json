@@ -1,0 +1,38 @@
+{
+  "name": "local-dev",
+  "repo": "cogni-dao/cogni",
+  "path": ".claude/skills/local-dev/SKILL.md",
+  "github_branch": "main",
+  "category": "devops",
+  "source": "github.com/cogni-dao/cogni",
+  "dir_name": "local-dev-cogni-dao-cogni",
+  "downloaded_at": "2026-12-22T06:46:22.239246Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "devops",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for devops: docker, infra",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "docker",
+      "infra"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "cogni-dao",
+  "source_url": "https://github.com/cogni-dao/cogni/blob/main/.claude/skills/local-dev/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/cogni-dao/cogni/blob/main/.claude/skills/local-dev/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Start and verify Cogni Operator local development (`pnpm dev:infra`, `pnpm dev:stack`, `pnpm dev:verify`) and route node local dev to `@cogni-dao/local-dev`. Use when setting up, launching, or validating local development across worktrees.",
+  "content_fingerprint": "fed9b80d868a5da70a480772255ce30322894700eaca2c7c1c9b68029cc4ca7a"
+}

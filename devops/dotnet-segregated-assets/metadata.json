@@ -1,0 +1,38 @@
+{
+  "name": "dotnet-segregated-assets",
+  "repo": "codebeltnet/agentic",
+  "path": "skills/dotnet-segregated-assets/SKILL.md",
+  "github_branch": "main",
+  "category": "devops",
+  "source": "github.com/codebeltnet/agentic",
+  "dir_name": "dotnet-segregated-assets",
+  "downloaded_at": "2026-12-22T06:45:11.822419Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "devops",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for devops: ci, docker, deploy",
+    "score": 3,
+    "runner_up": "agent",
+    "runner_up_score": 2,
+    "signals": [
+      "ci",
+      "docker",
+      "deploy"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "codebeltnet",
+  "source_url": "https://github.com/codebeltnet/agentic/blob/main/skills/dotnet-segregated-assets/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/codebeltnet/agentic/blob/main/skills/dotnet-segregated-assets/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when the user wants an ASP.NET Core app to keep authoring static files in `wwwroot` while serving deployed app assets from `codebeltnet/web-cdn-origin`, including Cuemon `app-*`/`cdn-*` migration. Do not use for general CDN design or non-ASP.NET sites."
+}

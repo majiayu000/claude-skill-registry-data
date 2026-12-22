@@ -1,0 +1,37 @@
+{
+  "name": "performance-metrics",
+  "repo": "aperiodic-io/quant-skills",
+  "path": "plugins/quant-foundations/skills/performance-metrics/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/aperiodic-io/quant-skills",
+  "dir_name": "performance-metrics",
+  "downloaded_at": "2026-12-22T06:06:41.931096Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, performance=2",
+    "score": 2,
+    "runner_up": "performance",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "aperiodic-io",
+  "source_url": "https://github.com/aperiodic-io/quant-skills/blob/main/plugins/quant-foundations/skills/performance-metrics/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/aperiodic-io/quant-skills/blob/main/plugins/quant-foundations/skills/performance-metrics/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Computes Sharpe, Sortino, volatility, CAGR, drawdowns, PSR and a quantstats tearsheet with the periods per year the market's calendar implies (105,120 five-minute bars for 24/7 crypto, never a silent 252), a Sharpe confidence interval, Lo's autocorrelation adjustment, and no CAGR from under a year. Use when anyone asks for a Sharpe ratio, annualised return or volatility, max drawdown, a tearsheet, or performance stats of any returns, equity curve or backtest."
+}

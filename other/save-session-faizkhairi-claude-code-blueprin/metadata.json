@@ -1,0 +1,37 @@
+{
+  "name": "save-session",
+  "repo": "faizkhairi/claude-code-blueprint",
+  "path": "skills/save-session/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/faizkhairi/claude-code-blueprint",
+  "dir_name": "save-session-faizkhairi-claude-code-blueprin",
+  "downloaded_at": "2026-12-22T07:24:22.118681Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: context-management=2, productivity=2",
+    "score": 2,
+    "runner_up": "productivity",
+    "runner_up_score": 2,
+    "signals": [
+      "context",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "faizkhairi",
+  "source_url": "https://github.com/faizkhairi/claude-code-blueprint/blob/main/skills/save-session/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/faizkhairi/claude-code-blueprint/blob/main/skills/save-session/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "MUST use when user says 'save', 'save session', or explicitly wants to preserve session state. {USER_NAME} does NOT use slash commands; also trigger proactively when significant work has been completed and session context should be persisted. For session endings (bye/done/goodbye), use the session-end skill instead which combines save-session + save-diary."
+}

@@ -1,0 +1,41 @@
+{
+  "name": "explore-project",
+  "repo": "broneq/bdk",
+  "path": "plugins/bdk/skills/explore-project/SKILL.md",
+  "github_branch": "main",
+  "category": "testing",
+  "source": "github.com/broneq/bdk",
+  "dir_name": "explore-project",
+  "downloaded_at": "2026-12-22T06:27:33.363219Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "testing",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for testing: test, jest, pytest, e2e, playwright, cypress",
+    "score": 6,
+    "runner_up": "workflow",
+    "runner_up_score": 3,
+    "signals": [
+      "test",
+      "jest",
+      "pytest",
+      "e2e",
+      "playwright",
+      "cypress"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "broneq",
+  "source_url": "https://github.com/broneq/bdk/blob/main/plugins/bdk/skills/explore-project/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/broneq/bdk/blob/main/plugins/bdk/skills/explore-project/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Maps how a project builds, tests, lints and runs - rules, hooks, test and E2E suites with their wrappers, side effects, CI - each fact with file:line. Any stack. Use when /bdk:setup needs the map, or when asked how a project runs its checks before configuring tooling."
+}

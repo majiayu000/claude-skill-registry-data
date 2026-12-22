@@ -1,0 +1,37 @@
+{
+  "name": "lookahead-audit",
+  "repo": "aperiodic-io/quant-skills",
+  "path": "plugins/quant-foundations/skills/lookahead-audit/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/aperiodic-io/quant-skills",
+  "dir_name": "lookahead-audit",
+  "downloaded_at": "2026-12-22T06:06:41.162446Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "aperiodic-io",
+  "source_url": "https://github.com/aperiodic-io/quant-skills/blob/main/plugins/quant-foundations/skills/lookahead-audit/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/aperiodic-io/quant-skills/blob/main/plugins/quant-foundations/skills/lookahead-audit/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Finds look-ahead bias in features, labels and backtests. Runs a truncation test (a feature recomputed on data cut at t must equal its full-sample value at t) and a static scan for full-sample normalisation, centred windows, shift(-k), backward fills, right-labelled resampling, forward as-of joins, same-bar fills and joins on bar open. Use when building, normalising or reviewing features, signals or a backtest, or whenever a result looks too good."
+}

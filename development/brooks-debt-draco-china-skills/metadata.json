@@ -1,0 +1,39 @@
+{
+  "name": "brooks-debt",
+  "repo": "draco-china/skills",
+  "path": "skills/brooks-debt/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/draco-china/skills",
+  "dir_name": "brooks-debt-draco-china-skills",
+  "downloaded_at": "2026-12-22T07:08:12.302554Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, framework, build, refactor",
+    "score": 4,
+    "runner_up": "devops",
+    "runner_up_score": 3,
+    "signals": [
+      "code",
+      "framework",
+      "build",
+      "refactor"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "draco-china",
+  "source_url": "https://github.com/draco-china/skills/blob/main/skills/brooks-debt/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/draco-china/skills/blob/main/skills/brooks-debt/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Tech debt assessment that identifies, classifies, and prioritizes maintainability problems \u2014 helping teams build a refactoring roadmap \u2014 drawing on fourteen classic engineering books. Triggers when: user asks about tech debt, refactoring priorities, what to clean up first, or asks \"why is this so hard to change?\", \"what should we fix first?\", or \"how do I justify refactoring to management?\". Do NOT trigger for: server health checks, HTTP /health endpoints, Kubernetes probes, database health, or application uptime \u2014 \"health\" in those contexts is infrastructure, not code quality. Also not for single-function refactoring questions."
+}

@@ -1,0 +1,38 @@
+{
+  "name": "aperiodic-data",
+  "repo": "aperiodic-io/quant-skills",
+  "path": "plugins/aperiodic-data/skills/aperiodic-data/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/aperiodic-io/quant-skills",
+  "dir_name": "aperiodic-data",
+  "downloaded_at": "2026-12-22T06:06:40.283913Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, script, cli",
+    "score": 3,
+    "runner_up": "api",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "aperiodic-io",
+  "source_url": "https://github.com/aperiodic-io/quant-skills/blob/main/plugins/aperiodic-data/skills/aperiodic-data/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/aperiodic-io/quant-skills/blob/main/plugins/aperiodic-data/skills/aperiodic-data/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Fetches Aperiodic's point-in-time perp data (bars, order flow, book, funding, basis, open interest; Binance, OKX, Hyperliquid) through its MCP server, Python SDK or CLI, maps it to this repository's columns and records where it came from. Published by Aperiodic; optional. Use when the user names Aperiodic, has Aperiodic Parquet files to load or interpret, or wants the free no-key BTC or NVDA perp sample to try an analysis on."
+}

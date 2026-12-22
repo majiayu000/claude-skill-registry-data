@@ -1,0 +1,39 @@
+{
+  "name": "code-review",
+  "repo": "dhruvjainin/absolute",
+  "path": "skills/code-review/SKILL.md",
+  "github_branch": "main",
+  "category": "quality",
+  "source": "github.com/dhruvjainin/absolute",
+  "dir_name": "code-review-dhruvjainin-absolute",
+  "downloaded_at": "2026-12-22T07:03:03.040730Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "quality",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for quality: quality, lint, review",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "quality",
+      "lint",
+      "review"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:list"
+    }
+  },
+  "author": "dhruvjainin",
+  "source_url": "https://github.com/dhruvjainin/absolute/blob/main/skills/code-review/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/dhruvjainin/absolute/blob/main/skills/code-review/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Cross-model, two-axis code review (Standards + Spec) for local staged/unstaged changes, a git ref, or a GitHub PR. Spawns parallel read-only reviewer sub-agents on a different model family than the current coding model, reports both axes side by side without merging or reranking, and then has the main agent fix actionable findings and verify tests stay green. Invoke on: \"review\", \"code review\", \"review my changes\", \"review this PR\", \"review #123\", \"cross-model review\", or \"second opinion\"."
+}

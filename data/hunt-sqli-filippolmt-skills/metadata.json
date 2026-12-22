@@ -1,0 +1,39 @@
+{
+  "name": "hunt-sqli",
+  "repo": "filippolmt/skills",
+  "path": "skills/hunt-sqli/SKILL.md",
+  "github_branch": "main",
+  "category": "data",
+  "source": "github.com/filippolmt/skills",
+  "dir_name": "hunt-sqli-filippolmt-skills",
+  "downloaded_at": "2026-12-22T07:27:40.295567Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "data",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for data: data, analytics, sql, database",
+    "score": 4,
+    "runner_up": "communication",
+    "runner_up_score": 2,
+    "signals": [
+      "data",
+      "analytics",
+      "sql",
+      "database"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "filippolmt",
+  "source_url": "https://github.com/filippolmt/skills/blob/main/skills/hunt-sqli/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/filippolmt/skills/blob/main/skills/hunt-sqli/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Hunting skill for sqli vulnerabilities. Built from 29 cited public bug bounty reports including modern NoSQL injection (Rocket.Chat CVE-2021-22911 MongoDB $regex, Mongoose ORM CVE-2024-53900 $where bypass), modern ORM raw-fragment SQLi (Django CVE-2024-42005, Sequelize GHSA-wrh9-cjv3-2hpw), second-order SOQL injection (HackerOne Salesforce), time-based blind SQLi in GraphQL resolvers, and SQLi on OIDC-proxy backends. Use when hunting SQLi on any target. Dedicated NoSQL operator injection (MongoDB/CouchDB $where/$regex/$ne) is owned by hunt-nosqli \u2014 NoSQL appears here only as adjacent ORM/WAF context."
+}

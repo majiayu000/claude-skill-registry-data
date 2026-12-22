@@ -1,0 +1,38 @@
+{
+  "name": "blast-radius",
+  "repo": "faizkhairi/claude-code-blueprint",
+  "path": "skills/blast-radius/SKILL.md",
+  "github_branch": "main",
+  "category": "devops",
+  "source": "github.com/faizkhairi/claude-code-blueprint",
+  "dir_name": "blast-radius",
+  "downloaded_at": "2026-12-22T07:24:21.770993Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "devops",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for devops: ci, infra, infrastructure",
+    "score": 3,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "ci",
+      "infra",
+      "infrastructure"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "faizkhairi",
+  "source_url": "https://github.com/faizkhairi/claude-code-blueprint/blob/main/skills/blast-radius/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/faizkhairi/claude-code-blueprint/blob/main/skills/blast-radius/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Map every consumer of what a change touches BEFORE editing: list the touched items (exported symbols, routes, env keys, config keys, DB tables and columns, file paths), search the whole tree for each in its literal, string and dynamic forms (docs, tests, CI, infrastructure code and your AI assistant's own config included), class each consumer by risk, and report a consumer table plus the consumers no search can verify. Triggers on: 'blast radius', 'what does this break', 'who uses this', 'impact analysis', 'find all consumers', 'before I rename', 'is it safe to remove'. Not for: reviewing a finished diff (review-diff) or auditing a written plan (self-audit)."
+}

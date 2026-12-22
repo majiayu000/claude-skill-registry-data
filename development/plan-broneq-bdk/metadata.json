@@ -1,0 +1,37 @@
+{
+  "name": "plan",
+  "repo": "broneq/bdk",
+  "path": "plugins/bdk/skills/plan/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/broneq/bdk",
+  "dir_name": "plan-broneq-bdk",
+  "downloaded_at": "2026-12-22T06:27:26.335582Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "broneq",
+  "source_url": "https://github.com/broneq/bdk/blob/main/plugins/bdk/skills/plan/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/broneq/bdk/blob/main/plugins/bdk/skills/plan/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Runs the plan stage of a BDK Change, from its name or straight from a tracker issue - opens the Change with intake, checks its exploration and orders follow-ups, drafts the plan parts, verifies them in parallel shares rated by a judge until a pass has nothing blocking or the verifier budget is spent, then publishes the plan as the BDK plan comment of the issue. Stops on missing acceptance criteria or a gap of the design. Resumes from the run files. Use when an issue with acceptance criteria, or a designed Change, needs a plan, when asked to \"plan\" a Change or issue #N."
+}

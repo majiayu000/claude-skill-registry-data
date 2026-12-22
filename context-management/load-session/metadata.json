@@ -1,0 +1,37 @@
+{
+  "name": "load-session",
+  "repo": "faizkhairi/claude-code-blueprint",
+  "path": "skills/load-session/SKILL.md",
+  "github_branch": "main",
+  "category": "context-management",
+  "source": "github.com/faizkhairi/claude-code-blueprint",
+  "dir_name": "load-session",
+  "downloaded_at": "2026-12-22T07:24:21.941690Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "context-management",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for context-management: context, memory",
+    "score": 2,
+    "runner_up": "communication",
+    "runner_up_score": 1,
+    "signals": [
+      "context",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "faizkhairi",
+  "source_url": "https://github.com/faizkhairi/claude-code-blueprint/blob/main/skills/load-session/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/faizkhairi/claude-code-blueprint/blob/main/skills/load-session/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Restore session context at the start of every new conversation. Auto-triggers on session start, or when user says 'continue', 'what were we doing', 'where did we leave off'."
+}

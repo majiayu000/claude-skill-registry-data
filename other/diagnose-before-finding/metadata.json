@@ -1,0 +1,37 @@
+{
+  "name": "diagnose-before-finding",
+  "repo": "faizkhairi/claude-code-blueprint",
+  "path": "skills/diagnose-before-finding/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/faizkhairi/claude-code-blueprint",
+  "dir_name": "diagnose-before-finding",
+  "downloaded_at": "2026-12-22T07:24:23.052745Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: design=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "design",
+      "component"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "faizkhairi",
+  "source_url": "https://github.com/faizkhairi/claude-code-blueprint/blob/main/skills/diagnose-before-finding/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/faizkhairi/claude-code-blueprint/blob/main/skills/diagnose-before-finding/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Gate before calling a mismatch a bug, a review item a MUST FIX, or a guard something to remove or widen: four sourced lines, a repro command that can go red, and a cap on fix attempts. Triggers on: 'diagnose', 'debug', 'root cause', 'why is this wrong', 'data mismatch', 'is this a bug', 'this guard is blocking', 'review finding', 'must fix', 'relay this finding', 'propose a fix'. Not for: a typo, a rename, or implementing a rule the owner of the flow already stated."
+}

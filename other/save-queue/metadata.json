@@ -1,0 +1,37 @@
+{
+  "name": "save-queue",
+  "repo": "areummon/duragon",
+  "path": ".claude/skills/save-queue/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/areummon/duragon",
+  "dir_name": "save-queue",
+  "downloaded_at": "2026-12-22T06:08:41.314695Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: documents=2, writing=2",
+    "score": 2,
+    "runner_up": "writing",
+    "runner_up_score": 2,
+    "signals": [
+      "doc",
+      "word"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "areummon",
+  "source_url": "https://github.com/areummon/duragon/blob/master/.claude/skills/save-queue/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/areummon/duragon/blob/master/.claude/skills/save-queue/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Model-check Duragon's note save queue (`Saves` in crates/app/src/state/saves.rs) with a TLA+ model run by everystate. Use before and after changing saves.rs, the editor's save path (commit_save, retire, flush, flush_sync in crates/app/src/editor/view.rs), the holds in Session::restore_revision or Session::leave_and_delete, window close in boot.rs, or Db::save_note_raw; or when asked whether typed words can be lost or overwritten by an older save."
+}

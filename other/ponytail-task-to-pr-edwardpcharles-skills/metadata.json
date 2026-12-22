@@ -1,0 +1,38 @@
+{
+  "name": "ponytail-task-to-pr",
+  "repo": "edwardpcharles/Skills",
+  "path": "skills/ponytail-task-to-pr/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/edwardpcharles/Skills",
+  "dir_name": "ponytail-task-to-pr-edwardpcharles-skills",
+  "downloaded_at": "2026-12-22T07:13:40.094247Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: agent=2, productivity=2",
+    "score": 2,
+    "runner_up": "productivity",
+    "runner_up_score": 2,
+    "signals": [
+      "agent",
+      "sub-agent"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "edwardpcharles",
+  "source_url": "https://github.com/edwardpcharles/Skills/blob/main/skills/ponytail-task-to-pr/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/edwardpcharles/Skills/blob/main/skills/ponytail-task-to-pr/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Turns a task into a GitHub PR, then reviews and fixes it until nothing is left: worktree, branch, code, tests, PR, and up to 10 review rounds, each with a fresh ponytail-review agent that posts inline comments, which get fixed, answered and resolved. Pushes and posts on GitHub, so run it only when the user calls /ponytail-task-to-pr by name, never on your own. Accepts a ticket URL or ID, plain text, or the task discussed in the chat, or a PR link to continue an open PR.",
+  "content_fingerprint": "a0ed6b49dbc4fd58a49c81729a4c9d29c260a357bd9da2570f4e572028b90067"
+}

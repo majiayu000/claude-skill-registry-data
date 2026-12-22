@@ -1,0 +1,37 @@
+{
+  "name": "write-xbrief",
+  "repo": "eltmon/overdeck",
+  "path": "sync-sources/skills/write-xbrief/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/eltmon/overdeck",
+  "dir_name": "write-xbrief",
+  "downloaded_at": "2026-12-22T07:15:45.222924Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: design=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "design",
+      "frontend"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "eltmon",
+  "source_url": "https://github.com/eltmon/overdeck/blob/main/sync-sources/skills/write-xbrief/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/eltmon/overdeck/blob/main/sync-sources/skills/write-xbrief/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Write an xBRIEF spec and continue.json directly \u2014 without launching the interactive planning agent. The workspace copy lives in the runtime dir `.overdeck/`; finalize reads it and promotes the canonical spec to `.pan/specs/` in the project repo. Use when the work is well-understood and the agent can author the plan from the issue body and codebase alone. Also use when you ARE the work agent and need to self-plan before implementing. Covers the full xBRIEF v0.8 schema, continue.json format, task sizing rules, and the `pan plan finalize` handoff command."
+}

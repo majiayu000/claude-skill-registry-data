@@ -1,0 +1,37 @@
+{
+  "name": "explain",
+  "repo": "broneq/bdk",
+  "path": "plugins/bdk-explain/skills/explain/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/broneq/bdk",
+  "dir_name": "explain-broneq-bdk",
+  "downloaded_at": "2026-12-22T06:27:33.546056Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: data=2, documents=2",
+    "score": 2,
+    "runner_up": "documents",
+    "runner_up_score": 2,
+    "signals": [
+      "data",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "broneq",
+  "source_url": "https://github.com/broneq/bdk/blob/main/plugins/bdk-explain/skills/explain/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/broneq/bdk/blob/main/plugins/bdk-explain/skills/explain/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Explains how code, a flow or a concept works as one self-contained, interactive HTML page - inline SVG diagrams, step-through or controls, light and dark themes - written to .bdk/tmp/explain/ (ignored by git) and opened in the browser. Load it when the user asks to explain or walk through something visually, as a page, a diagram, an interactive or visual explainer, or something to step through or play with, and on /bdk-explain:explain followed by a question."
+}

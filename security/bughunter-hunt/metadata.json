@@ -1,0 +1,38 @@
+{
+  "name": "bughunter-hunt",
+  "repo": "filippolmt/skills",
+  "path": "skills/bughunter-hunt/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/filippolmt/skills",
+  "dir_name": "bughunter-hunt",
+  "downloaded_at": "2026-12-22T07:27:50.636522Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: auth, vulnerability, owasp",
+    "score": 3,
+    "runner_up": "context-management",
+    "runner_up_score": 2,
+    "signals": [
+      "auth",
+      "vulnerability",
+      "owasp"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "filippolmt",
+  "source_url": "https://github.com/filippolmt/skills/blob/main/skills/bughunter-hunt/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/filippolmt/skills/blob/main/skills/bughunter-hunt/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Active vulnerability hunting. Two-track dispatcher \u2014 asks Red Team vs WAPT, hands off to hunt-dispatch skill and sibling commands. Usage: /hunt target.com | /hunt *.target.com | /hunt targets.txt [--vuln-class X] [--source-code P] [--chrome]"
+}

@@ -1,0 +1,38 @@
+{
+  "name": "splunk-database-ta-setup",
+  "repo": "chambear2809/splunk-cisco-skills",
+  "path": "skills/splunk-database-ta-setup/SKILL.md",
+  "github_branch": "main",
+  "category": "data",
+  "source": "github.com/chambear2809/splunk-cisco-skills",
+  "dir_name": "splunk-database-ta-setup",
+  "downloaded_at": "2026-12-22T06:36:53.199384Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "data",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for data: data, sql, database",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "data",
+      "sql",
+      "database"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "chambear2809",
+  "source_url": "https://github.com/chambear2809/splunk-cisco-skills/blob/main/skills/splunk-database-ta-setup/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/chambear2809/splunk-cisco-skills/blob/main/skills/splunk-database-ta-setup/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when the user asks to onboard SQL Server, MySQL, Oracle Database, database logs, or supported database TA readiness in Splunk. Render, install, and validate package-verified Splunk Supported Add-ons for Microsoft SQL Server, MySQL, and Oracle Database. Uses extracted Splunkbase packages as source of truth for app IDs, versions, source types, DB Connect handoffs, SQL Server file/perfmon inputs, and validation searches."
+}

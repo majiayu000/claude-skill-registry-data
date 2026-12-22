@@ -1,0 +1,37 @@
+{
+  "name": "dotnet-nuget-update",
+  "repo": "codebeltnet/agentic",
+  "path": "skills/dotnet-nuget-update/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/codebeltnet/agentic",
+  "dir_name": "dotnet-nuget-update",
+  "downloaded_at": "2026-12-22T06:45:10.065324Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: agent=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "agent",
+      "agentic"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "codebeltnet",
+  "source_url": "https://github.com/codebeltnet/agentic/blob/main/skills/dotnet-nuget-update/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/codebeltnet/agentic/blob/main/skills/dotnet-nuget-update/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when the user wants to update, audit, or check NuGet package dependencies in a .NET repository. Handles both central package management (Directory.Packages.props) and project-level PackageReference. Invoke as \"dotnet-nuget-update\" for interactive normal mode (auto-applies patch/minor, asks about majors) or \"dotnet-nuget-update yolo\" for silent patch/minor-only mode. Use any time packages need updating, versions need auditing, or the user asks about outdated dependencies."
+}
