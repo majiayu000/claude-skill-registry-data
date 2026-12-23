@@ -1,0 +1,37 @@
+{
+  "name": "guard",
+  "repo": "marshall90weis-rgb/memojuice",
+  "path": ".claude/skills/gstack/guard/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/marshall90weis-rgb/memojuice",
+  "dir_name": "guard-marshall90weis-rgb-memojuice",
+  "downloaded_at": "2026-12-23T06:42:55.213782Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, data=2",
+    "score": 2,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "marshall90weis-rgb",
+  "source_url": "https://github.com/marshall90weis-rgb/memojuice/blob/main/.claude/skills/gstack/guard/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/marshall90weis-rgb/memojuice/blob/main/.claude/skills/gstack/guard/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Full safety mode: destructive command warnings + directory-scoped edits.\nCombines /careful (warns before rm -rf, DROP TABLE, force-push, etc.) with\n/freeze (blocks edits outside a specified directory). Use for maximum safety\nwhen touching prod or debugging live systems. Use when asked to \"guard mode\",\n\"full safety\", \"lock it down\", or \"maximum safety\". (gstack)"
+}

@@ -1,0 +1,37 @@
+{
+  "name": "openknowledge-write-skill",
+  "repo": "inkeep/openknowledge",
+  "path": "packages/server/assets/skills/write-skill/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/inkeep/openknowledge",
+  "dir_name": "write-skill-inkeep-openknowledge",
+  "downloaded_at": "2026-12-23T05:43:38.943321Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-llm=2, bash=2",
+    "score": 2,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "ai",
+      "prompt"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "inkeep",
+  "source_url": "https://github.com/inkeep/openknowledge/blob/main/packages/server/assets/skills/write-skill/SKILL.md",
+  "license": "GPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/inkeep/openknowledge/blob/main/packages/server/assets/skills/write-skill/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when the user wants to create, author, write, or design a new Agent Skill (a SKILL.md) for an OpenKnowledge brain or for their own AI tools, including requests like 'help me write a skill', 'make a skill that\u2026', 'turn this workflow into a skill', or improving an existing skill's triggering and discipline. Also use when capturing reusable agent guidance that should live as a skill rather than a one-off prompt. Covers choosing where it lives (a brain, or Global for all the user's own work), authoring inside a plugin or skills-distribution repo (write in the repo's own layout, never install), the SKILL.md frontmatter contract, progressive-disclosure structure, evaluating the skill, and making it available to the user's AI tools."
+}

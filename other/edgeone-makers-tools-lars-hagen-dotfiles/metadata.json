@@ -1,0 +1,37 @@
+{
+  "name": "edgeone-makers-tools",
+  "repo": "lars-hagen/dotfiles",
+  "path": "home/.agents/skills/edgeone-makers-tools/skills/edgeone-makers-tools/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/lars-hagen/dotfiles",
+  "dir_name": "edgeone-makers-tools-lars-hagen-dotfiles",
+  "downloaded_at": "2026-12-23T06:20:31.547352Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: data=2, devops=2",
+    "score": 2,
+    "runner_up": "devops",
+    "runner_up_score": 2,
+    "signals": [
+      "data",
+      "database"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "lars-hagen",
+  "source_url": "https://github.com/lars-hagen/dotfiles/blob/main/home/.agents/skills/edgeone-makers-tools/skills/edgeone-makers-tools/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/lars-hagen/dotfiles/blob/main/home/.agents/skills/edgeone-makers-tools/skills/edgeone-makers-tools/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "EdgeOne Makers platform development router \u2014 the single entry point for building, storing data, and deploying on Tencent EdgeOne Makers. Trigger whenever the user develops, scaffolds, or deploys anything on EdgeOne Makers / EdgeOne Pages: AI agents (DeepAgents, LangGraph, CrewAI, OpenAI/Claude SDK), Cloud Functions (Node/Go/Python), Edge Functions (V8), KV + Blob storage, middleware, CLI usage, project scaffolding, and \u2014 importantly \u2014 persisting dynamic site data (messages, uploads, votes, save-state) where there is NO managed database, so Blob is used as the backend. Also trigger on \"deploy to EdgeOne\", \"\u4e0a\u7ebf\", \"\u53d1\u5e03\", \"\u90e8\u7f72\u5230 EdgeOne\". This SKILL is a routing table; read only the sub-skill relevant to the current task, never all of them at once."
+}

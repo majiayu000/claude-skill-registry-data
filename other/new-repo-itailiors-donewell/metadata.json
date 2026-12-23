@@ -1,0 +1,37 @@
+{
+  "name": "new-repo",
+  "repo": "itailiors/donewell",
+  "path": "skills/new-repo/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/itailiors/donewell",
+  "dir_name": "new-repo-itailiors-donewell",
+  "downloaded_at": "2026-12-23T05:46:03.544599Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: documents=2, gaming=2",
+    "score": 2,
+    "runner_up": "gaming",
+    "runner_up_score": 2,
+    "signals": [
+      "docs",
+      "word"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "itailiors",
+  "source_url": "https://github.com/itailiors/donewell/blob/main/skills/new-repo/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/itailiors/donewell/blob/main/skills/new-repo/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Set up a repo from the DoneWell kit. Use when a session starts in a repo with no CLAUDE.md (the SessionStart hook says so), when asked to \"set up this repo\", \"start a new project\", or \"use the kit on this repo\" (adopt mode for a repo that already has a CLAUDE.md). Adds only the pieces that fit this repo, on a branch."
+}

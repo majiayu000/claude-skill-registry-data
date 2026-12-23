@@ -1,0 +1,37 @@
+{
+  "name": "cohort-analysis",
+  "repo": "intempt/gtm-skills",
+  "path": "skills/data-analyst/cohort-analysis/SKILL.md",
+  "github_branch": "master",
+  "category": "performance",
+  "source": "github.com/intempt/gtm-skills",
+  "dir_name": "cohort-analysis-intempt-gtm-skills",
+  "downloaded_at": "2026-12-23T05:44:45.170012Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "performance",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for performance: performance, benchmark",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "performance",
+      "benchmark"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "intempt",
+  "source_url": "https://github.com/intempt/gtm-skills/blob/master/skills/data-analyst/cohort-analysis/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/intempt/gtm-skills/blob/master/skills/data-analyst/cohort-analysis/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Groups customers by acquisition period and tracks a retention or revenue metric across the periods that follow, returned as a cohort table. Use when the user wants to know whether newer customers are performing better or worse than older ones, not just a single blended average. Boundary: this skill builds the cohort table itself. For the dashboard that displays it alongside other KPIs, use `kpi-dashboard`. For comparing the result against outside industry numbers, use `benchmark-analysis`."
+}

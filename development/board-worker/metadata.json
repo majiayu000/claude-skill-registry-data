@@ -1,0 +1,39 @@
+{
+  "name": "board-worker",
+  "repo": "lukasz512/NeoSleep",
+  "path": ".claude/skills/board-worker/SKILL.md",
+  "github_branch": "master",
+  "category": "development",
+  "source": "github.com/lukasz512/NeoSleep",
+  "dir_name": "board-worker",
+  "downloaded_at": "2026-12-23T06:34:23.320290Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: dev, code, build",
+    "score": 3,
+    "runner_up": "quality",
+    "runner_up_score": 2,
+    "signals": [
+      "dev",
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "lukasz512",
+  "source_url": "https://github.com/lukasz512/NeoSleep/blob/master/.claude/skills/board-worker/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/lukasz512/NeoSleep/blob/master/.claude/skills/board-worker/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Nightly autonomous ticket worker — reads one \"Approved for dev\" ticket from the work board, runs it through /enrich-user-story and implementation, self-checks against quality-gate.sh's own criteria, and pushes a branch (never a PR, never dev/prod) with a comment back on the ticket. Use when running the nightly board worker routine, or when Łukasz wants to manually test/dry-run this flow against a specific ticket.",
+  "content_fingerprint": "b4b5a9eacbd1c6c5fcda423bbe429c6280e3f71b4ef5bdc72da32a747e7f846e"
+}

@@ -1,0 +1,37 @@
+{
+  "name": "edgeone-makers-env-adaption",
+  "repo": "lars-hagen/dotfiles",
+  "path": "home/.agents/skills/edgeone-makers-tools/skills/edgeone-makers-tools/references/makers-env-adaption/SKILL.md",
+  "github_branch": "main",
+  "category": "ai-llm",
+  "source": "github.com/lars-hagen/dotfiles",
+  "dir_name": "makers-env-adaption",
+  "downloaded_at": "2026-12-23T06:20:32.913613Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "ai-llm",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for ai-llm: ai, prompt",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "ai",
+      "prompt"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "lars-hagen",
+  "source_url": "https://github.com/lars-hagen/dotfiles/blob/main/home/.agents/skills/edgeone-makers-tools/skills/edgeone-makers-tools/references/makers-env-adaption/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/lars-hagen/dotfiles/blob/main/home/.agents/skills/edgeone-makers-tools/skills/edgeone-makers-tools/references/makers-env-adaption/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Environment-specific adaptation rules for EdgeOne Makers Skills running in sandboxed or restricted AI coding environments (e.g. WorkBuddy). Trigger when: the user is working in WorkBuddy or a sandboxed IDE where CLI prompts hang and network is proxy-isolated (but browser login still works). Covers: non-interactive CLI flags, network isolation workarounds, login in sandbox, proxy bypass, file preview constraints (MUST use http:// via dev server, NEVER file://, NEVER python -m http.server / npx serve), dev server requirements."
+}

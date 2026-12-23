@@ -1,0 +1,37 @@
+{
+  "name": "call-notes",
+  "repo": "intempt/gtm-skills",
+  "path": "skills/gtm-engineer/call-notes/SKILL.md",
+  "github_branch": "master",
+  "category": "product",
+  "source": "github.com/intempt/gtm-skills",
+  "dir_name": "call-notes-intempt-gtm-skills",
+  "downloaded_at": "2026-12-23T05:44:42.310007Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "product",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for product: product, metrics",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "product",
+      "metrics"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "intempt",
+  "source_url": "https://github.com/intempt/gtm-skills/blob/master/skills/gtm-engineer/call-notes/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/intempt/gtm-skills/blob/master/skills/gtm-engineer/call-notes/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Reads a raw sales call transcript and extracts what the follow-up needs: deal signals, objections raised, pain points the prospect actually confirmed rather than ones the rep suggested, a stakeholder map, and one specific recommended next action. Use after a discovery call, before writing the follow-up email or updating the CRM record. Boundary: extracts deal facts for the follow-up and the CRM, while `call-preparation` grades the rep's own performance on that same call."
+}

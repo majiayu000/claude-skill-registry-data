@@ -1,0 +1,38 @@
+{
+  "name": "playwright-stealth",
+  "repo": "lars-hagen/dotfiles",
+  "path": "home/.agents/skills/playwright-stealth/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/lars-hagen/dotfiles",
+  "dir_name": "playwright-stealth",
+  "downloaded_at": "2026-12-23T06:20:29.018846Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, script, cli",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "lars-hagen",
+  "source_url": "https://github.com/lars-hagen/dotfiles/blob/main/home/.agents/skills/playwright-stealth/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/lars-hagen/dotfiles/blob/main/home/.agents/skills/playwright-stealth/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use Playwright CLI on pages that detect CDP or chrome.debugger during startup. Adds debugger-free open and reload, delayed handoff, document_start MAIN-world scripts, early lifecycle/request traces, and all-tab discovery while retaining stock playwright-cli commands after attachment."
+}

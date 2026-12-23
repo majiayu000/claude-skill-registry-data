@@ -1,0 +1,37 @@
+{
+  "name": "add-python-dep",
+  "repo": "jorgelillo7/lillorepo",
+  "path": ".claude/skills/add-python-dep/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/jorgelillo7/lillorepo",
+  "dir_name": "add-python-dep",
+  "downloaded_at": "2026-12-23T05:59:44.724370Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jorgelillo7",
+  "source_url": "https://github.com/jorgelillo7/lillorepo/blob/master/.claude/skills/add-python-dep/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jorgelillo7/lillorepo/blob/master/.claude/skills/add-python-dep/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Adds a new Python dependency to the monorepo, keeping all five dependency layers in sync (module requirements.txt, requirements.in, requirements_lock.txt, BUILD.bazel, and Dockerfile.base). Also rebuilds and pushes the python-base Docker image and updates MODULE.bazel."
+}

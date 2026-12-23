@@ -1,0 +1,37 @@
+{
+  "name": "merge-deploy",
+  "repo": "jorgelillo7/lillorepo",
+  "path": ".claude/skills/merge-deploy/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/jorgelillo7/lillorepo",
+  "dir_name": "merge-deploy",
+  "downloaded_at": "2026-12-23T05:59:43.176827Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, data=2",
+    "score": 2,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jorgelillo7",
+  "source_url": "https://github.com/jorgelillo7/lillorepo/blob/master/.claude/skills/merge-deploy/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jorgelillo7/lillorepo/blob/master/.claude/skills/merge-deploy/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Merge a PR and prove it reached production \u2014 checks the pushed head matches local, refuses stacked branches, watches the deploy, and confirms the Cloud Run revisions are serving. Use when a PR is green and ready to merge."
+}

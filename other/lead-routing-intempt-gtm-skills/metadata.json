@@ -1,0 +1,37 @@
+{
+  "name": "lead-routing",
+  "repo": "intempt/gtm-skills",
+  "path": "skills/gtm-engineer/lead-routing/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/intempt/gtm-skills",
+  "dir_name": "lead-routing-intempt-gtm-skills",
+  "downloaded_at": "2026-12-23T05:44:42.597640Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: data=2, performance=2",
+    "score": 2,
+    "runner_up": "performance",
+    "runner_up_score": 2,
+    "signals": [
+      "data",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "intempt",
+  "source_url": "https://github.com/intempt/gtm-skills/blob/master/skills/gtm-engineer/lead-routing/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/intempt/gtm-skills/blob/master/skills/gtm-engineer/lead-routing/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Designs the actual assignment logic for an already-qualified lead, round-robin, territory, account-owner, or score-threshold, with explicit tie-break and fallback rules. Use when leads are qualified but nobody has decided, in writing, exactly who they go to next. Boundary: `lead-management` designs the scoring model and lifecycle stages that decide whether a lead is qualified in the first place. This skill is the layer after that: once a lead is qualified, who actually gets it."
+}

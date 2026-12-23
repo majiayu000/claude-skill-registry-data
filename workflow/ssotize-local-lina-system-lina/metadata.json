@@ -1,0 +1,38 @@
+{
+  "name": "ssotize-local",
+  "repo": "lina-system/lina",
+  "path": "toolbox/skills/ssotize-local/SKILL.md",
+  "github_branch": "main",
+  "category": "workflow",
+  "source": "github.com/lina-system/lina",
+  "dir_name": "ssotize-local-lina-system-lina",
+  "downloaded_at": "2026-12-23T06:27:11.434822Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "workflow",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for workflow: workflow, process",
+    "score": 2,
+    "runner_up": "bash",
+    "runner_up_score": 1,
+    "signals": [
+      "workflow",
+      "process"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "lina-system",
+  "source_url": "https://github.com/lina-system/lina/blob/main/toolbox/skills/ssotize-local/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/lina-system/lina/blob/main/toolbox/skills/ssotize-local/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Consolidate duplicate files or directories into one canonical home after approval, held as an identity by this machine's filesystem: hardlink, symlink, junction, or bind mount, with bytes, ACLs, owner and mode, named streams, xattrs and kept timestamps preserved. Use when consumers need the same bytes at several paths and textual references cannot serve them, when asked to hardlink, symlink, junction or bind-mount duplicate copies, or to dedupe identical files or trees on disk without breaking their readers.",
+  "content_fingerprint": "7f220da1639355c267900753debbafbdad51ed36f7707842fdff267a93ba03f0"
+}

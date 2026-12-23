@@ -1,0 +1,37 @@
+{
+  "name": "develop-in-production-workflow",
+  "repo": "jordanhubbard/literate-ai",
+  "path": "skills/agent/develop-in-production-workflow/SKILL.md",
+  "github_branch": "main",
+  "category": "product",
+  "source": "github.com/jordanhubbard/literate-ai",
+  "dir_name": "develop-in-production-workflow",
+  "downloaded_at": "2026-12-23T05:59:25.841130Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "product",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for product: product, roadmap",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "product",
+      "roadmap"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jordanhubbard",
+  "source_url": "https://github.com/jordanhubbard/literate-ai/blob/main/skills/agent/develop-in-production-workflow/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jordanhubbard/literate-ai/blob/main/skills/agent/develop-in-production-workflow/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "The strictest, outermost agent development posture -- every change individually verified against the full remote CI matrix before it lands, formal evidence retained, nothing batched or force-pushed. Use when working directly against a tagged release, a hotfix to already-published state, or any change whose blast radius the agent cannot fully verify locally. Nested staging and dev skills under this directory narrow when verification happens; they never skip what this skill requires."
+}

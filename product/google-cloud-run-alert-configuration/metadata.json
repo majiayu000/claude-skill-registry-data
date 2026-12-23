@@ -1,0 +1,38 @@
+{
+  "name": "cloud-run-alert-configuration",
+  "repo": "jorgelillo7/lillorepo",
+  "path": ".claude/skills/google-cloud-run-alert-configuration/SKILL.md",
+  "github_branch": "master",
+  "category": "product",
+  "source": "github.com/jorgelillo7/lillorepo",
+  "dir_name": "google-cloud-run-alert-configuration",
+  "downloaded_at": "2026-12-23T05:59:49.115520Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "product",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for product: product, backlog, metrics",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "product",
+      "backlog",
+      "metrics"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jorgelillo7",
+  "source_url": "https://github.com/jorgelillo7/lillorepo/blob/master/.claude/skills/google-cloud-run-alert-configuration/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jorgelillo7/lillorepo/blob/master/.claude/skills/google-cloud-run-alert-configuration/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Configures best-practice, high-signal alerting policies for Cloud Run resources on Google Cloud (services, jobs, and worker pools) based on seasoned SRE practices. Use when analyzing, recommending, writing, or deploying Terraform PromQL alerting policies to monitor Cloud Run error rates (4xx/5xx), request latency, container instance saturation (warning/critical), container CPU/memory utilization and allocation, billable instance time, job execution status, and worker pool queue backlog. Don't use for GKE workloads (use gke-alert-configuration) or Compute Engine VMs."
+}

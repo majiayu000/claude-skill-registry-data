@@ -1,0 +1,37 @@
+{
+  "name": "worker-health",
+  "repo": "jordanhubbard/literate-ai",
+  "path": "skills/agent/worker-health/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/jordanhubbard/literate-ai",
+  "dir_name": "worker-health",
+  "downloaded_at": "2026-12-23T05:59:17.973602Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-ml=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "ai",
+      "model"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jordanhubbard",
+  "source_url": "https://github.com/jordanhubbard/literate-ai/blob/main/skills/agent/worker-health/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jordanhubbard/literate-ai/blob/main/skills/agent/worker-health/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Inspect configured execution workers before substantial jobs, while polling long jobs, and after resource failures; report capacity or overload and route disk incidents to bounded cleanup investigation without implying deletion permission."
+}

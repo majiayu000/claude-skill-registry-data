@@ -1,0 +1,37 @@
+{
+  "name": "write-mac-project-contract",
+  "repo": "jordanhubbard/literate-ai",
+  "path": "skills/agent/write-mac-project-contract/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/jordanhubbard/literate-ai",
+  "dir_name": "write-mac-project-contract",
+  "downloaded_at": "2026-12-23T05:59:23.291750Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, quality=2",
+    "score": 2,
+    "runner_up": "quality",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "shell"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jordanhubbard",
+  "source_url": "https://github.com/jordanhubbard/literate-ai/blob/main/skills/agent/write-mac-project-contract/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jordanhubbard/literate-ai/blob/main/skills/agent/write-mac-project-contract/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Create or refresh a MAC-compatible .mac/project.yaml repository contract from an exact Literate AI post-build CycloneDX BOM. Use only when a project opts into MAC runners or OpenShell-sandboxed execution, after build dependency resolution has produced the resolved BOM; it is a build/test runner contract, not task tracking."
+}

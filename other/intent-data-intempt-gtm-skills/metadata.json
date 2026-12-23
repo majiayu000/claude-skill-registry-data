@@ -1,0 +1,37 @@
+{
+  "name": "intent-data",
+  "repo": "intempt/gtm-skills",
+  "path": "skills/sdr/intent-data/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/intempt/gtm-skills",
+  "dir_name": "intent-data-intempt-gtm-skills",
+  "downloaded_at": "2026-12-23T05:44:39.975470Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: data=2, workflow=2",
+    "score": 2,
+    "runner_up": "workflow",
+    "runner_up_score": 2,
+    "signals": [
+      "data",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "intempt",
+  "source_url": "https://github.com/intempt/gtm-skills/blob/master/skills/sdr/intent-data/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/intempt/gtm-skills/blob/master/skills/sdr/intent-data/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Takes a batch of intent signals from across the pipeline and returns a ranked outreach list with the signal, the rationale, and a suggested channel per account, ordered so the week starts with action rather than reading. Use when prioritising a week of outreach around what actually changed. Boundary: ranks by fresh signal and its decay, whereas `lead-scoring` ranks by static ICP fit. `cold-email` then writes to whatever this surfaces."
+}

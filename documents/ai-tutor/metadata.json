@@ -1,0 +1,37 @@
+{
+  "name": "ai-tutor",
+  "repo": "lynote-ai/ai-study-agent",
+  "path": "skills/ai-tutor/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/lynote-ai/ai-study-agent",
+  "dir_name": "ai-tutor",
+  "downloaded_at": "2026-12-23T06:36:11.038352Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: pdf, word",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "pdf",
+      "word"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "lynote-ai",
+  "source_url": "https://github.com/lynote-ai/ai-study-agent/blob/main/skills/ai-tutor/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/lynote-ai/ai-study-agent/blob/main/skills/ai-tutor/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "A study agent for the user's own materials (notes, PDFs, slides, transcripts in a folder) that works toward their exam date. It prepares a chapter path where every point quotes the file, teaches it, asks before it tells, tracks what is Mastered by rule, plans each day, and acts on what the user says (add or move an exam, change what it covers, make a quiz or flashcards) through a registry of functions with four permission levels, showing a confirm card before any change. Use when the user runs /ai-tutor, asks to study or be quizzed on their files, asks what to study today, how far they are from an exam, or asks the tutor to set something up."
+}

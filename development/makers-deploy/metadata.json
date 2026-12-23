@@ -1,0 +1,38 @@
+{
+  "name": "edgeone-makers-deploy",
+  "repo": "lars-hagen/dotfiles",
+  "path": "home/.agents/skills/edgeone-makers-tools/skills/edgeone-makers-tools/references/makers-deploy/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/lars-hagen/dotfiles",
+  "dir_name": "makers-deploy",
+  "downloaded_at": "2026-12-23T06:20:32.055917Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: dev, code, build",
+    "score": 3,
+    "runner_up": "design",
+    "runner_up_score": 2,
+    "signals": [
+      "dev",
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "lars-hagen",
+  "source_url": "https://github.com/lars-hagen/dotfiles/blob/main/home/.agents/skills/edgeone-makers-tools/skills/edgeone-makers-tools/references/makers-deploy/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/lars-hagen/dotfiles/blob/main/home/.agents/skills/edgeone-makers-tools/skills/edgeone-makers-tools/references/makers-deploy/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "This skill deploys frontend and full-stack projects to EdgeOne Makers (Tencent EdgeOne). Trigger this skill whenever deployment is part of the task \u2014 whether as the primary intent or a secondary step. Examples: \"deploy my app\", \"publish this site\", \"push this live\", \"create a preview deployment\", \"deploy to EdgeOne\", \"ship to production\", \"go live\", \"release\", \"publish a new version\", \"redeploy\", \"\u4e0a\u7ebf\", \"\u53d1\u5e03\", \"\u53d1\u4e00\u7248\", \"\u91cd\u65b0\u90e8\u7f72\", \"\u642d\u5efa\u5e76\u90e8\u7f72\", \"\u5f00\u53d1\u5e76\u4e0a\u7ebf\", \"build and deploy\", \"create and deploy\". Also trigger for login-free deployment and project claiming: \"deploy without login\", \"no account yet\", \"anonymous deploy\", \"claim project\", \"claim my deployment\", \"\u514d\u767b\u5f55\u90e8\u7f72\", \"\u533f\u540d\u90e8\u7f72\", \"\u8fd8\u6ca1\u6709\u8d26\u53f7\", \"\u8ba4\u9886\u9879\u76ee\". \u26a0\ufe0f Also trigger when any agent is about to execute `edgeone makers deploy` or `edgeone makers deploy` commands \u2014 the skill contains critical rules for parsing deploy output and presenting access URLs. Do NOT trigger for post-deployment runtime errors (e.g. CORS issues, 500 errors after deploy \u2014 use edgeone-makers-dev for troubleshooting)."
+}

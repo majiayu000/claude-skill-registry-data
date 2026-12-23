@@ -1,0 +1,38 @@
+{
+  "name": "network-transport-mitm",
+  "repo": "hazcod/appleworm",
+  "path": "skills/network-transport-mitm/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/hazcod/appleworm",
+  "dir_name": "network-transport-mitm",
+  "downloaded_at": "2026-12-23T05:27:41.752538Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=3, security=3",
+    "score": 3,
+    "runner_up": "security",
+    "runner_up_score": 3,
+    "signals": [
+      "code",
+      "framework",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "hazcod",
+  "source_url": "https://github.com/hazcod/appleworm/blob/main/skills/network-transport-mitm/SKILL.md",
+  "license": "GPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/hazcod/appleworm/blob/main/skills/network-transport-mitm/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when auditing whether a shipping Apple client (Security/Network.framework/CFNetwork/boringssl consumers, system daemons) accepts a forged, mis-chained, wrongly-named or downgraded TLS/transport session from an attacker in a privileged network position."
+}

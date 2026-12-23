@@ -1,0 +1,37 @@
+{
+  "name": "merge-thread-prs",
+  "repo": "kdy1/kdy1-scripts",
+  "path": "skills/merge-thread-prs/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/kdy1/kdy1-scripts",
+  "dir_name": "merge-thread-prs",
+  "downloaded_at": "2026-12-23T06:08:10.980159Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: productivity=2, workflow=2",
+    "score": 2,
+    "runner_up": "workflow",
+    "runner_up_score": 2,
+    "signals": [
+      "automation",
+      "workflow"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "kdy1",
+  "source_url": "https://github.com/kdy1/kdy1-scripts/blob/main/skills/merge-thread-prs/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/kdy1/kdy1-scripts/blob/main/skills/merge-thread-prs/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Repeat until every open pull request that is linked to the current thread is merged: merge each one (or enable auto-merge while only its required checks run) when Codex gave it a +1, CodSpeed (when the repository has it) shows no regression or only small regressions that the overall improvement outweighs, every required check passed, and it has no merge conflict; invoke $repair-pr on each one with a failure; and wait while bots and checks run. Stop a pull request only when it cannot make progress. Use only when a human explicitly invokes $merge-thread-prs, /merge-thread-prs, $labor0, or /labor0."
+}

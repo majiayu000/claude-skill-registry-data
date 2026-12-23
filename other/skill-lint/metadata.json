@@ -1,0 +1,37 @@
+{
+  "name": "skill-lint",
+  "repo": "gtrabanco/agentic-workflow",
+  "path": "skills/skill-lint/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/gtrabanco/agentic-workflow",
+  "dir_name": "skill-lint",
+  "downloaded_at": "2026-12-23T05:20:33.891324Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: agent=2, security=2",
+    "score": 2,
+    "runner_up": "security",
+    "runner_up_score": 2,
+    "signals": [
+      "agent",
+      "agentic"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "gtrabanco",
+  "source_url": "https://github.com/gtrabanco/agentic-workflow/blob/main/skills/skill-lint/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/gtrabanco/agentic-workflow/blob/main/skills/skill-lint/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Internal agentic-workflow maintenance: after SKILL.md edits, lint the repo's authoring rules, the machine-surface registration rules and the skill-content smell/security checks. Triggers: \"lint the skill\", \"skill authoring check\", \"check the skill rules\", \"scan skills for smells\"."
+}

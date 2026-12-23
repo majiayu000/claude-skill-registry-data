@@ -1,0 +1,38 @@
+{
+  "name": "container-image",
+  "repo": "lina-system/lina",
+  "path": "toolbox/skills/container-image/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/lina-system/lina",
+  "dir_name": "container-image-lina-system-lina",
+  "downloaded_at": "2026-12-23T06:27:12.434287Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, productivity=2",
+    "score": 2,
+    "runner_up": "productivity",
+    "runner_up_score": 2,
+    "signals": [
+      "dev",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "lina-system",
+  "source_url": "https://github.com/lina-system/lina/blob/main/toolbox/skills/container-image/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/lina-system/lina/blob/main/toolbox/skills/container-image/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Build and test on a LINA node in the right container image: stay in the run's base image when it has the tools, add a thin labelled task layer pinned to the base digest when packages are missing, and end blocked with the machine's needs when it lacks a GPU or memory. Use before writing a Dockerfile, running docker build or run, installing a system package, or using a GPU.",
+  "content_fingerprint": "7a68a1519ec9f2ea23fb9d1dea36fe79c9cbaaef25e700c8e8b700a89d76c7af"
+}

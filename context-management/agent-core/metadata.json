@@ -1,0 +1,38 @@
+{
+  "name": "agent-core",
+  "repo": "joedaws/agent-techniques",
+  "path": "skills/agent-core/SKILL.md",
+  "github_branch": "main",
+  "category": "context-management",
+  "source": "github.com/joedaws/agent-techniques",
+  "dir_name": "agent-core",
+  "downloaded_at": "2026-12-23T05:57:07.239587Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "context-management",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for context-management: context, compaction, memory",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "context",
+      "compaction",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "joedaws",
+  "source_url": "https://github.com/joedaws/agent-techniques/blob/main/skills/agent-core/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/joedaws/agent-techniques/blob/main/skills/agent-core/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use in a long-running session that runs as an agent core \u2014 a standing agent (e.g. chief of staff, money helper, social manager) whose core file in cores/<name>.md is re-loaded by a SessionStart hook after every compaction. Covers binding a session to its core, running assessment cycles on a cadence, the shared token budget, the weekly message board, human approval for external writes, editing your own core file, and spawning subagents. Trigger when the hook prints \"agent core\", when the user says \"you are the <name> core\", \"run a cycle\", \"post to the board\", \"check the budget\", \"new core\", or in a repo with a cores/ directory."
+}

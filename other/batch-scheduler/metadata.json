@@ -1,0 +1,37 @@
+{
+  "name": "batch-scheduler",
+  "repo": "gtrabanco/agentic-workflow",
+  "path": "skills/batch-scheduler/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/gtrabanco/agentic-workflow",
+  "dir_name": "batch-scheduler",
+  "downloaded_at": "2026-12-23T05:20:34.799678Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: agent=2, documents=2",
+    "score": 2,
+    "runner_up": "documents",
+    "runner_up_score": 2,
+    "signals": [
+      "agent",
+      "agentic"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "gtrabanco",
+  "source_url": "https://github.com/gtrabanco/agentic-workflow/blob/main/skills/batch-scheduler/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/gtrabanco/agentic-workflow/blob/main/skills/batch-scheduler/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Deterministic batch planner: read the live work graph and emit parallel-execution batches (order-respecting, collision-free) as the fixed `batch-plan@4` machine envelope \u2014 which issues can run together now, which are blocked and by what, which unit is really in flight, which pairs would rewrite the same file, which surface each lane occupies, what changed. Triggers: \"batch scheduler\", \"what can run in parallel\", \"plan the batches\", \"batch plan\"."
+}

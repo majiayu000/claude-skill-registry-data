@@ -1,0 +1,37 @@
+{
+  "name": "sweep-bugs",
+  "repo": "lushly-dev/afd",
+  "path": ".claude/skills/sweep-bugs/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/lushly-dev/afd",
+  "dir_name": "sweep-bugs",
+  "downloaded_at": "2026-12-23T06:35:51.770690Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "lushly-dev",
+  "source_url": "https://github.com/lushly-dev/afd/blob/main/.claude/skills/sweep-bugs/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/lushly-dev/afd/blob/main/.claude/skills/sweep-bugs/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Run a general bug sweep across AFD. Rotate through risky source areas and file bugs with failing tests. Use for proactive bug hunts. Use review-code for a diff."
+}

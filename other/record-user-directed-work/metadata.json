@@ -1,0 +1,38 @@
+{
+  "name": "record-user-directed-work",
+  "repo": "jordanhubbard/literate-ai",
+  "path": "skills/agent/record-user-directed-work/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/jordanhubbard/literate-ai",
+  "dir_name": "record-user-directed-work",
+  "downloaded_at": "2026-12-23T05:59:22.014317Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: documents=3, planning=3",
+    "score": 3,
+    "runner_up": "planning",
+    "runner_up_score": 3,
+    "signals": [
+      "docs",
+      "markdown",
+      "documentation"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jordanhubbard",
+  "source_url": "https://github.com/jordanhubbard/literate-ai/blob/main/skills/agent/record-user-directed-work/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jordanhubbard/literate-ai/blob/main/skills/agent/record-user-directed-work/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Turn substantive user suggestions, corrections, architectural direction, and requested changes into durable reasoned repository work items before implementation, keep their evidence checklists current while working, and record completed outcomes in the appropriate project changelog. Reconcile open GitHub or GitLab issues and pull/merge requests into the same queue during planning passes, and comment back on a cited issue when its work item reaches a terminal state. Use whenever an agent changes a Literate AI project in response to user direction, discovers follow-up work while executing it, or plans a release."
+}

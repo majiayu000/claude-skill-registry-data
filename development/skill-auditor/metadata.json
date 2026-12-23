@@ -1,0 +1,39 @@
+{
+  "name": "skill-auditor",
+  "repo": "lukasz512/NeoSleep",
+  "path": ".claude/skills/skill-auditor/SKILL.md",
+  "github_branch": "master",
+  "category": "development",
+  "source": "github.com/lukasz512/NeoSleep",
+  "dir_name": "skill-auditor",
+  "downloaded_at": "2026-12-23T06:34:24.322840Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: dev, code, refactor",
+    "score": 3,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "dev",
+      "code",
+      "refactor"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "lukasz512",
+  "source_url": "https://github.com/lukasz512/NeoSleep/blob/master/.claude/skills/skill-auditor/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/lukasz512/NeoSleep/blob/master/.claude/skills/skill-auditor/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Meta-skill that audits and refactors NeoCRM's own .claude/skills/* files — coverage gaps, staleness vs CLAUDE.md, delegation completeness, redundancy, prose bloat, description/length budget. Use when the request is about improving the skills setup itself (not the application code) — \"are our skills good\", \"refactor the skills\", \"do skills cover the main cases\".",
+  "content_fingerprint": "c0991000d700013512154364b899e359281a605a657c882f718828466a964aed"
+}

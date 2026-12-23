@@ -1,0 +1,41 @@
+{
+  "name": "seo-publish",
+  "repo": "iamwaqargulzar/Marketing-Agent-OS",
+  "path": "skills/seo-publish/SKILL.md",
+  "github_branch": "main",
+  "category": "writing",
+  "source": "github.com/iamwaqargulzar/Marketing-Agent-OS",
+  "dir_name": "seo-publish",
+  "downloaded_at": "2026-12-23T05:38:31.693259Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "writing",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for writing: writing, writer, copy, blog, article",
+    "score": 5,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "writing",
+      "writer",
+      "copy",
+      "blog",
+      "article"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "iamwaqargulzar",
+  "source_url": "https://github.com/iamwaqargulzar/Marketing-Agent-OS/blob/main/skills/seo-publish/SKILL.md",
+  "license": "MIT AND Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/iamwaqargulzar/Marketing-Agent-OS/blob/main/skills/seo-publish/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "unknown",
+  "description": "Last step for a blog article that already exists as a Markdown or MDX file: run this plugin's pre-publish SEO and MDX checks, place the file in the user's Git-backed site (Next.js, Astro, Hugo, Jekyll, Docusaurus) using the repo's own frontmatter schema, and prepare a feature branch and Pull Request for review. Does not write or rewrite articles (use content-writer or copy-editing for that). Use when user says \"publish article\", \"seo publish\", \"open blog PR\", \"commit blog post\", or \"ship post to GitHub\".",
+  "content_fingerprint": "bd54913457f4330c0bcaf302eaecd5fee713c0178163abf9286982b6bfe43e4e"
+}

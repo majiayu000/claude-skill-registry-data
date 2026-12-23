@@ -1,0 +1,37 @@
+{
+  "name": "automation-design",
+  "repo": "intempt/gtm-skills",
+  "path": "skills/store-automation/automation-design/SKILL.md",
+  "github_branch": "master",
+  "category": "productivity",
+  "source": "github.com/intempt/gtm-skills",
+  "dir_name": "automation-design-intempt-gtm-skills",
+  "downloaded_at": "2026-12-23T05:44:56.096343Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "productivity",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for productivity: automation, task",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "automation",
+      "task"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "intempt",
+  "source_url": "https://github.com/intempt/gtm-skills/blob/master/skills/store-automation/automation-design/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/intempt/gtm-skills/blob/master/skills/store-automation/automation-design/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Turns a recurring store question into a runnable loop specification: a cadence, an objective gate that can fail the work, a stop condition, an approval boundary, and the state file it reads. Use when the user keeps re-running the same store check by hand and wants it to run on a schedule instead. Boundary: this designs a loop that does not exist yet, and its defining output is the gate. `automation-ledger` creates and maintains the state file that loops read and append to once they are running. `marketing-automation` designs in-platform marketing and sales automation rather than an agent-side loop. Boundary: `automation-ledger` creates and maintains the shared state file that loops read and write; this one writes the loop specification itself."
+}

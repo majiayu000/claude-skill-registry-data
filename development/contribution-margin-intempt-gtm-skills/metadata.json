@@ -1,0 +1,37 @@
+{
+  "name": "contribution-margin",
+  "repo": "intempt/gtm-skills",
+  "path": "skills/data-analyst/contribution-margin/SKILL.md",
+  "github_branch": "master",
+  "category": "development",
+  "source": "github.com/intempt/gtm-skills",
+  "dir_name": "contribution-margin-intempt-gtm-skills",
+  "downloaded_at": "2026-12-23T05:44:50.579895Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: build, software",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "build",
+      "software"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "intempt",
+  "source_url": "https://github.com/intempt/gtm-skills/blob/master/skills/data-analyst/contribution-margin/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/intempt/gtm-skills/blob/master/skills/data-analyst/contribution-margin/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Builds a per-SKU or per-order contribution margin stack (CM1, CM2, CM3) from raw revenue, cost, fee, and ad spend inputs, so the user can see which products actually make money after every variable cost, not just after product cost. Use when ROAS looks fine but profit doesn't, before scaling spend on a product, or when deciding which SKUs are worth promoting. Boundary: this skill computes margin from numbers the user hands over right now. For designing the recurring dashboard that surfaces margin over time, use `kpi-dashboard`."
+}

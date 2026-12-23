@@ -1,0 +1,39 @@
+{
+  "name": "decision-form",
+  "repo": "lukasz512/NeoSleep",
+  "path": ".claude/skills/decision-form/SKILL.md",
+  "github_branch": "master",
+  "category": "testing",
+  "source": "github.com/lukasz512/NeoSleep",
+  "dir_name": "decision-form",
+  "downloaded_at": "2026-12-23T06:34:24.697509Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "testing",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for testing: test, qa, tdd",
+    "score": 3,
+    "runner_up": "design",
+    "runner_up_score": 2,
+    "signals": [
+      "test",
+      "qa",
+      "tdd"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "lukasz512",
+  "source_url": "https://github.com/lukasz512/NeoSleep/blob/master/.claude/skills/decision-form/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/lukasz512/NeoSleep/blob/master/.claude/skills/decision-form/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Turns open questions for Łukasz or neoCRM staff into 3-button decisions in an Artifact — each question is yes · no · an expanded variant recommended by a named specialist, plus a comment field and a \"Send to Claude\" button that posts the answers back into this Claude Code session. Use for any question round with no change to ship yet; inside a change Artifact the same widget is /ship-artifact's `decisions`. TDD first — ask only what a test can't settle.",
+  "content_fingerprint": "94958edd2392a4983dc320f2da2598a1d1a85e9401ad83c4597e16c068abaede"
+}

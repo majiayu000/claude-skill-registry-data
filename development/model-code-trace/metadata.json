@@ -1,0 +1,37 @@
+{
+  "name": "model-code-trace",
+  "repo": "jingtao-lbl/A2MC",
+  "path": ".claude/skills/model-code-trace/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/jingtao-lbl/A2MC",
+  "dir_name": "model-code-trace",
+  "downloaded_at": "2026-12-23T05:55:20.754946Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: dev, code",
+    "score": 2,
+    "runner_up": "ai-ml",
+    "runner_up_score": 1,
+    "signals": [
+      "dev",
+      "code"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jingtao-lbl",
+  "source_url": "https://github.com/jingtao-lbl/A2MC/blob/main/.claude/skills/model-code-trace/SKILL.md",
+  "license": "BSD-3-Clause",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jingtao-lbl/A2MC/blob/main/.claude/skills/model-code-trace/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Trace a claim about how a model behaves to that model's source, then confirm it in the run's own output, and record it with the grade of evidence it has. Use whenever a statement about model behaviour is about to go into a log, a diagnosis, a figure caption, a knowledge-store entry or a question to the model's developers \u2014 \"does the model do X when Y is set\", \"which value does this routine read\", \"is this switch ever reset\", \"is this default really applied\", \"is this still so upstream\". Covers the tree the run was built from, the run's resolved inputs, every writer and reader of the quantity, the order within a step, restart and one-time logic, the guards that route around the code, comparison with upstream, confirmation in output, and the evidence grade. For any onboarded model. DISTINCT from query-knowledge-base (which comes first and finds the route) and phase3-diagnosis (a whole round's diagnosis, which routes a mechanism claim here to confirm it)."
+}

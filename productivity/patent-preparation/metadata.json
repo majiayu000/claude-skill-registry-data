@@ -1,0 +1,37 @@
+{
+  "name": "patent-preparation",
+  "repo": "lightbringer-patents/agent-plugin",
+  "path": "skills/patent-preparation/SKILL.md",
+  "github_branch": "main",
+  "category": "productivity",
+  "source": "github.com/lightbringer-patents/agent-plugin",
+  "dir_name": "patent-preparation",
+  "downloaded_at": "2026-12-23T06:26:13.627767Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "productivity",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for productivity: workflow, task",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "workflow",
+      "task"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "lightbringer-patents",
+  "source_url": "https://github.com/lightbringer-patents/agent-plugin/blob/main/skills/patent-preparation/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/lightbringer-patents/agent-plugin/blob/main/skills/patent-preparation/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Prepare an invention disclosure from a saved innovation when supported, continue that preparation, or record an explicit request for Lightbringer's patent service. Use for preparing an innovation for patenting, refining its preparation draft or submitting a selected disclosure. Drafting and service submission are separate outcomes; registration, general advice and review responses use their own skills."
+}

@@ -1,0 +1,38 @@
+{
+  "name": "use-memory-mechanism",
+  "repo": "joedaws/agent-techniques",
+  "path": ".claude/skills/use-memory-mechanism/SKILL.md",
+  "github_branch": "main",
+  "category": "productivity",
+  "source": "github.com/joedaws/agent-techniques",
+  "dir_name": "use-memory-mechanism",
+  "downloaded_at": "2026-12-23T05:57:07.846010Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "productivity",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for productivity: workflow, task, memory",
+    "score": 3,
+    "runner_up": "context-management",
+    "runner_up_score": 2,
+    "signals": [
+      "workflow",
+      "task",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "joedaws",
+  "source_url": "https://github.com/joedaws/agent-techniques/blob/main/.claude/skills/use-memory-mechanism/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/joedaws/agent-techniques/blob/main/.claude/skills/use-memory-mechanism/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use to start or resume work referencing the memory mechanism \u2014 find or create a work chunk for this repo, read prior handoff notes, log decisions/gotchas during work, and leave a handoff note before finishing. Trigger when the user says \"start work\", \"resume work\", \"log a task\", \"handoff\", \"what was I doing\", or before beginning a fresh implementation session."
+}

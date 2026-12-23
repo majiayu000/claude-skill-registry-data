@@ -1,0 +1,37 @@
+{
+  "name": "agent-workflows",
+  "repo": "lightbringer-patents/agent-plugin",
+  "path": "skills/agent-workflows/SKILL.md",
+  "github_branch": "main",
+  "category": "productivity",
+  "source": "github.com/lightbringer-patents/agent-plugin",
+  "dir_name": "agent-workflows",
+  "downloaded_at": "2026-12-23T06:26:12.969113Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "productivity",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for productivity: workflow, task",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "workflow",
+      "task"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "lightbringer-patents",
+  "source_url": "https://github.com/lightbringer-patents/agent-plugin/blob/main/skills/agent-workflows/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/lightbringer-patents/agent-plugin/blob/main/skills/agent-workflows/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Find, start and follow Lightbringer agent workflows, in which Lightbringer's agent carries out a piece of work from start to finish and reports its outcome. Use when the connection offers start_agent_workflow and the user's goal may match an agent workflow that it names, before working through the request step by step with another skill. Direct requests to capture, import, prepare or review use their own skill when no agent workflow fits."
+}

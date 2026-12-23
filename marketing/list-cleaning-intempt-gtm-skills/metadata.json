@@ -1,0 +1,37 @@
+{
+  "name": "list-cleaning",
+  "repo": "intempt/gtm-skills",
+  "path": "skills/sdr/list-cleaning/SKILL.md",
+  "github_branch": "master",
+  "category": "marketing",
+  "source": "github.com/intempt/gtm-skills",
+  "dir_name": "list-cleaning-intempt-gtm-skills",
+  "downloaded_at": "2026-12-23T05:44:40.639930Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "marketing",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for marketing: content, campaign",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "content",
+      "campaign"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "intempt",
+  "source_url": "https://github.com/intempt/gtm-skills/blob/master/skills/sdr/list-cleaning/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/intempt/gtm-skills/blob/master/skills/sdr/list-cleaning/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Cleans a raw prospect list before it goes into a sequence - dedupes, flags wrong titles, stale roles, wrong companies, and broken data - without silently deleting anything. Use when the user has a raw export, scrape, or CRM pull that needs hygiene before use. Pairs with lead-list and lead-scoring."
+}

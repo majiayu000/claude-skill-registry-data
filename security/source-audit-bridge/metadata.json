@@ -1,0 +1,37 @@
+{
+  "name": "source-audit-bridge",
+  "repo": "lars-hagen/dotfiles",
+  "path": "home/.agents/skills/source-audit-bridge/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/lars-hagen/dotfiles",
+  "dir_name": "source-audit-bridge",
+  "downloaded_at": "2026-12-23T06:20:29.852342Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: auth, audit",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "auth",
+      "audit"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "lars-hagen",
+  "source_url": "https://github.com/lars-hagen/dotfiles/blob/main/home/.agents/skills/source-audit-bridge/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/lars-hagen/dotfiles/blob/main/home/.agents/skills/source-audit-bridge/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Run bounded source audits and exact implementation dispatches through native T3 Code, native Codex, or the legacy Pi path, with explicit provider-block and model-refusal outcomes."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "track-simulations",
+  "repo": "jingtao-lbl/A2MC",
+  "path": ".claude/skills/track-simulations/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/jingtao-lbl/A2MC",
+  "dir_name": "track-simulations",
+  "downloaded_at": "2026-12-23T05:55:20.983947Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: productivity=2, workflow=2",
+    "score": 2,
+    "runner_up": "workflow",
+    "runner_up_score": 2,
+    "signals": [
+      "workflow",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jingtao-lbl",
+  "source_url": "https://github.com/jingtao-lbl/A2MC/blob/main/.claude/skills/track-simulations/SKILL.md",
+  "license": "BSD-3-Clause",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jingtao-lbl/A2MC/blob/main/.claude/skills/track-simulations/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Keep a case's record of its simulations true \u2014 the per-round run ledger and the simulation table generated from it \u2014 from the moment a run is submitted to the moment its verdict and score are in. Use when a run is about to be submitted, has just ended, was cancelled or resubmitted, or when asked \"which runs has this case made\", \"what ran on which binary\", \"is the simulation table current\", \"register this run\", \"settle the runs\", \"why is this run missing from the table\". Routes to the tools that already do each step; it adds no procedure of its own."
+}

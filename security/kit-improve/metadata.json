@@ -1,0 +1,37 @@
+{
+  "name": "kit-improve",
+  "repo": "lfr-ai/agent-kit",
+  "path": "packages/shared/.apm/skills/kit-improve/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/lfr-ai/agent-kit",
+  "dir_name": "kit-improve",
+  "downloaded_at": "2026-12-23T06:25:15.837438Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: auth, audit",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "auth",
+      "audit"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "lfr-ai",
+  "source_url": "https://github.com/lfr-ai/agent-kit/blob/main/packages/shared/.apm/skills/kit-improve/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/lfr-ai/agent-kit/blob/main/packages/shared/.apm/skills/kit-improve/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when fixing installed kit capabilities in their source, not local copies."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "job-profile",
+  "repo": "kevin-2023-code/job-agent",
+  "path": "plugins/codex/skills/job-profile/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/kevin-2023-code/job-agent",
+  "dir_name": "job-profile",
+  "downloaded_at": "2026-12-23T06:10:03.522671Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, writing=2",
+    "score": 2,
+    "runner_up": "writing",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "kevin-2023-code",
+  "source_url": "https://github.com/kevin-2023-code/job-agent/blob/main/plugins/codex/skills/job-profile/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/kevin-2023-code/job-agent/blob/main/plugins/codex/skills/job-profile/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Build and enrich the candidate's profile, writing nothing until they confirm it. Reads documents they already have (an old CV, a LinkedIn export, diplomas, certificates, reference letters, performance reviews) and proposes additions with the source of each; asks targeted questions per target role to surface experience the r\u00e9sum\u00e9 leaves out, optionally checking their GitHub contributions through their own gh login; adds a finished project, paper, certificate or role with a source-grounded preview and no duplicates; and keeps a master career profile where every role, project and skill says where it came from. Use for \"build my profile from these files\", \"here's my old CV and LinkedIn export\", \"what's missing from my r\u00e9sum\u00e9?\", \"add this project to my CV\", \"I published a paper\", \"I got promoted\", \"look at my GitHub for things to add\"."
+}

@@ -1,0 +1,36 @@
+{
+  "name": "develop-in-staging-workflow",
+  "repo": "jordanhubbard/literate-ai",
+  "path": "skills/agent/develop-in-production-workflow/staging/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/jordanhubbard/literate-ai",
+  "dir_name": "staging",
+  "downloaded_at": "2026-12-23T05:59:31.230766Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "top category agent scored 1, below minimum score 2",
+    "score": 1,
+    "runner_up": "ai-llm",
+    "runner_up_score": 1,
+    "signals": [
+      "agent"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jordanhubbard",
+  "source_url": "https://github.com/jordanhubbard/literate-ai/blob/main/skills/agent/develop-in-production-workflow/staging/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jordanhubbard/literate-ai/blob/main/skills/agent/develop-in-production-workflow/staging/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "The middle agent development posture -- a small batch of related, already-locally-verified changes lands together, gated by one full remote CI pass before merge. Nested inside develop-in-production-workflow: inherits that baseline and only narrows when full verification happens. Use when landing several related pull requests together or integrating parallel forks before a shared branch."
+}

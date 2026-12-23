@@ -1,0 +1,37 @@
+{
+  "name": "company-context",
+  "repo": "lightbringer-patents/agent-plugin",
+  "path": "skills/company-context/SKILL.md",
+  "github_branch": "main",
+  "category": "business",
+  "source": "github.com/lightbringer-patents/agent-plugin",
+  "dir_name": "company-context",
+  "downloaded_at": "2026-12-23T06:26:12.748247Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "business",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for business: business, strategy",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "business",
+      "strategy"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "lightbringer-patents",
+  "source_url": "https://github.com/lightbringer-patents/agent-plugin/blob/main/skills/company-context/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/lightbringer-patents/agent-plugin/blob/main/skills/company-context/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Establish, review and maintain the company background needed for Lightbringer work, including products, industry, customers, technology and business objectives. Use when company context is missing, stale or contradictory, or the user wants to save a shared company brief. Strategy decisions and patent actions remain separate skills."
+}

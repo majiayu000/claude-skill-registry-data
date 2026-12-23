@@ -1,0 +1,38 @@
+{
+  "name": "customer-journey",
+  "repo": "intempt/gtm-skills",
+  "path": "skills/lifecycle-marketer/customer-journey/SKILL.md",
+  "github_branch": "master",
+  "category": "marketing",
+  "source": "github.com/intempt/gtm-skills",
+  "dir_name": "customer-journey-intempt-gtm-skills",
+  "downloaded_at": "2026-12-23T05:44:59.409329Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "marketing",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for marketing: marketing, campaign, brand",
+    "score": 3,
+    "runner_up": "communication",
+    "runner_up_score": 2,
+    "signals": [
+      "marketing",
+      "campaign",
+      "brand"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "intempt",
+  "source_url": "https://github.com/intempt/gtm-skills/blob/master/skills/lifecycle-marketer/customer-journey/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/intempt/gtm-skills/blob/master/skills/lifecycle-marketer/customer-journey/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Designs a multi-channel customer journey: the node sequence, conditional branching, wait logic, holdouts, exit conditions, and a global per-contact message cap across every channel rather than a cap per channel. Settles step count and channel mix before any messaging, because those drive recovery rates far more than copy does. Use for automation flows, onboarding, retention and win-back journeys. Boundary: designs the structure, while `email-campaign` writes the actual messages in each step. For internal operational automation use `marketing-automation`."
+}

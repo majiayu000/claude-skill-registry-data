@@ -1,0 +1,37 @@
+{
+  "name": "devex-review",
+  "repo": "marshall90weis-rgb/memojuice",
+  "path": ".claude/skills/gstack/devex-review/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/marshall90weis-rgb/memojuice",
+  "dir_name": "devex-review-marshall90weis-rgb-memojuice",
+  "downloaded_at": "2026-12-23T06:43:02.242033Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, cli",
+    "score": 2,
+    "runner_up": "ai-llm",
+    "runner_up_score": 1,
+    "signals": [
+      "bash",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "marshall90weis-rgb",
+  "source_url": "https://github.com/marshall90weis-rgb/memojuice/blob/main/.claude/skills/gstack/devex-review/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/marshall90weis-rgb/memojuice/blob/main/.claude/skills/gstack/devex-review/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Live developer experience audit. Uses the browse tool to actually TEST the\ndeveloper experience: navigates docs, tries the getting started flow, times\nTTHW, screenshots error messages, evaluates CLI help text. Produces a DX\nscorecard with evidence. Compares against /plan-devex-review scores if they\nexist (the boomerang: plan said 3 minutes, reality says 8). Use when asked to\n\"test the DX\", \"DX audit\", \"developer experience test\", or \"try the\nonboarding\". Proactively suggest after shipping a developer-facing feature. (gstack)\nVoice triggers (speech-to-text aliases): \"dx audit\", \"test the developer experience\", \"try the onboarding\", \"developer experience test\"."
+}

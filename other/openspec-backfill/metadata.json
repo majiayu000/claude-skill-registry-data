@@ -1,0 +1,37 @@
+{
+  "name": "openspec-backfill",
+  "repo": "jorgelillo7/lillorepo",
+  "path": ".claude/skills/openspec-backfill/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/jorgelillo7/lillorepo",
+  "dir_name": "openspec-backfill",
+  "downloaded_at": "2026-12-23T05:59:45.576369Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, documents=2",
+    "score": 2,
+    "runner_up": "documents",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "refactor"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jorgelillo7",
+  "source_url": "https://github.com/jorgelillo7/lillorepo/blob/master/.claude/skills/openspec-backfill/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jorgelillo7/lillorepo/blob/master/.claude/skills/openspec-backfill/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Writes the behaviour spec for code that already exists \u2014 point it at a module or package and it derives openspec/specs/{package}/{capability}/spec.md from the source and its tests, then registers the capability in openspec/project.md. Use when a module ships without a spec, or when an audit finds undocumented behaviour."
+}

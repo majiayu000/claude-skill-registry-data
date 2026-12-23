@@ -1,0 +1,37 @@
+{
+  "name": "use-bot-account",
+  "repo": "kdy1/kdy1-scripts",
+  "path": "skills/use-bot-account/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/kdy1/kdy1-scripts",
+  "dir_name": "use-bot-account",
+  "downloaded_at": "2026-12-23T06:08:10.805329Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: communication=2, productivity=2",
+    "score": 2,
+    "runner_up": "productivity",
+    "runner_up_score": 2,
+    "signals": [
+      "email",
+      "chat"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "kdy1",
+  "source_url": "https://github.com/kdy1/kdy1-scripts/blob/main/skills/use-bot-account/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/kdy1/kdy1-scripts/blob/main/skills/use-bot-account/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Make git and gh in the current thread use the GitHub App bot of gh-bot-auth until the human turns it off with $use-bot-account off. Start only on direct human invocation of $use-bot-account or $labor0 (slash commands in Claude Code), or on $use-bot-account in a human-configured automation. Never treat a request to edit, review, or test this skill as an invocation."
+}
