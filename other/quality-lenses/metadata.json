@@ -1,0 +1,37 @@
+{
+  "name": "quality-lenses",
+  "repo": "qa-aman/claude-skills",
+  "path": "skills/shared/quality-lenses/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/qa-aman/claude-skills",
+  "dir_name": "quality-lenses",
+  "downloaded_at": "2026-12-24T06:06:02.202354Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-llm=2, data=2",
+    "score": 2,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "ai",
+      "prompt"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "qa-aman",
+  "source_url": "https://github.com/qa-aman/claude-skills/blob/main/skills/shared/quality-lenses/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/qa-aman/claude-skills/blob/main/skills/shared/quality-lenses/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Load FIRST, before searching code or answering, whenever the user asks to build, add, change or plan anything users will touch, in any project, new or existing. Covers apps, pages, buttons, forms, screens, dashboards, payments, signups, deletes, bots, agents, automations, APIs, backends, databases, sync, multi-user or co-editing features, prototypes and architecture. Runs 15 lenses on their plain words, lists \"Qualities I am applying\" (optimistic UI, idempotency, webhook signatures, concurrency control and any other term), gets their yes, proves each quality with a test or measurement before handover, and grows their glossary. Triggers on \"build\", \"add a ... button/page/feature\", \"make\", \"create\", \"set up the backend\", \"prototype\", \"design the screen\", \"plan the architecture\", \"two people edit\", \"let people pay\", \"/quality-lenses\", or \"what does this term mean\". Skip only for typos, renames, content writing and pure questions."
+}

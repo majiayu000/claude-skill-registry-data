@@ -1,0 +1,39 @@
+{
+  "name": "docs-quality-reference",
+  "repo": "ocx-sh/ocx-sdk-java",
+  "path": ".claude/skills/docs-quality-reference/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/ocx-sh/ocx-sdk-java",
+  "dir_name": "docs-quality-reference-ocx-sh-ocx-sdk-java",
+  "downloaded_at": "2026-12-24T05:41:53.285782Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for documents: doc, docs, markdown, documentation",
+    "score": 4,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "doc",
+      "docs",
+      "markdown",
+      "documentation"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "ocx-sh",
+  "source_url": "https://github.com/ocx-sh/ocx-sdk-java/blob/main/.claude/skills/docs-quality-reference/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/ocx-sh/ocx-sdk-java/blob/main/.claude/skills/docs-quality-reference/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Depth files and checks scripts behind the docs-quality rule, loaded on demand. Use when the docs-quality rule routes you to a depth file or a checks script, or when a task cites a rule ID the index only summarises."
+}

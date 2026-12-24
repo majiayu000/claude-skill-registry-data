@@ -1,0 +1,38 @@
+{
+  "name": "code-minimalism-review",
+  "repo": "sq-cm/claude-template",
+  "path": ".claude/skills/code-minimalism-review/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/sq-cm/claude-template",
+  "dir_name": "code-minimalism-review",
+  "downloaded_at": "2026-12-24T06:46:55.599542Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=3, quality=3",
+    "score": 3,
+    "runner_up": "quality",
+    "runner_up_score": 3,
+    "signals": [
+      "code",
+      "build",
+      "refactor"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "sq-cm",
+  "source_url": "https://github.com/sq-cm/claude-template/blob/main/.claude/skills/code-minimalism-review/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/sq-cm/claude-template/blob/main/.claude/skills/code-minimalism-review/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Review a diff or file for over-engineering \u2014 speculative flexibility, unused abstraction layers, hand-rolled logic the standard library or platform already covers, and code that could be shorter without losing meaning. Trigger phrases include \"minimalism review\", \"over-engineering check\", \"what can be deleted\", \"code-minimalism-review\". Scope is over-engineering ONLY \u2014 correctness bugs, security holes, and performance are out of scope. Use before considering any code diff finished, per the Code Minimalism Standard."
+}

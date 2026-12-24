@@ -1,0 +1,38 @@
+{
+  "name": "thredup-api",
+  "repo": "scavio-ai/skills",
+  "path": "skills/thredup-api/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/scavio-ai/skills",
+  "dir_name": "thredup-api",
+  "downloaded_at": "2026-12-24T06:26:11.435862Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: api=2, documents=2",
+    "score": 2,
+    "runner_up": "documents",
+    "runner_up_score": 2,
+    "signals": [
+      "api",
+      "endpoint"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:string"
+    }
+  },
+  "author": "scavio-ai",
+  "source_url": "https://github.com/scavio-ai/skills/blob/main/skills/thredup-api/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/scavio-ai/skills/blob/main/skills/thredup-api/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "thredUP API for thredUP prices: each item's price on thredUP's US store (thredup.com, USD; thredUP ships to the US and Canada from it), the estimated original retail (thredUP's estimate on items thredUP prices, entered by the seller on Direct Listings) and the percent off computed from the two, the condition (new with tags, excellent, very good, good, flawed) and the flaws thredUP noted, measurements, materials, fit and who priced the item (thredUP, a Direct Listing peer seller or a dropship partner). Keyword search (semantic: use the brand filter for one brand), 119 items per page up to page 21 (about 2,500 items per query and filter combination; the total reads 10,000+ at most), filtered by department, brand, category, size, condition, colour, material, pattern, price range (approximate), clearance and seller type and sorted by relevance, recommended, newest, price or recently discounted. Sold listings by brand or category (no keyword) with the price the item last listed at; thredUP shows no sold date. Category and brand grids, the deal collections (clearance, under $10, new arrivals, price drops), one item in full by item number or link with condition notes, measurements, characteristics, pictures and Direct Listing shipping and buyer protection, Rescue boxes with their bundle prices, one department's categories and filter values (sizing ids, conditions, colours, materials, patterns, price ranges), the brand directory by term or letter, search suggestions, trending searches and the first 120 similar items. 12 endpoints, 1 credit per call. Departments: women, girls, boys, handbags, shoes, designer, plus, juniors, maternity, accessories (no men's department). Not available: product reviews, seller shops, sold dates, men's clothing, payout data, price history (poll and store). thredUP has no public developer API."
+}

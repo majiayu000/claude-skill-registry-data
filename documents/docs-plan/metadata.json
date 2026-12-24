@@ -1,0 +1,39 @@
+{
+  "name": "docs-plan",
+  "repo": "ocx-sh/ocx-sdk-java",
+  "path": ".claude/skills/docs-plan/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/ocx-sh/ocx-sdk-java",
+  "dir_name": "docs-plan",
+  "downloaded_at": "2026-12-24T05:41:45.606602Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: doc, docs, word, documentation",
+    "score": 4,
+    "runner_up": "product",
+    "runner_up_score": 3,
+    "signals": [
+      "doc",
+      "docs",
+      "word",
+      "documentation"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "ocx-sh",
+  "source_url": "https://github.com/ocx-sh/ocx-sdk-java/blob/main/.claude/skills/docs-plan/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/ocx-sh/ocx-sdk-java/blob/main/.claude/skills/docs-plan/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Documentation discovery and information architecture for a repository, in three tiers (first steps, everyday, integration), with user needs, a page inventory, a coverage table, a delete list, and seeded doc_type and doc_tier declarations. Use when someone asks what documentation a project needs, wants a docs plan, docs audit, docs roadmap, docs IA, page inventory, coverage table, delete list, or content gap analysis, when scoping a quickstart, getting-started page, first-steps page or tutorial, when asked which pages to write, merge, split or delete, when someone mentions user needs, top tasks, friction logs, doc_type, doc_tier, product shape, or \"what should the docs cover\". Not for wording one page. The docs-quality rules cover prose, examples and navigation."
+}

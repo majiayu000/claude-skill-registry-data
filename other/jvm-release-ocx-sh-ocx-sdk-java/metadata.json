@@ -1,0 +1,37 @@
+{
+  "name": "jvm-release",
+  "repo": "ocx-sh/ocx-sdk-java",
+  "path": ".claude/skills/jvm-release/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/ocx-sh/ocx-sdk-java",
+  "dir_name": "jvm-release-ocx-sh-ocx-sdk-java",
+  "downloaded_at": "2026-12-24T05:41:47.242922Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: api=2, design=2",
+    "score": 2,
+    "runner_up": "design",
+    "runner_up_score": 2,
+    "signals": [
+      "api",
+      "sdk"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "ocx-sh",
+  "source_url": "https://github.com/ocx-sh/ocx-sdk-java/blob/main/.claude/skills/jvm-release/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/ocx-sh/ocx-sdk-java/blob/main/.claude/skills/jvm-release/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Ordered runbook for publishing a Java or Kotlin artifact to Maven Central through the Central Portal, covering Gradle and Maven side by side, from namespace verification and the tag-versus-version gate through the binary-compatibility gate, the required per-file set, signing, and the exit semantics that decide whether a green job means live. Use when cutting a release, publishing or staging to Maven Central or the Central Portal, writing or reviewing a release workflow, wiring nmcp, the vanniktech plugin, maven-publish or central-publishing-maven-plugin, deciding whether a release job's green means published or only validated, or asking how to fix an artifact that is already on Central. Not for choosing dependency versions, and not for Gradle Plugin Portal publishing."
+}

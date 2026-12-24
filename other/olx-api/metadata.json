@@ -1,0 +1,38 @@
+{
+  "name": "olx-api",
+  "repo": "scavio-ai/skills",
+  "path": "skills/olx-api/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/scavio-ai/skills",
+  "dir_name": "olx-api",
+  "downloaded_at": "2026-12-24T06:25:59.946934Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: api=2, communication=2",
+    "score": 2,
+    "runner_up": "communication",
+    "runner_up_score": 2,
+    "signals": [
+      "api",
+      "endpoint"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:string"
+    }
+  },
+  "author": "scavio-ai",
+  "source_url": "https://github.com/scavio-ai/skills/blob/main/skills/olx-api/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/scavio-ai/skills/blob/main/skills/olx-api/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "OLX API for the OLX Europe classifieds sites, olx.pl (Poland), olx.ro, olx.pt, olx.bg, olx.ua, olx.kz and olx.uz, and for OLX Brasil (olx.com.br) on search and ad details; not OLX India or the Dubizzle-run OLX sites. Search ads by keyword or category, sorted by newest or price and filtered by price, condition, private or business seller, OLX delivery, photos, region, city or district with a radius and each category's own filters (rooms, area, year, mileage) listed with values and live counts by the filters endpoint; up to 1,000 results per search, promoted ads interleaved and flagged with their slot; read one ad in full with every parameter, category breadcrumb, photos, location, dates and job salary ranges; read a seller's business flag, business name, member-since date and live ads; look up the category tree, location ids, search suggestions and similar ads. On OLX Brasil, search by keyword in one state or all of Brazil and read an ad with its Pix price, the seller's sales count and, on car ads, the FIPE table value next to OLX's price range for comparable cars. Prices in the site's currency (PLN, RON, EUR, UAH, KZT, UZS, BRL), with the seller's original currency kept when the site converts it; data comes in the site's language. Private sellers' names, phone numbers, emails, map positions and Brazilian postcodes are never returned. 9 endpoints, 1 credit each. No messaging, seller ratings, view counts or price history. The OLX Partner API manages your own ads only and cannot read other people's ads."
+}

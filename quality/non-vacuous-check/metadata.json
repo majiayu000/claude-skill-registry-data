@@ -1,0 +1,37 @@
+{
+  "name": "non-vacuous-check",
+  "repo": "ncaq/konoka",
+  "path": "plugins/programming-tasuke/skills/non-vacuous-check/SKILL.md",
+  "github_branch": "master",
+  "category": "quality",
+  "source": "github.com/ncaq/konoka",
+  "dir_name": "non-vacuous-check",
+  "downloaded_at": "2026-12-24T05:31:38.492513Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "quality",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for quality: lint, review",
+    "score": 2,
+    "runner_up": "creative",
+    "runner_up_score": 1,
+    "signals": [
+      "lint",
+      "review"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "ncaq",
+  "source_url": "https://github.com/ncaq/konoka/blob/master/plugins/programming-tasuke/skills/non-vacuous-check/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/ncaq/konoka/blob/master/plugins/programming-tasuke/skills/non-vacuous-check/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Make sure a passing check actually inspected something. A check that scans zero targets, reads a file other than the one really used, runs where the real files are not visible, or uses inputs that cannot tell a right implementation from a wrong one passes while guaranteeing nothing. Assert that the scanned set is non-empty before checking each element, select the checked target with the same logic that selects what is actually read, include the inputs that decide the judgment, and break the target on purpose to confirm that the check fails. Use when writing or reviewing tests, CI checks, linters, scans over manifests or file lists, or validation of generated output."
+}

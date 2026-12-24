@@ -1,0 +1,40 @@
+{
+  "name": "simulink-code-inspector-reduce-model",
+  "repo": "matlab/simulink-agentic-toolkit",
+  "path": "skills-catalog/code-generation/simulink-code-inspector-reduce-model/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/matlab/simulink-agentic-toolkit",
+  "dir_name": "simulink-code-inspector-reduce-model",
+  "downloaded_at": "2026-12-24T05:10:08.597502Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for development: code, build, compile, debug",
+    "score": 4,
+    "runner_up": "ai-ml",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "build",
+      "compile",
+      "debug"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "matlab",
+  "source_url": "https://github.com/matlab/simulink-agentic-toolkit/blob/main/skills-catalog/code-generation/simulink-code-inspector-reduce-model/SKILL.md",
+  "license": "https://www.mathworks.com/content/dam/mathworks/license/pmrl/license.md",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/matlab/simulink-agentic-toolkit/blob/main/skills-catalog/code-generation/simulink-code-inspector-reduce-model/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "unknown",
+  "description": "Reduce a Simulink model to a minimal reproduction of SLCI inspection failures.\nIdentify which blocks failed, then simplify the model by removing all blocks not\nconnected to the failure — producing a compact, compilable model that still\nexhibits the same SLCI issues.\nUse when asked to: \"reduce model for SLCI\", \"minimize model with SLCI failures\",\n\"isolate SLCI failing blocks\", \"simplify model for SLCI\", \"create minimal SLCI\nreproduction\", \"SLCI reduce\".\nWorks from SLCI inspection results, running the inspection first when asked.\nDoes not diagnose why inspection failed, check compatibility, or anonymize the model.",
+  "content_fingerprint": "60dc50dbfcd1d5c3d7c1bd9cb6a63f45bb9b39b9cbbc344fcfde8ec8b25e613f"
+}

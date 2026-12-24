@@ -1,0 +1,38 @@
+{
+  "name": "typo-hunter",
+  "repo": "milad-ahmd/agent-skills",
+  "path": "skills/typo-hunter/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/milad-ahmd/agent-skills",
+  "dir_name": "typo-hunter",
+  "downloaded_at": "2026-12-24T05:19:28.544356Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=3, documents=3",
+    "score": 3,
+    "runner_up": "documents",
+    "runner_up_score": 3,
+    "signals": [
+      "bash",
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "milad-ahmd",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/main/skills/typo-hunter/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/milad-ahmd/agent-skills/blob/main/skills/typo-hunter/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Finds typos and misspellings in a codebase (spell check code) in UI strings, i18n files, docs, comments and names like recieveData, ranks them by visibility and fixes the prose safely. Use when asked to spell check a repo or find typos."
+}

@@ -1,0 +1,40 @@
+{
+  "name": "vault-tooling",
+  "repo": "sq-cm/claude-template",
+  "path": ".claude/skills/vault-tooling/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/sq-cm/claude-template",
+  "dir_name": "vault-tooling",
+  "downloaded_at": "2026-12-24T06:46:53.934262Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, shell, script, cli",
+    "score": 4,
+    "runner_up": "quality",
+    "runner_up_score": 3,
+    "signals": [
+      "bash",
+      "shell",
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "sq-cm",
+  "source_url": "https://github.com/sq-cm/claude-template/blob/main/.claude/skills/vault-tooling/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/sq-cm/claude-template/blob/main/.claude/skills/vault-tooling/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Studio rules for building and fixing the vault's own tooling — Claude Code hooks, MCP server setup, CLI and settings configuration, shell scripts in Vault/Scripts, git hooks, the validator and its regression tests. Use for any request to write, change, fix or test one of these, even a one-line edit, such as \"add a hook that blocks X\", \"validate.sh is failing\", \"write a regression test for this script\", \"set up this MCP server\", \"make this script work on Windows\". Not for AI pipelines, prompt chains, AI-output evals or n8n, Make and Zapier automations. Not for product or website code. Not for finding the cause of a hard bug; use diagnosing-bugs. Not for reviewing a finished diff; use code-quality-review.",
+  "content_fingerprint": "1d7f875cf4a514d2de22b378bd58e439116ef713cff81b58ba543bd46141d6dc"
+}

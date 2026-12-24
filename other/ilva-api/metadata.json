@@ -1,0 +1,38 @@
+{
+  "name": "ilva-api",
+  "repo": "scavio-ai/skills",
+  "path": "skills/ilva-api/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/scavio-ai/skills",
+  "dir_name": "ilva-api",
+  "downloaded_at": "2026-12-24T06:26:00.658098Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: api=2, planning=2",
+    "score": 2,
+    "runner_up": "planning",
+    "runner_up_score": 2,
+    "signals": [
+      "api",
+      "endpoint"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:string"
+    }
+  },
+  "author": "scavio-ai",
+  "source_url": "https://github.com/scavio-ai/skills/blob/main/skills/ilva-api/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/scavio-ai/skills/blob/main/skills/ilva-api/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "ILVA API for ILVA, the Danish furniture and interior retailer (ilva.dk in Denmark, DKK; ilva.se in Sweden, SEK). One product by its product link or by ILVA's article number (Varenummer on ilva.dk, Artikelnummer on ilva.se, full like 1080583-5642948877 or the base number 1080583), with the delivery boxes of the chosen variant - how many packages it ships in and each box's label (A, B, C), width, height and length in cm and weight in kg - for van and trailer planning, freight quotes, carrying and assembly planning; plus price, ILVA's own previous price, online availability, every variant with its article number, price and link, the assembled dimensions and weight, images and description, in the store's language (on 2026-12-12 the Eiklund Vitrineskab, article 1080583-5642948877, read 7,799 DKK on ilva.dk in 3 boxes of 17.4, 24.5 and 23.9 kg, the longest 179 cm; the Eiklund Vitrinsk\u00e5p on ilva.se read 9,999 SEK in 2 boxes). 1 endpoint, 1 credit, a not-found included; usually 2 to 10 s, article-number lookups up to about 18 s, allow 180 s. ILVA Iceland (ilva.is), search, categories, store stock, delivery dates and price history are not offered."
+}

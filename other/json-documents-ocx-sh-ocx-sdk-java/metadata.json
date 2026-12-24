@@ -1,0 +1,37 @@
+{
+  "name": "json-documents",
+  "repo": "ocx-sh/ocx-sdk-java",
+  "path": ".claude/skills/json-documents/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/ocx-sh/ocx-sdk-java",
+  "dir_name": "json-documents-ocx-sh-ocx-sdk-java",
+  "downloaded_at": "2026-12-24T05:41:47.860981Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, design=2",
+    "score": 2,
+    "runner_up": "design",
+    "runner_up_score": 2,
+    "signals": [
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "ocx-sh",
+  "source_url": "https://github.com/ocx-sh/ocx-sdk-java/blob/main/.claude/skills/json-documents/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/ocx-sh/ocx-sdk-java/blob/main/.claude/skills/json-documents/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Design and review rules for JSON a program emits or reads - report and error documents, config, manifest, lock and state files, JSON Lines streams and their JSON Schemas - covering key and enum spelling, null versus absent, timestamps, durations, sizes, ids and large numbers, root shape, empty results, pagination and ordering, schema_version and breaking changes, reader strictness on unknown fields, schema dialect, $id, closure and generation, and the schema an LLM API consumes. Use when adding or renaming a JSON field, choosing null or omitting a key, adding an enum, timestamp, duration, size or id, deciding what an empty result or a missing item returns, paginating, bumping a version, deciding whether a reader rejects unknown fields, or writing, generating or diffing a JSON Schema, including one for an LLM tool or structured output. Not for MCP tool names, descriptions and approval, or whether a CLI has a JSON mode at all, which is ux-agent-interfaces, and not for flag grammar, which is cli-arguments."
+}

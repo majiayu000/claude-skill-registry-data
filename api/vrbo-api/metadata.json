@@ -1,0 +1,38 @@
+{
+  "name": "vrbo-api",
+  "repo": "scavio-ai/skills",
+  "path": "skills/vrbo-api/SKILL.md",
+  "github_branch": "main",
+  "category": "api",
+  "source": "github.com/scavio-ai/skills",
+  "dir_name": "vrbo-api",
+  "downloaded_at": "2026-12-24T06:26:01.603612Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "api",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for api: api, endpoint",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "api",
+      "endpoint"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:string"
+    }
+  },
+  "author": "scavio-ai",
+  "source_url": "https://github.com/scavio-ai/skills/blob/main/skills/vrbo-api/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/scavio-ai/skills/blob/main/skills/vrbo-api/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Vrbo API for Vrbo (vrbo.com, Expedia Group's vacation rental site, 20 vrbo.com market-languages) - what a stay costs on Vrbo for your dates and guests, as Vrbo shows it (Destin, Florida for Jan 15-18, 2027 with 2 adults matched 395 rentals, and the first 50 ran from $81 to $457 a night and $243 to $1,371 for the 3 nights, all fees included) with the nightly price, the stay total, the strike-through price, Vrbo's fee line and deal text; vacation-rental search by place name or region id, check-in and check-out (up to 90 nights), adults and children's ages, 5 sorts and Vrbo's filters (property type, amenity, house rule incl. pets, location type, Premier Host, minimum bedrooms), the first 50 results of a search, each with its rating and review count, badges, sponsored flag, coordinates and images; one property in full by id or link, without dates, with its location, rating, highlights, bedrooms, bathrooms and sleeps, every amenity group, house rules, important information, description, the Premier Host badge and the host's languages (no host name), photos, nearby places and the site's default-stay price; destination suggestions with the region ids search takes. 3 endpoints, 2 credits per attempt Vrbo needs (search 2 to 8, property and suggestions 2). 20 market-languages, each in its own language and currency. No reviews, availability calendar, dated price on a property or results past the first 50."
+}

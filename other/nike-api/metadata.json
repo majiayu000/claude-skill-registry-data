@@ -1,0 +1,38 @@
+{
+  "name": "nike-api",
+  "repo": "scavio-ai/skills",
+  "path": "skills/nike-api/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/scavio-ai/skills",
+  "dir_name": "nike-api",
+  "downloaded_at": "2026-12-24T06:26:01.907489Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: api=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "api",
+      "endpoint"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:string"
+    }
+  },
+  "author": "scavio-ai",
+  "source_url": "https://github.com/scavio-ai/skills/blob/main/skills/nike-api/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/scavio-ai/skills/blob/main/skills/nike-api/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Nike API for Nike (nike.com, including Jordan Brand) - Nike sale prices and sizes as read-only data, the price Nike shows next to its own full price and the discount percent Nike gives, per storefront in its own currency (prices differ between markets, also inside the euro zone; the Dunk Low DD1503-103 read $78.97 against a $120 full price in the US, 54.99 GBP against 109.99 in the UK, 59.99 EUR against 119.99 in France and 17,050 JPY with no markdown in Japan on one day), every size of a product with its GTIN and Nike's status, every colorway with its own price, and Nike's launch calendar (upcoming, feed, in stock) with release start, the launch method as Nike labels it (LINE or DRAW) and a per-size level HIGH, MEDIUM, LOW or OOS for launch items, past launches too; keyword and style-color search, category listings, Jordan, ACG and Nike SB brand listings and Nike's Sale listing, the first page of 24 product groups each, sorted by featured, newest or price and filtered by any facet token Nike gives (size, gender, colour, price band, discount band); Nike's review summary (total, average, size and comfort ratings and Nike's own summary where shown) with the 3 newest reviews. 62 storefronts in 42 countries (61 www.nike.com storefronts plus www.nike.com.cn). 8 endpoints, 1 credit per call. No stock levels for regular products, store stock, store locator, member or code prices, review paging, price history or ordering."
+}

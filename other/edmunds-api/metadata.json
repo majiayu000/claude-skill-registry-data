@@ -1,0 +1,38 @@
+{
+  "name": "edmunds-api",
+  "repo": "scavio-ai/skills",
+  "path": "skills/edmunds-api/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/scavio-ai/skills",
+  "dir_name": "edmunds-api",
+  "downloaded_at": "2026-12-24T06:26:10.599520Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-ml=2, api=2",
+    "score": 2,
+    "runner_up": "api",
+    "runner_up_score": 2,
+    "signals": [
+      "ai",
+      "model"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:string"
+    }
+  },
+  "author": "scavio-ai",
+  "source_url": "https://github.com/scavio-ai/skills/blob/main/skills/edmunds-api/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/scavio-ai/skills/blob/main/skills/edmunds-api/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Edmunds API for Edmunds (edmunds.com, the US car research and shopping site owned by CarMax) - MSRP, invoice and Edmunds Suggested Price per trim of a model year, with the place Edmunds computed the suggested price for, as Edmunds gives them (the 2026 Ford F-150 XLT read MSRP 50,850 USD, invoice 47,726 and Edmunds Suggested 48,579 near Norwalk, CT 06850, based on sales through November 16th, on Nov 26, 2026), and Edmunds' used-car values per style and condition (dealer retail, private party, trade-in, auction) for the mileage and place Edmunds states; car listings around a US city and state (a ZIP is not accepted) within 10 to 500 miles, used and certified or new, by make and model or every make, 21 a page, 5 sorts and filters for year, price, mileage, trim, drivetrain, colour, body type, Edmunds deal rating and no accidents, each listing with price, last price change, MSRP, Edmunds' local and national deal rating with its price limits and savings, days on Edmunds, estimated days to sell, history summary and the seller; one listing by a VIN you supply with dealer fees, destination fee, price history, history flags and the dealer's hours; owner reviews of a model year, 5 a page, 4 sorts and a star filter (no names); a dealer's page with sales and service ratings, inventory counts and reviews (no names); a model year's research page with every style's base MSRP and invoice, the expert review and the owner rating; every make and one make's models. 8 endpoints, 2 credits per call. US only, USD. No VIN returned, no ZIP search, no dealers near a ZIP, no private-seller search, no autocomplete or market trends."
+}

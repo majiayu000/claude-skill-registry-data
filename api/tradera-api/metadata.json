@@ -1,0 +1,38 @@
+{
+  "name": "tradera-api",
+  "repo": "scavio-ai/skills",
+  "path": "skills/tradera-api/SKILL.md",
+  "github_branch": "main",
+  "category": "api",
+  "source": "github.com/scavio-ai/skills",
+  "dir_name": "tradera-api",
+  "downloaded_at": "2026-12-24T06:26:10.442157Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "api",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for api: api, endpoint",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "api",
+      "endpoint"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:string"
+    }
+  },
+  "author": "scavio-ai",
+  "source_url": "https://github.com/scavio-ai/skills/blob/main/skills/tradera-api/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/scavio-ai/skills/blob/main/skills/tradera-api/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Tradera API for Tradera (tradera.com, Sweden's online marketplace for auctions, fixed-price and second-hand items; Sweden only, SEK, values in Swedish as Tradera gives them, or Tradera's English site with language en) - auctions, fixed-price and shop items with the current price as shown on Tradera (the leading bid, the opening bid or the fixed price), the bid count, the buy now (K\u00f6p nu) price, the end time, a discount and earlier price only where the page shows one, and the price an ended item sold for as shown by Tradera (on 2026-12-18 the search \"klocka\", auctions from company sellers with the most bids first, showed 500+ results, its first page holding 80 auctions from 55 to 8,621 SEK with 28 to 68 bids each; an auction of 830 silver cutlery read 60 bids, a leading bid of 1,420 SEK and a next valid bid of 1,460 SEK with the reserve price reached; a 6 kg lot of LEGO pieces read sold for 1,339 SEK by auction after 34 bids, as shown by Tradera). Search by words, a category or both, with auction, fixed-price or contact-only items, private or company sellers, active, sold or unsold listings, Tradera's pickup county, condition and a price band in SEK, in Tradera's 10 sorts (relevance, ending soon, newest, price, price with shipping, most or fewest bids, popular), 80 items a page up to page 125, with the result count and the filter counts the page shows; one listing in full by id or link with the category path, condition and attributes, quantity, start and end time, time left, visits, opening bid, leading bid, next valid bid, reserve price reached, the active, ended and sold state as Tradera sets it, shipping options with SEK costs and pickup, payment options, the buyer protection fee as shown, the description and the seller; and Tradera's category list with ids. 3 endpoints, 1 credit each; usually 1 to 6 s, allow 60 s. Bidder and buyer data is never returned, and private sellers' names are never returned (a member id, seller type, town and rating only); phone numbers, emails and IBANs written into listings are replaced. No bid history, member or shop item lists, search suggestions, saved searches, messages or other countries."
+}

@@ -1,0 +1,41 @@
+{
+  "name": "officecli",
+  "repo": "omagents/omagents",
+  "path": "packages/core/skills/officecli/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/omagents/omagents",
+  "dir_name": "officecli-omagents-omagents",
+  "downloaded_at": "2026-12-24T05:45:14.229564Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for documents: word, excel, pptx, xlsx, docx, markdown",
+    "score": 6,
+    "runner_up": "bash",
+    "runner_up_score": 4,
+    "signals": [
+      "word",
+      "excel",
+      "pptx",
+      "xlsx",
+      "docx",
+      "markdown"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "omagents",
+  "source_url": "https://github.com/omagents/omagents/blob/main/packages/core/skills/officecli/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/omagents/omagents/blob/main/packages/core/skills/officecli/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when creating, inspecting, or modifying .docx/.xlsx/.pptx structure, formatting, rows, formulas, headings, TOC, highlights, or OpenXML. Prefer officecli for surgical edits. Not for Markdown extraction (markitdown-converter), explicit Python-library requests, or evaluation the installed CLI cannot perform."
+}

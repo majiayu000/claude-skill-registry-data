@@ -1,0 +1,38 @@
+{
+  "name": "hm-api",
+  "repo": "scavio-ai/skills",
+  "path": "skills/hm-api/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/scavio-ai/skills",
+  "dir_name": "hm-api",
+  "downloaded_at": "2026-12-24T06:25:59.321190Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: api=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "api",
+      "endpoint"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:string"
+    }
+  },
+  "author": "scavio-ai",
+  "source_url": "https://github.com/scavio-ai/skills/blob/main/skills/hm-api/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/scavio-ai/skills/blob/main/skills/hm-api/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "H&M API for H&M prices by country: one article's price, sale price, member price (as H&M displays it), discount, EU prior price and online stock by size in each H&M market, in that market's currency (never converted); article codes are the same 10-digit code in every market, so one code prices the item everywhere. Keyword search (or search by article code) sorted by relevance, newest or price and filtered by colour, size, material, fit, product type, department, on sale or one store's assortment; one article in full with description, composition, care, fit attributes, every colourway with its own prices, rating and the 10 latest reviews with fit feedback; online stock per size for every colour with H&M's low-stock flag; H&M stores by city, postal code or radius with opening hours, departments and campaigns; category grids by H&M's category ids (the same in every market); the sale grid and new arrivals per department (women, men, kids, baby, home); search suggestions; countries of production with supplier and factory names and cities. 47 countries: the US, Canada (English or French), Mexico, the UK, Ireland, Germany, Austria, Switzerland (German, French or Italian), France, Belgium (Dutch or French), the Netherlands, Italy, Spain, Portugal, Sweden, Finland (Finnish or Swedish), Denmark, Norway, Poland, Czechia, Slovakia, Hungary, Romania, Bulgaria, Greece, Serbia, Turkey, Ukraine, Israel (Hebrew), Hong Kong and Macau, Taiwan, Japan, South Korea, India, Malaysia, the Philippines, Singapore, Vietnam and Australia, plus Croatia, Cyprus, Estonia, Latvia, Lithuania, Luxembourg and Slovenia on H&M's shared English EUR store. 9 endpoints, 1 credit each, product 2. No price history (poll and store), no per-size store stock, no full review list, no checkout prices, and not COS, Weekday, & Other Stories, Monki or ARKET. H&M has no public product data API."
+}

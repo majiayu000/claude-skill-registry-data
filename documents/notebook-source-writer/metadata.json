@@ -1,0 +1,39 @@
+{
+  "name": "notebook-source-writer",
+  "repo": "ralvarez-ai/ralvaskills",
+  "path": "skills/workflows/notebook-source-writer/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/ralvarez-ai/ralvaskills",
+  "dir_name": "notebook-source-writer",
+  "downloaded_at": "2026-12-24T06:09:23.316065Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for documents: doc, docs, word, markdown",
+    "score": 4,
+    "runner_up": "design",
+    "runner_up_score": 2,
+    "signals": [
+      "doc",
+      "docs",
+      "word",
+      "markdown"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "ralvarez-ai",
+  "source_url": "https://github.com/ralvarez-ai/ralvaskills/blob/main/skills/workflows/notebook-source-writer/SKILL.md",
+  "license": "GPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/ralvarez-ai/ralvaskills/blob/main/skills/workflows/notebook-source-writer/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Turn a repository into grounded Markdown sources for Gemini Notebook (NotebookLM) video and audio overviews - one idea per doc, pipelines, code and design ideas with path:line citations, provenance labels, glossary, narrative arc, prompt pack and a stdlib validator. Use when asked to build NotebookLM or Gemini Notebook source docs, explain a repo's pipelines or code for learning, or create a repo-to-video source pack."
+}

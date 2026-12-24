@@ -1,0 +1,38 @@
+{
+  "name": "depop-api",
+  "repo": "scavio-ai/skills",
+  "path": "skills/depop-api/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/scavio-ai/skills",
+  "dir_name": "depop-api",
+  "downloaded_at": "2026-12-24T06:26:03.456547Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: api=2, documents=2",
+    "score": 2,
+    "runner_up": "documents",
+    "runner_up_score": 2,
+    "signals": [
+      "api",
+      "endpoint"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:string"
+    }
+  },
+  "author": "scavio-ai",
+  "source_url": "https://github.com/scavio-ai/skills/blob/main/skills/depop-api/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/scavio-ai/skills/blob/main/skills/depop-api/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Depop API for Depop resale prices: what Depop listings ask in each of its 9 storefronts (US, UK, Australia, Ireland, Canada, New Zealand, Germany, France, Italy), priced the way Depop shows them to a buyer in that market (listing price, original price, buyer fee, tax, shipping and the total; the currency is the listing's, and a few sellers list in another one), from keyword search, a category path, a brand page or a curated explore page with filters for brand, condition, colour, price range, marked-down, gender, group and product type, kids and size, sorted by relevance or price, with facet counts. Search, category, brand and explore return the first 24 results per query, sort and filter set: Depop serves no next page, so narrow with filters or a price range. One listing in full by slug, link or product id with description, hashtags, condition, sizes, shipping, likes, markdown, the buyer-market price and the seller's own listing price, and the seller summary (rating, reviews, items sold, last seen). A shop's profile (rating, review total, items sold, followers, listings per category), its listings for sale and its sold listings with the price they sold at and any markdown, cursor-paged 24 at a time (Depop shows no sale date, only when the listing last changed), and the reviews it received as a seller or buyer (no reviewer names). Plus shop search by username, the category tree with names in English, German, French or Italian, the brand list, search suggestions and similar listings (US). 14 endpoints, 1 credit per call; product 2 outside the US; New Zealand 5, product 6. Not available: keyword sold search (sold prices come per shop), results past the first 24, views, join date, price history (poll and store). Depop's Selling API is private, for high-volume sellers and partners managing their own listings and orders, with no marketplace search."
+}

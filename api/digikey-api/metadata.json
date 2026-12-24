@@ -1,0 +1,38 @@
+{
+  "name": "digikey-api",
+  "repo": "scavio-ai/skills",
+  "path": "skills/digikey-api/SKILL.md",
+  "github_branch": "main",
+  "category": "api",
+  "source": "github.com/scavio-ai/skills",
+  "dir_name": "digikey-api",
+  "downloaded_at": "2026-12-24T06:26:12.700650Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "api",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for api: api, endpoint",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "api",
+      "endpoint"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:string"
+    }
+  },
+  "author": "scavio-ai",
+  "source_url": "https://github.com/scavio-ai/skills/blob/main/skills/digikey-api/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/scavio-ai/skills/blob/main/skills/digikey-api/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "DigiKey API for DigiKey (digikey.com, the electronic component distributor; us USD, ca CAD, de EUR) - which parts match a manufacturer or DigiKey part number, what a part costs at each quantity break per packaging, how many DigiKey has in stock, the manufacturer's standard lead time, its Part Status and its RoHS, REACH, MSL, ECCN and HTSUS classifications, as DigiKey lists them to a visitor who is not signed in (on 2026-11-28 DigiKey part number 497-1575-5-ND, STMicroelectronics LM317T, read 1.19 USD at 1 piece and 0.59215 USD at 1,000 in a tube, 101,976 in stock, Active, 30-week standard lead time, 9 substitutes listed by DigiKey; LM317 in the linear voltage regulator category with Manufacturer Texas Instruments and In Stock matched 62 parts) with exact part matches and the categories holding them, a leaf category's first 25 rows narrowed by DigiKey's own filters, one product with price breaks, minimum order and multiple, documents, related parts and substitutes, and the category tree with product counts. 3 endpoints, 2 credits each; a product looked up by DigiKey part number is held at 4. Stock is one number for every market; search serves us and de; later pages of a category are not offered."
+}

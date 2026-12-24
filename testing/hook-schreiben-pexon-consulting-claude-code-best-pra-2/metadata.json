@@ -1,0 +1,37 @@
+{
+  "name": "hook-schreiben",
+  "repo": "pexon-consulting/claude-code-best-practices",
+  "path": "skills/hook-schreiben/SKILL.md",
+  "github_branch": "main",
+  "category": "testing",
+  "source": "github.com/pexon-consulting/claude-code-best-practices",
+  "dir_name": "hook-schreiben-pexon-consulting-claude-code-best-pra-2",
+  "downloaded_at": "2026-12-24T05:56:33.091728Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "testing",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for testing: test, pytest",
+    "score": 2,
+    "runner_up": "ai-llm",
+    "runner_up_score": 1,
+    "signals": [
+      "test",
+      "pytest"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "pexon-consulting",
+  "source_url": "https://github.com/pexon-consulting/claude-code-best-practices/blob/main/skills/hook-schreiben/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/pexon-consulting/claude-code-best-practices/blob/main/skills/hook-schreiben/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Einen eigenen Claude-Code-Hook schreiben und testen: PreToolUse, PostToolUse, UserPromptSubmit, Stop oder SessionStart, mit JSON auf stdin, permissionDecision deny oder ask, Eintrag in .claude/settings.json mit ${CLAUDE_PROJECT_DIR} und einem Test per Pipe. Nutzen, wenn eine Regel technisch durchgesetzt werden soll statt nur in CLAUDE.md zu stehen, z.B. bestimmte Befehle sperren, Dateien sch\u00fctzen oder nach jeder \u00c4nderung formatieren. Englisch: write a Claude Code hook, PreToolUse hook example."
+}

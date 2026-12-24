@@ -1,0 +1,38 @@
+{
+  "name": "code-review-eval-builder",
+  "repo": "standard-envs/standard-environments",
+  "path": ".claude/skills/code-review-eval-builder/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/standard-envs/standard-environments",
+  "dir_name": "code-review-eval-builder",
+  "downloaded_at": "2026-12-24T06:48:05.801725Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build, debug",
+    "score": 3,
+    "runner_up": "quality",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build",
+      "debug"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "standard-envs",
+  "source_url": "https://github.com/standard-envs/standard-environments/blob/main/.claude/skills/code-review-eval-builder/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/standard-envs/standard-environments/blob/main/.claude/skills/code-review-eval-builder/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Turn a reviewed, merged pull request into a code-review eval case in every repository that should hold it: general-environments (packages/plugins/code-review), code_review_private, and the public code_review for public sources only. Use when the owner points at a pull request whose accepted review findings make a good test, e.g. 'add PR 812 as an eval case'."
+}

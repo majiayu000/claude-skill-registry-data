@@ -1,0 +1,37 @@
+{
+  "name": "signal-saved-pid",
+  "repo": "ncaq/konoka",
+  "path": "plugins/programming-tasuke/skills/signal-saved-pid/SKILL.md",
+  "github_branch": "master",
+  "category": "development",
+  "source": "github.com/ncaq/konoka",
+  "dir_name": "signal-saved-pid",
+  "downloaded_at": "2026-12-24T05:31:38.030529Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, programming",
+    "score": 2,
+    "runner_up": "devops",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "programming"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "ncaq",
+  "source_url": "https://github.com/ncaq/konoka/blob/master/plugins/programming-tasuke/skills/signal-saved-pid/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/ncaq/konoka/blob/master/plugins/programming-tasuke/skills/signal-saved-pid/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Before sending a signal to a saved PID, confirm that the process is still running and is the same process that was saved, because an exited process's PID may be reused by an unrelated one. Keep a PID file only while the process runs, send the signal only when the file exists and holds the saved PID, and handle ESRCH separately from other `kill` failures such as EPERM. Use when saving a PID to a file or state and later stopping or signaling that process, such as background workers, daemons, or CI post steps."
+}

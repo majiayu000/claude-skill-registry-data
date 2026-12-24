@@ -1,0 +1,37 @@
+{
+  "name": "x-bump-version",
+  "repo": "rust-util-collections/ruc",
+  "path": ".agents/skills/x-bump-version/SKILL.md",
+  "github_branch": "master",
+  "category": "security",
+  "source": "github.com/rust-util-collections/ruc",
+  "dir_name": "x-bump-version",
+  "downloaded_at": "2026-12-24T06:22:12.668807Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: auth, audit",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "auth",
+      "audit"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "rust-util-collections",
+  "source_url": "https://github.com/rust-util-collections/ruc/blob/master/.agents/skills/x-bump-version/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/rust-util-collections/ruc/blob/master/.agents/skills/x-bump-version/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Check whether a repository version bump (and optional local annotated tag) is owed, and perform at most one local bump commit. Use only when the user explicitly invokes $x-bump-version."
+}

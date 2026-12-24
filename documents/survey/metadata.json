@@ -1,0 +1,37 @@
+{
+  "name": "survey",
+  "repo": "ncaq/konoka",
+  "path": "plugins/research/skills/survey/SKILL.md",
+  "github_branch": "master",
+  "category": "documents",
+  "source": "github.com/ncaq/konoka",
+  "dir_name": "survey",
+  "downloaded_at": "2026-12-24T05:31:24.049950Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: docs, documentation",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "docs",
+      "documentation"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "ncaq",
+  "source_url": "https://github.com/ncaq/konoka/blob/master/plugins/research/skills/survey/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/ncaq/konoka/blob/master/plugins/research/skills/survey/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Internal skill for the `/research` skill. Use when dispatched from the `/research` skill with a single subquery. Do NOT invoke directly; use the `/research` skill instead."
+}

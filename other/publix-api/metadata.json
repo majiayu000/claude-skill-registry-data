@@ -1,0 +1,38 @@
+{
+  "name": "publix-api",
+  "repo": "scavio-ai/skills",
+  "path": "skills/publix-api/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/scavio-ai/skills",
+  "dir_name": "publix-api",
+  "downloaded_at": "2026-12-24T06:26:06.320730Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: api=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "api",
+      "endpoint"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:string"
+    }
+  },
+  "author": "scavio-ai",
+  "source_url": "https://github.com/scavio-ai/skills/blob/main/skills/publix-api/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/scavio-ai/skills/blob/main/skills/publix-api/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Publix API for publix.com, store by store: the weekly ad (about 700 items a week, about 230 Buy 1 Get 1 Free) with its start and end dates, deal type (bogo, b2g1, multi-buy, sale price, percent off), sale price, multi-buy bundle, save-up-to text and coupon stacking, filtered by department, BOGO only or text; the store's Extra Savings with the reduced price and period; the store's digital coupons with value, limits, dates and terms (listed, never clipped); one keyword across the weekly ad, Extra Savings and coupons; product search and category listings, 48 per page, sorted by name, popularity, savings or views and filtered by on sale, BOGO or brand, with aisle, promo and facets; a product card with nutrition facts by Publix item code; the deli and bakery order-ahead menu with each store's Pub Sub, platter and cake prices; the category tree; a store locator by ZIP or city with hours, services, pharmacy hours and the day each store's weekly ad starts; and search suggestions. Publix shows prices online only for items on promotion and order-ahead items, so price is null otherwise, never estimated; prices differ by store. 11 endpoints, 1 credit each. No regular shelf prices, reviews, ingredients, allergens, UPCs, delivery prices, coupon clipping or price history. Publix publishes no public developer API."
+}

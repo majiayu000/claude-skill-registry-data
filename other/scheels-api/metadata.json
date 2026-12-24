@@ -1,0 +1,38 @@
+{
+  "name": "scheels-api",
+  "repo": "scavio-ai/skills",
+  "path": "skills/scheels-api/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/scavio-ai/skills",
+  "dir_name": "scheels-api",
+  "downloaded_at": "2026-12-24T06:26:09.999664Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: api=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "api",
+      "endpoint"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:string"
+    }
+  },
+  "author": "scavio-ai",
+  "source_url": "https://github.com/scavio-ai/skills/blob/main/skills/scheels-api/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/scavio-ai/skills/blob/main/skills/scheels-api/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Scheels API for Scheels (scheels.com, one US store; USD) - what an item costs at Scheels and how many units of each size and color the site itself shows at each Scheels store and online, as shown by Scheels - the price of every variant with the list price the site gives before a sale, the site's own on sale flag, the site's EXACT online units and online in-stock flag, and per variant the site's EXACT units, in-stock flag and low-stock flag at each Scheels store (filter by store number, state or the stores nearest a US ZIP code), with SKU, UPC, color, size and width (on 2026-12-07 the Men's Carhartt Washed Duck Insulated Active Jacket, product 35481-104050, showed USD 129.99 to 139.99 in 24 variants, and the Carhartt Brown 2XLarge, SKU 19277618041, read 3,934 units online, 12 at the Fargo store and 3 at Grand Forks) plus specifications, features, the states the site does not ship to and the site's own ships-from-vendor flag; keyword search, category pages (optionally one brand within a category) and brand pages, the FIRST 24 items only in the site's four sorts (most popular, newest, price low to high, price high to low) with the site's own On Sale refinement, total count, price ranges, regular prices, rating, review count and badge; every Scheels store by state or nearest a ZIP code with address, published phone and weekly hours; a product's review rollup with rating dimensions and up to 63 reviews and comments from one visit; the site's own search box suggestions. 8 endpoints, 1 credit each. US store only, page 1 only, no facet filters beyond sort and on sale, no reviewer names, no review paging, no product questions and answers."
+}

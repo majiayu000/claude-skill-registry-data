@@ -1,0 +1,37 @@
+{
+  "name": "ocx-theme-deploy",
+  "repo": "ocx-sh/ocx-sdk-java",
+  "path": ".claude/skills/ocx-theme-deploy/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/ocx-sh/ocx-sdk-java",
+  "dir_name": "ocx-theme-deploy",
+  "downloaded_at": "2026-12-24T05:41:49.031417Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: devops=2, productivity=2",
+    "score": 2,
+    "runner_up": "productivity",
+    "runner_up_score": 2,
+    "signals": [
+      "ci",
+      "deploy"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "ocx-sh",
+  "source_url": "https://github.com/ocx-sh/ocx-sdk-java/blob/main/.claude/skills/ocx-theme-deploy/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/ocx-sh/ocx-sdk-java/blob/main/.claude/skills/ocx-theme-deploy/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Deploying an ocx.sh section to Bunny with the reusable deploy action that ocx-sh/website ships at .github/actions/deploy - consumer workflow template (push to main, daily schedule, manual dispatch), the SHA-pinned uses line, inputs and outputs including preview and force-prune, the BUNNY_STORAGE_KEY environment secret, upload order, the stale-HTML prune and its cap, error behaviour, and preview deploys. Use when adding or editing a GitHub Actions workflow that publishes a site to ocx.sh, when wiring ocx-sh/website/.github/actions/deploy, storage-key, dist or path inputs, when a deploy fails on a claim, a missing index.html or Pagefind entry, a 401, a failed upload or the prune cap, when the daily deploy stopped running, when onboarding a new repo to Bunny, when asked about previews or BUNNY_PREVIEW_KEY secrets, or when someone suggests putting BUNNY_API_KEY or a cache purge into CI. Not for the Astro build itself (ocx-theme-setup) or the pre-deploy quality gates (ocx-theme-quality)."
+}

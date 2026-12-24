@@ -1,0 +1,38 @@
+{
+  "name": "allegro-api",
+  "repo": "scavio-ai/skills",
+  "path": "skills/allegro-api/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/scavio-ai/skills",
+  "dir_name": "allegro-api",
+  "downloaded_at": "2026-12-24T06:26:12.029350Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: api=2, documents=2",
+    "score": 2,
+    "runner_up": "documents",
+    "runner_up_score": 2,
+    "signals": [
+      "api",
+      "endpoint"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:string"
+    }
+  },
+  "author": "scavio-ai",
+  "source_url": "https://github.com/scavio-ai/skills/blob/main/skills/allegro-api/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/scavio-ai/skills/blob/main/skills/allegro-api/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Allegro API for allegro.pl, Poland's largest marketplace, plus allegro.cz (CZK), allegro.sk (EUR) and allegro.hu (HUF): search by keyword or browse a category, 60 organic offers per page plus sponsored slots, with price, price incl. delivery, condition, auction state, discount and the EU 30-day lowest price shown on a discount, sold count (\"x people bought\"), Allegro Smart!, the seller (super seller, positive feedback percent, business or private) and the placement (regular, promoted, sponsored), sorted by price, price with delivery, popularity, ending soonest or newest and filtered by price, new or used, buy now or auction, Smart! and the deals zone (Black Weeks); read one offer in full with every parameter, GTIN, delivery methods and prices, stock, returns, warranty and auction bids; read one catalog product with its lowest price, offer count, buy-box offer, star distribution, review aspects and the first 20 reviews; list every seller's offer for one product for price comparison and price monitoring; read a seller's offers and categories and the seller's buyer ratings, super-seller status and member-since date. Data comes in the site's language. 7 endpoints, 2 credits each. No price history, no bidding or checkout. Allegro no longer grants access to its public offer search (GET /offers/listing)."
+}

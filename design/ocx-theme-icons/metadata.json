@@ -1,0 +1,39 @@
+{
+  "name": "ocx-theme-icons",
+  "repo": "ocx-sh/ocx-sdk-java",
+  "path": ".agents/skills/ocx-theme-icons/SKILL.md",
+  "github_branch": "main",
+  "category": "design",
+  "source": "github.com/ocx-sh/ocx-sdk-java",
+  "dir_name": "ocx-theme-icons",
+  "downloaded_at": "2026-12-24T05:41:48.134910Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "design",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for design: design, ui, css, component",
+    "score": 4,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "design",
+      "ui",
+      "css",
+      "component"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "ocx-sh",
+  "source_url": "https://github.com/ocx-sh/ocx-sdk-java/blob/main/.agents/skills/ocx-theme-icons/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/ocx-sh/ocx-sdk-java/blob/main/.agents/skills/ocx-theme-icons/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Iconography rules for @ocx-sh/theme on ocx.sh - the icon registry, the NAME_MAP in generate-icons.mjs, Lucide for interface icons, Simple Icons for brand, OS and shell glyphs, the narrow licensed-custom exception, and the hard rule that an agent never draws or edits SVG paths. Use when a page or component needs an icon, when rendering <Icon name>, a TabItem icon or PlatformIcons, when an icon is missing from the registry, when someone asks to add, swap, redraw, recolour or resize an icon or logo, when icons.generated.mjs is stale or a hand edit is tempting, or when an SVG, img or url() icon appears in markup or CSS. Not for raster images or screenshots (use Astro Image or Picture) or for token colours (ocx-theme-theming)."
+}

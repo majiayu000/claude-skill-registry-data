@@ -1,0 +1,38 @@
+{
+  "name": "discogs-api",
+  "repo": "scavio-ai/skills",
+  "path": "skills/discogs-api/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/scavio-ai/skills",
+  "dir_name": "discogs-api",
+  "downloaded_at": "2026-12-24T06:26:10.300168Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: api=2, data=2",
+    "score": 2,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "api",
+      "endpoint"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:string"
+    }
+  },
+  "author": "scavio-ai",
+  "source_url": "https://github.com/scavio-ai/skills/blob/main/skills/discogs-api/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/scavio-ai/skills/blob/main/skills/discogs-api/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Discogs API for Discogs (discogs.com, the music database and record marketplace for vinyl, CDs and cassettes; one global site, visitor figures in US dollars, each offer in the seller's own currency) - what a release is and what it is listed at on the Discogs marketplace, as shown by Discogs to a visitor without an account - the tracklist, formats, labels and catalogue numbers, barcodes and matrix runouts, credits, have / want and rating, the Statistics box of the release page (last sold date, lowest / median / highest sold, as shown by Discogs) and the offers with media and sleeve grade, price, shipping and seller (on 2026-12-05 the UK 7-inch of Rick Astley's Never Gonna Give You Up, release 249504, showed 117 copies for sale from USD 0.65 and a Statistics box of USD 0.45 lowest, USD 2.58 median and USD 11.69 highest sold; the master release of Nirvana's Nevermind counted 893 versions and 3,506 copies for sale) with database search by keywords, type, format, genre, style, country, year and decade, 25 a page; one release; one master release with its first 40 versions; the offers for one release with sort, grade, ships-from and currency filters; one marketplace listing; marketplace search (the first 25 listings with the total); one artist or label with the first 25 of its discography; a seller's storefront; a seller's feedback. 10 endpoints, 1 credit each. No sales history, no price-history chart, no buyer names."
+}

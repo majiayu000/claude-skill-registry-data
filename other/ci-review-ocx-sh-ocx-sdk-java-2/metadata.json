@@ -1,0 +1,38 @@
+{
+  "name": "ci-review",
+  "repo": "ocx-sh/ocx-sdk-java",
+  "path": ".agents/skills/ci-review/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/ocx-sh/ocx-sdk-java",
+  "dir_name": "ci-review-ocx-sh-ocx-sdk-java-2",
+  "downloaded_at": "2026-12-24T05:41:46.272125Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: devops=3, quality=3",
+    "score": 3,
+    "runner_up": "quality",
+    "runner_up_score": 3,
+    "signals": [
+      "ci",
+      "cd",
+      "deploy"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "ocx-sh",
+  "source_url": "https://github.com/ocx-sh/ocx-sdk-java/blob/main/.agents/skills/ci-review/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/ocx-sh/ocx-sdk-java/blob/main/.agents/skills/ci-review/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "On-demand review of CI changes on GitHub Actions and GitLab CI/CD against the github-actions-quality and gitlab-ci-quality rules, for workflow and pipeline diffs, a whole CI setup, a new action, reusable workflow, component or function, a release pipeline, or an agent job inside CI. Covers untrusted input and privileged triggers, token and permission scope, OIDC trust, SHA and digest pins, cache and artifact trust, required checks and gates, concurrency, timeouts and retries, rules and workflow selection, inputs, reuse contracts, deploy safety and the lint gate, and reports each finding with rule ID, failure scenario and evidence class. Use when asked to review, audit or harden a workflow, pipeline, action, component or CI configuration, or before merging a CI change, including one that only bumps pins. Not for a red or stuck run, which ci-diagnose covers, and not for shell inside run or script blocks beyond what shell-quality owns."
+}

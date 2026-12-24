@@ -1,0 +1,37 @@
+{
+  "name": "http-status",
+  "repo": "ncaq/konoka",
+  "path": "plugins/programming-tasuke/skills/http-status/SKILL.md",
+  "github_branch": "master",
+  "category": "development",
+  "source": "github.com/ncaq/konoka",
+  "dir_name": "http-status",
+  "downloaded_at": "2026-12-24T05:31:35.017892Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, programming",
+    "score": 2,
+    "runner_up": "creative",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "programming"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "ncaq",
+  "source_url": "https://github.com/ncaq/konoka/blob/master/plugins/programming-tasuke/skills/http-status/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/ncaq/konoka/blob/master/plugins/programming-tasuke/skills/http-status/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "When branching on an HTTP response status, classify only the expected successes and the known failures, and treat every other status as unknown instead of folding it into a negated condition such as \"not 401\". Report unknown statuses with the status code. Use when writing or reviewing code that branches on an HTTP response status."
+}

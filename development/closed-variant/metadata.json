@@ -1,0 +1,37 @@
+{
+  "name": "closed-variant",
+  "repo": "ncaq/konoka",
+  "path": "plugins/fsharp-tasuke/skills/closed-variant/SKILL.md",
+  "github_branch": "master",
+  "category": "development",
+  "source": "github.com/ncaq/konoka",
+  "dir_name": "closed-variant",
+  "downloaded_at": "2026-12-24T05:31:33.382977Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build",
+    "score": 2,
+    "runner_up": "ai-ml",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "ncaq",
+  "source_url": "https://github.com/ncaq/konoka/blob/master/plugins/fsharp-tasuke/skills/closed-variant/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/ncaq/konoka/blob/master/plugins/fsharp-tasuke/skills/closed-variant/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Model a closed set of target or operation kinds as an F# discriminated union with per-case payloads, shared by every place that constructs it such as individual commands and a batch manifest, instead of a kind string plus optional fields. Use when designing or reviewing F# code where several entry points build the same kinds of targets and dispatch on the kind."
+}

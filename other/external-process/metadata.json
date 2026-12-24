@@ -1,0 +1,37 @@
+{
+  "name": "external-process",
+  "repo": "ncaq/konoka",
+  "path": "plugins/fsharp-tasuke/skills/external-process/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/ncaq/konoka",
+  "dir_name": "external-process",
+  "downloaded_at": "2026-12-24T05:31:34.677321Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "shell",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "ncaq",
+  "source_url": "https://github.com/ncaq/konoka/blob/master/plugins/fsharp-tasuke/skills/external-process/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/ncaq/konoka/blob/master/plugins/fsharp-tasuke/skills/external-process/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Launch external commands in F# with CliWrap, passing arguments as a list without going through a shell, deciding how a non-zero exit code is reported, and bounding the wait with a cancellation token, instead of hand-writing System.Diagnostics.Process. Use when writing or reviewing F# code that starts another program, captures its output, or pipes data into it."
+}

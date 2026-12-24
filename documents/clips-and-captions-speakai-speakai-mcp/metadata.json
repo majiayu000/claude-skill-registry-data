@@ -1,0 +1,39 @@
+{
+  "name": "clips-and-captions",
+  "repo": "speakai/speakai-mcp",
+  "path": "plugins/speakai-mcp-portable/skills/clips-and-captions/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/speakai/speakai-mcp",
+  "dir_name": "clips-and-captions-speakai-speakai-mcp",
+  "downloaded_at": "2026-12-24T06:45:46.699373Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for documents: docs, pdf, word, docx",
+    "score": 4,
+    "runner_up": "ai-llm",
+    "runner_up_score": 1,
+    "signals": [
+      "docs",
+      "pdf",
+      "word",
+      "docx"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "speakai",
+  "source_url": "https://github.com/speakai/speakai-mcp/blob/main/plugins/speakai-mcp-portable/skills/clips-and-captions/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/speakai/speakai-mcp/blob/main/plugins/speakai-mcp-portable/skills/clips-and-captions/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Turn Speak AI recordings into shareable output. Use this when someone asks for a highlight clip, a soundbite, a reel, subtitles, a caption track, an SRT or VTT file, a transcript exported as PDF, DOCX, TXT, CSV, MD, HTML or JSON, a merged export across several recordings, or an embeddable player or transcript widget for a website. Walks through finding the moment in a timestamped transcript, cutting the clip, waiting for it to finish processing, exporting captions in a supported format, and publishing an embed. Covers search_media, list_media, get_media_status, get_transcript, get_captions, create_clip, get_clips, update_clip, delete_clip, export_media, export_multiple_media, create_embed, check_embed, update_embed and get_embed_iframe_url."
+}

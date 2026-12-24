@@ -1,0 +1,38 @@
+{
+  "name": "code-structure-discipline",
+  "repo": "skyf0xx/hedgehog",
+  "path": "src/skills/code-structure-discipline/SKILL.md",
+  "github_branch": "master",
+  "category": "development",
+  "source": "github.com/skyf0xx/hedgehog",
+  "dir_name": "code-structure-discipline",
+  "downloaded_at": "2026-12-24T06:40:21.770498Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build, refactor",
+    "score": 3,
+    "runner_up": "design",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build",
+      "refactor"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "skyf0xx",
+  "source_url": "https://github.com/skyf0xx/hedgehog/blob/master/src/skills/code-structure-discipline/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/skyf0xx/hedgehog/blob/master/src/skills/code-structure-discipline/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Apply whenever writing or editing source code in any core's build agent (backend-eng, ui-builder, or equivalent). Governs reuse before new code, duplication, one responsibility per file, and when a file splits. Default is to reuse what exists and keep each file to one reason to change. Refactors stay inside the claimed task's scope."
+}

@@ -1,0 +1,38 @@
+{
+  "name": "dhgate-api",
+  "repo": "scavio-ai/skills",
+  "path": "skills/dhgate-api/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/scavio-ai/skills",
+  "dir_name": "dhgate-api",
+  "downloaded_at": "2026-12-24T06:26:07.251099Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: api=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "api",
+      "endpoint"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:string"
+    }
+  },
+  "author": "scavio-ai",
+  "source_url": "https://github.com/scavio-ai/skills/blob/main/skills/dhgate-api/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/scavio-ai/skills/blob/main/skills/dhgate-api/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "DHgate API for DHgate (dhgate.com, the cross-border wholesale and retail marketplace; DHgate's English site, prices in US dollars as shown on DHgate for the ship-to country, 192 countries and regions, us by default) - items from business storefronts with the price range per unit as shown on DHgate, the struck-through price, discount and promotion window only where the card shows them, the minimum order, free shipping, rating, review count, the sold figure as shown and the store, and one item's quantity price tiers, lot size and shipping line for the destination (on 2026-12-18, shipped to the United States, the search \"led strip lights\" showed 900,442 results, of which DHgate pages through 3,000, its first page holding 40 results and 10 ads; a lace front wig read 5 quantity tiers from US $18.31 a piece for 1 to 4 down to US $15.73 for 30 and up during a store-wide discount as shown, with free shipping from China in 10-20 days; an LED strip sold in lots of 5 meters read 6 tiers per lot from US $9.76 down to US $7.30). Search by words, a category or both, shipped to the country chosen, with DHgate's filters (a price range in US dollars, Free Shipping, 4 & Up, Buyers' Picks, Free Samples, Customizable, Ship From, minimum order) and its 6 sorts (best match, bestselling, price up or down, recently listed, customer review), 40 results a page plus the ads the page mixes in (flagged), up to page 75, with the result count and the category, brand, attribute, related keyword and Ship From facets; one item in full by item code or link with its category path, unit, lot size and order unit, minimum and maximum order, sold count, quantity price tiers, promotion, options, specifications, the shipping line (method, cost, delivery days and dates as shown), the return window, the store with its feedback and transactions, the rating breakdown and the reviews the page carries; and one store with its positive feedback, transactions, location, opening date, service scores and Top Selling list, 24 a page. 3 endpoints, 1 credit each; usually 2 to 20 s, allow 90 s. Sellers are business storefronts (name, id, link); reviewer names, ids, avatars and countries are never returned, review photos are counted only, and coupon codes are never returned. No DHgate sites in other languages, per-option prices, more reviews than the product page carries, similar products, search inside a store, coupons or app prices."
+}

@@ -1,0 +1,38 @@
+{
+  "name": "onbuy-api",
+  "repo": "scavio-ai/skills",
+  "path": "skills/onbuy-api/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/scavio-ai/skills",
+  "dir_name": "onbuy-api",
+  "downloaded_at": "2026-12-24T06:26:04.255012Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: api=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "api",
+      "endpoint"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:string"
+    }
+  },
+  "author": "scavio-ai",
+  "source_url": "https://github.com/scavio-ai/skills/blob/main/skills/onbuy-api/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/scavio-ai/skills/blob/main/skills/onbuy-api/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "OnBuy API for OnBuy (www.onbuy.com), a UK online marketplace where business sellers list their products (home and garden, electronics, toys and games, clothing, jewellery and more), in the United Kingdom storefront in GBP and the Ireland storefront in EUR - what a product costs on OnBuy today as the site shows it - search by keywords, one category or one brand's page, 60 products a page in the site's own order or by price, narrowed by the site's own filters (condition, price, stars, delivery time, Hot, brand, category and features) with their counts, each product with its id, OnBuy product code, name, brand, link, image, price, was price and saving label as shown, condition, delivery label, stars, badges and category path; one product by id or link with its GTIN, category path, the buy box (stock label, price, delivery, returns, the selling store), the condition tabs with their \"from\" prices, every seller the site lists for the condition with price, delivery, estimated delivery, total, returns, warranty and the store's stars, options and the rating breakdown (on 2026-12-13 the search kettle answered the site's \"600+\" label, the most it lists for one request (10 pages of 60) and not a count, with a 1.8L fast-boil kettle at 13.05 GBP with free delivery and a 2-litre glass kettle at 14.49 GBP next to a was price of 28.98 GBP and the site's \"50% off!\" label; the Headphones category's Brand filter counted Sony 253, JBL 106 and Bose 96; the Sony DualSense Midnight Black controller, GTIN 0711719827399, read 74.48 GBP in the buy box, In stock with free delivery, from 3 sellers with totals of 74.48 to 77.62 GBP, rated 5 from 24 ratings). 4 endpoints, 1 credit each; usually 1 to 5 s, allow 30 s. No review texts, seller store pages, search suggestions, other storefronts or ordering."
+}

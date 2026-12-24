@@ -1,0 +1,36 @@
+{
+  "name": "secret-file-external-path",
+  "repo": "ncaq/konoka",
+  "path": "plugins/nix-tasuke/skills/secret-file-external-path/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/ncaq/konoka",
+  "dir_name": "secret-file-external-path",
+  "downloaded_at": "2026-12-24T05:31:38.651608Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "top category api scored 1, below minimum score 2",
+    "score": 1,
+    "runner_up": "quality",
+    "runner_up_score": 1,
+    "signals": [
+      "api"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "ncaq",
+  "source_url": "https://github.com/ncaq/konoka/blob/master/plugins/nix-tasuke/skills/secret-file-external-path/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/ncaq/konoka/blob/master/plugins/nix-tasuke/skills/secret-file-external-path/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Declare module options that take the path of a secret file with `lib.types.externalPath` (or `lib.types.nullOr lib.types.externalPath` when optional) instead of `lib.types.path` or `lib.types.str`, so that passing a path literal, which would be copied into the world-readable Nix store, becomes a type error, and hand the file to NixOS system services with `LoadCredential`. In home-manager modules, fall back to `lib.types.str` only when the option must accept paths that are expanded at runtime. Use when defining, modifying, or reviewing a NixOS or home-manager module option for a password file, token file, API key file, or private key, or when wiring such a file into a systemd service."
+}

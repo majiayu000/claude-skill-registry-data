@@ -1,0 +1,38 @@
+{
+  "name": "hmv-api",
+  "repo": "scavio-ai/skills",
+  "path": "skills/hmv-api/SKILL.md",
+  "github_branch": "main",
+  "category": "api",
+  "source": "github.com/scavio-ai/skills",
+  "dir_name": "hmv-api",
+  "downloaded_at": "2026-12-24T06:25:59.658487Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "api",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for api: api, endpoint",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "api",
+      "endpoint"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:string"
+    }
+  },
+  "author": "scavio-ai",
+  "source_url": "https://github.com/scavio-ai/skills/blob/main/skills/hmv-api/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/scavio-ai/skills/blob/main/skills/hmv-api/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "HMV API for HMV (hmv.com), the UK music, film and pop-culture retailer, prices in GBP - what an item costs on HMV today as the site shows it - search by keywords (a title, an artist, a film or a kind of item) or list one HMV listing page by path or link (an artist page, the music pre-orders list, a promotion list such as coloured vinyl), 24 items a page, sorted by relevance, price, release date or best sellers, each item with its name, artist, format (vinyl, CD, 4K Ultra HD Blu-ray, Blu-ray, DVD, merchandise), price, availability, release date where the card shows one, the countries it ships to and the offer badge as shown, with the \"Was\" price only where the badge prints one; one item by link or path with price, availability (pre-orders included), release date and label, barcode, the Details list, the alternative formats with their prices, the track listing by disc and images (on 2026-12-13 the search star wars counted 460 items over 20 pages of 24, the 4K Ultra HD Blu-ray of Return of the Jedi showing 19.99 GBP with the badge 3 For \u00a350 4K Ultra HD; the All Music Pre-Orders list counted 1,857 items; Knebworth 1996 by Oasis on vinyl read 34.99 GBP, in stock, barcode 5051961098013, shipping to 6 countries, with the CD album at 11.99 GBP and a track listing over 3 discs). 3 endpoints, 1 credit each; usually 3 to 9 s, allow 45 s. No filters, store finder, review texts or per-destination prices."
+}

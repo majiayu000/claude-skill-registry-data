@@ -1,0 +1,38 @@
+{
+  "name": "ux-cli",
+  "repo": "ocx-sh/ocx-sdk-java",
+  "path": ".agents/skills/ux-cli/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/ocx-sh/ocx-sdk-java",
+  "dir_name": "ux-cli",
+  "downloaded_at": "2026-12-24T05:41:45.292070Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=3, development=3",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 3,
+    "signals": [
+      "shell",
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "ocx-sh",
+  "source_url": "https://github.com/ocx-sh/ocx-sdk-java/blob/main/.agents/skills/ux-cli/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/ocx-sh/ocx-sdk-java/blob/main/.agents/skills/ux-cli/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Interaction standards for command-line tools and terminal UIs - bare invocation and help layout, --version output, unknown-command suggestions, global flag position, shell completion offers, the installer's last line, first-run messages for a missing config, colour and animation per stream, TUI parity and linear mode, terminal error wording, and --dry-run, --force and typed confirmation on destructive commands. Use when writing or reviewing a CLI's help text, usage or error message, version flag, typo suggestion, progress spinner, NO_COLOR or CLICOLOR handling, install script output, or a command that deletes, overwrites or publishes. Not for exit-code tables, stdout and stderr routing or signal handling, which the language rule sets own, and not for JSON output read by scripts or agents, which is ux-agent-interfaces."
+}

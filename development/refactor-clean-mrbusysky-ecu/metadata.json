@@ -1,0 +1,39 @@
+{
+  "name": "refactor-clean",
+  "repo": "mrbusysky/ecu",
+  "path": "skills/refactor-clean/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/mrbusysky/ecu",
+  "dir_name": "refactor-clean-mrbusysky-ecu",
+  "downloaded_at": "2026-12-24T05:25:53.219979Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for development: code, build, debug, refactor",
+    "score": 4,
+    "runner_up": "bash",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "build",
+      "debug",
+      "refactor"
+    ],
+    "semantic_sources": {
+      "name": "metadata",
+      "description": "frontmatter"
+    }
+  },
+  "author": "mrbusysky",
+  "source_url": "https://github.com/mrbusysky/ecu/blob/main/skills/refactor-clean/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/mrbusysky/ecu/blob/main/skills/refactor-clean/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Clean up Unreal C++ safely - find dead code, unused includes and Build.cs dependencies, duplicates and leftover debug output, and remove them one at a time with a build and test after each. Knows that reflected code can be used by assets, Blueprints and config even when no C++ calls it."
+}

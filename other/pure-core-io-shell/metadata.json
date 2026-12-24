@@ -1,0 +1,37 @@
+{
+  "name": "pure-core-io-shell",
+  "repo": "ncaq/konoka",
+  "path": "plugins/fsharp-tasuke/skills/pure-core-io-shell/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/ncaq/konoka",
+  "dir_name": "pure-core-io-shell",
+  "downloaded_at": "2026-12-24T05:31:36.534667Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "shell",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "ncaq",
+  "source_url": "https://github.com/ncaq/konoka/blob/master/plugins/fsharp-tasuke/skills/pure-core-io-shell/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/ncaq/konoka/blob/master/plugins/fsharp-tasuke/skills/pure-core-io-shell/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Keep F# transformations as functions from values to values and gather file, network, environment variable, and clock access into a thin shell that reads, transforms, and writes, with the transformation files compiled before the shell. Use when writing or reviewing F# code where a transformation takes a path or URL and reads it, embeds a script as a string, adds a path to an error message, reads an environment variable, or needs the network or a browser to test."
+}

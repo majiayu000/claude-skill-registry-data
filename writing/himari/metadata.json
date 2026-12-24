@@ -1,0 +1,37 @@
+{
+  "name": "himari",
+  "repo": "ncaq/konoka",
+  "path": "plugins/haskell-tasuke/skills/himari/SKILL.md",
+  "github_branch": "master",
+  "category": "writing",
+  "source": "github.com/ncaq/konoka",
+  "dir_name": "himari",
+  "downloaded_at": "2026-12-24T05:31:25.903075Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "writing",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for writing: writing, blog",
+    "score": 2,
+    "runner_up": "creative",
+    "runner_up_score": 1,
+    "signals": [
+      "writing",
+      "blog"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "ncaq",
+  "source_url": "https://github.com/ncaq/konoka/blob/master/plugins/haskell-tasuke/skills/himari/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/ncaq/konoka/blob/master/plugins/haskell-tasuke/skills/himari/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "himari is ncaq's rio-like custom Haskell Prelude. Import it with a single `import Himari`, never `import Himari.Prelude` or other submodules directly, and minimize other imports by using what Himari already re-exports. Use when writing or reviewing Haskell code in a project that depends on the himari package."
+}

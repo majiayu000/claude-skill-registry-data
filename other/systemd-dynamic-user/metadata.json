@@ -1,0 +1,36 @@
+{
+  "name": "systemd-dynamic-user",
+  "repo": "ncaq/konoka",
+  "path": "plugins/nix-tasuke/skills/systemd-dynamic-user/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/ncaq/konoka",
+  "dir_name": "systemd-dynamic-user",
+  "downloaded_at": "2026-12-24T05:31:35.995497Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "top category api scored 1, below minimum score 2",
+    "score": 1,
+    "runner_up": "",
+    "runner_up_score": 0,
+    "signals": [
+      "api"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "ncaq",
+  "source_url": "https://github.com/ncaq/konoka/blob/master/plugins/nix-tasuke/skills/systemd-dynamic-user/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/ncaq/konoka/blob/master/plugins/nix-tasuke/skills/systemd-dynamic-user/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Run systemd services with `DynamicUser` unless there is a concrete reason to give them a fixed user, and create static users with fixed UIDs and GIDs only when such a reason exists. Use when defining or modifying systemd services in NixOS, or when about to add a system user for a service."
+}

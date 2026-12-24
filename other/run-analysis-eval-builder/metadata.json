@@ -1,0 +1,37 @@
+{
+  "name": "run-analysis-eval-builder",
+  "repo": "standard-envs/standard-environments",
+  "path": ".claude/skills/run-analysis-eval-builder/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/standard-envs/standard-environments",
+  "dir_name": "run-analysis-eval-builder",
+  "downloaded_at": "2026-12-24T06:48:05.949846Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: analysis=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "analysis",
+      "analyze"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "standard-envs",
+  "source_url": "https://github.com/standard-envs/standard-environments/blob/main/.claude/skills/run-analysis-eval-builder/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/standard-envs/standard-environments/blob/main/.claude/skills/run-analysis-eval-builder/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Turn a recorded GE Analyze analysis into a run-analysis eval case (packages/plugins/run-analysis/evals): stage its inputs, keep its report as the oracle, add the owner's notes on what it got wrong as the case's own rubric rows, score its baseline and regenerate the tasks. Use when the owner points at an analysis with room for improvement, e.g. 'make analysis a0f36a11 an eval case' or 'add these flaws to the Argon case'."
+}

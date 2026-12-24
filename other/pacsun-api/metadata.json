@@ -1,0 +1,38 @@
+{
+  "name": "pacsun-api",
+  "repo": "scavio-ai/skills",
+  "path": "skills/pacsun-api/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/scavio-ai/skills",
+  "dir_name": "pacsun-api",
+  "downloaded_at": "2026-12-24T06:26:08.017946Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: api=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "api",
+      "endpoint"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:string"
+    }
+  },
+  "author": "scavio-ai",
+  "source_url": "https://github.com/scavio-ai/skills/blob/main/skills/pacsun-api/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/scavio-ai/skills/blob/main/skills/pacsun-api/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "PacSun API for PacSun (pacsun.com, the US store; USD) - what a piece costs at PacSun and whether the PacSun stores near a US ZIP code show one size as available for pickup, as shown by PacSun - the price, the struck-through list price shown beside it, the site's own sale flag, its promotion lines and product tags exactly as shown, the site's own like count, every size of a color with its variant id and the site's own in-stock flag, and for one size the status the site's own pickup check shows at each nearby store (Available, Out of Stock), with address, published phone and hours (on 2026-12-06 the Pacsun Parallel Applique Striped Fleece Hoodie, product 0193519271044, showed USD 67.96 beside a list price of USD 84.95 in 5 sizes, and the site's pickup check for size MED near Chicago ZIP 60601 listed 8 stores, nearest first, one of them reading Available) with keyword search, category pages, brand pages and the sale pages, up to 48 a page, in the site's five sorts with the site's own filters (brand, size, color, gender, style, special offer); the stores near a ZIP code or a point within the store finder's own radius choices and one store's page with weekly hours and its in-store pickup line; search box suggestions. 9 endpoints, 1 credit each. US store only, USD only, store stock is a status (no unit counts), no reviews."
+}

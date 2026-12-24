@@ -1,0 +1,39 @@
+{
+  "name": "review-language",
+  "repo": "standard-envs/standard-environments",
+  "path": "packages/plugins/code-review/evals/team-tasks/ge-d11/environment/skills/review-language/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/standard-envs/standard-environments",
+  "dir_name": "review-language-standard-envs-standard-environment-3",
+  "downloaded_at": "2026-12-24T06:48:12.103399Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for development: code, framework, build, refactor",
+    "score": 4,
+    "runner_up": "context-management",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "framework",
+      "build",
+      "refactor"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "standard-envs",
+  "source_url": "https://github.com/standard-envs/standard-environments/blob/main/packages/plugins/code-review/evals/team-tasks/ge-d11/environment/skills/review-language/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/standard-envs/standard-environments/blob/main/packages/plugins/code-review/evals/team-tasks/ge-d11/environment/skills/review-language/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when a code change between a base and a head commit touches Rust, Tauri, Svelte, TypeScript, JavaScript, Python, Go or Java code, or its build, manifests and dependencies, and must be checked for hazards that come from how those languages, frameworks and ecosystems work, such as panics on fallible paths, lock misuse, blocking in async code, lost reactivity, work that is never awaited and builds that fail on a clean install."
+}

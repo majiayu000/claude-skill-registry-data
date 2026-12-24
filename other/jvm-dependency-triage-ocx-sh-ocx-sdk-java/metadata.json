@@ -1,0 +1,37 @@
+{
+  "name": "jvm-dependency-triage",
+  "repo": "ocx-sh/ocx-sdk-java",
+  "path": ".agents/skills/jvm-dependency-triage/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/ocx-sh/ocx-sdk-java",
+  "dir_name": "jvm-dependency-triage-ocx-sh-ocx-sdk-java",
+  "downloaded_at": "2026-12-24T05:41:52.284724Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, forensics=2",
+    "score": 2,
+    "runner_up": "forensics",
+    "runner_up_score": 2,
+    "signals": [
+      "build",
+      "compile"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "ocx-sh",
+  "source_url": "https://github.com/ocx-sh/ocx-sdk-java/blob/main/.agents/skills/jvm-dependency-triage/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/ocx-sh/ocx-sdk-java/blob/main/.agents/skills/jvm-dependency-triage/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Three-entry-point triage for JVM dependency problems, with the exact Gradle, Maven and rules_jvm_external commands and what each output shape means. Use when a resolved version is not the one that was declared, when a dependency sits on the wrong configuration or scope, when NoClassDefFoundError appears at runtime but the build compiled clean, when a version bump or a Dependabot or Renovate pull request needs review, when Gradle and Maven disagree about which version wins, or when a coordinate has to be checked against the real repository before it is written down. Not for choosing a library. The gradle-build and maven-build rules carry the standards this procedure enforces."
+}

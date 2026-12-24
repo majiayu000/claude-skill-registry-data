@@ -1,0 +1,37 @@
+{
+  "name": "analyze-runs",
+  "repo": "standard-envs/standard-environments",
+  "path": "packages/plugins/run-analysis/evals/tasks/ra-b9c0db56/environment/skills/analyze-runs/SKILL.md",
+  "github_branch": "main",
+  "category": "analysis",
+  "source": "github.com/standard-envs/standard-environments",
+  "dir_name": "analyze-runs-standard-envs-standard-environment-19",
+  "downloaded_at": "2026-12-24T06:48:10.646347Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "analysis",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for analysis: analysis, analyze",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "analysis",
+      "analyze"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "standard-envs",
+  "source_url": "https://github.com/standard-envs/standard-environments/blob/main/packages/plugins/run-analysis/evals/tasks/ra-b9c0db56/environment/skills/analyze-runs/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/standard-envs/standard-environments/blob/main/packages/plugins/run-analysis/evals/tasks/ra-b9c0db56/environment/skills/analyze-runs/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Explain a finished benchmark run from its files: fetch one or more run groups, one job, or one completed leaderboard round without archive files, analyze every attempt of every task and configuration with subagents, and write per-capability reports, a master summary and results.csv with a typed failure cause per attempt. Use when asked why tasks in a run group passed or failed, what changed across reruns, or for a failure-cause breakdown of a run."
+}

@@ -1,0 +1,39 @@
+{
+  "name": "matlab-receive-gnss-signal",
+  "repo": "matlab/matlab-agentic-toolkit",
+  "path": "skills-catalog/wireless-communications/matlab-receive-gnss-signal/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/matlab/matlab-agentic-toolkit",
+  "dir_name": "matlab-receive-gnss-signal",
+  "downloaded_at": "2026-12-24T05:10:04.653934Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build, software",
+    "score": 3,
+    "runner_up": "productivity",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build",
+      "software"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "matlab",
+  "source_url": "https://github.com/matlab/matlab-agentic-toolkit/blob/main/skills-catalog/wireless-communications/matlab-receive-gnss-signal/SKILL.md",
+  "license": "https://www.mathworks.com/content/dam/mathworks/license/pmrl/license.md",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/matlab/matlab-agentic-toolkit/blob/main/skills-catalog/wireless-communications/matlab-receive-gnss-signal/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "unknown",
+  "description": "Receive a GNSS (Global Navigation Satellite System) signal in MATLAB from raw I/Q samples (complex baseband or real IF, captured or simulated): acquisition, carrier and code tracking (PLL, FLL, DLL), bit synchronization, frame synchronization, navigation-message decoding, pseudorange computation and a position fix. Covers GPS L1 C/A, Galileo E1B, NavIC L5/S, NavIC L1-SPS and QZSS L1C/A and L1C/B using gnssSignalAcquirer, gnssSignalTracker, gnssFrameSynchronizer and the shipping example helpers. Use when the user wants to acquire or track GPS/Galileo/NavIC/QZSS satellites in I/Q samples, check tracking-loop lock, decode GPS/QZSS LNAV, Galileo I/NAV or NavIC ephemeris from a signal, or build a software-defined GNSS receiver. Triggers on: GNSS signal acquisition, tracking, code phase, Doppler, bit sync, frame sync, navigation decode, I/Q capture, software-defined receiver. Not for RINEX observation files or positions from pseudoranges a receiver already measured (use matlab-compute-gnss-position).",
+  "content_fingerprint": "f0db807c44eee41c8153bd8cb9b157e59e159e852966167c27b4805a0adca462"
+}

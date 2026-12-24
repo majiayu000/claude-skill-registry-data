@@ -1,0 +1,38 @@
+{
+  "name": "ikea-api",
+  "repo": "scavio-ai/skills",
+  "path": "skills/ikea-api/SKILL.md",
+  "github_branch": "main",
+  "category": "api",
+  "source": "github.com/scavio-ai/skills",
+  "dir_name": "ikea-api",
+  "downloaded_at": "2026-12-24T06:26:00.486298Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "api",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for api: api, endpoint",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "api",
+      "endpoint"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:string"
+    }
+  },
+  "author": "scavio-ai",
+  "source_url": "https://github.com/scavio-ai/skills/blob/main/skills/ikea-api/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/scavio-ai/skills/blob/main/skills/ikea-api/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "IKEA API for IKEA prices by country: one article number priced on 2 to 10 IKEA country sites in one call, each in its own currency and never converted, with previous price and price tag (new lower price, IKEA Family price, last chance); markets that sell the product under a different article number answer found false. Keyword search and category listings, 24 per page up to 100, sorted by price, newest, rating, name or popularity and filtered by color, price range, category, new, last chance, IKEA Family price, best seller, store availability or any facet; one product in full by article number or link with price, previous price, IKEA Family price, measurements, materials, care, packages and weights, assembly PDFs, manuals, variants, rating and sub-ratings; the 20 most recent reviews with sub-ratings (ratings per market as shown; many markets share one pool, some show none); deal lists (new lower price, last chance, IKEA Family price, new products, best sellers, limited edition); the category tree; search suggestions; stores with opening, restaurant and Smaland hours; the stock level (high, low, out of stock, not a quantity) of up to 100 article numbers at one store; a batch lookup of up to 100 article numbers; and As-is (ex-display, returned, second-hand) offers at one store with condition and price. Search and product on 55 markets (50 ikea.com markets, China, Puerto Rico, the Dominican Republic, the Canary and Balearic islands, Iceland), data in each market's language. 12 endpoints, 1 credit each; compare 1 credit per market. No review paging, stock quantities, cart or price history. IKEA publishes no public developer API."
+}

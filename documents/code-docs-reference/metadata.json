@@ -1,0 +1,37 @@
+{
+  "name": "code-docs-reference",
+  "repo": "ocx-sh/ocx-sdk-java",
+  "path": ".claude/skills/code-docs-reference/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/ocx-sh/ocx-sdk-java",
+  "dir_name": "code-docs-reference",
+  "downloaded_at": "2026-12-24T05:41:50.546266Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: doc, docs",
+    "score": 2,
+    "runner_up": "bash",
+    "runner_up_score": 1,
+    "signals": [
+      "doc",
+      "docs"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "ocx-sh",
+  "source_url": "https://github.com/ocx-sh/ocx-sdk-java/blob/main/.claude/skills/code-docs-reference/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/ocx-sh/ocx-sdk-java/blob/main/.claude/skills/code-docs-reference/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Depth files and checks scripts behind the code-docs rule, loaded on demand. Use when the code-docs rule routes you to a depth file or a checks script, or when a task cites a rule ID the index only summarises."
+}

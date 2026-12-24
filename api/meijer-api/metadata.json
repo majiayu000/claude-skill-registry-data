@@ -1,0 +1,38 @@
+{
+  "name": "meijer-api",
+  "repo": "scavio-ai/skills",
+  "path": "skills/meijer-api/SKILL.md",
+  "github_branch": "main",
+  "category": "api",
+  "source": "github.com/scavio-ai/skills",
+  "dir_name": "meijer-api",
+  "downloaded_at": "2026-12-24T06:26:08.750920Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "api",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for api: api, endpoint",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "api",
+      "endpoint"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:string"
+    }
+  },
+  "author": "scavio-ai",
+  "source_url": "https://github.com/scavio-ai/skills/blob/main/skills/meijer-api/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/scavio-ai/skills/blob/main/skills/meijer-api/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Meijer API for Meijer (meijer.com, the Midwest grocery and general-merchandise chain - Michigan, Ohio, Indiana, Illinois, Kentucky, Wisconsin; US only, USD) - what an item costs at the Meijer store you choose, whether that store has it and in which aisle, what is on sale, what the store's weekly ad and mPerks coupons offer, as meijer.com shows them to a visitor who is not signed in (on 2026-11-28 Meijer Whole Milk, Gallon read $2.88 at Franklin IN, $2.99 at Jeffersonville IN and Cincinnati OH, $3.32 at Evergreen Park IL and $3.48 at Grand Rapids MI; at Jeffersonville it sat in aisle B-16-52-4, in stock; the Cincinnati weekly ad ran 35 pages with 339 offers; the Franklin store listed 425 mPerks coupons) with search by keyword or Meijer id (52 items on page 1, the next 48 on page 2), item lookup by Meijer id or UPC / EAN, department listings and deals collections (first 52 items with the total), the departments and collections, stores within 50 miles of a ZIP, one store's department hours and services, the weekly ad page by page, mPerks coupons (listed, never clipped) and an item's first page of reviews with the rating summary. 10 endpoints, 1 credit each. Nutrition and allergens are not on the page; no search suggestions, gas or prescription prices."
+}

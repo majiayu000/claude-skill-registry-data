@@ -1,0 +1,38 @@
+{
+  "name": "neki-safety-review",
+  "repo": "planetscale/antigravity-plugin",
+  "path": "skills/neki-safety-review/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/planetscale/antigravity-plugin",
+  "dir_name": "neki-safety-review",
+  "downloaded_at": "2026-12-24T05:58:19.699450Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: data=3, workflow=3",
+    "score": 3,
+    "runner_up": "workflow",
+    "runner_up_score": 3,
+    "signals": [
+      "data",
+      "sql",
+      "database"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "planetscale",
+  "source_url": "https://github.com/planetscale/antigravity-plugin/blob/main/skills/neki-safety-review/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/planetscale/antigravity-plugin/blob/main/skills/neki-safety-review/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Review a PlanetScale Neki database for sharded Postgres topology, managed DDL, preview limitations, backups/PITR, router behavior, Query Insights, and safe agent operation."
+}

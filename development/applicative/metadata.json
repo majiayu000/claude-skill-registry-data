@@ -1,0 +1,37 @@
+{
+  "name": "applicative",
+  "repo": "ncaq/konoka",
+  "path": "plugins/haskell-tasuke/skills/applicative/SKILL.md",
+  "github_branch": "master",
+  "category": "development",
+  "source": "github.com/ncaq/konoka",
+  "dir_name": "applicative",
+  "downloaded_at": "2026-12-24T05:31:31.740241Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build",
+    "score": 2,
+    "runner_up": "creative",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "ncaq",
+  "source_url": "https://github.com/ncaq/konoka/blob/master/plugins/haskell-tasuke/skills/applicative/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/ncaq/konoka/blob/master/plugins/haskell-tasuke/skills/applicative/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Write Haskell code in applicative style with <$>, <*>, <*, and *> when steps do not depend on earlier results, and use do or >>= only where a later step needs an earlier result. Use when writing or reviewing Haskell parsers, FromJSON instances, or code that builds a record from several effectful values."
+}

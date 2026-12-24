@@ -1,0 +1,38 @@
+{
+  "name": "simulink-author-test-inputs",
+  "repo": "matlab/simulink-agentic-toolkit",
+  "path": "skills-catalog/verification-validation-and-test/simulink-author-test-inputs/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/matlab/simulink-agentic-toolkit",
+  "dir_name": "simulink-author-test-inputs",
+  "downloaded_at": "2026-12-24T05:10:09.004369Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: analysis=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "analysis",
+      "analyze"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "matlab",
+  "source_url": "https://github.com/matlab/simulink-agentic-toolkit/blob/main/skills-catalog/verification-validation-and-test/simulink-author-test-inputs/SKILL.md",
+  "license": "https://www.mathworks.com/content/dam/mathworks/license/pmrl/license.md",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/matlab/simulink-agentic-toolkit/blob/main/skills-catalog/verification-validation-and-test/simulink-author-test-inputs/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "unknown",
+  "description": "Author input signals for a Simulink Test case, then attach and map them to it. Only for a test case: for a Dataset or External Inputs passed to a plain sim() run, use simulink-simulate-model instead. Use when a test needs authored inputs, needs to exercise dynamic or transient behavior, needs to reproduce a drive cycle or operating scenario, needs to reach a requirement's trigger, needs to press buttons or switch modes at set times, or needs to exercise branches or a model region the user points at. Supports constants, waveforms (step, ramp, sine, chirp, pulse, noise), phased profiles (\"hold at 0 for 5 s, then ramp to 60\"), CSV log import, and Test Sequences that react to model outputs. Not for creating the test case or its assessments (simulink-test-model), explaining why coverage is missing (simulink-explain-missing-coverage), raising a coverage percentage or generating inputs with Design Verifier (Design Verifier test generation), or a frequency-response estimate.",
+  "content_fingerprint": "eafb88d7f90d704aa12800aee4c395bca3a82011f3dd99b0f705ac13eff22b00"
+}

@@ -1,0 +1,37 @@
+{
+  "name": "ase-task-lint",
+  "repo": "rse/ase",
+  "path": "plugin/skills/ase-task-lint/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/rse/ase",
+  "dir_name": "ase-task-lint",
+  "downloaded_at": "2026-12-24T06:20:22.052375Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, quality=2",
+    "score": 2,
+    "runner_up": "quality",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "rse",
+  "source_url": "https://github.com/rse/ase/blob/master/plugin/skills/ase-task-lint/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/rse/ase/blob/master/plugin/skills/ase-task-lint/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Lint the current or given task plan for its internal quality problems: its format, the classification, consistency, redundancy, traceability, and decisiveness of its bullet-points, the falsifiability of its confirmations, and the coherence of its metadata. Use when the user wants to \"lint\" or \"check\" the \"task\" or \"plan\" for its internal consistency or coherence."
+}

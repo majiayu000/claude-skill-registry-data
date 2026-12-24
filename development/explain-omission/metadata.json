@@ -1,0 +1,37 @@
+{
+  "name": "explain-omission",
+  "repo": "ncaq/konoka",
+  "path": "plugins/programming-tasuke/skills/explain-omission/SKILL.md",
+  "github_branch": "master",
+  "category": "development",
+  "source": "github.com/ncaq/konoka",
+  "dir_name": "explain-omission",
+  "downloaded_at": "2026-12-24T05:31:38.338414Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, programming",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "programming"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "ncaq",
+  "source_url": "https://github.com/ncaq/konoka/blob/master/plugins/programming-tasuke/skills/explain-omission/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/ncaq/konoka/blob/master/plugins/programming-tasuke/skills/explain-omission/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "When you decline a review suggestion or deliberately leave out a countermeasure, validation, or safeguard, decide at that moment whether the decision must outlive the pull request, where to record it, and which observable condition should trigger revisiting it. Record decisions that look like defects or risks from the code alone, with the rejected measure, the reason, the premises, the cost of the measure, and the revisit condition; keep matters of taste in the review thread only. Record a declined security countermeasure in the commit message, or in the review thread reply when no commit carries the decision, and never in code comments or repository documents, so that the record cannot suppress later review findings. Use when declining a review comment, choosing not to add a defense or hardening, accepting a known limitation, or editing code that carries such a recorded decision."
+}

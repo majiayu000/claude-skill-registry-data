@@ -1,0 +1,40 @@
+{
+  "name": "diagnosing-bugs",
+  "repo": "sq-cm/claude-template",
+  "path": ".claude/skills/diagnosing-bugs/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/sq-cm/claude-template",
+  "dir_name": "diagnosing-bugs-sq-cm-claude-template",
+  "downloaded_at": "2026-12-24T06:46:54.358091Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=4, testing=4",
+    "score": 4,
+    "runner_up": "testing",
+    "runner_up_score": 4,
+    "signals": [
+      "dev",
+      "code",
+      "build",
+      "debug"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "sq-cm",
+  "source_url": "https://github.com/sq-cm/claude-template/blob/main/.claude/skills/diagnosing-bugs/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/sq-cm/claude-template/blob/main/.claude/skills/diagnosing-bugs/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Diagnosis loop for hard bugs and performance regressions. Build a feedback loop that goes red on the bug before forming any theory, then minimise the repro, test 3–5 falsifiable hypotheses, instrument with tagged logs, fix the root cause behind a regression test, and clean up. Use when the user says \"diagnose\" or \"debug this\", or reports something broken, throwing, failing, flaky or slow, including a failing test or a broken build. Not for reviewing a diff before merge; use code-quality-review.",
+  "content_fingerprint": "3a77e788dd9f0e341c87043e3e4e1bfaf3d548e7122aef8090a00256a521ec01"
+}

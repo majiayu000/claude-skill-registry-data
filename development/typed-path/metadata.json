@@ -1,0 +1,37 @@
+{
+  "name": "typed-path",
+  "repo": "ncaq/konoka",
+  "path": "plugins/fsharp-tasuke/skills/typed-path/SKILL.md",
+  "github_branch": "master",
+  "category": "development",
+  "source": "github.com/ncaq/konoka",
+  "dir_name": "typed-path",
+  "downloaded_at": "2026-12-24T05:31:28.228276Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build",
+    "score": 2,
+    "runner_up": "creative",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "ncaq",
+  "source_url": "https://github.com/ncaq/konoka/blob/master/plugins/fsharp-tasuke/skills/typed-path/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/ncaq/konoka/blob/master/plugins/fsharp-tasuke/skills/typed-path/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Hold file system paths in F# as Singulink.IO.FileSystem types that distinguish absolute from relative and file from directory, and join them with the typed + operator instead of strings and Path.Combine. Use when writing or reviewing F# code that builds, parses, or passes file system paths."
+}

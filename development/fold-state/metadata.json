@@ -1,0 +1,37 @@
+{
+  "name": "fold-state",
+  "repo": "ncaq/konoka",
+  "path": "plugins/fsharp-tasuke/skills/fold-state/SKILL.md",
+  "github_branch": "master",
+  "category": "development",
+  "source": "github.com/ncaq/konoka",
+  "dir_name": "fold-state",
+  "downloaded_at": "2026-12-24T05:31:29.079902Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build",
+    "score": 2,
+    "runner_up": "creative",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "ncaq",
+  "source_url": "https://github.com/ncaq/konoka/blob/master/plugins/fsharp-tasuke/skills/fold-state/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/ncaq/konoka/blob/master/plugins/fsharp-tasuke/skills/fold-state/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Carry state through F# code as explicit state transitions with higher-order functions such as List.fold, List.mapFold, and Seq.unfold, or a shared sequential Task fold, instead of mutable variables in loops or hand-written recursion, and build the list of things to do before doing them. Use when writing or reviewing F# code that updates a mutable variable in a loop, writes a recursive helper to carry state, counts or accumulates across iterations, or runs side effects one after another."
+}

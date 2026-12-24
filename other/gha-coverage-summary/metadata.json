@@ -1,0 +1,37 @@
+{
+  "name": "gha-coverage-summary",
+  "repo": "spin-stack/skills",
+  "path": "plugins/gha-coverage-summary/skills/gha-coverage-summary/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/spin-stack/skills",
+  "dir_name": "gha-coverage-summary",
+  "downloaded_at": "2026-12-24T06:46:40.267923Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "spin-stack",
+  "source_url": "https://github.com/spin-stack/skills/blob/main/plugins/gha-coverage-summary/skills/gha-coverage-summary/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/spin-stack/skills/blob/main/plugins/gha-coverage-summary/skills/gha-coverage-summary/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Add test-coverage reporting to a repository's GitHub Actions test job, writing a Job Summary and retained HTML artifact without PR comments or external coverage services, and optionally a coverage floor. Use for Go, Vitest, or Jest coverage in GitHub Actions; not for third-party coverage platforms."
+}

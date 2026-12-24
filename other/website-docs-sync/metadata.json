@@ -1,0 +1,38 @@
+{
+  "name": "website-docs-sync",
+  "repo": "spin-stack/skills",
+  "path": "plugins/website-docs-sync/skills/website-docs-sync/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/spin-stack/skills",
+  "dir_name": "website-docs-sync",
+  "downloaded_at": "2026-12-24T06:46:39.716816Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=3, documents=3",
+    "score": 3,
+    "runner_up": "documents",
+    "runner_up_score": 3,
+    "signals": [
+      "bash",
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "spin-stack",
+  "source_url": "https://github.com/spin-stack/skills/blob/main/plugins/website-docs-sync/skills/website-docs-sync/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/spin-stack/skills/blob/main/plugins/website-docs-sync/skills/website-docs-sync/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Bring the Spinbox documentation site (spin-stack/website) up to a spin release - usually the one the user's installed `spin` binary reports - and prove every hand-written page says only what that release does. Moves the spin pin, regenerates the reference, sorts refgen's findings into hard failures and stale reads, fans the pages out to agents on disjoint files, checks the prose's inline commands against the real binary, verifies each change against the source, and lands it on the daily sync's pull request. Use when the user asks whether the docs are current, to validate or update the website against spin or a new release, why the sync PR is red, or in Spanish (validar la documentaci\u00f3n, la doc est\u00e1 actualizada, actualizar el website con spin, el PR de sync est\u00e1 en rojo)."
+}

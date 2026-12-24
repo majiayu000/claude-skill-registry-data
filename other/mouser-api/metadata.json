@@ -1,0 +1,38 @@
+{
+  "name": "mouser-api",
+  "repo": "scavio-ai/skills",
+  "path": "skills/mouser-api/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/scavio-ai/skills",
+  "dir_name": "mouser-api",
+  "downloaded_at": "2026-12-24T06:26:05.279011Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: api=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "api",
+      "endpoint"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:string"
+    }
+  },
+  "author": "scavio-ai",
+  "source_url": "https://github.com/scavio-ai/skills/blob/main/skills/mouser-api/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/scavio-ai/skills/blob/main/skills/mouser-api/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Mouser Electronics API for Mouser Electronics (mouser.com, the electronic component distributor; us USD, uk GBP) - which parts match a keyword, manufacturer part number or Mouser part number, what a part costs at each quantity break per packaging, how many Mouser has in stock, how many are on order and when they are expected, the factory lead time, the lifecycle flag, the trade codes and country of origin, as the storefront shows them to a visitor who is not signed in (on 2026-11-28 the search \"LM7805\" matched 33 parts on 2 pages, one Texas Instruments LM7805S/NOPB with 66 in stock and 1,350 on order expected 2026-12-18 at 2.37 USD at 1 piece; Mouser part number 595-NE555P, the Texas Instruments NE555P timer, read 0.59 USD at 1 piece and 0.27 USD at 1,000, 67,171 in stock, 26-week factory lead time, made in Mexico, ECCN EAR99; the category tree listed 17 top-level categories and 300 subcategories) with search across the catalog or within a category, 25 parts a page; one part with the full price table, specifications, documents and compliance codes; the category tree; manufacturer profiles. 4 endpoints, 2 credits each. No sort, no similar parts; a Mouser part number with a \"/\" opens by the search row's link."
+}

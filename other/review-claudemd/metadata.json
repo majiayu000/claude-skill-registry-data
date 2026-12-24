@@ -1,0 +1,38 @@
+{
+  "name": "review-claudemd",
+  "repo": "sq-cm/claude-template",
+  "path": ".claude/skills/review-claudemd/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/sq-cm/claude-template",
+  "dir_name": "review-claudemd",
+  "downloaded_at": "2026-12-24T06:46:54.452729Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, productivity=2",
+    "score": 2,
+    "runner_up": "productivity",
+    "runner_up_score": 2,
+    "signals": [
+      "shell",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "sq-cm",
+  "source_url": "https://github.com/sq-cm/claude-template/blob/main/.claude/skills/review-claudemd/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/sq-cm/claude-template/blob/main/.claude/skills/review-claudemd/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Mine recent conversation transcripts for evidence-based CLAUDE.md or AGENTS.md improvements across five lenses (violated, missing-local, missing-global, outdated, friction). Report-only — writes a findings report to Vault/Plans/ for maintainer review; never edits any CLAUDE.md or AGENTS.md. Use when the user invokes /review-claudemd or asks to review CLAUDE.md or AGENTS.md against actual usage. Explicit invocation tool — do not fire automatically on ordinary requests.",
+  "content_fingerprint": "c4051dc24e4f4da0df483cdd93f3a90b790c2c105af6a552952a599d2e5eb4b6"
+}

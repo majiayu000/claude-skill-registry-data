@@ -1,0 +1,37 @@
+{
+  "name": "once-and-only-once",
+  "repo": "spin-stack/skills",
+  "path": "plugins/once-and-only-once/skills/once-and-only-once/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/spin-stack/skills",
+  "dir_name": "once-and-only-once",
+  "downloaded_at": "2026-12-24T06:46:40.130771Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: performance=2, product=2",
+    "score": 2,
+    "runner_up": "product",
+    "runner_up_score": 2,
+    "signals": [
+      "performance",
+      "optimize"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "spin-stack",
+  "source_url": "https://github.com/spin-stack/skills/blob/main/plugins/once-and-only-once/skills/once-and-only-once/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/spin-stack/skills/blob/main/plugins/once-and-only-once/skills/once-and-only-once/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Run a whole-repository campaign so every decision is written once and every behavior is tested once, kept that way, with the slow paths measured and made faster without changing behavior, and the bugs found on the way fixed and counted. Use for requests to remove duplicated code or logic, make sure nothing is tested twice, or make a repository smaller and faster without losing features (\"cut 20% of the code\", \"make it 100x faster\"). Reviews contract by contract (API, RPC, CLI command) from the API down, with lanes of agents, and every finding carries formal evidence: a test that fails before and passes after, or a mutant the old tests miss."
+}

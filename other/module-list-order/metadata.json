@@ -1,0 +1,36 @@
+{
+  "name": "module-list-order",
+  "repo": "ncaq/konoka",
+  "path": "plugins/nix-tasuke/skills/module-list-order/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/ncaq/konoka",
+  "dir_name": "module-list-order",
+  "downloaded_at": "2026-12-24T05:31:33.892053Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "top category ai-llm scored 1, below minimum score 2",
+    "score": 1,
+    "runner_up": "",
+    "runner_up_score": 0,
+    "signals": [
+      "prompt"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "ncaq",
+  "source_url": "https://github.com/ncaq/konoka/blob/master/plugins/nix-tasuke/skills/module-list-order/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/ncaq/konoka/blob/master/plugins/nix-tasuke/skills/module-list-order/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Sort lists that enumerate Nix modules, such as `imports` and the `modules` argument of `lib.nixosSystem`, in lexicographic order, and re-sort an existing unsorted list when touching it. Lists whose order changes the evaluated result are excluded. Use when adding, removing, or rewriting entries in a list of Nix modules."
+}

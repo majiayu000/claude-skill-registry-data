@@ -1,0 +1,38 @@
+{
+  "name": "whatnot-api",
+  "repo": "scavio-ai/skills",
+  "path": "skills/whatnot-api/SKILL.md",
+  "github_branch": "main",
+  "category": "api",
+  "source": "github.com/scavio-ai/skills",
+  "dir_name": "whatnot-api",
+  "downloaded_at": "2026-12-24T06:26:11.718454Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "api",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for api: api, endpoint",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "api",
+      "endpoint"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:string"
+    }
+  },
+  "author": "scavio-ai",
+  "source_url": "https://github.com/scavio-ai/skills/blob/main/skills/whatnot-api/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/scavio-ai/skills/blob/main/skills/whatnot-api/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Whatnot API for Whatnot (whatnot.com, the live-shopping marketplace where sellers run live auction shows and also list buy-it-now items) - what is listed and on air on Whatnot, as shown by Whatnot to a visitor without an account - each listing's price in the seller's own currency (the starting price of an auction, the buy-it-now price), condition and attributes and the show it is sold in, live and upcoming shows with viewers, categories and tags, a show's shop with its flash sales and giveaways, and sellers' public ratings, reviews, followers and items sold (on 2026-12-05 the search \"charizard\" counted 16,749 buy-it-now and 511 live-auction listings; the Pokemon Cards category had 435 live and 88,691 upcoming shows; the business seller clovrcards showed rating 5 from 31,690 reviews and 126,054 items sold) with listing search by keyword with format, price, condition, category, ship-from and Premier Shop filters and 4 sorts, as a visitor in the US, UK, Canada, Germany, Australia, France, the Netherlands or Austria; one listing; show search, live or upcoming; one category's shows; one show with its shop; the category list; a seller's profile, shop and reviews; seller search. 10 endpoints, 1 credit each; search and listing outside the US 2. First page of every list only. No sold prices, no live bids, no buyer names."
+}

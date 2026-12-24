@@ -1,0 +1,38 @@
+{
+  "name": "zara-api",
+  "repo": "scavio-ai/skills",
+  "path": "skills/zara-api/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/scavio-ai/skills",
+  "dir_name": "zara-api",
+  "downloaded_at": "2026-12-24T06:26:00.807678Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: api=2, documents=2",
+    "score": 2,
+    "runner_up": "documents",
+    "runner_up_score": 2,
+    "signals": [
+      "api",
+      "endpoint"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:string"
+    }
+  },
+  "author": "scavio-ai",
+  "source_url": "https://github.com/scavio-ai/skills/blob/main/skills/zara-api/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/scavio-ai/skills/blob/main/skills/zara-api/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Zara API for Zara prices by country: one Zara reference's price, old price on a markdown, discount and online stock by size in each Zara market, in that market's currency (never converted); references and the colour's product ids are the same on every market of Zara's international site, so one reference prices the item everywhere, and the prices endpoint takes one reference and up to 10 countries per call, listing the markets that do not sell it. Keyword search (or a reference lookup) sorted by price and filtered by colour, size, price range or section (woman, man, kids, home); one product in full by link, product id and slug, or reference, with description, composition, every colour with its own prices, Zara's promotions with start and end dates and each size's online availability (in stock, out of stock, low on stock, coming soon); online stock per size; units per size in up to 8 physical stores, split into sales floor and stockroom, by store ids or a point; Zara stores near a point with address, phone, 7 dated days of opening hours, sections and services; materials with composition, certified materials, care instructions and the country of production as Zara states it (traceability steps on France); the category tree and every product of a category with an exact total; the SPECIAL PRICES list (seasonal and per market) and NEW ARRIVALS list of a section; search suggestions in the market's language with an English fallback. 102 storefronts in their own currencies and 205 market-languages across Europe, the Americas, the Middle East, Africa and Asia-Pacific, including the US, Canada, Mexico, Brazil, the UK, the EU markets, Switzerland, Turkey, the Gulf, India, Japan, South Korea, Australia and Zara's separate China site (its own product ids). 12 endpoints, 2 credits per call, 4 for deals, new arrivals, store stock by point and product by reference or after a redirect, 6 for both, prices 2 per market, China 1. No reviews (Zara shows none), no price history (poll and store), and not Pull&Bear, Massimo Dutti, Bershka, Stradivarius, Oysho, Zara Home or Lefties. Zara has no public product data API."
+}

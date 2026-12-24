@@ -1,0 +1,37 @@
+{
+  "name": "cli-arguments",
+  "repo": "ocx-sh/ocx-sdk-java",
+  "path": ".claude/skills/cli-arguments/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/ocx-sh/ocx-sdk-java",
+  "dir_name": "cli-arguments-ocx-sh-ocx-sdk-java",
+  "downloaded_at": "2026-12-24T05:41:47.541925Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, design=2",
+    "score": 2,
+    "runner_up": "design",
+    "runner_up_score": 2,
+    "signals": [
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "ocx-sh",
+  "source_url": "https://github.com/ocx-sh/ocx-sdk-java/blob/main/.claude/skills/cli-arguments/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/ocx-sh/ocx-sdk-java/blob/main/.claude/skills/cli-arguments/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Argument-surface design for command-line tools and tool families - flags, operands and subcommands, flag value grammar (switches and --no- negation, optional values, lists, KEY=VALUE maps, durations, the -- marker and passthrough), env var and config key binding and precedence, one vocabulary of flag names, short letters and verbs across tools, and compatible evolution through deprecation windows and tombstones. Use when adding, renaming or removing a flag, subcommand, operand, environment variable or config key; choosing a flag name, short letter or verb; designing a boolean, list or optional-value flag; handling -- or passing arguments through to a child process; deciding flag, env and config precedence; deprecating a spelling; or reviewing a CLI's arguments for consistency. Not for help text, --version, error wording, colour or destructive-command UX (ux-cli), not for the shape of JSON output (json-documents), and not for exit-code tables or stdout and stderr routing (the language rule sets)."
+}

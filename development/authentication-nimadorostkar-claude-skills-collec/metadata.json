@@ -1,0 +1,38 @@
+{
+  "name": "authentication",
+  "repo": "nimadorostkar/Claude-Skills-collection",
+  "path": "skills/backend/authentication/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/nimadorostkar/Claude-Skills-collection",
+  "dir_name": "authentication-nimadorostkar-claude-skills-collec",
+  "downloaded_at": "2026-12-24T05:36:31.653935Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, framework, build",
+    "score": 3,
+    "runner_up": "quality",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "framework",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "nimadorostkar",
+  "source_url": "https://github.com/nimadorostkar/Claude-Skills-collection/blob/main/skills/backend/authentication/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/nimadorostkar/Claude-Skills-collection/blob/main/skills/backend/authentication/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when adding login to an application or changing how users sign in. Covers choosing sessions or tokens, sign-in with Google and other OpenID Connect providers, passkeys, password reset, MFA, and logout that actually ends the session. Trigger on \"add login with google\", \"should we use jwt or sessions\", \"implement password reset\", \"add passkeys\", \"user is still logged in after logout\". Do not use for injection or per-object permission checks \u2014 see the secure-coding skill; for API keys and service credentials, see the secrets-management skill."
+}

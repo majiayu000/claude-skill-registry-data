@@ -1,0 +1,38 @@
+{
+  "name": "zappos-api",
+  "repo": "scavio-ai/skills",
+  "path": "skills/zappos-api/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/scavio-ai/skills",
+  "dir_name": "zappos-api",
+  "downloaded_at": "2026-12-24T06:26:04.967525Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: api=2, marketing=2",
+    "score": 2,
+    "runner_up": "marketing",
+    "runner_up_score": 2,
+    "signals": [
+      "api",
+      "endpoint"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:string"
+    }
+  },
+  "author": "scavio-ai",
+  "source_url": "https://github.com/scavio-ai/skills/blob/main/skills/zappos-api/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/scavio-ai/skills/blob/main/skills/zappos-api/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Zappos API for Zappos (zappos.com, the US shoe and clothing store, an Amazon company) and 6pm (6pm.com, the Zappos outlet site; USD) - the price of every color and the exact warehouse units of every size, width and color as Zappos reports them (Brooks Adrenaline GTS 25, product 10002909, read 22 colors and 512 sizes, 114 in stock with 5,995 units; Grey/Blackened Pearl/Coral at $109.95 against an original $155, 29% off, 1,547 units, size 8 B - Medium 143), with UPC and ASIN per size, out-of-stock colors and sizes priced null as Zappos shows them, and reviewers' fit answers (78% felt true to size, 84% true to width); keyword or whole-catalog search with one value per facet (brand, gender, category, size, width, color, price band, on sale, any attribute) sorted by relevance, price, percent off, rating, newest or best sellers, up to 100 per page to page 2,000 (running shoes read 7,142 results), plus a sale mode by percent off; one product by product id, style id, stock id or ASIN; customer reviews 25 per page with comfort, look, size, width and arch ratings and no reviewer names (Hoka Bondi 9 read 2,558 reviews); every customer question with answers and Zappos staff answers flagged; the lowest price Zappos gives for each color (never a dated low); the department, category and subcategory tree with counts; search suggestions. 6pm for search, product, categories and suggestions (prices and stock differ from zappos.com). 7 endpoints, 1 credit per call. No stores or store stock, no reviews or questions on 6pm, no price history, no checkout."
+}

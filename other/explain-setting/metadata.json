@@ -1,0 +1,37 @@
+{
+  "name": "explain-setting",
+  "repo": "ncaq/konoka",
+  "path": "plugins/programming-tasuke/skills/explain-setting/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/ncaq/konoka",
+  "dir_name": "explain-setting",
+  "downloaded_at": "2026-12-24T05:31:37.407657Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "ncaq",
+  "source_url": "https://github.com/ncaq/konoka/blob/master/plugins/programming-tasuke/skills/explain-setting/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/ncaq/konoka/blob/master/plugins/programming-tasuke/skills/explain-setting/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Add environment variables, flags, and configuration options only when you can explain what concrete problem each one solves. Do not add settings on your own merely because they are conventional or seem safer to have; propose them with the reason and let the user decide. Use when adding environment variables, command-line flags, or configuration options to code, scripts, CI, or environment definitions."
+}

@@ -1,0 +1,38 @@
+{
+  "name": "ux-review",
+  "repo": "ocx-sh/ocx-sdk-java",
+  "path": ".agents/skills/ux-review/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/ocx-sh/ocx-sdk-java",
+  "dir_name": "ux-review",
+  "downloaded_at": "2026-12-24T05:41:45.918911Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: dev, code, build",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "dev",
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "ocx-sh",
+  "source_url": "https://github.com/ocx-sh/ocx-sdk-java/blob/main/.agents/skills/ux-review/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/ocx-sh/ocx-sdk-java/blob/main/.agents/skills/ux-review/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "On-demand UX and accessibility review of a web page, docs site, app view, editor webview or CLI against the ux-quality, ux-cli and ux-agent-interfaces rule sets, with every finding tagged by evidence class and a separate needs-human-review list. Use when someone asks to review, audit, test or check accessibility, a11y, WCAG, keyboard or screen-reader behaviour, contrast, focus, zoom and reflow, loading and error states, or a CLI's help and first run, or asks whether a page or a change is accessible. Not for fixing findings unless asked, and not for marketing copy or claims, which is marketing-review."
+}

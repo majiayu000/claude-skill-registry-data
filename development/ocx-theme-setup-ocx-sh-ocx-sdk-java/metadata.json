@@ -1,0 +1,39 @@
+{
+  "name": "ocx-theme-setup",
+  "repo": "ocx-sh/ocx-sdk-java",
+  "path": ".agents/skills/ocx-theme-setup/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/ocx-sh/ocx-sdk-java",
+  "dir_name": "ocx-theme-setup-ocx-sh-ocx-sdk-java",
+  "downloaded_at": "2026-12-24T05:41:48.784638Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build, compile, debug",
+    "score": 4,
+    "runner_up": "testing",
+    "runner_up_score": 3,
+    "signals": [
+      "code",
+      "build",
+      "compile",
+      "debug"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "ocx-sh",
+  "source_url": "https://github.com/ocx-sh/ocx-sdk-java/blob/main/.agents/skills/ocx-theme-setup/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/ocx-sh/ocx-sdk-java/blob/main/.agents/skills/ocx-theme-setup/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Adding the @ocx-sh/theme Starlight plugin to an Astro site that joins ocx.sh, covering the ocxTheme() plugin options (breadcrumbs, root crumb, math, glossary, foldOutline), S\u00e4tteri as the required Markdown processor, the base path that must be a nav.json claim, trailingSlash, site, fonts, favicon, customCss order, the Starlight component overrides, what overriding Search drops, Expressive Code and Pagefind merge settings, the VitePress CSS adapter, and the ocx-site check CLI. Use when installing or upgrading @ocx-sh/theme, writing or debugging astro.config.mjs for an ocx.sh section, when a build fails with \"is not a claim path\", \"trailingSlash must be 'always'\" or \"site ... is not https://ocx.sh\", when overriding a Starlight component such as Header, Search or Sidebar, when fonts, breadcrumbs or search merging look wrong, when linking glossary terms with popups, or when a new repo needs a path on ocx.sh. Not for picking or using individual components (ocx-theme-components) or deploying (ocx-theme-deploy)."
+}

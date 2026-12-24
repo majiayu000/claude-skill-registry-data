@@ -1,0 +1,38 @@
+{
+  "name": "ocx-theme-quality",
+  "repo": "ocx-sh/ocx-sdk-java",
+  "path": ".claude/skills/ocx-theme-quality/SKILL.md",
+  "github_branch": "main",
+  "category": "testing",
+  "source": "github.com/ocx-sh/ocx-sdk-java",
+  "dir_name": "ocx-theme-quality-ocx-sh-ocx-sdk-java",
+  "downloaded_at": "2026-12-24T05:41:50.028952Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "testing",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for testing: test, e2e, playwright",
+    "score": 3,
+    "runner_up": "design",
+    "runner_up_score": 2,
+    "signals": [
+      "test",
+      "e2e",
+      "playwright"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "ocx-sh",
+  "source_url": "https://github.com/ocx-sh/ocx-sdk-java/blob/main/.claude/skills/ocx-theme-quality/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/ocx-sh/ocx-sdk-java/blob/main/.claude/skills/ocx-theme-quality/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Quality gates for sites and components built on @ocx-sh/theme for ocx.sh - Lighthouse 100 in all four categories, page weight, JavaScript, HTML, DOM and heap budgets, no flicker and no layout shift, lazy hydration, accessibility, forced colors, dark and light parity, link and layout checks with ocx-site check, and the full theme gate before a merge. Use when setting up CI or tests for an ocx.sh section, when a Lighthouse score drops below 100, when a page is too heavy or loads JavaScript before interaction, when images flicker or shift layout, when deciding which Playwright or axe checks a consumer site should keep, when raising a budget, or before merging a change to ocx-sh/website. Not for fixing a specific component API (ocx-theme-components) or the deploy workflow (ocx-theme-deploy)."
+}

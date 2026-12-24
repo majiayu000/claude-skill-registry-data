@@ -1,0 +1,39 @@
+{
+  "name": "license-audit",
+  "repo": "milad-ahmd/agent-skills",
+  "path": "skills/license-audit/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/milad-ahmd/agent-skills",
+  "dir_name": "license-audit",
+  "downloaded_at": "2026-12-24T05:19:28.762416Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for development: dev, code, framework, build",
+    "score": 4,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "dev",
+      "code",
+      "framework",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "milad-ahmd",
+  "source_url": "https://github.com/milad-ahmd/agent-skills/blob/main/skills/license-audit/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/milad-ahmd/agent-skills/blob/main/skills/license-audit/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Checks whether anything a project or library depends on (GPL, AGPL, LGPL, unknown terms) conflicts with how it ships or with its own permissive terms, then writes an SBOM and NOTICE. Use when asked if our dependencies are safe to use commercially."
+}

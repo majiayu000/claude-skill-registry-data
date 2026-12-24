@@ -1,0 +1,38 @@
+{
+  "name": "dell-api",
+  "repo": "scavio-ai/skills",
+  "path": "skills/dell-api/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/scavio-ai/skills",
+  "dir_name": "dell-api",
+  "downloaded_at": "2026-12-24T06:26:02.376124Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: api=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "api",
+      "endpoint"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:string"
+    }
+  },
+  "author": "scavio-ai",
+  "source_url": "https://github.com/scavio-ai/skills/blob/main/skills/dell-api/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/scavio-ai/skills/blob/main/skills/dell-api/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Dell API for Dell's own online store in seven markets (laptops, desktops, monitors, accessories and the other brands Dell sells; the US in USD, Canada in CAD, the UK in GBP, Germany and France in EUR, Australia in AUD and Japan in JPY, each its own store with its own prices and language) - what a Dell, XPS or Alienware laptop, desktop or monitor costs today as shown by Dell, the price it asks now and, when Dell shows one, the struck-through compare price with Dell's own label for it (Estimated Value in the US store) and the saving Dell shows, the stock state as Dell marks it, the deal flag, key specs, promo text, rating and review count, and for one product page the configurations the page shows with their prices and specs, the number of configurations Dell offers for the model, GTIN and manufacturer part number for accessories and monitors, the tech specs and the newest reviews the page carries, without reviewer names (on 2026-12-13 the US search laptop counted 353 items over 30 pages by Dell's figure, the first the New Dell 14S Laptop at 749.99 USD; the Dell 16 Laptop configuration dc16250_fixed_16 read 899.99 USD beside an Estimated Value of 1,199.98 with a saving of 299.99 shown, in stock, one of 14 configurations Dell offers for the model, rated 4.6 from 1,155 ratings; the US laptop deals page listed 31 items). Store search, 12 items a page, pages 1 to 50, in Dell's relevance order or by price, narrowed by up to 10 of Dell's own filters, with every filter and its counts; one product page by its link; one of Dell's seven US deals pages, up to 36 items. 3 endpoints, 1 credit each; usually 4 to 15 s, allow 60 s. No category pages, deals outside the US, min or max price parameters, reviews beyond the page, other countries or ordering."
+}

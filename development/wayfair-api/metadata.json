@@ -1,0 +1,39 @@
+{
+  "name": "wayfair-api",
+  "repo": "scavio-ai/skills",
+  "path": "skills/wayfair-api/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/scavio-ai/skills",
+  "dir_name": "wayfair-api",
+  "downloaded_at": "2026-12-24T06:26:13.110444Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: dev, code, build",
+    "score": 3,
+    "runner_up": "api",
+    "runner_up_score": 2,
+    "signals": [
+      "dev",
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:string"
+    }
+  },
+  "author": "scavio-ai",
+  "source_url": "https://github.com/scavio-ai/skills/blob/main/skills/wayfair-api/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/scavio-ai/skills/blob/main/skills/wayfair-api/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Wayfair API for Wayfair prices and product data: keyword search and category listings (30 per keyword page, 48 per category page) with price, sale price, was price (Wayfair's strikethrough), price label (Sale, Closeout), discount, per-item price for sets, loyalty savings, badge, rating, review count, stock text, open-box price and sponsored flag, sorted by price or customer rating and filtered by sale, closeout, open box, new arrivals, in stock, brand id, minimum rating, price range or any facet; one product in full by SKU or link with every option (size, color) and its option_id, the price and stock of one option, dimensions, specifications, documents, returns, rating histogram, the review summary, review aspects, the 5 reviews the page shows and a delivery estimate to a US ZIP or Canadian postal code; and the market's current sale events. wayfair.com (USD), wayfair.ca in English or French (CAD), wayfair.co.uk (GBP) and wayfair.ie (EUR), plus AllModern, Birch Lane, Joss & Main and Perigold. 4 endpoints, 1 credit each. Wayfair shows no price history: poll and store price, sale price and was price to build one. No review paging, typeahead or checkout. Wayfair publishes no public catalog, price or review API."
+}

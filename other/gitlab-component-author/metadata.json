@@ -1,0 +1,37 @@
+{
+  "name": "gitlab-component-author",
+  "repo": "ocx-sh/ocx-sdk-java",
+  "path": ".claude/skills/gitlab-component-author/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/ocx-sh/ocx-sdk-java",
+  "dir_name": "gitlab-component-author",
+  "downloaded_at": "2026-12-24T05:41:53.402555Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: devops=2, workflow=2",
+    "score": 2,
+    "runner_up": "workflow",
+    "runner_up_score": 2,
+    "signals": [
+      "ci",
+      "cd"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "ocx-sh",
+  "source_url": "https://github.com/ocx-sh/ocx-sdk-java/blob/main/.claude/skills/gitlab-component-author/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/ocx-sh/ocx-sdk-java/blob/main/.claude/skills/gitlab-component-author/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Step-by-step authoring of a GitLab CI/CD Catalog component, covering project layout under templates, a typed spec:inputs header, a collision-safe job body, a self-test pipeline that includes the component at the commit under test, the release job gated on an anchored SemVer tag, and the README contract consumers pin against. Use when someone asks to create, split, test, version, release or publish a CI/CD component or catalog project, or to turn an included template into a component. Not for consuming components in an application pipeline, which the gitlab-ci-quality rule covers on load, and not for GitLab Functions, which gitlab-function-author covers."
+}

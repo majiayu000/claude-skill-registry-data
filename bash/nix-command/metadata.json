@@ -1,0 +1,37 @@
+{
+  "name": "nix-command",
+  "repo": "ncaq/konoka",
+  "path": "plugins/nix-tasuke/skills/nix-command/SKILL.md",
+  "github_branch": "master",
+  "category": "bash",
+  "source": "github.com/ncaq/konoka",
+  "dir_name": "nix-command",
+  "downloaded_at": "2026-12-24T05:31:26.800632Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: shell, cli",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 1,
+    "signals": [
+      "shell",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "ncaq",
+  "source_url": "https://github.com/ncaq/konoka/blob/master/plugins/nix-tasuke/skills/nix-command/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/ncaq/konoka/blob/master/plugins/nix-tasuke/skills/nix-command/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Nix CLI command guidelines. Use new unified CLI (nix subcommand) instead of legacy commands (nix-build, nix-env, nix-shell, etc.). Use when running or suggesting Nix commands."
+}

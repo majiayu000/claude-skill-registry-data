@@ -1,0 +1,38 @@
+{
+  "name": "replace-directory",
+  "repo": "ncaq/konoka",
+  "path": "plugins/programming-tasuke/skills/replace-directory/SKILL.md",
+  "github_branch": "master",
+  "category": "development",
+  "source": "github.com/ncaq/konoka",
+  "dir_name": "replace-directory",
+  "downloaded_at": "2026-12-24T05:31:38.834142Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, programming, build",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "programming",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "ncaq",
+  "source_url": "https://github.com/ncaq/konoka/blob/master/plugins/programming-tasuke/skills/replace-directory/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/ncaq/konoka/blob/master/plugins/programming-tasuke/skills/replace-directory/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "When replacing a whole directory with new contents, build the new contents in a sibling directory and swap it in with an atomic primitive (`renameat2` with `RENAME_EXCHANGE`, `mv --exchange`, `renamex_np` with `RENAME_SWAP`, or renaming a symlink into place), and fall back to a backup-and-rename sequence only when none is available, without calling that fallback atomic. Before any recursive delete, confirm on every write path that the target is absent, empty, or carries your own marker. Use when writing code or scripts that regenerate, sync, deploy, or refresh an output directory as a whole, that delete a directory recursively before rewriting it, or that describe such a replacement as atomic."
+}

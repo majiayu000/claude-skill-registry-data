@@ -1,0 +1,38 @@
+{
+  "name": "expedia-api",
+  "repo": "scavio-ai/skills",
+  "path": "skills/expedia-api/SKILL.md",
+  "github_branch": "main",
+  "category": "api",
+  "source": "github.com/scavio-ai/skills",
+  "dir_name": "expedia-api",
+  "downloaded_at": "2026-12-24T06:26:13.783295Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "api",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for api: api, endpoint",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "api",
+      "endpoint"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:string"
+    }
+  },
+  "author": "scavio-ai",
+  "source_url": "https://github.com/scavio-ai/skills/blob/main/skills/expedia-api/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/scavio-ai/skills/blob/main/skills/expedia-api/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Expedia API for Expedia (expedia.com, Expedia Group's travel booking site, 51 market-languages) - what a hotel stay costs on Expedia for your dates, as Expedia shows it (Las Vegas for Jan 25-28, 2027 with 2 adults matched 487 properties, and the top card read $558 total, $119 nightly, struck through from $796, Total with taxes and fees) with the nightly price, the stay total, the struck-through price, Expedia's fee line, deal badge (Black Friday $754 off), Member Price and VIP Access flags and Ad placements; hotel search by place name or region id, check-in and check-out (up to 28 nights), adults, 4 sorts and Expedia's star, amenity and guest-rating filters, the top results Expedia shows on the first page of its results (3 on most requests, partial flag, up to 10 on some); one property by id or path, without dates, with stars, address, coordinates, guest rating summary, every amenity group, every fee, deposit and resort fee line, policies, important information, nearby places, FAQs and photos; Expedia's price calendar for one property, the price it shows for each day about 10 months ahead, labelled by Expedia lowest prices in the past 24 hours; destination suggestions with the region ids search takes. 4 endpoints, billed on actual cost, 2 credits per call (1 on some New Zealand, Korea and Indonesia pages). 51 market-languages, each in its own language and currency; hotel pages are held in en-gb, pt-br, zh-hk, en-hk, zh-hans-hk, en-my and en-ph. No review texts, no rooms and rates on a property, no results past Expedia's first page, no flights, cars or packages."
+}

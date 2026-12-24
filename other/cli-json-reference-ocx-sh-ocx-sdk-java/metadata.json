@@ -1,0 +1,37 @@
+{
+  "name": "cli-json-reference",
+  "repo": "ocx-sh/ocx-sdk-java",
+  "path": ".agents/skills/cli-json-reference/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/ocx-sh/ocx-sdk-java",
+  "dir_name": "cli-json-reference-ocx-sh-ocx-sdk-java",
+  "downloaded_at": "2026-12-24T05:41:50.416300Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, quality=2",
+    "score": 2,
+    "runner_up": "quality",
+    "runner_up_score": 2,
+    "signals": [
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "ocx-sh",
+  "source_url": "https://github.com/ocx-sh/ocx-sdk-java/blob/main/.agents/skills/cli-json-reference/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/ocx-sh/ocx-sdk-java/blob/main/.agents/skills/cli-json-reference/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Depth files and check scripts behind the cli-arguments, json-documents and cli-json-review skills, loaded on demand. Use when one of those skills routes you to a depth file or a check script, or when a task cites an ARGS-VAL, ARGS-CMD, ARGS-EVO, JDOC-NAME, JDOC-SHAPE, JDOC-EVO, JSCH, SEAM, FAM-VOC or FAM-GATE rule ID the skill only summarises. Not for help text, error wording or colour, which is the ux-cli skill, and not for whether a CLI has a JSON mode or for MCP tools, which is the ux-agent-interfaces skill."
+}

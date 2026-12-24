@@ -1,0 +1,39 @@
+{
+  "name": "analyze",
+  "repo": "nickmagnuson2-jpg/claude-job-search-os",
+  "path": ".claude/skills/analyze/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/nickmagnuson2-jpg/claude-job-search-os",
+  "dir_name": "analyze-nickmagnuson2-jpg-claude-job-search-os",
+  "downloaded_at": "2026-12-24T05:35:36.229618Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: productivity=3, writing=3",
+    "score": 3,
+    "runner_up": "writing",
+    "runner_up_score": 3,
+    "signals": [
+      "workflow",
+      "task",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "nickmagnuson2-jpg",
+  "source_url": "https://github.com/nickmagnuson2-jpg/claude-job-search-os/blob/main/.claude/skills/analyze/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/nickmagnuson2-jpg/claude-job-search-os/blob/main/.claude/skills/analyze/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Analyze an external artifact (research paper, GitHub repo, or article) through the \"can this help my systems or wisdom?\" lens. Triages relevance cheaply first, extracts a common ExtractionBlock (thesis/method/evidence for a paper, what-it-does/architecture/maturity for a repo), then runs a mandatory applicability pass against the user's actual architecture and goals - with a non-empty \"where it does NOT fit\" carve-out so it never just cheerleads. Use when the user shares a URL and asks whether it is worth adopting, what it means for his systems, or \"is this useful for me?\"",
+  "content_fingerprint": "90e2508e54314cd317e3b6acf931c79de779d622a7e273018b8bf62ff2f962ea"
+}

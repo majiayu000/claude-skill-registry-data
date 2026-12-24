@@ -1,0 +1,38 @@
+{
+  "name": "link-folder",
+  "repo": "sq-cm/claude-template",
+  "path": ".claude/skills/link-folder/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/sq-cm/claude-template",
+  "dir_name": "link-folder",
+  "downloaded_at": "2026-12-24T06:46:52.527405Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, communication=2",
+    "score": 2,
+    "runner_up": "communication",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "sq-cm",
+  "source_url": "https://github.com/sq-cm/claude-template/blob/main/.claude/skills/link-folder/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/sq-cm/claude-template/blob/main/.claude/skills/link-folder/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Link a folder from outside the vault (for example a Google Drive shared folder) into Workspace/, list the links, or remove one. Handles /link-folder add, /link-folder list and /link-folder remove. Runs Vault/Scripts/link-folder.sh. Use when the user invokes /link-folder or /onboard hands off to it. Explicit invocation tool; do not fire automatically.",
+  "content_fingerprint": "a58ed07648bbe97e23df5d6e16f10aee063993c2f6182f1c8742a388220aa227"
+}

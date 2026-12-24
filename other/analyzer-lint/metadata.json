@@ -1,0 +1,37 @@
+{
+  "name": "analyzer-lint",
+  "repo": "ncaq/konoka",
+  "path": "plugins/fsharp-tasuke/skills/analyzer-lint/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/ncaq/konoka",
+  "dir_name": "analyzer-lint",
+  "downloaded_at": "2026-12-24T05:31:32.422105Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: api=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "api",
+      "sdk"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "ncaq",
+  "source_url": "https://github.com/ncaq/konoka/blob/master/plugins/fsharp-tasuke/skills/analyzer-lint/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/ncaq/konoka/blob/master/plugins/fsharp-tasuke/skills/analyzer-lint/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Run F# analyzers built on FSharp.Analyzers.SDK as a lint, fix or narrowly suppress their diagnostics, and reproduce FSAC editor diagnostics such as unused opens in CLI. Use when an F# analyzer lint fails, when suppressing an analyzer diagnostic, or when adding analyzers to an F# project."
+}

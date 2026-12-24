@@ -1,0 +1,38 @@
+{
+  "name": "code-quality-review",
+  "repo": "sq-cm/claude-template",
+  "path": ".claude/skills/code-quality-review/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/sq-cm/claude-template",
+  "dir_name": "code-quality-review",
+  "downloaded_at": "2026-12-24T06:46:55.380787Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=3, quality=3",
+    "score": 3,
+    "runner_up": "quality",
+    "runner_up_score": 3,
+    "signals": [
+      "code",
+      "build",
+      "refactor"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "sq-cm",
+  "source_url": "https://github.com/sq-cm/claude-template/blob/main/.claude/skills/code-quality-review/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/sq-cm/claude-template/blob/main/.claude/skills/code-quality-review/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Review a code diff for spec fit, correctness bugs, security holes, weak tests and design risk. Use before calling any code change done, and when asked to review a branch, PR, commit range or work-in-progress diff written by you, another agent or a human, even when the diff is pasted inline. Not for over-engineering or what can be deleted; use code-minimalism-review. Not for auditing a whole codebase or the vault; use improve. Not for prose, locale or compliance checks on a deliverable; that is the QA Gate. Not for diagnosing a known bug; use diagnosing-bugs."
+}

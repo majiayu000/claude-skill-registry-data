@@ -1,0 +1,37 @@
+{
+  "name": "ux-agent-interfaces",
+  "repo": "ocx-sh/ocx-sdk-java",
+  "path": ".agents/skills/ux-agent-interfaces/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/ocx-sh/ocx-sdk-java",
+  "dir_name": "ux-agent-interfaces",
+  "downloaded_at": "2026-12-24T05:41:50.787893Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-llm=2, bash=2",
+    "score": 2,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "ai",
+      "prompt"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "ocx-sh",
+  "source_url": "https://github.com/ocx-sh/ocx-sdk-java/blob/main/.agents/skills/ux-agent-interfaces/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/ocx-sh/ocx-sdk-java/blob/main/.agents/skills/ux-agent-interfaces/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Standards for interfaces whose caller is a program or an AI agent, covering --format json and --json machine output, schema_version, bounded list output, JSON Lines events, error envelopes with a class slug and a retry verdict, MCP server tool names, descriptions, input and output schemas, isError results and tool counts, and approval of agent tool calls by consequence tier, including annotation hints, write gating, approval prompts, injection-safe approval and the lethal-trifecta check. Use when building or reviewing an MCP server or tool, a CLI's JSON output mode, an SDK or editor extension that parses a CLI's JSON, an agent's permission or auto-approve configuration, or an agent call to a CLI that must capture its streams. Not for human-readable help and error text, which is ux-cli, and not for chat interfaces shown to people, which the ux-quality rule set covers."
+}

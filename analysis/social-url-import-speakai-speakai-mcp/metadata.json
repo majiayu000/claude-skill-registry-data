@@ -1,0 +1,37 @@
+{
+  "name": "social-url-import",
+  "repo": "speakai/speakai-mcp",
+  "path": "plugins/speakai-mcp-portable/skills/social-url-import/SKILL.md",
+  "github_branch": "main",
+  "category": "analysis",
+  "source": "github.com/speakai/speakai-mcp",
+  "dir_name": "social-url-import-speakai-speakai-mcp",
+  "downloaded_at": "2026-12-24T06:45:46.469455Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "analysis",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for analysis: analyze, insights",
+    "score": 2,
+    "runner_up": "ai-llm",
+    "runner_up_score": 1,
+    "signals": [
+      "analyze",
+      "insights"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "speakai",
+  "source_url": "https://github.com/speakai/speakai-mcp/blob/main/plugins/speakai-mcp-portable/skills/social-url-import/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/speakai/speakai-mcp/blob/main/plugins/speakai-mcp-portable/skills/social-url-import/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Import public social and video links into Speak AI and read the results. Use this when someone pastes a YouTube, TikTok, Instagram, X, Facebook, Reddit, SoundCloud, Twitch, Dailymotion, Streamable, Snapchat, Pinterest, Tumblr, Bilibili, VK, OK.ru or Rutube link and wants it transcribed, summarized, analyzed or compared, when they hand over a list of links to process together, or when a link import fails and you need to tell them why. Covers which tool to call, what to pass for mediaType, how the batch import paces itself, and which failures are worth retrying. Uses upload_and_analyze, upload_and_analyze_batch, get_media_status, get_transcript, get_media_insights and list_media."
+}

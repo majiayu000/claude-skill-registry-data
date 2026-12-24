@@ -1,0 +1,38 @@
+{
+  "name": "adidas-api",
+  "repo": "scavio-ai/skills",
+  "path": "skills/adidas-api/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/scavio-ai/skills",
+  "dir_name": "adidas-api",
+  "downloaded_at": "2026-12-24T06:26:06.473516Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: api=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "api",
+      "endpoint"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:string"
+    }
+  },
+  "author": "scavio-ai",
+  "source_url": "https://github.com/scavio-ai/skills/blob/main/skills/adidas-api/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/scavio-ai/skills/blob/main/skills/adidas-api/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "adidas API for adidas (adidas.com, the US store; USD) - what an adidas article costs on adidas.com today and how many units adidas itself shows per size online and at one adidas store, as shown by adidas - the standard price, the sale price and the site's own sale percentage text, the current price, discount text and the site's own on-sale and outlet flags, every size with its SKU and GTIN, the site's status and online units per size (exact below 15; where adidas caps the figure it is returned as the text 15+, never as a number), and adidas' own EXACT units of one size at one store (on 2026-12-07 the Samba OG Shoes, article B75806, read $100 with 14 of 28 sizes at 15+ online, size M 11.5 / W 12.5 at 4 units online, and size M 7 / W 8 at 2 units, Low on Stock, at the adidas Outlet Store Commerce, Citadel Outlets near Los Angeles); keyword search with the term and match pass the site reports, category pages and the site's own Sale page, 48 items per page, in relevance order or the site's four sorts (price low to high, price high to low, newest, top sellers) with the site's own filters and their counts (size, gender, color, category, sport, collection, discount, price range and more), article and model numbers, rating, rating count, badges, colors and sizes; one product with model number, color, category, sport, materials, badges, the site's own promo callouts, orderable and max order quantity, the site's own launch flags (flash sale, waiting room, special launch) and every other color with its standard price; reviews newest or most helpful first, 1 to 10 per call with offset paging, with rating, title, text, date, recommended, verified purchaser and incentivized flags and helpful votes; up to 20 adidas stores nearest a US ZIP code or a point with address, published phone, the site's own distance in km, hours and features. 8 endpoints, 2 credits each. US store only, no member or app-only prices, no reviewer names, no review summary, no search suggestions."
+}
