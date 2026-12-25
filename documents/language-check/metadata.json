@@ -1,0 +1,39 @@
+{
+  "name": "language-check",
+  "repo": "yannicschuller/flowplan",
+  "path": ".claude/skills/language-check/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/yannicschuller/flowplan",
+  "dir_name": "language-check",
+  "downloaded_at": "2026-12-25T05:52:47.385398Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for documents: docs, pdf, word, markdown",
+    "score": 4,
+    "runner_up": "design",
+    "runner_up_score": 2,
+    "signals": [
+      "docs",
+      "pdf",
+      "word",
+      "markdown"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "yannicschuller",
+  "source_url": "https://github.com/yannicschuller/flowplan/blob/main/.claude/skills/language-check/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/yannicschuller/flowplan/blob/main/.claude/skills/language-check/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Check every language Flowplan already speaks for texts that are still missing, untranslated (still German or English), stale or broken \u2013 web app catalogues, server texts, iOS/Android app, desktop app, store listings, website, docs, Discord bot and the other services \u2013 and report the gaps per repository and language; fixes only after the maintainer's OK. Use when the user types /language-check or asks \"ist alles \u00fcbersetzt?\", \"fehlen irgendwo \u00dcbersetzungen?\"."
+}

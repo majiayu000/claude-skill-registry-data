@@ -1,0 +1,37 @@
+{
+  "name": "woo-guard",
+  "repo": "tushyan-parsana/cwe-wise-skills",
+  "path": "GENERAL/woo-guard_142/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/tushyan-parsana/cwe-wise-skills",
+  "dir_name": "woo-guard-142",
+  "downloaded_at": "2026-12-25T05:21:39.793586Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: api=2, context-management=2",
+    "score": 2,
+    "runner_up": "context-management",
+    "runner_up_score": 2,
+    "signals": [
+      "api",
+      "endpoint"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tushyan-parsana",
+  "source_url": "https://github.com/tushyan-parsana/cwe-wise-skills/blob/main/GENERAL/woo-guard_142/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tushyan-parsana/cwe-wise-skills/blob/main/GENERAL/woo-guard_142/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Review generated or changed WooCommerce code \u2014 extensions, payment and shipping integrations, checkout customizations, and order/product logic \u2014 before it ships. Best used reactively after an agent writes, edits, or reviews code touching WooCommerce APIs: wc_get_order, wc_get_orders, wc_get_product, WC() cart or session, woocommerce_* hooks, Store API endpoints, payment gateways, order or product meta, HPOS, subscriptions, or bookings. Use on 'review this Woo plugin', 'is this HPOS compatible', or after tasks like 'write a WooCommerce extension', 'add a checkout field', 'hook into the order flow', or 'update stock'. Enforces HPOS-safe order access, CRUD over direct meta, feature-compatibility declarations, server-side checkout validation, money-handling discipline, and hooks over template overrides. DO NOT USE for WordPress code without WooCommerce APIs (use wp-guard), generic code review (use clean-code-guard), test review (use test-guard), or store configuration and admin-screen questions."
+}

@@ -1,0 +1,38 @@
+{
+  "name": "app-release",
+  "repo": "yannicschuller/flowplan",
+  "path": ".claude/skills/app-release/SKILL.md",
+  "github_branch": "main",
+  "category": "platform",
+  "source": "github.com/yannicschuller/flowplan",
+  "dir_name": "app-release-yannicschuller-flowplan",
+  "downloaded_at": "2026-12-25T05:52:47.072172Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "platform",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for platform: device, android, ios",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "device",
+      "android",
+      "ios"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "yannicschuller",
+  "source_url": "https://github.com/yannicschuller/flowplan/blob/main/.claude/skills/app-release/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/yannicschuller/flowplan/blob/main/.claude/skills/app-release/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Bring a new version of the Flowplan iPhone/iPad and Android app to everyone \u2013 write the release notes from the commits (de, en, fr, zh-Hans), build with flowplan-app's Release workflow (the GitHub release carries the Android APK that flowplan.org/download serves), and submit the iOS version for App Store review (released automatically once Apple approves). Use when the user types /app-release or asks for \"ein App-Update f\u00fcr alle\", \"neue App-Version in den Store\"."
+}

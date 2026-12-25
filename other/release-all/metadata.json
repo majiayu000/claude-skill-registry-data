@@ -1,0 +1,37 @@
+{
+  "name": "release-all",
+  "repo": "yannicschuller/flowplan",
+  "path": ".claude/skills/release-all/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/yannicschuller/flowplan",
+  "dir_name": "release-all",
+  "downloaded_at": "2026-12-25T05:52:46.980111Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: platform=2, product=2",
+    "score": 2,
+    "runner_up": "product",
+    "runner_up_score": 2,
+    "signals": [
+      "android",
+      "ios"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "yannicschuller",
+  "source_url": "https://github.com/yannicschuller/flowplan/blob/main/.claude/skills/release-all/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/yannicschuller/flowplan/blob/main/.claude/skills/release-all/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Prepare and run one release train for Flowplan \u2013 server, desktop app and iPhone/Android app together. Checks what changed in each since its last release, proposes version numbers, waits for the maintainer's OK, then releases each product with its own skill and workflow and drafts the announcements. Use when the user types /release-all or asks to \"alles releasen\", \"Release f\u00fcr Server, Desktop und App\"."
+}

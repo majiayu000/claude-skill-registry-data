@@ -1,0 +1,37 @@
+{
+  "name": "cognee-release-deps",
+  "repo": "topoteretes/cognee",
+  "path": ".agents/skills/cognee-release-deps/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/topoteretes/cognee",
+  "dir_name": "cognee-release-deps",
+  "downloaded_at": "2026-12-25T05:17:34.057638Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: integration=2, testing=2",
+    "score": 2,
+    "runner_up": "testing",
+    "runner_up_score": 2,
+    "signals": [
+      "integration",
+      "connector"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "topoteretes",
+  "source_url": "https://github.com/topoteretes/cognee/blob/main/.agents/skills/cognee-release-deps/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/topoteretes/cognee/blob/main/.agents/skills/cognee-release-deps/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Widen Cognee SDK dependency limits in two passes, rebuild uv.lock, test old and new versions, open a draft PR against dev and follow CI through dependency regression fixes. Use for dependency updates, upper-bound reviews and release rehearsals."
+}

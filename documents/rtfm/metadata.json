@@ -1,0 +1,38 @@
+{
+  "name": "rtfm",
+  "repo": "yannicschuller/flowplan",
+  "path": ".claude/skills/rtfm/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/yannicschuller/flowplan",
+  "dir_name": "rtfm",
+  "downloaded_at": "2026-12-25T05:52:45.898338Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: docs, markdown, documentation",
+    "score": 3,
+    "runner_up": "context-management",
+    "runner_up_score": 1,
+    "signals": [
+      "docs",
+      "markdown",
+      "documentation"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "yannicschuller",
+  "source_url": "https://github.com/yannicschuller/flowplan/blob/main/.claude/skills/rtfm/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/yannicschuller/flowplan/blob/main/.claude/skills/rtfm/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Answer a question about using Flowplan from the current public Flowplan documentation (docs.flowplan.org), with links to the pages it is based on. Prefers the docs MCP server for searching and reading pages, and falls back to docs.flowplan.org/llms.txt. Use when the user types /rtfm or asks how something works in Flowplan."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "plot",
+  "repo": "weather-skills/weather-skills-plotting",
+  "path": "skills/plot/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/weather-skills/weather-skills-plotting",
+  "dir_name": "plot-weather-skills-weather-skills-plott",
+  "downloaded_at": "2026-12-25T05:35:26.103288Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, documents=2",
+    "score": 2,
+    "runner_up": "documents",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "weather-skills",
+  "source_url": "https://github.com/weather-skills/weather-skills-plotting/blob/main/skills/plot/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/weather-skills/weather-skills-plotting/blob/main/skills/plot/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Draw weather-skills Zarrs as any Plotly figure: maps (heatmap, contour, stations, wind arrows), panel grids, time series, ensemble plumes and bands, day-of-year season overlays, bars, xy scatter, cross-sections, and animated maps, saved as PNG, JPG, PDF, SVG, interactive HTML, or GIF. The spec is Jsonnet that evaluates to a standard Plotly figure; strings starting with @ name the data."
+}

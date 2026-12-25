@@ -1,0 +1,38 @@
+{
+  "name": "issue",
+  "repo": "yannicschuller/flowplan",
+  "path": ".claude/skills/issue/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/yannicschuller/flowplan",
+  "dir_name": "issue-yannicschuller-flowplan",
+  "downloaded_at": "2026-12-25T05:52:46.201737Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: devops=3, platform=3",
+    "score": 3,
+    "runner_up": "platform",
+    "runner_up_score": 3,
+    "signals": [
+      "ci",
+      "docker",
+      "deploy"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "yannicschuller",
+  "source_url": "https://github.com/yannicschuller/flowplan/blob/main/.claude/skills/issue/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/yannicschuller/flowplan/blob/main/.claude/skills/issue/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Triage and work through new GitHub issues, pull requests and new comments (also on old and closed issues) across all Flowplan repositories \u2013 ask the maintainer design questions first (proposing \"won't implement\" where it fits), judge feasibility and sense, implement with subagents in worktrees, test, document (DE + EN), push, build the beta image, answer the reporter in English, set the status labels and report back in one short German message. Use when the user types /issue or asks to \"work through the issues like always\"."
+}

@@ -1,0 +1,38 @@
+{
+  "name": "feature-check",
+  "repo": "yannicschuller/flowplan",
+  "path": ".claude/skills/feature-check/SKILL.md",
+  "github_branch": "main",
+  "category": "platform",
+  "source": "github.com/yannicschuller/flowplan",
+  "dir_name": "feature-check",
+  "downloaded_at": "2026-12-25T05:52:47.280378Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "platform",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for platform: platform, android, ios",
+    "score": 3,
+    "runner_up": "marketing",
+    "runner_up_score": 2,
+    "signals": [
+      "platform",
+      "android",
+      "ios"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "yannicschuller",
+  "source_url": "https://github.com/yannicschuller/flowplan/blob/main/.claude/skills/feature-check/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/yannicschuller/flowplan/blob/main/.claude/skills/feature-check/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Compare Flowplan's features across every repository and surface \u2013 server (feature blocks, switches, release notes), docs (DE/EN pages, version markers, help docs in the app), website (configurator, /neu, /brand, comparison pages, llms.txt, feature images), Frag Flo (flowplan-ask's vendored catalogue), Discord bot (FAQ, onboarding), apps, desktop, README, admin and marketplace \u2013 and report every feature that is missing, stale or described differently somewhere. Fixes only after the maintainer's OK. Use when the user types /feature-check or asks \"ist \u00fcberall alles drin?\", \"fehlt irgendwo ein Feature?\"."
+}

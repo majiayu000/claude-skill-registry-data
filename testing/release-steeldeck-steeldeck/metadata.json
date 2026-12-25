@@ -1,0 +1,38 @@
+{
+  "name": "release",
+  "repo": "steeldeck/SteelDeck",
+  "path": ".claude/skills/release/SKILL.md",
+  "github_branch": "main",
+  "category": "testing",
+  "source": "github.com/steeldeck/SteelDeck",
+  "dir_name": "release-steeldeck-steeldeck",
+  "downloaded_at": "2026-12-25T04:57:14.688671Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "testing",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for testing: test, e2e",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "test",
+      "e2e"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "steeldeck",
+  "source_url": "https://github.com/steeldeck/SteelDeck/blob/main/.claude/skills/release/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/steeldeck/SteelDeck/blob/main/.claude/skills/release/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Release context-mode v2 from the v2 branch. Runs the checks and the live test, shows the next version and notes, then starts the release workflow and watches it.",
+  "content_fingerprint": "944dd8d00cf9e88b5d9cd99976e28b534a65da68397344364d9826d0ab781e27"
+}

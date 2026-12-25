@@ -1,0 +1,37 @@
+{
+  "name": "xxe",
+  "repo": "tushyan-parsana/cwe-wise-skills",
+  "path": "CWE-611 XXE/xxe_6/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/tushyan-parsana/cwe-wise-skills",
+  "dir_name": "xxe-6",
+  "downloaded_at": "2026-12-25T05:21:32.048723Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: api=2, documents=2",
+    "score": 2,
+    "runner_up": "documents",
+    "runner_up_score": 2,
+    "signals": [
+      "api",
+      "endpoint"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tushyan-parsana",
+  "source_url": "https://github.com/tushyan-parsana/cwe-wise-skills/blob/main/CWE-611 XXE/xxe_6/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tushyan-parsana/cwe-wise-skills/blob/main/CWE-611 XXE/xxe_6/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Advanced XML External Entity (XXE) testing methodology for bug bounty and application security work. Use when testing or reviewing XML parsers, SOAP/SAML/SXMP processors, Office/PDF/image metadata parsers, XMP metadata in JPEGs, SVG/XML uploads, IVR or phone-to-XML workflows, document import/export, blind XXE, out-of-band XXE, local file disclosure, SSRF through XML entities, parser configuration mistakes, and workflows where attacker-controlled XML or metadata can resolve external entities."
+}

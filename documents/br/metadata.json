@@ -1,0 +1,39 @@
+{
+  "name": "br",
+  "repo": "yannicschuller/flowplan",
+  "path": ".claude/skills/br/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/yannicschuller/flowplan",
+  "dir_name": "br",
+  "downloaded_at": "2026-12-25T05:52:45.793604Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for documents: docs, word, markdown, documentation",
+    "score": 4,
+    "runner_up": "security",
+    "runner_up_score": 2,
+    "signals": [
+      "docs",
+      "word",
+      "markdown",
+      "documentation"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "yannicschuller",
+  "source_url": "https://github.com/yannicschuller/flowplan/blob/main/.claude/skills/br/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/yannicschuller/flowplan/blob/main/.claude/skills/br/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Turn a bug description (plus optional screenshots or logs) into a Flowplan bug report that follows .github/ISSUE_TEMPLATE/bug_report.yml, show the draft, wait for the reporter's OK, then create the issue in yannicschuller/flowplan with reporter GitHub credentials. Use when the user types /br or asks to file a bug report."
+}
