@@ -1,0 +1,37 @@
+{
+  "name": "controllability",
+  "repo": "JDULATE/nfr-agent-skills",
+  "path": "skills/030-controllability/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/JDULATE/nfr-agent-skills",
+  "dir_name": "030-controllability",
+  "downloaded_at": "2026-12-27T10:35:45.930201Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: productivity=2, workflow=2",
+    "score": 2,
+    "runner_up": "workflow",
+    "runner_up_score": 2,
+    "signals": [
+      "workflow",
+      "task"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "JDULATE",
+  "source_url": "https://github.com/JDULATE/nfr-agent-skills/blob/master/skills/030-controllability/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/JDULATE/nfr-agent-skills/blob/master/skills/030-controllability/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Makes runtime state changes controllable when tickets say \"pause intake without killing active jobs\", \"resume only this worker\", or \"the stop command says OK but work keeps starting\". Not for read-only state inference (see observability), fleet policy (see manageability), or whole operator tasks (see operability)."
+}

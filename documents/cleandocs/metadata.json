@@ -1,0 +1,39 @@
+{
+  "name": "cleandocs",
+  "repo": "Gucixdev/claude-skills",
+  "path": "skills/cleandocs/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/Gucixdev/claude-skills",
+  "dir_name": "cleandocs",
+  "downloaded_at": "2026-12-27T10:23:13.797701Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: doc, docs, word, documentation",
+    "score": 4,
+    "runner_up": "bash",
+    "runner_up_score": 3,
+    "signals": [
+      "doc",
+      "docs",
+      "word",
+      "documentation"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Gucixdev",
+  "source_url": "https://github.com/Gucixdev/claude-skills/blob/main/skills/cleandocs/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Gucixdev/claude-skills/blob/main/skills/cleandocs/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Clean up the documentation of a repo or folder - find what is stale, duplicated, wrong, personal or generated-sounding, check every command and link against the code, keep one README per folder in sync, move notes out and retired files to the trash instead of deleting. Use for cleandocs, clean the docs, uporzadkuj dokumentacje, docs are out of date, before publishing a repo, after a big rename or move."
+}

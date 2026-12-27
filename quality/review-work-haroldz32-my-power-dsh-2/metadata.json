@@ -1,0 +1,38 @@
+{
+  "name": "review-work",
+  "repo": "HaroldZ32/My-Power-Dsh",
+  "path": "evidence/pack-closure/impl/20260917T011849Z/raw/final/negative-control-refs/packed/skills/review-work/SKILL.md",
+  "github_branch": "master",
+  "category": "quality",
+  "source": "github.com/HaroldZ32/My-Power-Dsh",
+  "dir_name": "review-work-haroldz32-my-power-dsh-2",
+  "downloaded_at": "2026-12-27T10:26:07.692162Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "quality",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for quality: quality, review, validate",
+    "score": 3,
+    "runner_up": "orchestration",
+    "runner_up_score": 2,
+    "signals": [
+      "quality",
+      "review",
+      "validate"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "HaroldZ32",
+  "source_url": "https://github.com/HaroldZ32/My-Power-Dsh/blob/master/evidence/pack-closure/impl/20260917T011849Z/raw/final/negative-control-refs/packed/skills/review-work/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/HaroldZ32/My-Power-Dsh/blob/master/evidence/pack-closure/impl/20260917T011849Z/raw/final/negative-control-refs/packed/skills/review-work/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Post-implementation review orchestrator. Launches 5 parallel background sub-agents: Oracle (goal/constraint verification), Oracle (code quality), Oracle (security), unspecified-high (hands-on QA execution), unspecified-high (context mining from GitHub/git/Slack/Notion). All must pass for review to pass. MUST USE before a PR handoff or when the user explicitly asks to review completed work. Triggers: 'review work', 'review my work', 'review changes', 'QA my work', 'verify implementation', 'check my work', 'validate changes', 'post-implementation review'."
+}

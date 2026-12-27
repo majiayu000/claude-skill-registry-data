@@ -1,0 +1,38 @@
+{
+  "name": "orchestrator",
+  "repo": "Byrgenwerth-Labs/Game-Decompilation-Skill-For-Claude",
+  "path": ".claude/skills/orchestrator/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/Byrgenwerth-Labs/Game-Decompilation-Skill-For-Claude",
+  "dir_name": "orchestrator-byrgenwerth-labs-game-decompilation-s",
+  "downloaded_at": "2026-12-27T09:49:19.882602Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build, compile",
+    "score": 3,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "build",
+      "compile"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Byrgenwerth-Labs",
+  "source_url": "https://github.com/Byrgenwerth-Labs/Game-Decompilation-Skill-For-Claude/blob/main/.claude/skills/orchestrator/SKILL.md",
+  "license": "CC-BY-4.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Byrgenwerth-Labs/Game-Decompilation-Skill-For-Claude/blob/main/.claude/skills/orchestrator/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Run a matching-decompilation campaign with parallel workers. Pin the project's code-rules profile, pick disjoint lanes, launch matcher workers in separate worktrees, run each lane through plain matching, helper recovery, structural and finishing passes, review results against the decomp-code-rules reader test, and merge every result into the main branch through a fixed merge procedure (rebase, build, gate, rule check, merge). Use when asked to start, steer or merge matching workers, to push a module or score band toward 100%, to clear MATCH-PENDING fakematches or run a readability sweep, or to integrate agent branches."
+}

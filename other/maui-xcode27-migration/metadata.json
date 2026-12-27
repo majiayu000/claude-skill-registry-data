@@ -1,0 +1,37 @@
+{
+  "name": "maui-xcode27-migration",
+  "repo": "I-Synergy/NugetPackageManager",
+  "path": ".ai/skills/maui-xcode27-migration/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/I-Synergy/NugetPackageManager",
+  "dir_name": "maui-xcode27-migration",
+  "downloaded_at": "2026-12-27T10:30:43.282768Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, platform=2",
+    "score": 2,
+    "runner_up": "platform",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "I-Synergy",
+  "source_url": "https://github.com/I-Synergy/NugetPackageManager/blob/main/.ai/skills/maui-xcode27-migration/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/I-Synergy/NugetPackageManager/blob/main/.ai/skills/maui-xcode27-migration/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "USE FOR Xcode 27 compatibility decisions and migration of existing .NET MAUI iOS/Mac Catalyst apps, INCLUDING partially migrated apps that already have scene manifests/delegates but still use AppDelegate or application-level callbacks. Load BEFORE file discovery; file access is not a prerequisite. Existing scene files do not mean migration is finished. Also use for SDK 27 \"UIScene lifecycle is required\" or NoSceneLifecycleAdoption startup failures, preserving warm/cold links and quick actions during this upgrade, readiness/no-op audits, read-only .NET 9/.NET 11 compatibility or pinning questions, and Apple 27.0 packs with Xcode 27.1 mismatches. Compatibility audits do not authorize toolchain installation or major upgrades. DO NOT USE FOR Android-only, Windows-only, or no-Apple-head apps; ordinary UI or hinge/layout requests; listing Xcodes; non-MAUI apps; or unrelated auth work, even if Xcode 27 is mentioned."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "stability",
+  "repo": "JDULATE/nfr-agent-skills",
+  "path": "skills/092-stability/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/JDULATE/nfr-agent-skills",
+  "dir_name": "092-stability",
+  "downloaded_at": "2026-12-27T10:35:21.146790Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, performance=2",
+    "score": 2,
+    "runner_up": "performance",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "JDULATE",
+  "source_url": "https://github.com/JDULATE/nfr-agent-skills/blob/master/skills/092-stability/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/JDULATE/nfr-agent-skills/blob/master/skills/092-stability/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Controls drift and feedback over time when tickets say \"the autoscaler keeps flapping\", \"the output drifts with steady input\", or \"our controllers undo each other's changes\". Not for failure occurrence (see reliability), run-to-run variation (see predictability), or operation latency (see performance-efficiency-time-or-space-bounds)."
+}

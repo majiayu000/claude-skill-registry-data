@@ -1,0 +1,37 @@
+{
+  "name": "structuredness",
+  "repo": "JDULATE/nfr-agent-skills",
+  "path": "skills/094-structuredness/SKILL.md",
+  "github_branch": "master",
+  "category": "development",
+  "source": "github.com/JDULATE/nfr-agent-skills",
+  "dir_name": "094-structuredness",
+  "downloaded_at": "2026-12-27T10:35:42.950763Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build",
+    "score": 2,
+    "runner_up": "design",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "JDULATE",
+  "source_url": "https://github.com/JDULATE/nfr-agent-skills/blob/master/skills/094-structuredness/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/JDULATE/nfr-agent-skills/blob/master/skills/094-structuredness/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Enforces dependency organization when tickets say \"domain code imports the web layer\", \"these imports violate our layer rules\", or \"the package layout hides a cycle\". Not for finding separable responsibilities (see decomposability) or matching peer conventions (see uniformity)."
+}

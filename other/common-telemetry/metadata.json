@@ -1,0 +1,37 @@
+{
+  "name": "common-telemetry",
+  "repo": "HoangNguyen0403/agent-skills-standard",
+  "path": "skills/common/common-telemetry/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/HoangNguyen0403/agent-skills-standard",
+  "dir_name": "common-telemetry",
+  "downloaded_at": "2026-12-27T10:28:40.195683Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: orchestration=2, product=2",
+    "score": 2,
+    "runner_up": "product",
+    "runner_up_score": 2,
+    "signals": [
+      "orchestration",
+      "orchestrator"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "HoangNguyen0403",
+  "source_url": "https://github.com/HoangNguyen0403/agent-skills-standard/blob/main/skills/common/common-telemetry/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/HoangNguyen0403/agent-skills-standard/blob/main/skills/common/common-telemetry/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Enforce session-cost telemetry and execution-metadata reporting. Use when explicitly invoking get_session_cost, reporting token/cost usage, applying telemetry or cost guidance during a workflow handoff, or writing artifacts/session-cost.md at a workflow terminal state."
+}

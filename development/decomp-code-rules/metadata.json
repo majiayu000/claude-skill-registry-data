@@ -1,0 +1,40 @@
+{
+  "name": "decomp-code-rules",
+  "repo": "Byrgenwerth-Labs/Game-Decompilation-Skill-For-Claude",
+  "path": ".claude/skills/decomp-code-rules/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/Byrgenwerth-Labs/Game-Decompilation-Skill-For-Claude",
+  "dir_name": "decomp-code-rules",
+  "downloaded_at": "2026-12-27T09:49:20.341277Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for development: code, build, software, compile, debug",
+    "score": 5,
+    "runner_up": "quality",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build",
+      "software",
+      "compile",
+      "debug"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Byrgenwerth-Labs",
+  "source_url": "https://github.com/Byrgenwerth-Labs/Game-Decompilation-Skill-For-Claude/blob/main/.claude/skills/decomp-code-rules/SKILL.md",
+  "license": "CC-BY-4.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Byrgenwerth-Labs/Game-Decompilation-Skill-For-Claude/blob/main/.claude/skills/decomp-code-rules/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Coding rules for matching-decompilation source - declarations, names, literals, structure, layout and honesty of reconstructed C/C++ - with tiers that say which rules can change compiled bytes and which ones a function must pass before it counts as matched, a catalogue of fakematches versus genuine idioms, and naming/layout defaults taken from id Software's engines. Use when writing, reviewing, cleaning up or linting decompiled source, when judging whether a byte-identical function is a real match or a fakematch, when choosing a naming or layout style for a decomp project, when adding or relaxing a project rule, or when building a rule checker."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "entry-gate",
+  "repo": "KCNyu/clawock",
+  "path": "skills/entry-gate/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/KCNyu/clawock",
+  "dir_name": "entry-gate",
+  "downloaded_at": "2026-12-27T10:46:06.857199Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, devops=2",
+    "score": 2,
+    "runner_up": "devops",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "KCNyu",
+  "source_url": "https://github.com/KCNyu/clawock/blob/master/skills/entry-gate/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/KCNyu/clawock/blob/master/skills/entry-gate/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Pre-investment screening gate for a name that is not yet researched or held. Use before spending a deep-research run or opening new exposure, to answer only \"is this understandable and researchable enough to proceed?\". Grades information richness separately from investment quality, applies deterministic hard vetoes from config/entry-gate-vetoes.json, and returns pass_to_deep_research / reject / gray_needs_evidence via the packaged clawock entry-gate command. Recommends research; never sizes or places a trade."
+}

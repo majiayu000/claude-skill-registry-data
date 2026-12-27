@@ -1,0 +1,38 @@
+{
+  "name": "reusability",
+  "repo": "JDULATE/nfr-agent-skills",
+  "path": "skills/085-reusability/SKILL.md",
+  "github_branch": "master",
+  "category": "development",
+  "source": "github.com/JDULATE/nfr-agent-skills",
+  "dir_name": "085-reusability",
+  "downloaded_at": "2026-12-27T10:35:29.544312Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, framework, build",
+    "score": 3,
+    "runner_up": "design",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "framework",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "JDULATE",
+  "source_url": "https://github.com/JDULATE/nfr-agent-skills/blob/master/skills/085-reusability/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/JDULATE/nfr-agent-skills/blob/master/skills/085-reusability/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Reuses one existing artifact in another context when asked \"reuse this exact checker\", \"remove web dependencies\", or \"share validation logic\". For use elsewhere, Ask the user: same code, broader input model, or joined stages? Not for broadening an abstraction family (see generality) or joining stage contracts (see composability)."
+}

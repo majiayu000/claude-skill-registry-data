@@ -1,0 +1,37 @@
+{
+  "name": "testability",
+  "repo": "JDULATE/nfr-agent-skills",
+  "path": "skills/101-testability/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/JDULATE/nfr-agent-skills",
+  "dir_name": "101-testability",
+  "downloaded_at": "2026-12-27T10:35:25.604779Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, testing=2",
+    "score": 2,
+    "runner_up": "testing",
+    "runner_up_score": 2,
+    "signals": [
+      "build",
+      "debug"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "JDULATE",
+  "source_url": "https://github.com/JDULATE/nfr-agent-skills/blob/master/skills/101-testability/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/JDULATE/nfr-agent-skills/blob/master/skills/101-testability/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Adds seams so tests can control and observe behavior when asked \"force the timeout branch\", \"inject a clock\", or \"observe which test path ran\". Ask the user: test seams, an acceptance method, or a failure diagnosis? Not for selecting acceptance evidence (see verifiability) or diagnosing a particular failing execution (see debuggability)."
+}

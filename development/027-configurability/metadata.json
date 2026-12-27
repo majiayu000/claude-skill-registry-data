@@ -1,0 +1,37 @@
+{
+  "name": "configurability",
+  "repo": "JDULATE/nfr-agent-skills",
+  "path": "skills/027-configurability/SKILL.md",
+  "github_branch": "master",
+  "category": "development",
+  "source": "github.com/JDULATE/nfr-agent-skills",
+  "dir_name": "027-configurability",
+  "downloaded_at": "2026-12-27T10:35:45.378717Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build",
+    "score": 2,
+    "runner_up": "design",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "JDULATE",
+  "source_url": "https://github.com/JDULATE/nfr-agent-skills/blob/master/skills/027-configurability/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/JDULATE/nfr-agent-skills/blob/master/skills/027-configurability/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Defines valid settings, defaults, and precedence when asked \"list supported options\", \"resolve config conflicts\", or \"show default precedence\". Ask the user if options vs tuning vs transitions is unclear. Not for tuning a value (see adjustability), switching state (see reconfigurability), or user-authored behavior (see customizability)."
+}

@@ -1,0 +1,40 @@
+{
+  "name": "gr-product-dev-ops",
+  "repo": "Gingiris-1031/gingiris-skills",
+  "path": "skills/gr-product-dev-ops/SKILL.md",
+  "github_branch": "main",
+  "category": "product",
+  "source": "github.com/Gingiris-1031/gingiris-skills",
+  "dir_name": "gr-product-dev-ops",
+  "downloaded_at": "2026-12-27T10:22:01.241680Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "product",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for product: product, feature, backlog, metrics",
+    "score": 4,
+    "runner_up": "development",
+    "runner_up_score": 3,
+    "signals": [
+      "product",
+      "feature",
+      "backlog",
+      "metrics"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:list"
+    }
+  },
+  "author": "Gingiris-1031",
+  "source_url": "https://github.com/Gingiris-1031/gingiris-skills/blob/main/skills/gr-product-dev-ops/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Gingiris-1031/gingiris-skills/blob/main/skills/gr-product-dev-ops/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "\ud83c\uddfa\ud83c\uddf8 Your dev team ships features nobody asked for while user-reported bugs pile up for months. Operations blames engineering for ignoring users; engineering blames operations for not understanding technical constraints. This gives you the complete Product \u00d7 Engineering \u00d7 Operations alignment SOP \u2014 from unified backlog to 10-day sprint cadence to veto power rules.\n\nWhat's inside:\n\u2022 Dual-layer Kanban system (master backlog + sprint board with unified tagging)\n\u2022 10-day sprint standard process (Day 1 dev \u2192 Day 6 testable build \u2192 Day 10 ship)\n\u2022 Issue template with reproducibility requirements (3x reported = auto-severe)\n\u2022 Tri-party alignment meetings (daily standup / sprint planning / sprint review)\n\u2022 Operations veto power on releases (P0 bug = block shipping)\n\u2022 User feedback \u2192 product iteration closed loop (beta testing + interview SOP)\n\u2022 Core metrics framework (acquisition \u2192 activation \u2192 retention \u2192 monetization \u2192 referral)\n\u2022 Technical debt management (20-30% sprint capacity reserved)\n\u2022 Ready-to-use templates: Bug Report, Sprint Planning, Responsibility Matrix\n\nBuilt from: Real product strategy meetings + beta testing frameworks. References Supabase sprint model, Manus/DeepSeek commercialization alignment. By @WeiYipei.\n\n\ud83c\udde8\ud83c\uddf3 \u4f60\u7684\u7814\u53d1\u56e2\u961f\u5728\u505a\u6ca1\u4eba\u8981\u7684\u65b0\u529f\u80fd\uff0c\u7528\u6237\u53cd\u9988\u7684 Bug \u5806\u4e86\u4e09\u4e2a\u6708\u6ca1\u4eba\u52a8\u3002\u8fd0\u8425\u89c9\u5f97\u7814\u53d1\u4e0d\u542c\u7528\u6237\uff0c\u7814\u53d1\u89c9\u5f97\u8fd0\u8425\u4e0d\u61c2\u6280\u672f\u3002\u8fd9\u4efd SOP \u7ed9\u4f60\u4ece\u7edf\u4e00\u770b\u677f\u5230 10 \u5929\u8fed\u4ee3\u8282\u594f\u5230\u4e00\u7968\u5426\u51b3\u6743\u7684\u5b8c\u6574\u4ea7\u7814\u8fd0\u534f\u540c\u6846\u67b6\u3002\n\n\ud83c\uddef\ud83c\uddf5 \u958b\u767a\u30c1\u30fc\u30e0\u306f\u8ab0\u3082\u6c42\u3081\u3066\u3044\u306a\u3044\u6a5f\u80fd\u3092\u4f5c\u308a\u3001\u30e6\u30fc\u30b6\u30fc\u304b\u3089\u5831\u544a\u3055\u308c\u305f\u30d0\u30b0\u306f\u4f55\u30f6\u6708\u3082\u653e\u7f6e\u3002\u3053\u306eSOP\u306f\u3001\u7d71\u4e00\u30d0\u30c3\u30af\u30ed\u30b0\u304b\u308910\u65e5\u30b9\u30d7\u30ea\u30f3\u30c8\u3001\u30ea\u30ea\u30fc\u30b9\u62d2\u5426\u6a29\u307e\u3067\u3001\u30d7\u30ed\u30c0\u30af\u30c8\u00d7\u30a8\u30f3\u30b8\u30cb\u30a2\u30ea\u30f3\u30b0\u00d7\u30aa\u30da\u30ec\u30fc\u30b7\u30e7\u30f3\u306e\u5b8c\u5168\u306a\u9023\u643a\u30d5\u30ec\u30fc\u30e0\u30ef\u30fc\u30af\u3092\u63d0\u4f9b\u3057\u307e\u3059\u3002\n\n\ud83c\uddf0\ud83c\uddf7 \uac1c\ubc1c\ud300\uc740 \uc544\ubb34\ub3c4 \uc694\uccad\ud558\uc9c0 \uc54a\uc740 \uae30\ub2a5\uc744 \ub9cc\ub4e4\uace0, \uc0ac\uc6a9\uc790\uac00 \ubcf4\uace0\ud55c \ubc84\uadf8\ub294 \uba87 \ub2ec\uc9f8 \ubc29\uce58\ub429\ub2c8\ub2e4. \uc774 SOP\ub294 \ud1b5\ud569 \ubc31\ub85c\uadf8\ubd80\ud130 10\uc77c \uc2a4\ud504\ub9b0\ud2b8, \ub9b4\ub9ac\uc2a4 \uac70\ubd80\uad8c\uae4c\uc9c0 \uc81c\ud488\u00d7\uac1c\ubc1c\u00d7\uc6b4\uc601 \uc644\uc804 \ud611\uc5c5 \ud504\ub808\uc784\uc6cc\ud06c\ub97c \uc81c\uacf5\ud569\ub2c8\ub2e4.\n\nTriggers: \"product ops\" | \"engineering operations\" | \"product development SOP\" | \"sprint planning\" | \"iteration management\" | \"cross-functional alignment\" | \"product engineering ops\" | \"dev ops collaboration\" | \"\u4ea7\u7814\u8fd0\u534f\u540c\" | \"\u8fed\u4ee3\u7ba1\u7406\" | \"\u4ea7\u54c1\u7814\u53d1\u8fd0\u8425\" | \"\u30d7\u30ed\u30c0\u30af\u30c8\u958b\u767a\u904b\u55b6\" | \"\uc81c\ud488\uac1c\ubc1c\uc6b4\uc601\""
+}

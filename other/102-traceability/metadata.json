@@ -1,0 +1,37 @@
+{
+  "name": "traceability",
+  "repo": "JDULATE/nfr-agent-skills",
+  "path": "skills/102-traceability/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/JDULATE/nfr-agent-skills",
+  "dir_name": "102-traceability",
+  "downloaded_at": "2026-12-27T10:35:30.663057Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, security=2",
+    "score": 2,
+    "runner_up": "security",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "JDULATE",
+  "source_url": "https://github.com/JDULATE/nfr-agent-skills/blob/master/skills/102-traceability/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/JDULATE/nfr-agent-skills/blob/master/skills/102-traceability/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Links versioned artifacts and change impact when users ask \"which tests cover this requirement\", \"what breaks if we delete this function\", or \"these links point to an old rule\". Not for actor identity (see accountability), review conclusions (see auditability), or test control and observation (see testability)."
+}

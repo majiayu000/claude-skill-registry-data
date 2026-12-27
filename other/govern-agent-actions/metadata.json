@@ -1,0 +1,37 @@
+{
+  "name": "govern-agent-actions",
+  "repo": "Hydrogenesi/TUA",
+  "path": ".claude/skills/govern-agent-actions/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/Hydrogenesi/TUA",
+  "dir_name": "govern-agent-actions",
+  "downloaded_at": "2026-12-27T10:30:13.430900Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-llm=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "llm",
+      "prompt"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Hydrogenesi",
+  "source_url": "https://github.com/Hydrogenesi/TUA/blob/main/.claude/skills/govern-agent-actions/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Hydrogenesi/TUA/blob/main/.claude/skills/govern-agent-actions/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Deterministic controls around what a CrewAI agent may do, and evidence that they work: a rule-based safety gate that blocks dangerous requests before any agent or model runs and writes an audit ledger, refusing tool calls per role with crewai's before-tool-call hooks (register_before_tool_call_hook, 'Tool execution blocked by hook'), keeping write tools away from agents entirely, staging writes for human approval with @human_feedback, a grounding check that every number and identifier in an answer appears in tool output, and a policy register whose enforced rows must cite a test that exists. Use when an agent sits near money, records, equipment or credentials; when a security, compliance or governance review asks how the agent is controlled; when adding guardrails beyond task guardrails; when an agent invents part numbers, prices or ids; or when someone asks to prove a control is enforced."
+}

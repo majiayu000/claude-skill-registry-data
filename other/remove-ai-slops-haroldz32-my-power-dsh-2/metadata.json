@@ -1,0 +1,37 @@
+{
+  "name": "remove-ai-slops",
+  "repo": "HaroldZ32/My-Power-Dsh",
+  "path": "evidence/pack-closure/impl/20260917T011849Z/raw/final/negative-control/packed/skills/remove-ai-slops/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/HaroldZ32/My-Power-Dsh",
+  "dir_name": "remove-ai-slops-haroldz32-my-power-dsh-2",
+  "downloaded_at": "2026-12-27T10:26:06.300428Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, quality=2",
+    "score": 2,
+    "runner_up": "quality",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "refactor"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "HaroldZ32",
+  "source_url": "https://github.com/HaroldZ32/My-Power-Dsh/blob/master/evidence/pack-closure/impl/20260917T011849Z/raw/final/negative-control/packed/skills/remove-ai-slops/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/HaroldZ32/My-Power-Dsh/blob/master/evidence/pack-closure/impl/20260917T011849Z/raw/final/negative-control/packed/skills/remove-ai-slops/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Remove AI-generated code smells (slop) from branch changes or an explicit file list. Locks behavior with regression tests FIRST, then runs categorized cleanup via parallel `deep` agents in batches of 5, then verifies with quality gates. Covers 10 slop categories including performance equivalences, excessive complexity (object annotations, if/elif variant chains), and oversized modules (250+ pure LOC with mandatory modular refactoring). MUST USE when the user asks to \"remove slop\", \"clean AI code\", \"deslop\", \"clean up AI-generated code\", \"remove AI slop\", or wants to clean up AI-generated patterns from recent changes. Triggers - \"remove ai slops\", \"clean ai code\", \"deslop\", \"cleanup AI generated\", \"remove AI slop\", \"clean up AI-generated code\", \"strip slop\", \"ai-slop cleanup\"."
+}

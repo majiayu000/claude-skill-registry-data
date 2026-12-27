@@ -1,0 +1,37 @@
+{
+  "name": "observability",
+  "repo": "JDULATE/nfr-agent-skills",
+  "path": "skills/070-observability/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/JDULATE/nfr-agent-skills",
+  "dir_name": "070-observability",
+  "downloaded_at": "2026-12-27T10:35:35.817976Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, forensics=2",
+    "score": 2,
+    "runner_up": "forensics",
+    "runner_up_score": 2,
+    "signals": [
+      "build",
+      "debug"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "JDULATE",
+  "source_url": "https://github.com/JDULATE/nfr-agent-skills/blob/master/skills/070-observability/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/JDULATE/nfr-agent-skills/blob/master/skills/070-observability/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Infers hidden runtime states from signals when asked \"join retries to attempts\", \"separate queued from stuck\", or \"explain missing results from signals\". Not for displaying status alone (see visibility), defining units (see measurability), or one defect replay (see debuggability)."
+}

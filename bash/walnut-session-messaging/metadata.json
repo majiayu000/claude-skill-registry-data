@@ -1,0 +1,38 @@
+{
+  "name": "walnut-session-messaging",
+  "repo": "EvanZhang008/open-walnut",
+  "path": "src/data/skills/walnut-session-messaging/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/EvanZhang008/open-walnut",
+  "dir_name": "walnut-session-messaging",
+  "downloaded_at": "2026-12-27T10:13:19.524362Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, script, cli",
+    "score": 3,
+    "runner_up": "communication",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "EvanZhang008",
+  "source_url": "https://github.com/EvanZhang008/open-walnut/blob/main/src/data/skills/walnut-session-messaging/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/EvanZhang008/open-walnut/blob/main/src/data/skills/walnut-session-messaging/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Talk to the user's OTHER Walnut work: discover it with `task_list` and its `scope`, send a task a message with `task_send`, ask for a result with `expect_reply`, answer a request with `in_reply_to`, and block with `walnut wait` only when you cannot continue without the answer. Use when you need to hand off findings, tell sibling work that shared work is ready, ask another task a question and get its answer back, or see what else is running, and instead of the built-in ListAgents / SendMessage or any other cross-session messaging. Works on any host that runs a Walnut server, inside a Walnut-launched session or a plain terminal."
+}

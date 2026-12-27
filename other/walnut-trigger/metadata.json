@@ -1,0 +1,37 @@
+{
+  "name": "walnut-trigger",
+  "repo": "EvanZhang008/open-walnut",
+  "path": "src/data/skills/walnut-trigger/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/EvanZhang008/open-walnut",
+  "dir_name": "walnut-trigger",
+  "downloaded_at": "2026-12-27T10:13:15.679338Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: analysis=2, context-management=2",
+    "score": 2,
+    "runner_up": "context-management",
+    "runner_up_score": 2,
+    "signals": [
+      "analysis",
+      "analyze"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "EvanZhang008",
+  "source_url": "https://github.com/EvanZhang008/open-walnut/blob/main/src/data/skills/walnut-trigger/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/EvanZhang008/open-walnut/blob/main/src/data/skills/walnut-trigger/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Watch something with a small script and act when it changes: write a check Walnut runs every few minutes, and get a prompt delivered into this session when it fires. Use when the user says \"tell me when\", \"let me know if\", \"watch for\", \"keep an eye on\", \"as soon as X happens\", \"poll until\", or wants to be pinged on new mail / PR comments / build results / a file appearing. Also when the user says \"snooze until\", \"wait until\", \"park this until\", \"come back to this when\". Use it on your own, without being asked, whenever the rest of the work waits on something outside the session (a review, a merge, a deploy, CI, a reply); never on this session's own background command or subagent, which wakes it when done. A trigger does not park the task: park it yourself once only that wait is left (never the main agent's task), and the fire brings it back. Check trigger_templates first: a plugin (Slack channel, new mail) may already offer the watch with no script."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "enhanceability",
+  "repo": "JDULATE/nfr-agent-skills",
+  "path": "skills/042-enhanceability/SKILL.md",
+  "github_branch": "master",
+  "category": "development",
+  "source": "github.com/JDULATE/nfr-agent-skills",
+  "dir_name": "042-enhanceability",
+  "downloaded_at": "2026-12-27T10:35:41.456633Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build",
+    "score": 2,
+    "runner_up": "business",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "JDULATE",
+  "source_url": "https://github.com/JDULATE/nfr-agent-skills/blob/master/skills/042-enhanceability/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/JDULATE/nfr-agent-skills/blob/master/skills/042-enhanceability/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Refines an existing result within its acceptance criteria when asked \"improve this parser in place\", \"replace an inferior algorithm\", or \"upgrade the current feature\". Ask the user which existing result must improve. Not for judging output error alone (see accuracy), adding helpers (see augmentability), or staged changes (see evolvability)."
+}

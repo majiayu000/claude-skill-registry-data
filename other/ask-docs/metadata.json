@@ -1,0 +1,38 @@
+{
+  "name": "ask-docs",
+  "repo": "Hydrogenesi/TUA",
+  "path": ".claude/skills/ask-docs/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/Hydrogenesi/TUA",
+  "dir_name": "ask-docs",
+  "downloaded_at": "2026-12-27T10:30:11.373119Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=3, documents=3",
+    "score": 3,
+    "runner_up": "documents",
+    "runner_up_score": 3,
+    "signals": [
+      "code",
+      "framework",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Hydrogenesi",
+  "source_url": "https://github.com/Hydrogenesi/TUA/blob/main/.claude/skills/ask-docs/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Hydrogenesi/TUA/blob/main/.claude/skills/ask-docs/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Query the official CrewAI documentation for answers. Use when the user has a CrewAI question that isn't fully covered by the getting-started, design-agent, design-task skills \u2014 e.g., specific API details, configuration options, advanced features, troubleshooting errors, enterprise features, tool references, or anything where the latest docs are the best source of truth."
+}

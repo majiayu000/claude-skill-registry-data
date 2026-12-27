@@ -1,0 +1,38 @@
+{
+  "name": "operability",
+  "repo": "JDULATE/nfr-agent-skills",
+  "path": "skills/071-operability/SKILL.md",
+  "github_branch": "master",
+  "category": "productivity",
+  "source": "github.com/JDULATE/nfr-agent-skills",
+  "dir_name": "071-operability",
+  "downloaded_at": "2026-12-27T10:35:27.303232Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "productivity",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for productivity: workflow, task, memory",
+    "score": 3,
+    "runner_up": "context-management",
+    "runner_up_score": 1,
+    "signals": [
+      "workflow",
+      "task",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "JDULATE",
+  "source_url": "https://github.com/JDULATE/nfr-agent-skills/blob/master/skills/071-operability/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/JDULATE/nfr-agent-skills/blob/master/skills/071-operability/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Makes operator tasks completable when asked \"handle a partial rerun\", \"verify task completion\", or \"set on-call exit checks\". Not for fleet policy (see manageability), a single control action (see controllability), or a user support case (see supportability)."
+}

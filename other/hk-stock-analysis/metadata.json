@@ -1,0 +1,37 @@
+{
+  "name": "hk-stock-analysis",
+  "repo": "KCNyu/clawock",
+  "path": "skills/hk-stock-analysis/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/KCNyu/clawock",
+  "dir_name": "hk-stock-analysis",
+  "downloaded_at": "2026-12-27T10:46:07.045041Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: analysis=2, bash=2",
+    "score": 2,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "analysis",
+      "analyze"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "KCNyu",
+  "source_url": "https://github.com/KCNyu/clawock/blob/master/skills/hk-stock-analysis/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/KCNyu/clawock/blob/master/skills/hk-stock-analysis/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Workspace-aware Hong Kong stock analysis for kcn. Routes through clawock analyze-hk (Tencent primary + Eastmoney full-batch independent cross-check/fallback \u2192 stooq \u2192 yfinance) for price/\u6280\u672f\u6307\u6807/news, layered with HK-specific concepts \u2014 \u5357\u5411\u8d44\u91d1, HSTECH \u65b9\u5411, \u6760\u6746 ETF \u8870\u51cf, \u8001\u5343\u80a1\u8b66\u60d5, T+0 \u65e0\u6da8\u8dcc\u5e45. Use when user asks about a HK ticker (e.g. \"\u5206\u6790 00100\", \"07226 \u600e\u4e48\u6837\", \"\u6052\u79d1\u4eca\u5929\"), HK book performance, or HK sector view."
+}

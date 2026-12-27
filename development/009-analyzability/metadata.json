@@ -1,0 +1,38 @@
+{
+  "name": "analyzability",
+  "repo": "JDULATE/nfr-agent-skills",
+  "path": "skills/009-analyzability/SKILL.md",
+  "github_branch": "master",
+  "category": "development",
+  "source": "github.com/JDULATE/nfr-agent-skills",
+  "dir_name": "009-analyzability",
+  "downloaded_at": "2026-12-27T10:35:33.784339Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build, debug",
+    "score": 3,
+    "runner_up": "design",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build",
+      "debug"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "JDULATE",
+  "source_url": "https://github.com/JDULATE/nfr-agent-skills/blob/master/skills/009-analyzability/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/JDULATE/nfr-agent-skills/blob/master/skills/009-analyzability/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Maps system causes and change impact when tickets say \"which layer could explain these failures\", \"what depends on this schema\", or \"what breaks if we remove this field\". Not for localizing one failing execution (see debuggability), adding runtime signals (see observability), or following versioned artifact links (see traceability)."
+}

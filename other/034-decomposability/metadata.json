@@ -1,0 +1,37 @@
+{
+  "name": "decomposability",
+  "repo": "JDULATE/nfr-agent-skills",
+  "path": "skills/034-decomposability/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/JDULATE/nfr-agent-skills",
+  "dir_name": "034-decomposability",
+  "downloaded_at": "2026-12-27T10:35:44.328873Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: design=2, productivity=2",
+    "score": 2,
+    "runner_up": "productivity",
+    "runner_up_score": 2,
+    "signals": [
+      "design",
+      "component"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "JDULATE",
+  "source_url": "https://github.com/JDULATE/nfr-agent-skills/blob/master/skills/034-decomposability/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/JDULATE/nfr-agent-skills/blob/master/skills/034-decomposability/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Separates responsibilities into independently usable parts when asked \"extract billing from rendering\", \"give this part its own state\", or \"run the validator alone\". Ask the user if splitting duties, organizing imports, or joining parts is unclear. Not for dependency layout alone (see structuredness) or joining components (see composability)."
+}

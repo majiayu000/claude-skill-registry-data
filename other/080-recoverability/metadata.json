@@ -1,0 +1,37 @@
+{
+  "name": "recoverability",
+  "repo": "JDULATE/nfr-agent-skills",
+  "path": "skills/080-recoverability/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/JDULATE/nfr-agent-skills",
+  "dir_name": "080-recoverability",
+  "downloaded_at": "2026-12-27T10:35:41.162019Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, workflow=2",
+    "score": 2,
+    "runner_up": "workflow",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "JDULATE",
+  "source_url": "https://github.com/JDULATE/nfr-agent-skills/blob/master/skills/080-recoverability/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/JDULATE/nfr-agent-skills/blob/master/skills/080-recoverability/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Restores usable state after disruption when asked \"check restored orders\", \"verify replay\", or \"test recovery\". For service loss, Ask the user: restore state, retain writes, or sustain the mission? Not for operation during faults (see fault-failure-tolerance), acknowledged-state retention (see durability), or mission continuity (see survivability)."
+}

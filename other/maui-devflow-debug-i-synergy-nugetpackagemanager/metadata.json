@@ -1,0 +1,39 @@
+{
+  "name": "maui-devflow-debug",
+  "repo": "I-Synergy/NugetPackageManager",
+  "path": ".ai/skills/maui-devflow-debug/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/I-Synergy/NugetPackageManager",
+  "dir_name": "maui-devflow-debug-i-synergy-nugetpackagemanager",
+  "downloaded_at": "2026-12-27T10:30:39.156664Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=4, platform=4",
+    "score": 4,
+    "runner_up": "platform",
+    "runner_up_score": 4,
+    "signals": [
+      "dev",
+      "framework",
+      "build",
+      "debug"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "I-Synergy",
+  "source_url": "https://github.com/I-Synergy/NugetPackageManager/blob/main/.ai/skills/maui-devflow-debug/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/I-Synergy/NugetPackageManager/blob/main/.ai/skills/maui-devflow-debug/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Run DevFlow inspect-and-fix loops for MAUI apps. USE FOR: launch, device selection, agent recovery, broker/port/adb, tree/screenshot, Blazor CDP, and iterative UI debugging. DO NOT USE FOR: first-time setup or non-MAUI automation. INVOKES: DevFlow `maui_*` MCP tools when available; `maui devflow` CLI as fallback; `dotnet`, `adb`, and `simctl` for build, deployment, and connectivity work."
+}

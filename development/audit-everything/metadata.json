@@ -1,0 +1,39 @@
+{
+  "name": "audit-everything",
+  "repo": "Gucixdev/claude-skills",
+  "path": "skills/audit-everything/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/Gucixdev/claude-skills",
+  "dir_name": "audit-everything",
+  "downloaded_at": "2026-12-27T10:23:17.641834Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: dev, code, build, compile",
+    "score": 4,
+    "runner_up": "bash",
+    "runner_up_score": 3,
+    "signals": [
+      "dev",
+      "code",
+      "build",
+      "compile"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Gucixdev",
+  "source_url": "https://github.com/Gucixdev/claude-skills/blob/main/skills/audit-everything/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Gucixdev/claude-skills/blob/main/skills/audit-everything/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Audit anything - run what can be run (two compilers and sanitizers, shellcheck, tests as shipped), scan secrets in the tree and in history, dependencies and licenses, a system against Cyber Essentials, public claims as a recruiter reads them; first pass is scripts/repo-audit, the report has findings only, ordered high, medium, low. Use for an audit, a review, a check of a repo or system, is this ready, przeglad, audyt, czy to jest gotowe."
+}

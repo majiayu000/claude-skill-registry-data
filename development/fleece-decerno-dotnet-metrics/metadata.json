@@ -1,0 +1,37 @@
+{
+  "name": "fleece",
+  "repo": "Decerno/dotnet-metrics",
+  "path": ".claude/skills/fleece/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/Decerno/dotnet-metrics",
+  "dir_name": "fleece-decerno-dotnet-metrics",
+  "downloaded_at": "2026-12-27T10:00:52.679799Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Decerno",
+  "source_url": "https://github.com/Decerno/dotnet-metrics/blob/main/.claude/skills/fleece/SKILL.md",
+  "license": "EPL-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Decerno/dotnet-metrics/blob/main/.claude/skills/fleece/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "unknown",
+  "description": "Fleece 0.10.0 JSON mapping for F# on System.Text.Json (Fleece.SystemTextJson). Use when F# code builds or reads JSON by hand (JsonNode, JsonElement, GetProperty, Utf8JsonWriter, boxed (string * obj) lists) and could map it with ToJson/OfJson or codecs instead; when code uses jobj, .=, .@, jreq, jopt, codec { } or ofObjCodec; or when such code fails with FS0071 \"default type 'IEncoding'\" or long \"No overloads match for method 'GetCodec'\" errors."
+}

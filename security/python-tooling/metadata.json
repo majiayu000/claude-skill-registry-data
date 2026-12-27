@@ -1,0 +1,38 @@
+{
+  "name": "python-tooling",
+  "repo": "HoangNguyen0403/agent-skills-standard",
+  "path": "skills/python/python-tooling/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/HoangNguyen0403/agent-skills-standard",
+  "dir_name": "python-tooling",
+  "downloaded_at": "2026-12-27T10:28:34.804230Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: security, auth, audit",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "security",
+      "auth",
+      "audit"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "HoangNguyen0403",
+  "source_url": "https://github.com/HoangNguyen0403/agent-skills-standard/blob/main/skills/python/python-tooling/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/HoangNguyen0403/agent-skills-standard/blob/main/skills/python/python-tooling/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Configure Python tooling, dependency surfaces, static analysis, and verification gates. Use when editing `pyproject.toml`, `requirements.txt`, `pytest.ini`, `ruff`, `pyright`, CI, or Python release checks."
+}

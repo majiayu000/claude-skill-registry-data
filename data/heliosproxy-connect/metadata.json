@@ -1,0 +1,38 @@
+{
+  "name": "heliosproxy-connect",
+  "repo": "HeliosDatabase/HeliosDB-Proxy",
+  "path": ".claude/skills/heliosproxy-connect/SKILL.md",
+  "github_branch": "main",
+  "category": "data",
+  "source": "github.com/HeliosDatabase/HeliosDB-Proxy",
+  "dir_name": "heliosproxy-connect",
+  "downloaded_at": "2026-12-27T10:26:56.288214Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "data",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for data: data, sql, database",
+    "score": 3,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "data",
+      "sql",
+      "database"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "HeliosDatabase",
+  "source_url": "https://github.com/HeliosDatabase/HeliosDB-Proxy/blob/main/.claude/skills/heliosproxy-connect/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/HeliosDatabase/HeliosDB-Proxy/blob/main/.claude/skills/heliosproxy-connect/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Connect PostgreSQL clients or AI agents to HeliosProxy. Use `/*helios:route=primary|standby|vector*/` hints, causal LSN read-your-writes, `EXPLAIN (HELIOS)`, `POST /api/route/explain`, and MCP `explain_route` / branch tools. Use when the user says \"connect to the proxy\", \"psql -h proxy\", \"explain route\", \"EXPLAIN (HELIOS)\", or \"force read to primary/vector\"."
+}

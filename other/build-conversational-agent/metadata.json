@@ -1,0 +1,37 @@
+{
+  "name": "build-conversational-agent",
+  "repo": "Hydrogenesi/TUA",
+  "path": ".claude/skills/build-conversational-agent/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/Hydrogenesi/TUA",
+  "dir_name": "build-conversational-agent",
+  "downloaded_at": "2026-12-27T10:30:13.820848Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: agent=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "agent",
+      "agent-role"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Hydrogenesi",
+  "source_url": "https://github.com/Hydrogenesi/TUA/blob/main/.claude/skills/build-conversational-agent/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Hydrogenesi/TUA/blob/main/.claude/skills/build-conversational-agent/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Building experimental conversational standalone Agents on crewai 1.15.x: Agent(conversational=True), agent.handle_turn() per user message, agent.chat() REPL and chat(tui=True), stream_turn() via agent.as_flow(), one Agent per session, typed state (state=, agent_hidden_state, agent_readonly_state, external_editable_state, update_state/patch_state, current_state()), persisting and restoring a session with install_persistence, tool approval with tools_requiring_approval, HumanFeedbackPending and from_pending().resume(), tool results kept across turns and keep_across_turns, and `crewai create agent` projects (agent.json/agent.yaml/agent.py, load_agent_project). Use when building a chat assistant from a single Agent without writing a Flow, or when you see 'Agent conversations require conversational=True', 'An Agent conversation belongs to one session', 'An Agent conversation turn is already running', 'This conversation is waiting for a tool call's approval', 'No pending feedback context. Use from_pending()', 'needs a state model: set state=', 'state cannot declare the conversation's own fields', or 'current_state() is only available to tools during a turn'."
+}

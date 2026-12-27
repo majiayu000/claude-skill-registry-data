@@ -1,0 +1,37 @@
+{
+  "name": "accuracy",
+  "repo": "JDULATE/nfr-agent-skills",
+  "path": "skills/003-accuracy/SKILL.md",
+  "github_branch": "master",
+  "category": "development",
+  "source": "github.com/JDULATE/nfr-agent-skills",
+  "dir_name": "003-accuracy",
+  "downloaded_at": "2026-12-27T10:35:18.104974Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build",
+    "score": 2,
+    "runner_up": "ai-ml",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "JDULATE",
+  "source_url": "https://github.com/JDULATE/nfr-agent-skills/blob/master/skills/003-accuracy/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/JDULATE/nfr-agent-skills/blob/master/skills/003-accuracy/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Reduces error against a reference when tickets say \"our sensor readings are off\", \"the weight is wrong against the scale\", \"extracted dates disagree with the source\", or \"rounding hides the error\". Not for following a specified algorithm (see correctness) or confidence labels (see certainty)."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "wall-identifier",
+  "repo": "Byrgenwerth-Labs/Game-Decompilation-Skill-For-Claude",
+  "path": ".claude/skills/wall-identifier/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/Byrgenwerth-Labs/Game-Decompilation-Skill-For-Claude",
+  "dir_name": "wall-identifier",
+  "downloaded_at": "2026-12-27T09:49:20.195647Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, compile",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "compile"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Byrgenwerth-Labs",
+  "source_url": "https://github.com/Byrgenwerth-Labs/Game-Decompilation-Skill-For-Claude/blob/main/.claude/skills/wall-identifier/SKILL.md",
+  "license": "CC-BY-4.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Byrgenwerth-Labs/Game-Decompilation-Skill-For-Claude/blob/main/.claude/skills/wall-identifier/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Classify a matching-decompilation wall before spending effort on it. When a reconstruction plateaus below 100% and no spelling obviously closes it, name which compiler decision diverged (inline/call set, control flow, register/schedule, or masked/referent) and route to the lever for that class. Use when a function is stuck, when triaging plateaus, or when asked \"why won't this match\". Complements matcher (reconstructs) and permute (breaks proven codegen residue); this one diagnoses."
+}

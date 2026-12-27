@@ -1,0 +1,38 @@
+{
+  "name": "publish-to-amp-org",
+  "repo": "Hydrogenesi/TUA",
+  "path": ".claude/skills/publish-to-amp-org/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/Hydrogenesi/TUA",
+  "dir_name": "publish-to-amp-org",
+  "downloaded_at": "2026-12-27T10:30:12.902434Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: docs, word, markdown",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "docs",
+      "word",
+      "markdown"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Hydrogenesi",
+  "source_url": "https://github.com/Hydrogenesi/TUA/blob/main/.claude/skills/publish-to-amp-org/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Hydrogenesi/TUA/blob/main/.claude/skills/publish-to-amp-org/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Sharing reusable CrewAI pieces through a CrewAI AMP organization and exposing agents to other systems: `crewai skill publish` (SKILL.md frontmatter needs name and metadata.version, git must be synced or --force, always org-scoped), `crewai skill search|install|list` and attaching skills with `skills:` refs or load_skills, `crewai tool publish --private|--public` (tools found only through __all__ in src/**/__init__.py, `uv build --sdist` must succeed), installing private tools, loading Agent Repository agents with Agent(from_repository=...), and exposing a crew or agent over A2A with A2AServerConfig (agent card, explicit AgentSkill entries, auth schemes). Use when publishing a tool, skill or agent for teammates, when `crewai skill publish` says 'must include a version field', when `crewai tool publish` finds no tools or the build fails, when a private tool install gets 401, or when setting up A2A agent cards."
+}

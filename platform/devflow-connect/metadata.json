@@ -1,0 +1,40 @@
+{
+  "name": "devflow-connect",
+  "repo": "I-Synergy/NugetPackageManager",
+  "path": ".ai/skills/devflow-connect/SKILL.md",
+  "github_branch": "main",
+  "category": "platform",
+  "source": "github.com/I-Synergy/NugetPackageManager",
+  "dir_name": "devflow-connect",
+  "downloaded_at": "2026-12-27T10:30:35.900670Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "platform",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for platform: platform, device, adb, android, ios",
+    "score": 5,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "platform",
+      "device",
+      "adb",
+      "android",
+      "ios"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "I-Synergy",
+  "source_url": "https://github.com/I-Synergy/NugetPackageManager/blob/main/.ai/skills/devflow-connect/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/I-Synergy/NugetPackageManager/blob/main/.ai/skills/devflow-connect/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Diagnose DevFlow agent connectivity. USE FOR: `maui devflow` connection failures, agent not found, ports, adb forwarding, broker. DO NOT USE FOR: build failures, setup, visual tree, or Blazor CDP."
+}

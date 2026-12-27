@@ -1,0 +1,39 @@
+{
+  "name": "bash-everything",
+  "repo": "Gucixdev/claude-skills",
+  "path": "skills/bash-everything/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/Gucixdev/claude-skills",
+  "dir_name": "bash-everything",
+  "downloaded_at": "2026-12-27T10:23:17.396014Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for bash: bash, shell, script, cli",
+    "score": 4,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "shell",
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Gucixdev",
+  "source_url": "https://github.com/Gucixdev/claude-skills/blob/main/skills/bash-everything/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Gucixdev/claude-skills/blob/main/skills/bash-everything/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Rewrite or wrap an app as one bash file on coreutils - how a GUI becomes a single-file CLI and TUI, structure of his Gucixdev/bash tools (header as help, wrap the real program, degrade instead of dying, lazytui menus), data as TSV, safety (mktemp, trap, flock), tests with bats and fake binaries. Use for any bash tool, rewrite, wrapper or shell automation."
+}

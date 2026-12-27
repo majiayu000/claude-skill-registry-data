@@ -1,0 +1,37 @@
+{
+  "name": "immunity",
+  "repo": "JDULATE/nfr-agent-skills",
+  "path": "skills/054-immunity/SKILL.md",
+  "github_branch": "master",
+  "category": "development",
+  "source": "github.com/JDULATE/nfr-agent-skills",
+  "dir_name": "054-immunity",
+  "downloaded_at": "2026-12-27T10:35:18.438875Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build",
+    "score": 2,
+    "runner_up": "design",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "JDULATE",
+  "source_url": "https://github.com/JDULATE/nfr-agent-skills/blob/master/skills/054-immunity/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/JDULATE/nfr-agent-skills/blob/master/skills/054-immunity/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Checks whether a mechanism excludes a named failure path under assumptions when users ask \"can text still reach the command runner\", \"remove this failure path completely\", or \"does the old loader bypass the fix\". Not for bounded response (see robustness), exposure mapping (see susceptibility), or threat review (see security-control-and-security)."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "executing-agent-work",
+  "repo": "3rd-Eden/visionairy",
+  "path": "skills/executing-agent-work/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/3rd-Eden/visionairy",
+  "dir_name": "executing-agent-work",
+  "downloaded_at": "2026-12-27T09:24:23.528329Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, planning=2",
+    "score": 2,
+    "runner_up": "planning",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "3rd-Eden",
+  "source_url": "https://github.com/3rd-Eden/visionairy/blob/main/skills/executing-agent-work/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/3rd-Eden/visionairy/blob/main/skills/executing-agent-work/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Start or resume an approved plan. Read this skill before inspecting plan files. Never open raw session logs. Use the Instruction Retro prompt extractor only. Delegate implementation to fresh subagents on the cheapest eligible models. Integrate the build, recover failed work, track spend and invoke verifying-agent-work. Use for a saved plan, its GOAL.md or a request to carry out a schedule. Skip planning, a single worker packet, unrelated edits and verification alone."
+}

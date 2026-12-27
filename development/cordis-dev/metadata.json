@@ -1,0 +1,37 @@
+{
+  "name": "cordis-dev",
+  "repo": "HaroldZ32/My-Power-Dsh",
+  "path": "skills/cordis-dev/SKILL.md",
+  "github_branch": "master",
+  "category": "development",
+  "source": "github.com/HaroldZ32/My-Power-Dsh",
+  "dir_name": "cordis-dev",
+  "downloaded_at": "2026-12-27T10:25:53.500891Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: dev, debug",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "dev",
+      "debug"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "HaroldZ32",
+  "source_url": "https://github.com/HaroldZ32/My-Power-Dsh/blob/master/skills/cordis-dev/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/HaroldZ32/My-Power-Dsh/blob/master/skills/cordis-dev/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "LOAD THIS AUTOMATICALLY \u2014 without the user naming it \u2014 whenever the workspace is a Cordis / DeepSeek Harness plugin project. Detect at session start: `cordis.patch.yml` or `presets/*.patch.yml` at the root, a `package.json` carrying `dsh.bundle` / `dsh.client`, `dsh-plugin.json`, `packages/*/src/index.ts` exporting `apply` + `inject`, or an `extensions/*` manifest; if any matches, load this skill BEFORE the first edit, gate run or diagnosis in that workspace. Then use it when developing, changing, mounting or debugging anything Cordis/plugin-shaped: a new plugin package, a cordis.patch.yml row, an agent preset, an MCP bundle, a Web UI panel or decoration, a skill or extension, a tool registration, a harness seam change, or a plugin that must invoke the persisted GOAL. Carries the Loader patch dialect, host-vs-preset placement, the bundle's BINDING rules (adapter seam, mounting contract, gates, dist discipline), and the verification standard for a plugin change. Triggers: cordis, cordis plugin, dsh plugin, plugin package, bundle patch, cordis.patch.yml, patch row, agent preset, preset row, MCP bundle, mcp-client, client plugin, UI slot, decoration, sidebar panel, tool registration, registerTool, adapter seam, mpd-dsh-adapter, tui adapter, extension, mpd-ext, skill authoring, mpd_goal, goal round."
+}

@@ -1,0 +1,38 @@
+{
+  "name": "reviewing-migrations",
+  "repo": "Itzalive/resistance-ai",
+  "path": "evals/fixtures/plugin-repo/skills/reviewing-migrations/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/Itzalive/resistance-ai",
+  "dir_name": "reviewing-migrations",
+  "downloaded_at": "2026-12-27T10:34:58.561754Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: data=2, planning=2",
+    "score": 2,
+    "runner_up": "planning",
+    "runner_up_score": 2,
+    "signals": [
+      "data",
+      "database"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Itzalive",
+  "source_url": "https://github.com/Itzalive/resistance-ai/blob/main/evals/fixtures/plugin-repo/skills/reviewing-migrations/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Itzalive/resistance-ai/blob/main/evals/fixtures/plugin-repo/skills/reviewing-migrations/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Checks a database migration for locking, data loss and a rollback path before it ships. Loaded by the planning stage when a plan adds or changes a migration.",
+  "content_fingerprint": "ad0aeca88de41ce9c419b86c24e801926c3f8808ce8803aedb8c1c1ec00c9703"
+}

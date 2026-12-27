@@ -1,0 +1,37 @@
+{
+  "name": "heliosproxy-demo-down",
+  "repo": "HeliosDatabase/HeliosDB-Proxy",
+  "path": ".claude/skills/heliosproxy-demo-down/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/HeliosDatabase/HeliosDB-Proxy",
+  "dir_name": "heliosproxy-demo-down",
+  "downloaded_at": "2026-12-27T10:26:57.435546Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: api=2, devops=2",
+    "score": 2,
+    "runner_up": "devops",
+    "runner_up_score": 2,
+    "signals": [
+      "api",
+      "endpoint"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "HeliosDatabase",
+  "source_url": "https://github.com/HeliosDatabase/HeliosDB-Proxy/blob/main/.claude/skills/heliosproxy-demo-down/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/HeliosDatabase/HeliosDB-Proxy/blob/main/.claude/skills/heliosproxy-demo-down/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Tear down any Docker Compose demo cleanly. Volume cleanup, port liberation, and private log collection before stop. Use when the user says \"tear down\", \"demo.sh down\", \"stuck on port\", \"clean up after demo\", or \"where are the logs\"."
+}

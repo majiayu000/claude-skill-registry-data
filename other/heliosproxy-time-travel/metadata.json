@@ -1,0 +1,37 @@
+{
+  "name": "heliosproxy-time-travel",
+  "repo": "HeliosDatabase/HeliosDB-Proxy",
+  "path": ".claude/skills/heliosproxy-time-travel/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/HeliosDatabase/HeliosDB-Proxy",
+  "dir_name": "heliosproxy-time-travel",
+  "downloaded_at": "2026-12-27T10:26:58.494418Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: api=2, data=2",
+    "score": 2,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "api",
+      "endpoint"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "HeliosDatabase",
+  "source_url": "https://github.com/HeliosDatabase/HeliosDB-Proxy/blob/main/.claude/skills/heliosproxy-time-travel/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/HeliosDatabase/HeliosDB-Proxy/blob/main/.claude/skills/heliosproxy-time-travel/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Replay a window of the transaction journal onto a target backend via `POST /api/replay`. Validate failover, hydrate staging from prod, debug \"what happened yesterday at 14:32\". Use when the user says \"replay\", \"time-travel\", \"/api/replay\", \"hydrate staging\", \"rerun the last hour against staging\"."
+}

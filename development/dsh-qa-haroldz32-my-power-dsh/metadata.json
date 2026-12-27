@@ -1,0 +1,38 @@
+{
+  "name": "dsh-qa",
+  "repo": "HaroldZ32/My-Power-Dsh",
+  "path": "evidence/pack-closure/impl/20260917T011849Z/raw/final/negative-control-refs/packed/skills/dsh-qa/SKILL.md",
+  "github_branch": "master",
+  "category": "development",
+  "source": "github.com/HaroldZ32/My-Power-Dsh",
+  "dir_name": "dsh-qa-haroldz32-my-power-dsh",
+  "downloaded_at": "2026-12-27T10:26:02.058315Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: dev, code, software",
+    "score": 3,
+    "runner_up": "ai-ml",
+    "runner_up_score": 2,
+    "signals": [
+      "dev",
+      "code",
+      "software"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "HaroldZ32",
+  "source_url": "https://github.com/HaroldZ32/My-Power-Dsh/blob/master/evidence/pack-closure/impl/20260917T011849Z/raw/final/negative-control-refs/packed/skills/dsh-qa/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/HaroldZ32/My-Power-Dsh/blob/master/evidence/pack-closure/impl/20260917T011849Z/raw/final/negative-control-refs/packed/skills/dsh-qa/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "QA the my-power-dsh bundle against the REAL dsh binary in strict isolation. Every case must prove a plugin row is mounted (via dsh --dump-config) or a real tool call succeeds, write evidence to evidence/<domain>/<slug>/, and ship helper scripts that pass --self-test. Use whenever a bundle/plugin change, a DeepSeek route smoke, an MCP wire-up, an installer change, or a preset registration needs verification."
+}

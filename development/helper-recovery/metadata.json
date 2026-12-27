@@ -1,0 +1,37 @@
+{
+  "name": "helper-recovery",
+  "repo": "Byrgenwerth-Labs/Game-Decompilation-Skill-For-Claude",
+  "path": ".claude/skills/helper-recovery/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/Byrgenwerth-Labs/Game-Decompilation-Skill-For-Claude",
+  "dir_name": "helper-recovery",
+  "downloaded_at": "2026-12-27T09:49:20.063176Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, compile",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "compile"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Byrgenwerth-Labs",
+  "source_url": "https://github.com/Byrgenwerth-Labs/Game-Decompilation-Skill-For-Claude/blob/main/.claude/skills/helper-recovery/SKILL.md",
+  "license": "CC-BY-4.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Byrgenwerth-Labs/Game-Decompilation-Skill-For-Claude/blob/main/.claude/skills/helper-recovery/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Recover the inline helpers, accessors and macros hidden inside decompiled functions. Read one function at a time, mark where its statements drop below the abstraction level of the code around them (raw member arrays, container internals, repeated expressions, scoped blocks), restore the helper the original developers called, and apply it at every site. Use for helper-recovery passes over sampled functions, for hard walls that may be an open-coded helper, and whenever a function mixes domain operations with another class's internals."
+}

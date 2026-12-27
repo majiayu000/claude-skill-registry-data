@@ -1,0 +1,37 @@
+{
+  "name": "reliability",
+  "repo": "JDULATE/nfr-agent-skills",
+  "path": "skills/081-reliability/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/JDULATE/nfr-agent-skills",
+  "dir_name": "081-reliability",
+  "downloaded_at": "2026-12-27T10:35:27.031903Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, forensics=2",
+    "score": 2,
+    "runner_up": "forensics",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "JDULATE",
+  "source_url": "https://github.com/JDULATE/nfr-agent-skills/blob/master/skills/081-reliability/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/JDULATE/nfr-agent-skills/blob/master/skills/081-reliability/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Measures failures over a defined operating profile when tickets say \"the worker keeps crashing overnight\", \"retries hide the original failures\", or \"run this workload without restarting\". Not for usable time (see availability), operating through held faults (see fault-failure-tolerance), or restoration (see recoverability)."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "variability",
+  "repo": "JDULATE/nfr-agent-skills",
+  "path": "skills/109-variability/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/JDULATE/nfr-agent-skills",
+  "dir_name": "109-variability",
+  "downloaded_at": "2026-12-27T10:35:29.026920Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: product=2, security=2",
+    "score": 2,
+    "runner_up": "security",
+    "runner_up_score": 2,
+    "signals": [
+      "product",
+      "feature"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "JDULATE",
+  "source_url": "https://github.com/JDULATE/nfr-agent-skills/blob/master/skills/109-variability/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/JDULATE/nfr-agent-skills/blob/master/skills/109-variability/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Constrains product-family feature combinations when asked \"reject invalid builds\", \"make export require audit\", or \"list allowed feature sets\". For editions, Ask the user: family combination rules, one instance's settings, or a live switch? Not for settings of one instance (see configurability) or applying a transition (see reconfigurability)."
+}

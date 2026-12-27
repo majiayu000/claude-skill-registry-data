@@ -1,0 +1,37 @@
+{
+  "name": "build-or-reuse",
+  "repo": "3rd-Eden/visionairy",
+  "path": "skills/build-or-reuse/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/3rd-Eden/visionairy",
+  "dir_name": "build-or-reuse",
+  "downloaded_at": "2026-12-27T09:24:23.196071Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, devops=2",
+    "score": 2,
+    "runner_up": "devops",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "3rd-Eden",
+  "source_url": "https://github.com/3rd-Eden/visionairy/blob/main/skills/build-or-reuse/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/3rd-Eden/visionairy/blob/main/skills/build-or-reuse/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Decide what code a project should own. Review build versus reuse decisions, including whether to implement a missing transport or adapter. Use for ownership reviews, cleanup, removing bespoke infrastructure, replacing wrappers, or choosing existing APIs and packages before building a feature or skill. Before giving a design update for a skill that uses packages, model catalogs or subscriptions, use this skill alongside skill-creator. Recheck rejected dependencies for reusable APIs. Keep reviews read-only. Answer simple dependency lookups directly."
+}

@@ -1,0 +1,38 @@
+{
+  "name": "intg-workflow",
+  "repo": "Hyprial/mobe",
+  "path": ".agents/skills/intg-workflow/SKILL.md",
+  "github_branch": "main",
+  "category": "testing",
+  "source": "github.com/Hyprial/mobe",
+  "dir_name": "intg-workflow",
+  "downloaded_at": "2026-12-27T10:30:21.828717Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "testing",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for testing: test, pytest, integration",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "test",
+      "pytest",
+      "integration"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Hyprial",
+  "source_url": "https://github.com/Hyprial/mobe/blob/main/.agents/skills/intg-workflow/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Hyprial/mobe/blob/main/.agents/skills/intg-workflow/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Integration-branch development flow (intg/** \u2192 dev). Use when a plan is agreed and implementation must be split across several PRs or several agents/workers. Covers opening the WIP integration PR, landing implementation PRs into intg/**, removing WIP as the owner, and handing to \u8d28\u68c0\u90e8 for the merge. Not for single-file fixes that can go straight to dev with one PR."
+}

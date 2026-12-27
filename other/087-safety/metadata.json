@@ -1,0 +1,37 @@
+{
+  "name": "safety",
+  "repo": "JDULATE/nfr-agent-skills",
+  "path": "skills/087-safety/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/JDULATE/nfr-agent-skills",
+  "dir_name": "087-safety",
+  "downloaded_at": "2026-12-27T10:35:17.162753Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: design=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "design",
+      "ui"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "JDULATE",
+  "source_url": "https://github.com/JDULATE/nfr-agent-skills/blob/master/skills/087-safety/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/JDULATE/nfr-agent-skills/blob/master/skills/087-safety/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Prevents named harm when tickets say \"do not delete records that are on hold\", \"can stopping this action cause harm\", or \"the safety check is only in the UI\". Not for adversary controls (see security-control-and-security), usable service time (see availability), or generic bad-input handling (see robustness)."
+}

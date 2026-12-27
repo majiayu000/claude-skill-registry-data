@@ -1,0 +1,37 @@
+{
+  "name": "heliosproxy-shutdown",
+  "repo": "HeliosDatabase/HeliosDB-Proxy",
+  "path": ".claude/skills/heliosproxy-shutdown/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/HeliosDatabase/HeliosDB-Proxy",
+  "dir_name": "heliosproxy-shutdown",
+  "downloaded_at": "2026-12-27T10:26:56.640736Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, data=2",
+    "score": 2,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "HeliosDatabase",
+  "source_url": "https://github.com/HeliosDatabase/HeliosDB-Proxy/blob/main/.claude/skills/heliosproxy-shutdown/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/HeliosDatabase/HeliosDB-Proxy/blob/main/.claude/skills/heliosproxy-shutdown/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Stop the proxy gracefully. SIGTERM triggers a drain \u2014 finish what is in flight, end each session with FATAL 57P01, then exit. SIGUSR2 is the same drain for an upgrade while a new process already listens. Use when the user says \"stop the proxy\", \"shutdown\", \"drain\", \"restart for config change\", or asks why a `kill` left clients hanging."
+}

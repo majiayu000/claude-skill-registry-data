@@ -1,0 +1,39 @@
+{
+  "name": "question-writer",
+  "repo": "ActuarialNotes/Actuarial-Notes-Wiki",
+  "path": ".claude/skills/question-writer/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/ActuarialNotes/Actuarial-Notes-Wiki",
+  "dir_name": "question-writer",
+  "downloaded_at": "2026-12-27T09:29:26.858621Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: docs, pdf, word, markdown",
+    "score": 4,
+    "runner_up": "writing",
+    "runner_up_score": 3,
+    "signals": [
+      "docs",
+      "pdf",
+      "word",
+      "markdown"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "ActuarialNotes",
+  "source_url": "https://github.com/ActuarialNotes/Actuarial-Notes-Wiki/blob/main/.claude/skills/question-writer/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/ActuarialNotes/Actuarial-Notes-Wiki/blob/main/.claude/skills/question-writer/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Write original practice questions for any concept in Actuarial Notes \u2014 pedagogically sound, aligned to the exam's learning objectives, and deliberately spread across Bloom's taxonomy (Remember \u2192 Understand \u2192 Apply \u2192 Analyze \u2192 Evaluate \u2192 Create). Writes any question format the quiz app can serve \u2014 single-best-answer multiple choice, CAS-style I/II/III multiple true-false, true/false, multiple selection (select all that apply), fill in the blank, matching, ordering, numeric or one-word short answer, multi-step calculations and self-graded written answers \u2014 as `questions/<exam-id>/<prefix>-an-<nnn>.md` files. Use whenever the user asks to write, generate, draft or add practice questions, quiz questions, exam-style questions or a question set for a concept, a learning objective or an exam (\"write questions on the Kolmogorov-Smirnov test\", \"add MAS-I questions for the concepts with none\", \"make a Bloom's-ladder set for Tweedie\", \"fill the coverage gaps in Exam 5\"), including when they name a format (\"a matching question on GLM link functions\", \"short-answer questions on QQ plots\"). Not for importing questions from a past paper or sample PDF \u2014 that is soa-exam-converter / cas-exam-converter, which never write a question themselves \u2014 and not for the parked flashcard comprehension checks (flashcard-comprehension-check)."
+}

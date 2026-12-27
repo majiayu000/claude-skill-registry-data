@@ -1,0 +1,38 @@
+{
+  "name": "robustness",
+  "repo": "JDULATE/nfr-agent-skills",
+  "path": "skills/086-robustness/SKILL.md",
+  "github_branch": "master",
+  "category": "productivity",
+  "source": "github.com/JDULATE/nfr-agent-skills",
+  "dir_name": "086-robustness",
+  "downloaded_at": "2026-12-27T10:35:23.676708Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "productivity",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for productivity: workflow, task, memory",
+    "score": 3,
+    "runner_up": "context-management",
+    "runner_up_score": 2,
+    "signals": [
+      "workflow",
+      "task",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "JDULATE",
+  "source_url": "https://github.com/JDULATE/nfr-agent-skills/blob/master/skills/086-robustness/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/JDULATE/nfr-agent-skills/blob/master/skills/086-robustness/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Bounds bad-input effects when asked \"reject oversized requests safely\", \"release failed reservations\", or \"avoid partial rejected rows\". Ask the user if input stress vs modeled faults is unclear. Not for component faults (see fault-failure-tolerance), threat review (see security-control-and-security), or normal-profile failures (see reliability)."
+}

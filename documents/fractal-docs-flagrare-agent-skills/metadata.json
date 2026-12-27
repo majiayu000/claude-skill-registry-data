@@ -1,0 +1,39 @@
+{
+  "name": "fractal-docs",
+  "repo": "Flagrare/agent-skills",
+  "path": "plugins/flagrare/skills/fractal-docs/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/Flagrare/agent-skills",
+  "dir_name": "fractal-docs-flagrare-agent-skills",
+  "downloaded_at": "2026-12-27T10:15:34.697411Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: doc, docs, word",
+    "score": 3,
+    "runner_up": "writing",
+    "runner_up_score": 2,
+    "signals": [
+      "doc",
+      "docs",
+      "word"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Flagrare",
+  "source_url": "https://github.com/Flagrare/agent-skills/blob/main/plugins/flagrare/skills/fractal-docs/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Flagrare/agent-skills/blob/main/plugins/flagrare/skills/fractal-docs/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Write a long technical document in a closed loop that grows it in levels: one sentence, one paragraph, one page, the full document. Every level is a complete document, and each pass only adds detail. Before any drafting, a separate agent writes the questions a reader must be able to answer, with their answers, from the source. After each level a gate of four checks runs (names exist, a fresh reader answers the questions from the document alone, nothing in the level before was lost, every claim holds against the source), and the writer fixes only what the gate named. Nobody is asked anything until the finished document is presented, together with what never passed. Use when the user says 'fractal docs', 'fractal writing', 'write this doc in levels', 'grow the doc', 'closed-loop doc', 'write the doc and gate it', or asks for a design doc, architecture doc, guide or long README written without check-ins. Do not use for a document that fits on one page, or for editing an existing document.",
+  "content_fingerprint": "307ac548ae657bccba27579a2bed403e93daa9bc1c5f20290507fabb9a662975"
+}

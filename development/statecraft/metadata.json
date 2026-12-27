@@ -1,0 +1,37 @@
+{
+  "name": "statecraft",
+  "repo": "0xDarkMatter/claude-mods",
+  "path": "skills/statecraft/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/0xDarkMatter/claude-mods",
+  "dir_name": "statecraft",
+  "downloaded_at": "2026-12-27T09:19:23.772155Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, debug",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "debug"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "0xDarkMatter",
+  "source_url": "https://github.com/0xDarkMatter/claude-mods/blob/main/skills/statecraft/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/0xDarkMatter/claude-mods/blob/main/skills/statecraft/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Find the state machines hidden in flags, status fields, callbacks and retries, write a small model of each, and check every ordering with a bundled exhaustive checker that prints the shortest counterexample. Triggers on: statecraft, implicit state machine, hidden state machine, model check, check every interleaving, race in a flow, ordering bug, double submit, duplicate webhook, retry bug, TLA+, statechart from code, impossible state."
+}

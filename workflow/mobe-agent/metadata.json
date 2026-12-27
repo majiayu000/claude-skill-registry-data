@@ -1,0 +1,37 @@
+{
+  "name": "mobe-agent",
+  "repo": "Hyprial/mobe",
+  "path": "src/mobe/skills/mobe-agent/SKILL.md",
+  "github_branch": "master",
+  "category": "workflow",
+  "source": "github.com/Hyprial/mobe",
+  "dir_name": "mobe-agent",
+  "downloaded_at": "2026-12-27T10:30:21.225124Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "workflow",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for workflow: workflow, process",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "workflow",
+      "process"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Hyprial",
+  "source_url": "https://github.com/Hyprial/mobe/blob/master/src/mobe/skills/mobe-agent/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Hyprial/mobe/blob/master/src/mobe/skills/mobe-agent/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Handle inbox deliveries and send messages as an agent in a session already connected to mobe. Read the PAC reference for workflow requests or dispatch, and the OrgFS reference when sharing files."
+}

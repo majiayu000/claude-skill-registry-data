@@ -1,0 +1,37 @@
+{
+  "name": "extensibility",
+  "repo": "JDULATE/nfr-agent-skills",
+  "path": "skills/047-extensibility/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/JDULATE/nfr-agent-skills",
+  "dir_name": "047-extensibility",
+  "downloaded_at": "2026-12-27T10:35:39.429861Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: design=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "design",
+      "component"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "JDULATE",
+  "source_url": "https://github.com/JDULATE/nfr-agent-skills/blob/master/skills/047-extensibility/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/JDULATE/nfr-agent-skills/blob/master/skills/047-extensibility/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Adds extensions through an existing host contract (admission, activation, cleanup) when asked \"plugins without core edits\", \"customer report plugins\", or \"register another provider\". Ask the user whether core edits are allowed. Not for building or widening the hook (see extendability) or composing component contracts (see composability)."
+}

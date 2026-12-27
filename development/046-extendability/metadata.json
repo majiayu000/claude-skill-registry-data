@@ -1,0 +1,37 @@
+{
+  "name": "extendability",
+  "repo": "JDULATE/nfr-agent-skills",
+  "path": "skills/046-extendability/SKILL.md",
+  "github_branch": "master",
+  "category": "development",
+  "source": "github.com/JDULATE/nfr-agent-skills",
+  "dir_name": "046-extendability",
+  "downloaded_at": "2026-12-27T10:35:35.117604Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build",
+    "score": 2,
+    "runner_up": "design",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "JDULATE",
+  "source_url": "https://github.com/JDULATE/nfr-agent-skills/blob/master/skills/046-extendability/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/JDULATE/nfr-agent-skills/blob/master/skills/046-extendability/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Plans bounded core changes or builds missing extension hooks when users say \"we need a hook before adding plugins\", \"this format needs core changes\", or \"add an operation the core cannot handle\". Not for using an existing hook (see extensibility) or admitting resources (see expandability)."
+}

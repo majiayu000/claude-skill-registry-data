@@ -1,0 +1,37 @@
+{
+  "name": "heliosproxy-plugin-catalog",
+  "repo": "HeliosDatabase/HeliosDB-Proxy",
+  "path": ".claude/skills/heliosproxy-plugin-catalog/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/HeliosDatabase/HeliosDB-Proxy",
+  "dir_name": "heliosproxy-plugin-catalog",
+  "downloaded_at": "2026-12-27T10:26:58.800145Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-llm=2, ai-ml=2",
+    "score": 2,
+    "runner_up": "ai-ml",
+    "runner_up_score": 2,
+    "signals": [
+      "ai",
+      "llm"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "HeliosDatabase",
+  "source_url": "https://github.com/HeliosDatabase/HeliosDB-Proxy/blob/main/.claude/skills/heliosproxy-plugin-catalog/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/HeliosDatabase/HeliosDB-Proxy/blob/main/.claude/skills/heliosproxy-plugin-catalog/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Catalog of the eight first-party plugins (cost-governor, ai-classifier, token-budget, llm-guardrail, pgvector-router, column-mask, audit-chain, residency-router). What each fires on, what it gates, what KV keys it reads. Use when the user says \"which plugin does X\", \"I need to mask PII\", \"I need to gate AI traffic\", \"guardrails\", \"how does residency-router decide\"."
+}

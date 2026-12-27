@@ -1,0 +1,38 @@
+{
+  "name": "hpc-slurm",
+  "repo": "KalarisLabs/research-agent-skills",
+  "path": "skills/hpc-slurm/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/KalarisLabs/research-agent-skills",
+  "dir_name": "hpc-slurm",
+  "downloaded_at": "2026-12-27T10:47:02.649732Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, software, debug",
+    "score": 3,
+    "runner_up": "quality",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "software",
+      "debug"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "KalarisLabs",
+  "source_url": "https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/hpc-slurm/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/KalarisLabs/research-agent-skills/blob/main/skills/hpc-slurm/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Write, validate and debug Slurm batch jobs for research computing. make_sbatch.py generates an sbatch script and checks it against the partition limits the user supplies; parse_sacct.py turns sacct output into a failure and efficiency report (TIMEOUT, OUT_OF_MEMORY, memory and time actually used). Use when the user says \"sbatch\", \"slurm\", \"submit to the cluster\", \"array job\", \"my job was killed\", \"sacct\", \"squeue\", \"how much memory did it use\", or needs GPU or long-running jobs on a university HPC. Not for recording hardware and package versions (use environment-capture), cloud GPU rental (use modal), or running R locally (use r-tidyverse-analysis)."
+}

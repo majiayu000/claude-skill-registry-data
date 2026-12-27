@@ -1,0 +1,37 @@
+{
+  "name": "walnut-calendar",
+  "repo": "EvanZhang008/open-walnut",
+  "path": "src/integrations/calendar/skills/walnut-calendar/SKILL.md",
+  "github_branch": "main",
+  "category": "api",
+  "source": "github.com/EvanZhang008/open-walnut",
+  "dir_name": "walnut-calendar",
+  "downloaded_at": "2026-12-27T10:13:21.124765Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "api",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for api: api, endpoint",
+    "score": 2,
+    "runner_up": "bash",
+    "runner_up_score": 1,
+    "signals": [
+      "api",
+      "endpoint"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "EvanZhang008",
+  "source_url": "https://github.com/EvanZhang008/open-walnut/blob/main/src/integrations/calendar/skills/walnut-calendar/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/EvanZhang008/open-walnut/blob/main/src/integrations/calendar/skills/walnut-calendar/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Read and edit the user's real calendars (macOS Calendar: iCloud, Google, Exchange accounts) through Walnut's /api/calendar REST endpoints. Use when asked about the user's schedule, meetings, or availability, or to create, move, retime, or delete calendar events, or to hide one event in Walnut only. Covers listing events in a date range, enumerating calendars, and write-back that syncs to the cloud provider via macOS."
+}

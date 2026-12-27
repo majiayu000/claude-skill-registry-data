@@ -1,0 +1,40 @@
+{
+  "name": "cas-exam-converter",
+  "repo": "ActuarialNotes/Actuarial-Notes-Wiki",
+  "path": ".claude/skills/cas-exam-converter/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/ActuarialNotes/Actuarial-Notes-Wiki",
+  "dir_name": "cas-exam-converter",
+  "downloaded_at": "2026-12-27T09:29:27.028096Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for documents: doc, docs, pdf, word, markdown",
+    "score": 5,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "doc",
+      "docs",
+      "pdf",
+      "word",
+      "markdown"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "ActuarialNotes",
+  "source_url": "https://github.com/ActuarialNotes/Actuarial-Notes-Wiki/blob/main/.claude/skills/cas-exam-converter/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/ActuarialNotes/Actuarial-Notes-Wiki/blob/main/.claude/skills/cas-exam-converter/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Convert a CAS \"Sample Answers and Examiner's Report\" PDF (Exam 5/6/7/8/9, etc.) into per-question markdown files for the questions/<exam-id>/ bank used by the quiz app. Use when the user provides a CAS exam PDF (question booklet + examiner's report, combined or separate) and asks to add, convert, or import exam questions into the wiki."
+}
