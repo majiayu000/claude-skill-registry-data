@@ -1,0 +1,37 @@
+{
+  "name": "rem-same-person",
+  "repo": "openonion/connectonion",
+  "path": "connectonion/useful_skills/rem-same-person/SKILL.md",
+  "github_branch": "main",
+  "category": "communication",
+  "source": "github.com/openonion/connectonion",
+  "dir_name": "rem-same-person",
+  "downloaded_at": "2026-12-27T05:09:38.237432Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "communication",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for communication: email, chat",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "email",
+      "chat"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "openonion",
+  "source_url": "https://github.com/openonion/connectonion/blob/main/connectonion/useful_skills/rem-same-person/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/openonion/connectonion/blob/main/connectonion/useful_skills/rem-same-person/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Decide whether two people pages in the notebook are one person. Code found the pair as similar (a shared address, or the same name); you reason over both pages and answer yes or no. Yes merges them; no keeps them apart, with your reason recorded."
+}

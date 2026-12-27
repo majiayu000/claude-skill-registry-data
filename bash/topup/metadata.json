@@ -1,0 +1,37 @@
+{
+  "name": "topup",
+  "repo": "openonion/connectonion",
+  "path": "connectonion/cli/co_ai/skills/builtin/topup/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/openonion/connectonion",
+  "dir_name": "topup",
+  "downloaded_at": "2026-12-27T05:09:39.677980Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, cli",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "bash",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "openonion",
+  "source_url": "https://github.com/openonion/connectonion/blob/main/connectonion/cli/co_ai/skills/builtin/topup/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/openonion/connectonion/blob/main/connectonion/cli/co_ai/skills/builtin/topup/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Check the OpenOnion balance and open the recharge page with the user's own key pre-filled. Reports the balance in plain money, says how long it lasts at $0.10/hour of browser time, and hands over a purchase link that needs no login \u2014 the key is already in it. If connectonion is not installed yet, install it first (install-connectonion). Use when the user says \"top up\", \"add credit\", \"recharge\", \"check my balance\", \"how much do I have left\", \"\u5145\u503c\", or a paid action failed because the balance is empty."
+}

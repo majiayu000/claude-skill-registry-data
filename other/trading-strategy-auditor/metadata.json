@@ -1,0 +1,37 @@
+{
+  "name": "trading-strategy-auditor",
+  "repo": "tradermonty/claude-trading-skills",
+  "path": "skills/trading-strategy-auditor/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/tradermonty/claude-trading-skills",
+  "dir_name": "trading-strategy-auditor",
+  "downloaded_at": "2026-12-27T05:12:37.268493Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: data=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "data",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tradermonty",
+  "source_url": "https://github.com/tradermonty/claude-trading-skills/blob/main/skills/trading-strategy-auditor/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tradermonty/claude-trading-skills/blob/main/skills/trading-strategy-auditor/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Independently audit a completed backtest before forward testing. Records the claim, binds each evidence file to the run by SHA-256 and scope, recomputes metrics from dated NAV or return series, runs the A1 to A10 checks, and ends with one research disposition (INVALID_BACKTEST, INSUFFICIENT_EVIDENCE, ARCHIVE, HOLD or SHADOW_REVIEW_CANDIDATE) plus the smallest test that could change it. Use after a backtest or screener run when someone asks what the test actually established, whether a reported drawdown or CAGR reproduces, or whether a gain is explained by a simpler control. Works offline, accepts evidence from any tool, and never authorizes live trading. Do not use to run or build a backtest, to optimize parameters, or to size or place trades."
+}

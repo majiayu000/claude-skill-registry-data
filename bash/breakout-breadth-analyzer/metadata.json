@@ -1,0 +1,37 @@
+{
+  "name": "breakout-breadth-analyzer",
+  "repo": "tradermonty/claude-trading-skills",
+  "path": "skills/breakout-breadth-analyzer/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/tradermonty/claude-trading-skills",
+  "dir_name": "breakout-breadth-analyzer",
+  "downloaded_at": "2026-12-27T05:12:37.427527Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, script",
+    "score": 2,
+    "runner_up": "analysis",
+    "runner_up_score": 1,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tradermonty",
+  "source_url": "https://github.com/tradermonty/claude-trading-skills/blob/main/skills/breakout-breadth-analyzer/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tradermonty/claude-trading-skills/blob/main/skills/breakout-breadth-analyzer/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Measure how often recent US-stock 63-session high-update breakouts kept a gain five sessions later (the breakout success rate, series s5_20), pooled over a 20-session window and compared with the previous 20 sessions. Use when the user asks \"how often have breakouts followed through lately\", \"is the market friendly to buying new highs\", \"\u30d6\u30ec\u30a4\u30af\u30a2\u30a6\u30c8\u6210\u529f\u7387\", \"\u9ad8\u5024\u66f4\u65b0\u306e\u6210\u529f\u7387\", \"\u4eca\u671d\u306f\u4f55\u4ef6\u4e2d\u4f55\u4ef6\u304c\u6210\u529f\", \"2022\u5e746\u670815\u65e5\u306e\u5bc4\u308a\u524d\u306b\u5206\u304b\u3063\u3066\u3044\u305f\u6210\u529f\u7387\", or wants a market-wide breakout regime reading before sizing new VCP, RS, CAN SLIM or similar entries. Support a research-events CSV, local daily bars plus point-in-time universe snapshots, and a daily FMP update. Do not use for MA-based participation (market-breadth-analyzer), single-stock breakout detection (vcp-screener, breakout-trade-planner) or buy/sell advice."
+}

@@ -1,0 +1,38 @@
+{
+  "name": "strategy-research-journal",
+  "repo": "tradermonty/claude-trading-skills",
+  "path": "skills/strategy-research-journal/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/tradermonty/claude-trading-skills",
+  "dir_name": "strategy-research-journal",
+  "downloaded_at": "2026-12-27T05:12:37.572629Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, script, cli",
+    "score": 3,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tradermonty",
+  "source_url": "https://github.com/tradermonty/claude-trading-skills/blob/main/skills/strategy-research-journal/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tradermonty/claude-trading-skills/blob/main/skills/strategy-research-journal/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Keep an offline, append-only research journal for a strategy family. Records hypotheses and their revisions, every trial and run, holdout views, selections, rejections with reasons and reopen criteria, and pivots, so the history survives restarts and a change of assistant. Reconstructs an as-of timeline, diffs two revisions, counts attempted runs, scored trials, discarded variants, replays and failed attempts separately, and flags validation periods that were already seen. Use after several backtest rounds when someone asks what was tried, what changed after seeing results, why variants were rejected, or whether the holdout is still untouched. Research record only; works offline with local files and never authorizes trading. Do not use to run backtests, to keep trade or position journals (use trader-memory-core), or to judge significance (use trading-strategy-auditor)."
+}

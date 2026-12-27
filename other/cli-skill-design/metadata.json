@@ -1,0 +1,37 @@
+{
+  "name": "cli-skill-design",
+  "repo": "openonion/connectonion",
+  "path": "connectonion/useful_skills/cli-skill-design/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/openonion/connectonion",
+  "dir_name": "cli-skill-design",
+  "downloaded_at": "2026-12-27T05:09:39.161060Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "openonion",
+  "source_url": "https://github.com/openonion/connectonion/blob/main/connectonion/useful_skills/cli-skill-design/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/openonion/connectonion/blob/main/connectonion/useful_skills/cli-skill-design/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Design a `co <thing>` CLI surface and its SKILL.md together so an agent can drive it without guessing \u2014 help teaches the workflow and serves as the skill source of truth, every command names the next step, and failures explain recovery; every page passes the CI help contract (example, what it changes, a way back). Use when adding a new CLI command group, writing or rewriting a SKILL.md for one, or auditing an existing one."
+}

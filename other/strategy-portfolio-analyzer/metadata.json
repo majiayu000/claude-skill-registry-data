@@ -1,0 +1,37 @@
+{
+  "name": "strategy-portfolio-analyzer",
+  "repo": "tradermonty/claude-trading-skills",
+  "path": "skills/strategy-portfolio-analyzer/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/tradermonty/claude-trading-skills",
+  "dir_name": "strategy-portfolio-analyzer",
+  "downloaded_at": "2026-12-27T05:12:37.989282Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: analysis=2, quality=2",
+    "score": 2,
+    "runner_up": "quality",
+    "runner_up_score": 2,
+    "signals": [
+      "analysis",
+      "analyze"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tradermonty",
+  "source_url": "https://github.com/tradermonty/claude-trading-skills/blob/main/skills/strategy-portfolio-analyzer/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tradermonty/claude-trading-skills/blob/main/skills/strategy-portfolio-analyzer/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Compare explicit, fully funded, long-only allocations of one starting capital across several strategies from dated net series. Builds the base portfolio, a candidate funded from named sources, the same capital moved to cash or to a passive control, leave-one-out and a fixed grid, keeps every result including the losers, and reports redundancy from returns and, separately, from holdings, risk contributions, signed metric differences, a crisis-benefit versus normal-period-drag split and risk limit breaches. Use when someone asks what changes if a candidate strategy is funded from an existing portfolio, which risks are already owned, or whether holding more cash would do the same. Research-only beta; offline and standard library only; never optimizes weights, never issues trade instructions and never claims an audit passed. Do not use for brokerage holdings review (portfolio-manager), factor attribution (residual-edge-analyzer), position sizing (volatility-target-sizer) or significance and disposition (trading-strategy-auditor)."
+}

@@ -1,0 +1,38 @@
+{
+  "name": "codeneter-delegate",
+  "repo": "amElnagdy/delegate-skills",
+  "path": "skills/codeneter-delegate/SKILL.md",
+  "github_branch": "master",
+  "category": "bash",
+  "source": "github.com/amElnagdy/delegate-skills",
+  "dir_name": "codeneter-delegate",
+  "downloaded_at": "2026-12-27T04:56:21.213191Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, shell, cli",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "shell",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "amElnagdy",
+  "source_url": "https://github.com/amElnagdy/delegate-skills/blob/master/skills/codeneter-delegate/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/amElnagdy/delegate-skills/blob/master/skills/codeneter-delegate/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Delegate a coding task to the CodeNeter CLI (`codeneter`) as a background implementer, then review its diff and land it yourself. Use this whenever the user wants to hand implementation work to CodeNeter \u2014 phrasings like \"have CodeNeter implement X\", \"delegate this to CodeNeter\", \"run it through the codeneter CLI\", or \"use CodeNeter to implement/fix/refactor\" \u2014 or to run a queue of coding tasks through CodeNeter while staying the reviewer. DO NOT USE for tasks small enough to do inline, or when the user wants the code written directly without delegating."
+}
