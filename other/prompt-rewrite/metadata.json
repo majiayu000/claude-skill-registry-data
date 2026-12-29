@@ -1,0 +1,39 @@
+{
+  "name": "prompt-rewrite",
+  "repo": "LeahyCC/claude-skills",
+  "path": "skills/prompt-rewrite/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/LeahyCC/claude-skills",
+  "dir_name": "prompt-rewrite",
+  "downloaded_at": "2026-12-29T06:41:06.376957Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: design=4, development=4",
+    "score": 4,
+    "runner_up": "development",
+    "runner_up_score": 4,
+    "signals": [
+      "design",
+      "ui",
+      "ux",
+      "frontend"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "LeahyCC",
+  "source_url": "https://github.com/LeahyCC/claude-skills/blob/main/skills/prompt-rewrite/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/LeahyCC/claude-skills/blob/main/skills/prompt-rewrite/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Rewrites a thin coding prompt into a deep one before it runs: same scope, plus the raw material to start from, the tools an expert would use, an existing file to copy, and a proof a third party can check. Covers refactoring, performance, UI, UX, API, frontend, debugging, testing, security, accessibility, docs, and planning, for a session, a `claude -p` run, a subagent brief, or a system prompt. Use when the user says \"rewrite my prompt\", \"improve this prompt\", \"make this prompt better\", \"deeper version of this task\", or pastes a rough task and asks for a proper prompt."
+}

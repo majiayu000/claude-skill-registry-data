@@ -1,0 +1,37 @@
+{
+  "name": "diff-integrity",
+  "repo": "Rtur2003/Claude-Code-Promts-Skills",
+  "path": "skills/diff-integrity/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/Rtur2003/Claude-Code-Promts-Skills",
+  "dir_name": "diff-integrity",
+  "downloaded_at": "2026-12-29T07:41:42.867009Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Rtur2003",
+  "source_url": "https://github.com/Rtur2003/Claude-Code-Promts-Skills/blob/main/skills/diff-integrity/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Rtur2003/Claude-Code-Promts-Skills/blob/main/skills/diff-integrity/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Lists every edit in a diff that makes a check easier to pass or hides an error, such as skipped tests, removed assertions, and CI steps that cannot fail. Use when tests or CI went from red to green, before accepting AI-written changes, or when a PR touches tests, thresholds, workflows, or deletion protection."
+}

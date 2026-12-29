@@ -1,0 +1,39 @@
+{
+  "name": "doc-link-audit",
+  "repo": "Rtur2003/Claude-Code-Promts-Skills",
+  "path": "skills/doc-link-audit/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/Rtur2003/Claude-Code-Promts-Skills",
+  "dir_name": "doc-link-audit-rtur2003-claude-code-promts-s-2",
+  "downloaded_at": "2026-12-29T07:41:42.563545Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for documents: doc, docs, markdown, documentation",
+    "score": 4,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "doc",
+      "docs",
+      "markdown",
+      "documentation"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Rtur2003",
+  "source_url": "https://github.com/Rtur2003/Claude-Code-Promts-Skills/blob/main/skills/doc-link-audit/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Rtur2003/Claude-Code-Promts-Skills/blob/main/skills/doc-link-audit/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Checks every link, image, and heading anchor in Markdown files and names the ones that lead nowhere, with line and suggestion. Use before publishing docs, merging a docs PR, or after renaming or moving pages, or when asked whether there are broken links, dead anchors, or orphan pages."
+}

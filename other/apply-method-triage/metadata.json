@@ -1,0 +1,36 @@
+{
+  "name": "apply-method-triage",
+  "repo": "Softjey/job-search-agent",
+  "path": ".claude/skills/apply-method-triage/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/Softjey/job-search-agent",
+  "dir_name": "apply-method-triage",
+  "downloaded_at": "2026-12-29T07:51:06.724746Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "top category data scored 1, below minimum score 2",
+    "score": 1,
+    "runner_up": "documents",
+    "runner_up_score": 1,
+    "signals": [
+      "data"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Softjey",
+  "source_url": "https://github.com/Softjey/job-search-agent/blob/main/.claude/skills/apply-method-triage/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Softjey/job-search-agent/blob/main/.claude/skills/apply-method-triage/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Triage every SAVED vacancy on OneTap.Work by the method its application demands \u2014 a form the repo's own autofill extension fills, Easy Apply inside the job board, an external ATS form the Simplify extension can prefill, an external form that must be typed by hand, or an expired posting. Read-only except for archiving dead postings. Writes one readable Markdown report, triage/<date>.md, in the user's data repo. Use when the user asks to triage, categorize or group saved vacancies by how hard they are to apply to, or to plan an apply run before it starts."
+}

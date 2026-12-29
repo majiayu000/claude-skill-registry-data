@@ -1,0 +1,37 @@
+{
+  "name": "table-check",
+  "repo": "Rtur2003/Claude-Code-Promts-Skills",
+  "path": "plugins/apei-data/skills/table-check/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/Rtur2003/Claude-Code-Promts-Skills",
+  "dir_name": "table-check",
+  "downloaded_at": "2026-12-29T07:41:45.426211Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, documents=2",
+    "score": 2,
+    "runner_up": "documents",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Rtur2003",
+  "source_url": "https://github.com/Rtur2003/Claude-Code-Promts-Skills/blob/main/plugins/apei-data/skills/table-check/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Rtur2003/Claude-Code-Promts-Skills/blob/main/plugins/apei-data/skills/table-check/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Checks CSV, TSV, and JSONL files for damage that raises no error, such as swapped dates, decimal commas, lost zeros, mixed units, repeated keys, broken letters, and values that mean \"missing\". Use before loading or analyzing a file, after an Excel export, or when totals or joins look wrong."
+}

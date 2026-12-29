@@ -1,0 +1,37 @@
+{
+  "name": "enforce-rules",
+  "repo": "Rtur2003/Claude-Code-Promts-Skills",
+  "path": "plugins/apei-ai/skills/enforce-rules/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/Rtur2003/Claude-Code-Promts-Skills",
+  "dir_name": "enforce-rules",
+  "downloaded_at": "2026-12-29T07:41:45.688125Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, context-management=2",
+    "score": 2,
+    "runner_up": "context-management",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Rtur2003",
+  "source_url": "https://github.com/Rtur2003/Claude-Code-Promts-Skills/blob/main/plugins/apei-ai/skills/enforce-rules/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Rtur2003/Claude-Code-Promts-Skills/blob/main/plugins/apei-ai/skills/enforce-rules/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Sorts the rules in CLAUDE.md, AGENTS.md, and rule files into those a tool already enforces, those a linter, hook, or permission rule could enforce, dead commands, contradictions, and judgment. Use when Claude ignores CLAUDE.md, when the file is too long, or to turn a written rule into a check."
+}

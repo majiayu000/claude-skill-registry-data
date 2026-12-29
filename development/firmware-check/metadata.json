@@ -1,0 +1,38 @@
+{
+  "name": "firmware-check",
+  "repo": "Rtur2003/Claude-Code-Promts-Skills",
+  "path": "plugins/apei-apps/skills/firmware-check/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/Rtur2003/Claude-Code-Promts-Skills",
+  "dir_name": "firmware-check",
+  "downloaded_at": "2026-12-29T07:41:47.712461Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build, compile",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build",
+      "compile"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Rtur2003",
+  "source_url": "https://github.com/Rtur2003/Claude-Code-Promts-Skills/blob/main/plugins/apei-apps/skills/firmware-check/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Rtur2003/Claude-Code-Promts-Skills/blob/main/plugins/apei-apps/skills/firmware-check/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Checks C and C++ firmware for interrupt handler mistakes, small task stacks, buffer overruns, battery drain (radio always on, no deep sleep), unsafe OTA updates (no signature, no rollback), and the flash and RAM budget from a linker map. Use with Arduino, ESP32, STM32, Pico, or FreeRTOS code, or when a board hangs or resets."
+}

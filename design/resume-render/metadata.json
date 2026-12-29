@@ -1,0 +1,38 @@
+{
+  "name": "resume-render",
+  "repo": "Softjey/job-search-agent",
+  "path": ".claude/skills/resume-render/SKILL.md",
+  "github_branch": "main",
+  "category": "design",
+  "source": "github.com/Softjey/job-search-agent",
+  "dir_name": "resume-render",
+  "downloaded_at": "2026-12-29T07:51:03.942449Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "design",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for design: design, frontend, component",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "design",
+      "frontend",
+      "component"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Softjey",
+  "source_url": "https://github.com/Softjey/job-search-agent/blob/main/.claude/skills/resume-render/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Softjey/job-search-agent/blob/main/.claude/skills/resume-render/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Assemble a ready-to-send resume file \u2014 copy CV_Base.html and replace its Title/Summary/Skills placeholders with blocks that already exist. Use when the user has the blocks (from the resume-blocks skill, from an earlier message, or written by hand) and asks for the full CV, a resume file, a copy of the base for this vacancy, or something to send/print to PDF."
+}

@@ -1,0 +1,38 @@
+{
+  "name": "pr-check",
+  "repo": "Rtur2003/Claude-Code-Promts-Skills",
+  "path": "plugins/apei-quality/skills/pr-check/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/Rtur2003/Claude-Code-Promts-Skills",
+  "dir_name": "pr-check",
+  "downloaded_at": "2026-12-29T07:41:45.264026Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=3, quality=3",
+    "score": 3,
+    "runner_up": "quality",
+    "runner_up_score": 3,
+    "signals": [
+      "bash",
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Rtur2003",
+  "source_url": "https://github.com/Rtur2003/Claude-Code-Promts-Skills/blob/main/plugins/apei-quality/skills/pr-check/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Rtur2003/Claude-Code-Promts-Skills/blob/main/plugins/apei-quality/skills/pr-check/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Compares a pull request description or commit message with the actual diff and reports files, functions, flags, and tests that the text claims but the diff does not contain. Use before opening a PR, when writing its description, or when reviewing one that an agent wrote."
+}

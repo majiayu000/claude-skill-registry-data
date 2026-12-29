@@ -1,0 +1,38 @@
+{
+  "name": "workflow-audit",
+  "repo": "Rtur2003/Claude-Code-Promts-Skills",
+  "path": "plugins/apei-infra/skills/workflow-audit/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/Rtur2003/Claude-Code-Promts-Skills",
+  "dir_name": "workflow-audit",
+  "downloaded_at": "2026-12-29T07:41:48.771833Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: devops=3, security=3",
+    "score": 3,
+    "runner_up": "security",
+    "runner_up_score": 3,
+    "signals": [
+      "ci",
+      "deploy",
+      "infra"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Rtur2003",
+  "source_url": "https://github.com/Rtur2003/Claude-Code-Promts-Skills/blob/main/plugins/apei-infra/skills/workflow-audit/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Rtur2003/Claude-Code-Promts-Skills/blob/main/plugins/apei-infra/skills/workflow-audit/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Finds GitHub Actions workflows that a stranger can take over, unpinned actions, wide tokens, and AI agent steps open to everyone. Use when adding or reviewing a workflow, using pull_request_target, running Claude, Codex, or Gemini in CI, or asking whether CI is safe."
+}

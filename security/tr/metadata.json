@@ -1,0 +1,37 @@
+{
+  "name": "tr",
+  "repo": "Surething-io/cockpit",
+  "path": "skills/tr/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/Surething-io/cockpit",
+  "dir_name": "tr",
+  "downloaded_at": "2026-12-29T07:55:03.179753Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: auth, audit",
+    "score": 2,
+    "runner_up": "ai-ml",
+    "runner_up_score": 1,
+    "signals": [
+      "auth",
+      "audit"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Surething-io",
+  "source_url": "https://github.com/Surething-io/cockpit/blob/main/skills/tr/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Surething-io/cockpit/blob/main/skills/tr/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Test review: not whether the tests are green, but how much confidence the green earns. Every test is checked against intent, falsifiability, input domain and (when external systems are faked) reality; the changed code is mutated to ask which test would turn red. Use when reviewing the tests of a PR / branch / commit / working-tree diff; `audit <path>` for an area's existing tests; `hard` for one mutation reviewer per slice."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "setup-audit",
+  "repo": "Rtur2003/Claude-Code-Promts-Skills",
+  "path": "skills/setup-audit/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/Rtur2003/Claude-Code-Promts-Skills",
+  "dir_name": "setup-audit",
+  "downloaded_at": "2026-12-29T07:41:41.924639Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, context-management=2",
+    "score": 2,
+    "runner_up": "context-management",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Rtur2003",
+  "source_url": "https://github.com/Rtur2003/Claude-Code-Promts-Skills/blob/main/skills/setup-audit/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Rtur2003/Claude-Code-Promts-Skills/blob/main/skills/setup-audit/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Finds the parts of a Claude Code setup that silently do nothing: dead hooks, permission rules that never match, stale commands, ignored settings, plus credentials in settings and MCP files. Use when Claude did something a hook, deny rule, or CLAUDE.md should have stopped, or a session starts half full."
+}

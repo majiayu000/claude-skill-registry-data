@@ -1,0 +1,37 @@
+{
+  "name": "promo-video",
+  "repo": "LeahyCC/claude-skills",
+  "path": "skills/promo-video/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/LeahyCC/claude-skills",
+  "dir_name": "promo-video-leahycc-claude-skills",
+  "downloaded_at": "2026-12-29T06:41:05.209089Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, product=2",
+    "score": 2,
+    "runner_up": "product",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "LeahyCC",
+  "source_url": "https://github.com/LeahyCC/claude-skills/blob/main/skills/promo-video/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/LeahyCC/claude-skills/blob/main/skills/promo-video/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Makes a launch film for a product page, Product Hunt and YouTube from the real product, a web app or a native Mac app. Writes a brief from the README, records real footage at 2x or 3x (Playwright and the Chrome screencast for the web, a one-window ScreenCaptureKit capture with stand-in data for the Mac), picks a music track and measures its beat grid, cuts a HyperFrames composition to the bars with a camera that never shows past the footage or softens a close-up, renders 1080p, then makes the web copy, a 1280x720 thumbnail, Product Hunt gallery and listing, and YouTube copy. Use when asked for a launch video, promo film, product trailer, demo reel, Product Hunt video or YouTube launch video of an app the user owns. Needs ffmpeg, Node and npx hyperframes. Not for narrated tutorials or talking-head explainers, for editing someone else's footage, or for generating music with synth code."
+}

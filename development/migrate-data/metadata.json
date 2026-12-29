@@ -1,0 +1,37 @@
+{
+  "name": "migrate-data",
+  "repo": "Softjey/job-search-agent",
+  "path": ".claude/skills/migrate-data/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/Softjey/job-search-agent",
+  "dir_name": "migrate-data",
+  "downloaded_at": "2026-12-29T07:51:03.767842Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: dev, code",
+    "score": 2,
+    "runner_up": "data",
+    "runner_up_score": 1,
+    "signals": [
+      "dev",
+      "code"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Softjey",
+  "source_url": "https://github.com/Softjey/job-search-agent/blob/main/.claude/skills/migrate-data/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Softjey/job-search-agent/blob/main/.claude/skills/migrate-data/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Move a user of the old layout onto data/ \u2014 the three private data repos of the old auto-applier, job-triage and my-career-profile repos (../auto-applier-data, ../job-triage-data, ../my-career-profile-data), a .data-dir pointer, symlinks in the old resume repo, or personal files sitting in this repo's root. Saves each old repo, merges them into one with their history, connects it as data/, fixes the paths inside, and removes the old pieces only after a yes for each. Use when setup finds an old layout, when a skill reads nothing although the user has data, or when the user says \"migrate my data\", \"I used auto-applier before\", \"I have the old repos\", including phrasings in other languages."
+}

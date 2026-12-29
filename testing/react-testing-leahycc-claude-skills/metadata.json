@@ -1,0 +1,38 @@
+{
+  "name": "react-testing",
+  "repo": "LeahyCC/claude-skills",
+  "path": "skills/react-testing/SKILL.md",
+  "github_branch": "main",
+  "category": "testing",
+  "source": "github.com/LeahyCC/claude-skills",
+  "dir_name": "react-testing-leahycc-claude-skills",
+  "downloaded_at": "2026-12-29T06:41:05.544387Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "testing",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for testing: test, jest, e2e",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "test",
+      "jest",
+      "e2e"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "LeahyCC",
+  "source_url": "https://github.com/LeahyCC/claude-skills/blob/main/skills/react-testing/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/LeahyCC/claude-skills/blob/main/skills/react-testing/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Writes and reviews React component tests with Vitest 5, React Testing Library 16, user-event 14, jest-dom 8, and MSW 3: query priority and accessible names, asserting absence, user-event setup, findBy and waitFor rules, act warnings, the Vitest fake-timer hang, cleanup without globals, jsdom gaps, custom renders with providers, renderHook, MSW handlers and error paths, vi.mock and next/navigation, and what async Server Components can and cannot do under RTL. Use when writing, fixing, or reviewing *.test.tsx files, when a test is flaky, hangs, or warns about act, or when the user mentions Testing Library, getByRole, userEvent, waitFor, or MSW. Not for generic false-green test review (gotchas), accessibility audits (wcag-accessibility), or React render speed (react-performance)."
+}

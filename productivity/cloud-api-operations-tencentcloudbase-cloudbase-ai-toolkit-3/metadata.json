@@ -1,0 +1,38 @@
+{
+  "name": "cloud-api-operations",
+  "repo": "TencentCloudBase/CloudBase-AI-Toolkit",
+  "path": "plugin/cloudbase-codex/skills/cloud-api-operations/SKILL.md",
+  "github_branch": "main",
+  "category": "productivity",
+  "source": "github.com/TencentCloudBase/CloudBase-AI-Toolkit",
+  "dir_name": "cloud-api-operations-tencentcloudbase-cloudbase-ai-toolkit-3",
+  "downloaded_at": "2026-12-29T07:59:24.710508Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "productivity",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for productivity: workflow, task, memory",
+    "score": 3,
+    "runner_up": "ai-ml",
+    "runner_up_score": 2,
+    "signals": [
+      "workflow",
+      "task",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "TencentCloudBase",
+  "source_url": "https://github.com/TencentCloudBase/CloudBase-AI-Toolkit/blob/main/plugin/cloudbase-codex/skills/cloud-api-operations/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/TencentCloudBase/CloudBase-AI-Toolkit/blob/main/plugin/cloudbase-codex/skills/cloud-api-operations/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Operate Tencent Cloud control-plane resources (monitoring/alarms, CLB, CAM roles, COS, MySQL, SCF) via cloud APIs when no dedicated MCP tool covers the task. Use when a task needs control-plane operations beyond CloudBase's own tooling, or when a callCloudApi call failed and needs classifying. Also covers enterprise platform integration: wrapping CloudBase MCP into an organization-specific MCP (tool trimming, dangerous-action interception, per-user API Key distribution, audit) \u2014 use when the user mentions \u4f01\u4e1a\u63a5\u5165 / \u5c01\u88c5 MCP / \u4f01\u4e1a\u4e13\u5c5e MCP / \u591a\u79df\u6237\u51ed\u8bc1\u4e0b\u53d1 / platform MCP wrapping. See recipes/enterprise-mcp-wrapper.md."
+}

@@ -1,0 +1,42 @@
+{
+  "name": "appfunctions",
+  "repo": "PradyX/proxmie",
+  "path": "skills/device-ai/appfunctions/SKILL.md",
+  "github_branch": "master",
+  "category": "development",
+  "source": "github.com/PradyX/proxmie",
+  "dir_name": "appfunctions-pradyx-proxmie",
+  "downloaded_at": "2026-12-29T07:35:08.037491Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for development: code, framework, build, compile, debug, refactor",
+    "score": 6,
+    "runner_up": "platform",
+    "runner_up_score": 4,
+    "signals": [
+      "code",
+      "framework",
+      "build",
+      "compile",
+      "debug",
+      "refactor"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "PradyX",
+  "source_url": "https://github.com/PradyX/proxmie/blob/master/skills/device-ai/appfunctions/SKILL.md",
+  "license": "Complete terms in LICENSE.txt",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/PradyX/proxmie/blob/master/skills/device-ai/appfunctions/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Analyzes Android apps to find user workflows to expose as AppFunctions, such as creating a note, playing media, or sending a message. AI agents, voice commands, and system shortcuts then run them without opening the app UI. Generates Kotlin code with the androidx.appfunctions library, and refines KDoc and the app description so that agents choose and call functions correctly. Use this skill when discovering, implementing, documenting, testing, or upgrading AppFunctions in an Android app, including @AppFunctionDeclaration, @AppFunctionSerializable, @AppFunctionServiceEntryPoint, AppFunctionService, app_metadata.xml, appfn:instructions, adb shell cmd app_function, and legacy @AppFunction or AppFunctionConfiguration.Provider code. Don't use for building agents that call AppFunctions or for remote MCP servers.",
+  "content_fingerprint": "6afe9c39d71fd0873c62c8cf401441b412b4c604aaac437f2581f706cd96fb4e"
+}

@@ -1,0 +1,38 @@
+{
+  "name": "desktop-check",
+  "repo": "Rtur2003/Claude-Code-Promts-Skills",
+  "path": "plugins/apei-apps/skills/desktop-check/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/Rtur2003/Claude-Code-Promts-Skills",
+  "dir_name": "desktop-check",
+  "downloaded_at": "2026-12-29T07:41:46.905103Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build, debug",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build",
+      "debug"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Rtur2003",
+  "source_url": "https://github.com/Rtur2003/Claude-Code-Promts-Skills/blob/main/plugins/apei-apps/skills/desktop-check/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Rtur2003/Claude-Code-Promts-Skills/blob/main/plugins/apei-apps/skills/desktop-check/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Checks Electron and Tauri apps for settings that let a web bug take over the computer (nodeIntegration, exposed ipcRenderer, openExternal, wide permissions) and for code signing, notarization, and auto-update mistakes. Use when building, signing, or reviewing a desktop app, preload script, tauri.conf.json, or capability file."
+}

@@ -1,0 +1,39 @@
+{
+  "name": "pipeline-check",
+  "repo": "Rtur2003/Claude-Code-Promts-Skills",
+  "path": "plugins/apei-data/skills/pipeline-check/SKILL.md",
+  "github_branch": "main",
+  "category": "data",
+  "source": "github.com/Rtur2003/Claude-Code-Promts-Skills",
+  "dir_name": "pipeline-check",
+  "downloaded_at": "2026-12-29T07:41:47.305542Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "data",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for data: data, sql, database, pipeline",
+    "score": 4,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "data",
+      "sql",
+      "database",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Rtur2003",
+  "source_url": "https://github.com/Rtur2003/Claude-Code-Promts-Skills/blob/main/plugins/apei-data/skills/pipeline-check/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Rtur2003/Claude-Code-Promts-Skills/blob/main/plugins/apei-data/skills/pipeline-check/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Checks dbt projects, Airflow, Dagster, and Prefect code, and SQL files for wrong numbers without an error, such as joins that lose or double rows, inserts that repeat on a retry, moving dates, incremental models without a key, and missing key tests. Use when a dashboard total is off, or a DAG or model changes."
+}

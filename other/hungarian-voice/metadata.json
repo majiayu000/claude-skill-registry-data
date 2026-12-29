@@ -1,0 +1,38 @@
+{
+  "name": "hungarian-voice",
+  "repo": "TomRook12/MagyarOtthon",
+  "path": ".claude/skills/hungarian-voice/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/TomRook12/MagyarOtthon",
+  "dir_name": "hungarian-voice",
+  "downloaded_at": "2026-12-29T08:03:26.328665Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, data=2",
+    "score": 2,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "TomRook12",
+  "source_url": "https://github.com/TomRook12/MagyarOtthon/blob/main/.claude/skills/hungarian-voice/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/TomRook12/MagyarOtthon/blob/main/.claude/skills/hungarian-voice/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Generates and checks the Hungarian audio clips for MOMENTS[] lines in src/content/ using open-source Piper voices, choosing takes with an offline Whisper recogniser.\n\nTRIGGER this skill when:\n- A line is added to MOMENTS[] in src/content/stage-1.mjs (or a Stage's WORDS, SENTENCES, CHATS or STORIES), or a line's `hu` text is changed\n- Someone asks for audio, a voice, a recording, a spoken clip, or \"say it out loud\" for a moment or lesson\n- A moment's `audio` folder needs regenerating, or its clips fail the checks below\n\nDo NOT use for the pronunciation guide (`pr`) or translation review; those belong to the hungarian-teacher skill.",
+  "content_fingerprint": "24788a38f7a21fe313bdf514871956075811b364a9b3a95e9d17d3f2a151b39d"
+}

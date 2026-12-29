@@ -1,0 +1,37 @@
+{
+  "name": "resume-pdf",
+  "repo": "Softjey/job-search-agent",
+  "path": ".claude/skills/resume-pdf/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/Softjey/job-search-agent",
+  "dir_name": "resume-pdf",
+  "downloaded_at": "2026-12-29T07:51:03.580276Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, documents=2",
+    "score": 2,
+    "runner_up": "documents",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Softjey",
+  "source_url": "https://github.com/Softjey/job-search-agent/blob/main/.claude/skills/resume-pdf/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Softjey/job-search-agent/blob/main/.claude/skills/resume-pdf/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Convert a local HTML file into a PDF that is one single continuous page \u2014 the paper height equals the content height, so nothing is split across pages. Use when the user wants a PDF of a resume (or any local HTML), a file to send to a recruiter or upload to a job application, or asks to \"print it to PDF\" / \"make a one-page PDF\"."
+}

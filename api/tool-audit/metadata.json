@@ -1,0 +1,38 @@
+{
+  "name": "tool-audit",
+  "repo": "Rtur2003/Claude-Code-Promts-Skills",
+  "path": "plugins/apei-ai/skills/tool-audit/SKILL.md",
+  "github_branch": "main",
+  "category": "api",
+  "source": "github.com/Rtur2003/Claude-Code-Promts-Skills",
+  "dir_name": "tool-audit",
+  "downloaded_at": "2026-12-29T07:41:44.012948Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "api",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for api: api, sdk, endpoint",
+    "score": 3,
+    "runner_up": "ai-ml",
+    "runner_up_score": 2,
+    "signals": [
+      "api",
+      "sdk",
+      "endpoint"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Rtur2003",
+  "source_url": "https://github.com/Rtur2003/Claude-Code-Promts-Skills/blob/main/plugins/apei-ai/skills/tool-audit/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Rtur2003/Claude-Code-Promts-Skills/blob/main/plugins/apei-ai/skills/tool-audit/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Checks the tools you give an agent, from MCP servers, Anthropic tools arrays, and SDK code. Finds vague descriptions, look-alike tools, untyped parameters, missing destructive hints, secrets as parameters, and token cost. Use when writing an MCP server, or when Claude picks the wrong tool or passes wrong arguments."
+}

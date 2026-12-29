@@ -1,0 +1,38 @@
+{
+  "name": "dual-plan",
+  "repo": "SameerKhan/model-crosscheck",
+  "path": "plugins/crosscheck/skills/dual-plan/SKILL.md",
+  "github_branch": "master",
+  "category": "development",
+  "source": "github.com/SameerKhan/model-crosscheck",
+  "dir_name": "dual-plan",
+  "downloaded_at": "2026-12-29T07:45:13.363933Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: dev, code, build",
+    "score": 3,
+    "runner_up": "planning",
+    "runner_up_score": 2,
+    "signals": [
+      "dev",
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "SameerKhan",
+  "source_url": "https://github.com/SameerKhan/model-crosscheck/blob/master/plugins/crosscheck/skills/dual-plan/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/SameerKhan/model-crosscheck/blob/master/plugins/crosscheck/skills/dual-plan/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Plan a feature with two models: Claude drafts the plan, OpenAI Codex attacks it against the codebase from two angles (is it right, would you let it run), Claude revises until Codex signs off, you approve, Claude builds, and /dual-review closes. Lets you pick the Codex model first. Use when the user says 'dual plan', 'plan with both', 'plan this with ChatGPT/Codex', or wants both models on a feature."
+}

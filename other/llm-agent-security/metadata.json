@@ -1,0 +1,38 @@
+{
+  "name": "llm-agent-security",
+  "repo": "LeahyCC/claude-skills",
+  "path": "skills/llm-agent-security/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/LeahyCC/claude-skills",
+  "dir_name": "llm-agent-security",
+  "downloaded_at": "2026-12-29T06:41:09.159905Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-llm=3, context-management=3",
+    "score": 3,
+    "runner_up": "context-management",
+    "runner_up_score": 3,
+    "signals": [
+      "ai",
+      "llm",
+      "prompt"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "LeahyCC",
+  "source_url": "https://github.com/LeahyCC/claude-skills/blob/main/skills/llm-agent-security/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/LeahyCC/claude-skills/blob/main/skills/llm-agent-security/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Defensive review when a model can see untrusted content or act with real credentials. Covers prompt injection as an architecture problem, tool agency, memory and compaction, MCP and inter-agent traffic, AI supply chain, output handling, and human approval. Maps the OWASP LLM Top 10 (2026) and the OWASP Agentic Top 10 (2026). Use when adding or changing chat, RAG, email, tickets, uploads, web fetch, tool calls, memory, MCP, skills, hooks, instruction files, or an AI SDK install. Not for ordinary HTTP auth, SSRF, or CSP, and not for the Next.js AI SDK execute and signed tool-approval pattern (api-security, AI Tools)."
+}

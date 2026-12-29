@@ -1,0 +1,38 @@
+{
+  "name": "typescript-safety",
+  "repo": "LeahyCC/claude-skills",
+  "path": "skills/typescript-safety/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/LeahyCC/claude-skills",
+  "dir_name": "typescript-safety",
+  "downloaded_at": "2026-12-29T06:41:08.075755Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build, compile",
+    "score": 3,
+    "runner_up": "marketing",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build",
+      "compile"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "LeahyCC",
+  "source_url": "https://github.com/LeahyCC/claude-skills/blob/main/skills/typescript-safety/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/LeahyCC/claude-skills/blob/main/skills/typescript-safety/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Makes TypeScript catch more bugs at compile time on TS 6 and 7: tsconfig flags past strict, narrowing and discriminated unions, exhaustive switches, generics and inference (satisfies, const type parameters, NoInfer), utility, mapped, conditional, and template literal types, branded types, unknown at data edges, unknown in catch, hidden any, replacing any, as, ! and ts-ignore, enums and const enum, type or interface, typescript-eslint type-checked rules, Node type stripping and erasableSyntaxOnly, and the upgrade from TS 5 or 6 to 7. Use when editing tsconfig.json, fixing a type error, removing any or casts, designing the types for a module, or when a TS 6 or 7 upgrade breaks the build. Not for React rendering (react-performance), Next.js caching and routing (nextjs-app-router), or validating request bodies with Zod (api-security)."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "read-exp",
+  "repo": "QinghongLin/paperdoctor",
+  "path": "skills/read-exp/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/QinghongLin/paperdoctor",
+  "dir_name": "read-exp",
+  "downloaded_at": "2026-12-29T07:36:44.844044Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: design=2, quality=2",
+    "score": 2,
+    "runner_up": "quality",
+    "runner_up_score": 2,
+    "signals": [
+      "design",
+      "component"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "QinghongLin",
+  "source_url": "https://github.com/QinghongLin/paperdoctor/blob/main/skills/read-exp/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/QinghongLin/paperdoctor/blob/main/skills/read-exp/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Review experiment design and produce a prioritized reproduction plan. Targets claims with evidence_type \"experiment\" from check_claim.json. Output feeds into run-exp."
+}

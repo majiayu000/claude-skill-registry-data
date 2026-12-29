@@ -1,0 +1,38 @@
+{
+  "name": "narrated-demo",
+  "repo": "Ronnasayd/aipp",
+  "path": "skills/narrated-demo/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/Ronnasayd/aipp",
+  "dir_name": "narrated-demo",
+  "downloaded_at": "2026-12-29T07:41:25.996437Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, documents=2",
+    "score": 2,
+    "runner_up": "documents",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Ronnasayd",
+  "source_url": "https://github.com/Ronnasayd/aipp/blob/master/skills/narrated-demo/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Ronnasayd/aipp/blob/master/skills/narrated-demo/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Record a narrated tutorial video of a feature or fix just made in a web app: reads the diff, writes a step-by-step script, generates natural speech locally (Kokoro, pt-BR by default), drives the browser with Playwright and outputs an mp4 with voice, step titles and captions. No Docker, no paid API. Use when user says 'gravar vídeo narrado', 'vídeo tutorial dessa feature', 'vídeo explicando a correção', 'demo com narração', 'narrated demo', 'tutorial video with voiceover', or 'walkthrough video of this feature'. Do NOT use for a silent recording of a real desktop with telemetry (demo), or for browser tests that need no video (playwright-skill).",
+  "content_fingerprint": "f4626999ffca9b192af366103f1e100fae92d52e0224ddb955968f3cc86ec66e"
+}

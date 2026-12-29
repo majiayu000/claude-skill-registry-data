@@ -1,0 +1,38 @@
+{
+  "name": "privacy-check",
+  "repo": "Rtur2003/Claude-Code-Promts-Skills",
+  "path": "plugins/apei-backend/skills/privacy-check/SKILL.md",
+  "github_branch": "main",
+  "category": "data",
+  "source": "github.com/Rtur2003/Claude-Code-Promts-Skills",
+  "dir_name": "privacy-check",
+  "downloaded_at": "2026-12-29T07:41:50.940806Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "data",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for data: data, analytics, database",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "data",
+      "analytics",
+      "database"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Rtur2003",
+  "source_url": "https://github.com/Rtur2003/Claude-Code-Promts-Skills/blob/main/plugins/apei-backend/skills/privacy-check/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Rtur2003/Claude-Code-Promts-Skills/blob/main/plugins/apei-backend/skills/privacy-check/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Finds passwords, tokens, and personal data written to logs, plus new trackers, analytics SDKs, outside hosts, and personal database columns that a change brings in. Use when code logs a user or request, when a change adds analytics or a third-party service, or when asked about GDPR, privacy, or data that leaves the app."
+}

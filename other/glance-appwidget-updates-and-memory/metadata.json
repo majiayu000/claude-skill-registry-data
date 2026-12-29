@@ -1,0 +1,38 @@
+{
+  "name": "glance-appwidget-updates-and-memory",
+  "repo": "PradyX/proxmie",
+  "path": "skills/system/glance-appwidget-updates-and-memory/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/PradyX/proxmie",
+  "dir_name": "glance-appwidget-updates-and-memory",
+  "downloaded_at": "2026-12-29T07:35:15.589356Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: context-management=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "context",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "PradyX",
+  "source_url": "https://github.com/PradyX/proxmie/blob/master/skills/system/glance-appwidget-updates-and-memory/SKILL.md",
+  "license": "Complete terms in LICENSE.txt",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/PradyX/proxmie/blob/master/skills/system/glance-appwidget-updates-and-memory/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Manages Android AppWidget state updates, background syncs, and RemoteViews bitmap memory limits with Jetpack Glance (androidx.glance:glance-appwidget) and AppWidgetProvider receivers on Android 17 (API 37). Use this skill when configuring Android 17 (API level 37) compileSdk/targetSdk and AndroidManifest.xml widget receivers, refreshing frozen or stale Glance widget UI after CoroutineWorker DataStore preference updates (updateAppWidgetState), downsampling images within the WindowMetrics memory limit for SizeMode.Responsive, SizeMode.Exact, or LazyColumn, sharing content:// URIs with FileProvider, or fixing ActionCallback NoSuchMethodException and AppWidgetProvider ForegroundServiceStartNotAllowedException crashes with WorkManager. Don't use for Glance layout templates (suggest the glance-canonical-layouts skill) or in-app Compose screens.",
+  "content_fingerprint": "7eb3a41f56993d0f618299788e1384802cdeceaab8e1d1399f66f9e3c655474b"
+}

@@ -1,0 +1,38 @@
+{
+  "name": "rust-correctness",
+  "repo": "LeahyCC/claude-skills",
+  "path": "skills/rust-correctness/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/LeahyCC/claude-skills",
+  "dir_name": "rust-correctness",
+  "downloaded_at": "2026-12-29T06:41:07.910030Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=3, productivity=3",
+    "score": 3,
+    "runner_up": "productivity",
+    "runner_up_score": 3,
+    "signals": [
+      "code",
+      "build",
+      "compile"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "LeahyCC",
+  "source_url": "https://github.com/LeahyCC/claude-skills/blob/main/skills/rust-correctness/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/LeahyCC/claude-skills/blob/main/skills/rust-correctness/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Makes agent-written Rust compile, pass Clippy and tests, and stay current for stable Rust 1.100 and edition 2024: a verify loop (cargo check, fmt, clippy, test, diff sweep), reading the locked crate version's real API, unresolved imports, paths and methods (E0432, E0433, E0425, E0599), trait and type errors (E0277, E0308), borrow checker errors (E0382, E0499, E0502, E0597) and when a clone is right, Result or panic, unwrap, thiserror and anyhow, unsafe, as casts, allow or expect, Tokio async (Send futures, locks across await, async fn in traits), edition 2024 changes, std replacements for lazy_static and once_cell with the version each needs, Cargo features, workspaces, and a Clippy lint baseline. Use when writing, fixing, or reviewing Rust code, when cargo build, check, clippy or test fails, when editing Cargo.toml lints or features, or when moving a crate to edition 2024. Not for WGSL or browser WebGPU (webgpu), naming and magic numbers (code-readability), or agent hooks and AGENTS.md (repo-agent-setup)."
+}

@@ -1,0 +1,38 @@
+{
+  "name": "scene-art",
+  "repo": "TomRook12/MagyarOtthon",
+  "path": ".claude/skills/scene-art/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/TomRook12/MagyarOtthon",
+  "dir_name": "scene-art",
+  "downloaded_at": "2026-12-29T08:03:25.353360Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build",
+    "score": 2,
+    "runner_up": "bash",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "TomRook12",
+  "source_url": "https://github.com/TomRook12/MagyarOtthon/blob/main/.claude/skills/scene-art/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/TomRook12/MagyarOtthon/blob/main/.claude/skills/scene-art/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Draws and fixes the illustrated scene pictures (public/art/) from the shared people and props in art/, so every scene has the same style and nobody is missing legs or fingers.\n\nTRIGGER this skill when:\n- A new scene, frame or picture is needed for MOMENTS[] in src/content/stage-1.mjs\n- Something looks wrong in a picture: missing legs, odd hands or fingers, an arm bent wrongly, a thing in the wrong place\n- A file in art/ is changed, or someone asks for a new prop, pose, outfit or mood\n\nDo NOT use for the inline SVG icons of the word lessons (ADR 0007), or for audio (hungarian-voice).",
+  "content_fingerprint": "85a85f163a59692fcd75d019809a0312bf52e37cad7268f790a11a43d19281ba"
+}

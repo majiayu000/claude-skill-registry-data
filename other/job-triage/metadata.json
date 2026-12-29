@@ -1,0 +1,37 @@
+{
+  "name": "job-triage",
+  "repo": "Softjey/job-search-agent",
+  "path": ".claude/skills/job-triage/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/Softjey/job-search-agent",
+  "dir_name": "job-triage",
+  "downloaded_at": "2026-12-29T07:51:03.334631Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, data=2",
+    "score": 2,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Softjey",
+  "source_url": "https://github.com/Softjey/job-search-agent/blob/main/.claude/skills/job-triage/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Softjey/job-search-agent/blob/main/.claude/skills/job-triage/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Triage vacancies from every source \u2014 the onetap.work feed and LinkedIn \u2014 against the candidate's calibrated criteria. Collects new postings, reads each full description, and records SAVED or NOT_INTERESTED with a reason. Use whenever the user asks to check, filter, review or sort through job postings, to pull jobs from LinkedIn, or to re-check earlier decisions \u2014 including a one-off question about whether a single posting fits, and whenever the candidate corrects a verdict."
+}
