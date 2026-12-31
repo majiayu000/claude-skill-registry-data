@@ -1,0 +1,39 @@
+{
+  "name": "attach-db",
+  "repo": "arqvdl/muse-skills-library",
+  "path": "skills/other/attach-db/SKILL.md",
+  "github_branch": "main",
+  "category": "data",
+  "source": "github.com/arqvdl/muse-skills-library",
+  "dir_name": "attach-db",
+  "downloaded_at": "2026-12-31T06:01:38.543057Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "data",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for data: data, sql, database",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 1,
+    "signals": [
+      "data",
+      "sql",
+      "database"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "arqvdl",
+  "source_url": "https://github.com/arqvdl/muse-skills-library/blob/main/skills/other/attach-db/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/arqvdl/muse-skills-library/blob/main/skills/other/attach-db/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Attach a DuckDB database file for use with /duckdb-skills:query. Explores the schema (tables, columns, row counts) and writes a SQL state file so subsequent queries can restore this session automatically via duckdb -init.",
+  "content_fingerprint": "1cbdcd7a4422c9efa6812e4a9ebd1f392eb57eb9d78e2ba67981d0915f96a8d2"
+}

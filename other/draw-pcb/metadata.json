@@ -1,0 +1,38 @@
+{
+  "name": "draw-pcb",
+  "repo": "Zane456/PCB-Agent-Teams",
+  "path": ".claude/skills/draw-pcb/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/Zane456/PCB-Agent-Teams",
+  "dir_name": "draw-pcb",
+  "downloaded_at": "2026-12-31T05:25:44.781757Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: agent=2, design=2",
+    "score": 2,
+    "runner_up": "design",
+    "runner_up_score": 2,
+    "signals": [
+      "agent",
+      "agentic"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Zane456",
+  "source_url": "https://github.com/Zane456/PCB-Agent-Teams/blob/main/.claude/skills/draw-pcb/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Zane456/PCB-Agent-Teams/blob/main/.claude/skills/draw-pcb/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "KiCad PCB component-placement expert (Phase 4). ALWAYS invoke this skill when placing components into a .kicad_pcb from a frozen schematic + project CLAUDE.md, doing HV/LV/ISO region partitioning, isolation-barrier placement, GND copper pour, auto-routing, or checking that connectors face outward and can be plugged in. Do not string-concatenate .kicad_pcb, place before reading placement_brief, default rot=0 on isolation/polarized parts, or assume a connector hugging the board edge is therefore oriented correctly. Deep review (analyzer / EMC / thermal / cross-ref) belongs to check-pcb, but auditing/tweaking an existing placement stays here (its three gates live only here); drawing or editing a footprint / .kicad_mod (封装绘制) is library work, not this skill. Triggers — 画 PCB 布局 / 画整板 / PCB 布局 / 摆元件到 PCB / 区域分区 / 隔离屏障 / GND zone / 连接器朝向 / 连接器插不进 / 自动布局 / 自动布线 / draw pcb / place components / connector mating direction / generate pcb layout / route pcb / review placement / 审布局 / 只审不改 / 布局微调 / 挪元件.",
+  "content_fingerprint": "97add2992fc03aa1e45b8196fa00484bf99d1397d48eb33fe9e2632e33f75808"
+}

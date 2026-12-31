@@ -1,0 +1,37 @@
+{
+  "name": "run-config-auditor",
+  "repo": "costiash/claude-code-docs",
+  "path": "plugin/skills/run-config-auditor/SKILL.md",
+  "github_branch": "main",
+  "category": "context-management",
+  "source": "github.com/costiash/claude-code-docs",
+  "dir_name": "run-config-auditor",
+  "downloaded_at": "2026-12-31T06:40:49.001252Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "context-management",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for context-management: context, memory",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "context",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "costiash",
+  "source_url": "https://github.com/costiash/claude-code-docs/blob/main/plugin/skills/run-config-auditor/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/costiash/claude-code-docs/blob/main/plugin/skills/run-config-auditor/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Runs the config-auditor agent on a list of Claude Code config files and returns its cited audit report. Invoke it only from the claude-docs-audit skill's Step 3, which turns the report into the user's answer."
+}

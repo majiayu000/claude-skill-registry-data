@@ -1,0 +1,39 @@
+{
+  "name": "deploy-raven-to-nas",
+  "repo": "codebend3r/maester",
+  "path": ".claude/skills/deploy-raven-to-nas/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/codebend3r/maester",
+  "dir_name": "deploy-raven-to-nas",
+  "downloaded_at": "2026-12-31T06:36:37.951505Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for development: dev, code, build, software",
+    "score": 4,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "dev",
+      "code",
+      "build",
+      "software"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "codebend3r",
+  "source_url": "https://github.com/codebend3r/maester/blob/main/.claude/skills/deploy-raven-to-nas/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/codebend3r/maester/blob/main/.claude/skills/deploy-raven-to-nas/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when deploying Raven to the NASes it runs on, Vhagar and Meleys, both every time unless one is named alone: \"deploy raven\", \"deploy to the NAS\", \"deploy to vhagar\", \"deploy to meleys\", \"put this build on the NAS\", \"is vhagar on the latest\", \"is meleys on the latest\", \"roll vhagar back\", \"make raven public\", \"turn on remote access\", \"take raven off the internet\", or after a merge to main that changed Raven. Covers the GHCR path that update.sh follows, the hand-built image when GHCR is not an option, Remote Access (the port forward and DSM reverse proxy that make Raven public), how to run the root steps without a root shell, and how to check what is running."
+}

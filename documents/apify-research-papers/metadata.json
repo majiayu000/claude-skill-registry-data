@@ -1,0 +1,37 @@
+{
+  "name": "apify-research-papers",
+  "repo": "apify/awesome-skills",
+  "path": "skills/apify-research-papers/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/apify/awesome-skills",
+  "dir_name": "apify-research-papers",
+  "downloaded_at": "2026-12-31T05:58:28.845440Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: pdf, word",
+    "score": 2,
+    "runner_up": "ai-llm",
+    "runner_up_score": 1,
+    "signals": [
+      "pdf",
+      "word"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "apify",
+  "source_url": "https://github.com/apify/awesome-skills/blob/main/skills/apify-research-papers/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/apify/awesome-skills/blob/main/skills/apify-research-papers/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Answer research-literature questions from OpenAlex, Crossref, arXiv and PubMed with the Apify Actor extractlyspace/academic-papers-search, and pick the search for the question: topic search, most-cited papers, preprints, DOI lookup, or impact plus evidence when the user asks whether there is consensus. For a consensus or evidence question in medicine, health or biology it runs two calls automatically: OpenAlex sorted by citations for the papers that shaped the field, and PubMed restricted to systematic reviews and meta-analyses for what the evidence says. Returns one row per paper: title, authors, year, venue, type, DOI, link, free PDF link, open-access flag, citation count and abstract, merged across sources by DOI. Use for: literature search, most cited papers on a topic, is there scientific consensus, what does the evidence say, systematic reviews on a topic, recent papers, papers by an author, resolve DOIs or arXiv ids. Not for full texts, Google Scholar or patents. Pay per paper returned, no start fee."
+}

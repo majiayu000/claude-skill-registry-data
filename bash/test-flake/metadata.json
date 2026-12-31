@@ -1,0 +1,38 @@
+{
+  "name": "test-flake",
+  "repo": "buritica/sharpen",
+  "path": "plugins/sdlc/skills/test-flake/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/buritica/sharpen",
+  "dir_name": "test-flake",
+  "downloaded_at": "2026-12-31T06:21:55.139914Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, shell, script",
+    "score": 3,
+    "runner_up": "business",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "shell",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "buritica",
+  "source_url": "https://github.com/buritica/sharpen/blob/main/plugins/sdlc/skills/test-flake/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/buritica/sharpen/blob/main/plugins/sdlc/skills/test-flake/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Rerun the test suite N times locally to surface intermittent failures; optionally file a GitHub issue for each flake found."
+}

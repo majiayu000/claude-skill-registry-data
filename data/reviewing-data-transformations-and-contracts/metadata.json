@@ -1,0 +1,41 @@
+{
+  "name": "reviewing-data-transformations-and-contracts",
+  "repo": "brandondees/code-quality-atlas",
+  "path": "skills/reviewing-data-transformations-and-contracts/SKILL.md",
+  "github_branch": "main",
+  "category": "data",
+  "source": "github.com/brandondees/code-quality-atlas",
+  "dir_name": "reviewing-data-transformations-and-contracts",
+  "downloaded_at": "2026-12-31T06:19:34.464535Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "data",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for data: data, analytics, sql, etl, pipeline",
+    "score": 5,
+    "runner_up": "documents",
+    "runner_up_score": 3,
+    "signals": [
+      "data",
+      "analytics",
+      "sql",
+      "etl",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "brandondees",
+  "source_url": "https://github.com/brandondees/code-quality-atlas/blob/main/skills/reviewing-data-transformations-and-contracts/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/brandondees/code-quality-atlas/blob/main/skills/reviewing-data-transformations-and-contracts/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Reviews the analytics/data plane — SQL/dbt transformations, data tests, and event or published-table schemas — for transformation correctness, data-test adequacy, and producer-to-consumer data-contract safety: violated grain and fan-out joins that silently inflate aggregates, SQL NULL traps (NOT IN with NULLs, a LEFT JOIN degraded by a WHERE predicate), non-idempotent incremental runs and dropped late rows, silent type coercion (money as float, timezone-naive truncation), missing data tests, pipelines that publish an empty table instead of failing, and schema changes that break downstream readers with no compatibility gate, version bump, or named consumers. Use when reviewing a SQL or dbt model, an ETL/ELT transformation, an event or analytics schema, or a data test. Defers store-migration mechanics to #20, the service API contract to #13, PII to #27; escalates warehouse governance to a data owner. Skip when the change touches no SQL, pipeline, data test, or consumed schema.",
+  "content_fingerprint": "46a319292d0a89f784856d5de65dd113388f1e646452b533e8795c1bcf08b450"
+}

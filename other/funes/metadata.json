@@ -1,0 +1,38 @@
+{
+  "name": "funes",
+  "repo": "akillness/jeo-skills",
+  "path": ".agent-skills/funes/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/akillness/jeo-skills",
+  "dir_name": "funes",
+  "downloaded_at": "2026-12-31T05:42:46.517764Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=3, development=3",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 3,
+    "signals": [
+      "bash",
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "akillness",
+  "source_url": "https://github.com/akillness/jeo-skills/blob/main/.agent-skills/funes/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/akillness/jeo-skills/blob/main/.agent-skills/funes/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Operate huggingface/funes (Apache-2.0, 1.15.0+dev at 3d02a042, latest release v1.15.0), the single-binary Rust cross-agent verbatim session memory over append-only Lance datasets with local BLAS/Metal/CUDA embeddings (BAAI/bge-small-en-v1.5 or intfloat/multilingual-e5-small) and cross-encoder reranking (Alibaba-NLP/gte-reranker-modernbert-base), read-only stdio MCP server (funes mcp: recall, get, sessions, scan, sketch, status), optional private Hugging Face Hub dataset publishing gated by fail-closed TruffleHog secret scanning (funes push, funes scrub), single-turn grounded funes ask, and ATIF v1.7 funes export. Differentiate from thedotmack-mem, agent-beacon, memsearch, okf-agent-memory, mirabase, and mex. Triggers on: funes, huggingface/funes, funes recall, funes mcp, funes push, funes scrub, funes export."
+}

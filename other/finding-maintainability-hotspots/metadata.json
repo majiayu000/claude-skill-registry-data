@@ -1,0 +1,38 @@
+{
+  "name": "finding-maintainability-hotspots",
+  "repo": "brandondees/code-quality-atlas",
+  "path": "skills/finding-maintainability-hotspots/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/brandondees/code-quality-atlas",
+  "dir_name": "finding-maintainability-hotspots",
+  "downloaded_at": "2026-12-31T06:19:25.796979Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, documents=2",
+    "score": 2,
+    "runner_up": "documents",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "refactor"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "brandondees",
+  "source_url": "https://github.com/brandondees/code-quality-atlas/blob/main/skills/finding-maintainability-hotspots/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/brandondees/code-quality-atlas/blob/main/skills/finding-maintainability-hotspots/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Scans a repository for maintainability hotspots: high churn × complexity files, change-coupling, bus-factor / knowledge concentration, and untracked tech debt. A repo-wide / scheduled scan rather than a single-diff review. Use when auditing maintainability, tech debt, refactoring targets, or risky areas across the codebase.",
+  "content_fingerprint": "93d8857ca1da53c4490113d3649e967968892adb61564d3d618cb1e03ac4e622"
+}

@@ -1,0 +1,39 @@
+{
+  "name": "reviewing-usability-and-interaction",
+  "repo": "brandondees/code-quality-atlas",
+  "path": "skills/reviewing-usability-and-interaction/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/brandondees/code-quality-atlas",
+  "dir_name": "reviewing-usability-and-interaction",
+  "downloaded_at": "2026-12-31T06:19:28.503377Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: doc, docs, word",
+    "score": 3,
+    "runner_up": "quality",
+    "runner_up_score": 2,
+    "signals": [
+      "doc",
+      "docs",
+      "word"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "brandondees",
+  "source_url": "https://github.com/brandondees/code-quality-atlas/blob/main/skills/reviewing-usability-and-interaction/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/brandondees/code-quality-atlas/blob/main/skills/reviewing-usability-and-interaction/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Reviews a user-facing change for interaction quality — whether a person can tell what is happening, do what they came to do, and recover when it goes wrong. Grounded in Nielsen's 10 usability heuristics: state completeness (an async read produces loading, empty, and error states whether or not anyone designed them), reversibility of destructive actions (undo, or a confirmation naming what is lost — never a bare \"Are you sure?\"), system-status feedback, error recovery that preserves the user's input, controllability (no undismissable modal, no wizard without a back), and conformity with the expectations this product already set. Use when reviewing a form, wizard, destructive action, async operation, or any user-facing flow or screen. Detect-and-route: an unhandled state or an unrecoverable action is a defect; which pattern and which words route to design. Skip when the change has no user-facing surface. Accessibility mechanics are #23's, measured performance #15's, manipulative design #36's.",
+  "content_fingerprint": "7bed2d9f2faf1dba1d26b368731a5b988e7c6dbef69d133d92eac746e7e78084"
+}

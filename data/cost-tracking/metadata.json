@@ -1,0 +1,39 @@
+{
+  "name": "cost-tracking",
+  "repo": "amirulhazym/hermes-agent-personal_assistant",
+  "path": "skills/devops/cost-tracking/SKILL.md",
+  "github_branch": "main",
+  "category": "data",
+  "source": "github.com/amirulhazym/hermes-agent-personal_assistant",
+  "dir_name": "cost-tracking",
+  "downloaded_at": "2026-12-31T05:54:17.204543Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "data",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for data: data, analytics, database",
+    "score": 3,
+    "runner_up": "ai-llm",
+    "runner_up_score": 2,
+    "signals": [
+      "data",
+      "analytics",
+      "database"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:list"
+    }
+  },
+  "author": "amirulhazym",
+  "source_url": "https://github.com/amirulhazym/hermes-agent-personal_assistant/blob/main/skills/devops/cost-tracking/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/amirulhazym/hermes-agent-personal_assistant/blob/main/skills/devops/cost-tracking/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Monitor and track API usage costs across providers. Query session DB for token breakdowns, call provider balance APIs, calculate cost from pricing tiers, and project runway. Use when running daily/weekly cost reports or investigating spending."
+}

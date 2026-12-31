@@ -1,0 +1,40 @@
+{
+  "name": "reviewing-agentic-safety",
+  "repo": "brandondees/code-quality-atlas",
+  "path": ".claude/skills/reviewing-agentic-safety/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/brandondees/code-quality-atlas",
+  "dir_name": "reviewing-agentic-safety-brandondees-code-quality-atlas",
+  "downloaded_at": "2026-12-31T06:19:25.952069Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: security, auth, audit, owasp",
+    "score": 4,
+    "runner_up": "documents",
+    "runner_up_score": 3,
+    "signals": [
+      "security",
+      "auth",
+      "audit",
+      "owasp"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "brandondees",
+  "source_url": "https://github.com/brandondees/code-quality-atlas/blob/main/.claude/skills/reviewing-agentic-safety/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/brandondees/code-quality-atlas/blob/main/.claude/skills/reviewing-agentic-safety/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Reviews the action/tool surface of agent and tool-using systems — what the model is permitted to *do*, distinct from reviewing-llm-integration's review of the *model call*: tool least-privilege, approval gates and step/spend budgets on autonomous loops, tool metadata and MCP server descriptions as untrusted input (tool poisoning), confused-deputy and token-audience discipline (no token passthrough), inter-agent authentication, sandboxed code execution (no ambient credentials, egress allow-list), agent-memory hygiene, action audit trails, and the action-leg mitigations of the lethal trifecta. Grounded in OWASP's Top 10 for Agentic Applications (ASI01–ASI10) and the MCP security spec. Use when reviewing tool or function definitions exposed to a model, an MCP server or client, an autonomous or multi-agent loop, agent memory, or code that lets a model take actions. Skip when the change has no tools, agents, MCP, or autonomous loop — an ordinary model call with no action surface is reviewing-llm-integration's job.",
+  "content_fingerprint": "a5ac309f4c851af8a34a7278180186639d374531d4cbe533e37738243c773208"
+}

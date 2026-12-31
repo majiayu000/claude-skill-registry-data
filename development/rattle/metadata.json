@@ -1,0 +1,39 @@
+{
+  "name": "rattle",
+  "repo": "akillness/jeo-skills",
+  "path": ".agent-skills/rattle/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/akillness/jeo-skills",
+  "dir_name": "rattle",
+  "downloaded_at": "2026-12-31T05:42:47.474126Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for development: dev, code, build, compile",
+    "score": 4,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "dev",
+      "code",
+      "build",
+      "compile"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "akillness",
+  "source_url": "https://github.com/akillness/jeo-skills/blob/main/.agent-skills/rattle/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/akillness/jeo-skills/blob/main/.agent-skills/rattle/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Operate anthropics/rattle (Apache-2.0, research preview, not security audited), Anthropic's verified Rust-like dependently-typed systems language (rattle/), Cartesian cubical type theory proof assistant (antt/), and formal x86-64/Linux processor model (x86-model/) with requires/ensures contracts, verified unsafe blocks, and a self-hosted O3 backend. Use when planning x86-64 Linux builds (bootstrap.sh, bazel run //PACKAGE:NAME.dev, bazel build), running AnTT proof checks (cargo build --release -p antt, antt check), or exploring x86-model demos (lake build, x86-run) and upstream skills/rattle and skills/antt guides. Do not use for porting codebases to ordinary Rust (route to rust-anything), installing Rust apps (route to rustyard), or general Lean/TLA+/SMT verification workflows outside Rattle/AnTT (route to 100x-engineer). Triggers on: rattle, anthropics rattle, antt proof assistant, cubical type theory antt, x86-model lean, verified rust-like language."
+}

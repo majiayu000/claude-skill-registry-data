@@ -1,0 +1,38 @@
+{
+  "name": "spec-review",
+  "repo": "bdemarzo/ai-workflows",
+  "path": "workflows/skills/spec-review/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/bdemarzo/ai-workflows",
+  "dir_name": "spec-review-bdemarzo-ai-workflows",
+  "downloaded_at": "2026-12-31T06:10:40.724134Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: documents=2, planning=2",
+    "score": 2,
+    "runner_up": "planning",
+    "runner_up_score": 2,
+    "signals": [
+      "docs",
+      "markdown"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "bdemarzo",
+  "source_url": "https://github.com/bdemarzo/ai-workflows/blob/main/workflows/skills/spec-review/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/bdemarzo/ai-workflows/blob/main/workflows/skills/spec-review/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Review `./docs/workflows/{slug}/spec.md` using two substantive reviewer subagents plus one skeptic before plan creation. Use when validating the functional product contract, observable acceptance, readiness for `plan-create`, or whether the workflow can advance, and write output to `./docs/workflows/{slug}/reviews/spec/round-XX.md`.",
+  "content_fingerprint": "16f4968e2dbb2fdb1b9aee54c999fc8a3d9501362942c17536c248037c553970"
+}

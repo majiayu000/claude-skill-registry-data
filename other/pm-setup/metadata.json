@@ -1,0 +1,37 @@
+{
+  "name": "pm-setup",
+  "repo": "appseconnect/appse-marketplace",
+  "path": "skills/pm-setup/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/appseconnect/appse-marketplace",
+  "dir_name": "pm-setup",
+  "downloaded_at": "2026-12-31T05:59:28.607382Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "top category ai-llm scored 1, below minimum score 2",
+    "score": 1,
+    "runner_up": "ai-ml",
+    "runner_up_score": 1,
+    "signals": [
+      "ai"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "appseconnect",
+  "source_url": "https://github.com/appseconnect/appse-marketplace/blob/main/skills/pm-setup/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/appseconnect/appse-marketplace/blob/main/skills/pm-setup/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "One-step setup for the Product Manager on appse ai. Installs appse-core and appse-product for your AI tool (Cursor, Claude Code, or Claude with VS Code), then sets up the workspace — clones arise-specs, adds it to arise-workspace.code-workspace and checks your tools (Zoho Desk MCP, optional Azure DevOps MCP). Run once per machine; run again any time to re-check a broken setup — it skips what is already done. Trigger on \"setup product\", \"init product\", \"set up the handbook\", \"pm-setup\", \"install pm plugins\", or \"get my environment ready\".",
+  "content_fingerprint": "94c56992bd04fdcd473d9a5acfb0785cb1d5f77b56222e83a03b4d0509adbbe3"
+}

@@ -1,0 +1,38 @@
+{
+  "name": "neon-auth",
+  "repo": "beginwithu/agent-skills",
+  "path": "skills/neon-auth/SKILL.md",
+  "github_branch": "main",
+  "category": "data",
+  "source": "github.com/beginwithu/agent-skills",
+  "dir_name": "neon-auth-beginwithu-agent-skills",
+  "downloaded_at": "2026-12-31T06:11:00.161499Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "data",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for data: data, sql, database",
+    "score": 3,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "data",
+      "sql",
+      "database"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "beginwithu",
+  "source_url": "https://github.com/beginwithu/agent-skills/blob/main/skills/neon-auth/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/beginwithu/agent-skills/blob/main/skills/neon-auth/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Add authentication to a new app. Use for \"add auth\", \"add login\", Neon Auth (Managed Better Auth), identity routing, sign-up, sign-in, password reset, email OTP, magic links, organizations, phone OTP, OAuth, OAuth server for MCP or third-party OAuth clients, passkeys, MFA, trusted domains, invalid domain, and @neon/auth. No existing identity: default to Managed Better Auth. Keep working Better Auth, Clerk, Supabase Auth, or another IdP. User asked to migrate from Supabase Auth: Managed Better Auth. A required plugin outside Managed support: self-managed Better Auth on a Neon Function or the existing app host. Also use for auth APIs in @neon/neon-js. Don't use for setting up or debugging non-Neon auth providers."
+}

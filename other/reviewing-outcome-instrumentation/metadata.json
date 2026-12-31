@@ -1,0 +1,39 @@
+{
+  "name": "reviewing-outcome-instrumentation",
+  "repo": "brandondees/code-quality-atlas",
+  "path": "skills/reviewing-outcome-instrumentation/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/brandondees/code-quality-atlas",
+  "dir_name": "reviewing-outcome-instrumentation",
+  "downloaded_at": "2026-12-31T06:19:27.139045Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: documents=3, product=3",
+    "score": 3,
+    "runner_up": "product",
+    "runner_up_score": 3,
+    "signals": [
+      "doc",
+      "docs",
+      "word"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "brandondees",
+  "source_url": "https://github.com/brandondees/code-quality-atlas/blob/main/skills/reviewing-outcome-instrumentation/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/brandondees/code-quality-atlas/blob/main/skills/reviewing-outcome-instrumentation/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Reviews whether a change that claims a user or business benefit can be told to have worked — the question no other lens asks. Is an outcome stated rather than only an output; does the instrumentation that would observe it ship in the same diff (deferred tracking leaves the feature live and permanently unmeasured); does the hypothesis have a losing condition; does an experiment declare guardrail metrics and not only a win condition; are assignment and exposure logged where the user actually sees the variant; do new analytics events match the tracking plan the rest of the org reads; does a rollout flag have an owner and an end condition; and has a proxy metric quietly become the target. Use when reviewing a new feature, an experiment or flagged rollout, an analytics/telemetry event change, or a PR claiming a user or business benefit. Refactors, fixes, bumps, and internal work owe no hypothesis — skip them. Which outcome to chase routes to product; whether it is observable at all is engineering's.",
+  "content_fingerprint": "2824c56e08138379e217636dbeaf9f0f8a48dca0de564d84774c98c7a8dddc59"
+}

@@ -1,0 +1,39 @@
+{
+  "name": "claude-docs-audit",
+  "repo": "costiash/claude-code-docs",
+  "path": "plugin/skills/claude-docs-audit/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/costiash/claude-code-docs",
+  "dir_name": "claude-docs-audit",
+  "downloaded_at": "2026-12-31T06:40:48.724467Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: doc, docs, word, documentation",
+    "score": 4,
+    "runner_up": "bash",
+    "runner_up_score": 3,
+    "signals": [
+      "doc",
+      "docs",
+      "word",
+      "documentation"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "costiash",
+  "source_url": "https://github.com/costiash/claude-code-docs/blob/main/plugin/skills/claude-docs-audit/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/costiash/claude-code-docs/blob/main/plugin/skills/claude-docs-audit/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Audit the user's Claude Code configuration against the current local documentation: settings files, hooks, permission rules, MCP servers, enabled plugins, CLAUDE.md memory, and project agents and skills. Use this skill when the user asks to audit or check their Claude Code config, wants a settings health check, or runs `/docs audit`. It returns a cited report with suggested edits as diffs; the auditor has no Write or Edit tool and is instructed never to change the user's files."
+}

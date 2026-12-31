@@ -1,0 +1,40 @@
+{
+  "name": "auditing-documentation-health",
+  "repo": "brandondees/code-quality-atlas",
+  "path": "skills/auditing-documentation-health/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/brandondees/code-quality-atlas",
+  "dir_name": "auditing-documentation-health",
+  "downloaded_at": "2026-12-31T06:19:22.780696Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for documents: doc, docs, word, documentation",
+    "score": 4,
+    "runner_up": "api",
+    "runner_up_score": 2,
+    "signals": [
+      "doc",
+      "docs",
+      "word",
+      "documentation"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "brandondees",
+  "source_url": "https://github.com/brandondees/code-quality-atlas/blob/main/skills/auditing-documentation-health/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/brandondees/code-quality-atlas/blob/main/skills/auditing-documentation-health/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Audits documentation health across a repository: API-surface-to-docs parity, docstring accuracy against current signatures, README front-door freshness, runnable examples that still run, ADR coverage for non-obvious decisions, changelog discipline, orphaned or contradictory docs, and stale diagrams. A repo-wide / scheduled audit. Use when auditing docs, READMEs, docstrings, changelogs, ADRs, or onboarding material.",
+  "content_fingerprint": "d558aa528ed5d46832f03dbbd68b4331b3f9dae13988964f7f039153fa6213a1"
+}

@@ -1,0 +1,38 @@
+{
+  "name": "reviewing-test-quality",
+  "repo": "brandondees/code-quality-atlas",
+  "path": "skills/reviewing-test-quality/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/brandondees/code-quality-atlas",
+  "dir_name": "reviewing-test-quality",
+  "downloaded_at": "2026-12-31T06:19:35.973241Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: documents=2, quality=2",
+    "score": 2,
+    "runner_up": "quality",
+    "runner_up_score": 2,
+    "signals": [
+      "docs",
+      "word"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "brandondees",
+  "source_url": "https://github.com/brandondees/code-quality-atlas/blob/main/skills/reviewing-test-quality/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/brandondees/code-quality-atlas/blob/main/skills/reviewing-test-quality/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Reviews tests for quality: behavior vs implementation coupling, over-mocking, meaningful branch/edge coverage on the diff, regression tests for bug fixes, isolation and determinism (no shared state, real clocks, or unseeded randomness), right level per the pyramid/trophy, and disabled/focused tests sneaking in. Use when reviewing test files, test coverage, mocks, fixtures, flaky tests, or a bug fix's tests.",
+  "content_fingerprint": "c03030831a4d2e6fceee0d1e408133507070b065b9f0b7b69b36d9d7146ea4d5"
+}

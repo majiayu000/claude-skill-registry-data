@@ -1,0 +1,37 @@
+{
+  "name": "verify-aliasing",
+  "repo": "boracomet/go-anything",
+  "path": "skills/verify-aliasing/SKILL.md",
+  "github_branch": "main",
+  "category": "writing",
+  "source": "github.com/boracomet/go-anything",
+  "dir_name": "verify-aliasing",
+  "downloaded_at": "2026-12-31T06:17:49.009101Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "writing",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for writing: writing, copy",
+    "score": 2,
+    "runner_up": "context-management",
+    "runner_up_score": 1,
+    "signals": [
+      "writing",
+      "copy"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "boracomet",
+  "source_url": "https://github.com/boracomet/go-anything/blob/main/skills/verify-aliasing/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/boracomet/go-anything/blob/main/skills/verify-aliasing/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Find slices, maps and buffers that two parts of a Go port share by accident, copies where the original shared on purpose, and C memory that is used after it was freed. Use when a port keeps, returns or changes lists, objects or buffers, or when a value changes after the call that produced it."
+}

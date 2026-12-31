@@ -1,0 +1,38 @@
+{
+  "name": "anydive",
+  "repo": "akillness/jeo-skills",
+  "path": ".agent-skills/anydive/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/akillness/jeo-skills",
+  "dir_name": "anydive",
+  "downloaded_at": "2026-12-31T05:42:48.993652Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, script, cli",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "akillness",
+  "source_url": "https://github.com/akillness/jeo-skills/blob/main/.agent-skills/anydive/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/akillness/jeo-skills/blob/main/.agent-skills/anydive/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Operate jd-opensource/AnyDive (Apache-2.0), Joy Future Academy's Anything-Use Agent (AUA) framework unifying Computer-Use Agents (macOS DMG, Windows 11 preview, AndroidWorld) and Robot-Use Agents (LIBERO, RoboDojo, ROSWorld on Isaac Sim 5.1) with interruptible real-time voice control (Preview vs Control mode, HTTP/WebSocket console /state, /eye, /frames, /voice, /instruction, /stop, /clear, /reset). Use when installing AnyDive desktop voice control, launching RUA benchmarks, or running simulator-free mock checks (unittest discover -s benchmarks/tests, check_stream.py). Do not use for on-device iPhone Swift voice control (route to stardive), OS accessibility-tree-only CLI refs (route to agent-desktop), or OCR desktop automation (route to typesafe-computer-use or agent-s). Triggers on: anydive, anything-use agent, rua libero robodojo rosworld, interruptible voice computer control."
+}

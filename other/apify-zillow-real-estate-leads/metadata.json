@@ -1,0 +1,37 @@
+{
+  "name": "apify-zillow-real-estate-leads",
+  "repo": "apify/awesome-skills",
+  "path": "skills/apify-zillow-real-estate-leads/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/apify/awesome-skills",
+  "dir_name": "apify-zillow-real-estate-leads",
+  "downloaded_at": "2026-12-31T05:58:35.569656Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, integration=2",
+    "score": 2,
+    "runner_up": "integration",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "apify",
+  "source_url": "https://github.com/apify/awesome-skills/blob/main/skills/apify-zillow-real-estate-leads/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/apify/awesome-skills/blob/main/skills/apify-zillow-real-estate-leads/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Build real-estate agent and listing lead lists from Zillow - property details plus the listing agent's email, cell phone, brokerage and license number - and fall through to web enrichment only for the rows Zillow leaves empty. Use when the user says things like \"get real estate agent emails\", \"scrape Zillow listings\", \"find realtor contacts in a ZIP code\", \"build a list of listing agents\", \"Zillow lead generation\", \"pull homes for sale with agent contact\", \"recently sold comps\", or \"who is the listing agent\". The agent's phone is in the listing row every time and the email about 4 times in 5, so this skill leads with what the property scrape already returned and only pays for contact-enrichment on the remainder - instead of routing every lead through a Google Maps email scraper, which costs more and matches the wrong business."
+}

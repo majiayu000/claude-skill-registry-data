@@ -1,0 +1,38 @@
+{
+  "name": "analyze",
+  "repo": "alexandrbasis/claudops",
+  "path": ".claude/skills/analyze/SKILL.md",
+  "github_branch": "main",
+  "category": "product",
+  "source": "github.com/alexandrbasis/claudops",
+  "dir_name": "analyze",
+  "downloaded_at": "2026-12-31T05:50:21.020151Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "product",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for product: product, prd, feature",
+    "score": 3,
+    "runner_up": "analysis",
+    "runner_up_score": 2,
+    "signals": [
+      "product",
+      "prd",
+      "feature"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "alexandrbasis",
+  "source_url": "https://github.com/alexandrbasis/claudops/blob/main/.claude/skills/analyze/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/alexandrbasis/claudops/blob/main/.claude/skills/analyze/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Compare a task's discovery or product requirements with its tech decomposition and report traceability gaps. Use when asked to 'analyze consistency', 'check alignment', 'verify spec matches plan', 'traceability check', 'spec drift', 'are my docs aligned', or after /ct completes to verify the plan covers the requirements. `/ct` may invoke this check when traceability is material; otherwise it remains an explicit read-only command. NOT for code review (use /sr), NOT for code analysis (use /code-analysis), NOT for debugging (use /dbg)."
+}

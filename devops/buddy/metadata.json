@@ -1,0 +1,42 @@
+{
+  "name": "buddy",
+  "repo": "arqvdl/muse-skills-library",
+  "path": "skills/other/buddy/SKILL.md",
+  "github_branch": "main",
+  "category": "devops",
+  "source": "github.com/arqvdl/muse-skills-library",
+  "dir_name": "buddy",
+  "downloaded_at": "2026-12-31T06:01:31.228716Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "devops",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for devops: ci, cd, docker, deploy, infra, infrastructure",
+    "score": 6,
+    "runner_up": "data",
+    "runner_up_score": 3,
+    "signals": [
+      "ci",
+      "cd",
+      "docker",
+      "deploy",
+      "infra",
+      "infrastructure"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "arqvdl",
+  "source_url": "https://github.com/arqvdl/muse-skills-library/blob/main/skills/other/buddy/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/arqvdl/muse-skills-library/blob/main/skills/other/buddy/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Deploy apps to Buddy sandboxes, publish artifacts, create tunnels, manage domains, configure distributions, and run CI/CD pipelines using `bdy` CLI. Triggers on: deploy, sandbox, tunnel, expose, artifact, static site, publish, domain, distribution, pipeline, CI/CD. Also for looking at a pull request without acting on it: show / open PR #N, list PRs, what changed in a PR. Reviewing a PR → pr-review skill; opening one or fixing review comments → pr-author skill.",
+  "content_fingerprint": "40eac1e10ff580dc4913cc37bad5740ddb07974fede30a98ea0fbe2823ad222a"
+}

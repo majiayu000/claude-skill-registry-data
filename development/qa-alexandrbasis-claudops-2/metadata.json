@@ -1,0 +1,38 @@
+{
+  "name": "qa",
+  "repo": "alexandrbasis/claudops",
+  "path": "plugins/claudops-agent/skills/qa/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/alexandrbasis/claudops",
+  "dir_name": "qa-alexandrbasis-claudops-2",
+  "downloaded_at": "2026-12-31T05:50:28.081623Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build, debug",
+    "score": 3,
+    "runner_up": "documents",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build",
+      "debug"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "alexandrbasis",
+  "source_url": "https://github.com/alexandrbasis/claudops/blob/main/plugins/claudops-agent/skills/qa/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/alexandrbasis/claudops/blob/main/plugins/claudops-agent/skills/qa/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Interactive QA session where the user reports bugs conversationally and the agent files them as tracker issues (GitHub or Linear) one by one or as a dependency-linked breakdown. Explores the codebase in the background for context and domain language. Use when user wants to \"do QA\", \"report bugs\", \"file issues from a QA pass\", or runs through multiple problems at once. NOT for single-bug triage (use /triage-issue) or interactive debug (/dbg)."
+}

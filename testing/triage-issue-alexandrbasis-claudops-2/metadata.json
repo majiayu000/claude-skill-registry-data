@@ -1,0 +1,39 @@
+{
+  "name": "triage-issue",
+  "repo": "alexandrbasis/claudops",
+  "path": "plugins/claudops/skills/triage-issue/SKILL.md",
+  "github_branch": "main",
+  "category": "testing",
+  "source": "github.com/alexandrbasis/claudops",
+  "dir_name": "triage-issue-alexandrbasis-claudops-2",
+  "downloaded_at": "2026-12-31T05:50:31.193702Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "testing",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for testing: test, qa, tdd, integration",
+    "score": 4,
+    "runner_up": "development",
+    "runner_up_score": 3,
+    "signals": [
+      "test",
+      "qa",
+      "tdd",
+      "integration"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "alexandrbasis",
+  "source_url": "https://github.com/alexandrbasis/claudops/blob/main/plugins/claudops/skills/triage-issue/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/alexandrbasis/claudops/blob/main/plugins/claudops/skills/triage-issue/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Investigate a reported bug, find its root cause, and file a tracker issue (GitHub or Linear) with a TDD-based fix plan. Mostly hands-off \u2014 minimize questions to the user. Does NOT apply the fix. Use when user reports a bug and wants it tracked, mentions \"triage\", \"file an issue\", or \"investigate and plan a fix\". NOT for interactive debugging (use /dbg) or batch QA sessions (use /qa)."
+}

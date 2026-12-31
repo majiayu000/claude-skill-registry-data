@@ -1,0 +1,39 @@
+{
+  "name": "reviewing-resilience-and-scalability",
+  "repo": "brandondees/code-quality-atlas",
+  "path": ".claude/skills/reviewing-resilience-and-scalability/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/brandondees/code-quality-atlas",
+  "dir_name": "reviewing-resilience-and-scalability-brandondees-code-quality-atlas",
+  "downloaded_at": "2026-12-31T06:19:34.766346Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: doc, docs, word",
+    "score": 3,
+    "runner_up": "workflow",
+    "runner_up_score": 2,
+    "signals": [
+      "doc",
+      "docs",
+      "word"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "brandondees",
+  "source_url": "https://github.com/brandondees/code-quality-atlas/blob/main/.claude/skills/reviewing-resilience-and-scalability/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/brandondees/code-quality-atlas/blob/main/.claude/skills/reviewing-resilience-and-scalability/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Reviews a change or design for operational resilience and scale: unbounded queues/buffers/result sets, missing timeouts and failure plans on calls to other services, blast radius and bulkheading, retry budgets and idempotency, in-process state that blocks horizontal scaling, single-writer bottlenecks, recoverability (RTO/RPO and tested restore), graceful degradation under overload, and multi-tenant isolation. Design-time operability — distinct from #16's runtime observability. Use when reviewing a new queue, cache, stateful service, failover/HA/DR design, capacity or scaling plan, deploy or rollback automation, or a call to a dependency that could be slow or down. Skip when the change is a small, stateless local edit with no new dependency call, queue, shared state, or scaling/recovery surface.",
+  "content_fingerprint": "f12d450f11a366cb2a966f752e333a748b41cc5e09db943a3ca8b5b34216743f"
+}

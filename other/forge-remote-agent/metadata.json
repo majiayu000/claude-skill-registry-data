@@ -1,0 +1,37 @@
+{
+  "name": "forge-remote-agent",
+  "repo": "atlassian/forge-skills",
+  "path": "skills/forge-remote-agent/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/atlassian/forge-skills",
+  "dir_name": "forge-remote-agent",
+  "downloaded_at": "2026-12-31T06:05:31.434888Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "atlassian",
+  "source_url": "https://github.com/atlassian/forge-skills/blob/main/skills/forge-remote-agent/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/atlassian/forge-skills/blob/main/skills/forge-remote-agent/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Builds and tests a remote A2A agent that Jira can assign work to, @mention and chat with, through a Forge rovo:agentConnector app, from an empty folder to a verified install on a Jira site with Rovo. Checks the machine, scaffolds the Forge app and a Python or TypeScript agent with invocation-token auth, then tests locally and in Jira with scripted checks; resumes after a failed run. Optional build stage turns the stub into a working agent: inactive until an admin configures it, then a real LLM loop that streams its steps to Jira and comments when done. Use when someone wants to build an A2A or remote agent for Jira, connect their agent to Atlassian or Rovo, scaffold an agentConnector app, test an agent in Jira, add a configuration step or a real model loop to such an agent, or resume a run of this skill."
+}

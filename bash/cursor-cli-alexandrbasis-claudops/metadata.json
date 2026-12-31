@@ -1,0 +1,39 @@
+{
+  "name": "cursor-cli",
+  "repo": "alexandrbasis/claudops",
+  "path": "plugins/claudops/skills/cursor-cli/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/alexandrbasis/claudops",
+  "dir_name": "cursor-cli-alexandrbasis-claudops",
+  "downloaded_at": "2026-12-31T05:50:29.972864Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for bash: bash, shell, script, cli",
+    "score": 4,
+    "runner_up": "ai-llm",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "shell",
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "alexandrbasis",
+  "source_url": "https://github.com/alexandrbasis/claudops/blob/main/plugins/claudops/skills/cursor-cli/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/alexandrbasis/claudops/blob/main/plugins/claudops/skills/cursor-cli/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Run Cursor CLI for one-shot cross-AI code review when a Cursor perspective is explicitly wanted. Invoke ONLY when the user asks ('cursor review', 'ask cursor', 'run cursor'), or another skill explicitly delegates to Cursor. Do not invoke it implicitly for a generic review. Not for interactive conversations."
+}

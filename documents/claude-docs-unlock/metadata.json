@@ -1,0 +1,39 @@
+{
+  "name": "claude-docs-unlock",
+  "repo": "costiash/claude-code-docs",
+  "path": "plugin/skills/claude-docs-unlock/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/costiash/claude-code-docs",
+  "dir_name": "claude-docs-unlock",
+  "downloaded_at": "2026-12-31T06:40:49.174808Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for documents: doc, docs, word, documentation",
+    "score": 4,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "doc",
+      "docs",
+      "word",
+      "documentation"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "costiash",
+  "source_url": "https://github.com/costiash/claude-code-docs/blob/main/plugin/skills/claude-docs-unlock/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/costiash/claude-code-docs/blob/main/plugin/skills/claude-docs-unlock/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Find documented Claude Code and Claude API features that replace work the user does by hand. Use this skill only when the user runs `/docs unlock` (or one of its `/docs` aliases) or explicitly asks for a ranked scout of their manual routine. It returns at most 7 ranked items, each with the one config line or command and a citation, plus what the user already uses well; the scout has no Write or Edit tool and is instructed never to change the user's files."
+}

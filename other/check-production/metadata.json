@@ -1,0 +1,38 @@
+{
+  "name": "check-production",
+  "repo": "cristianrgreco/chess.com-lichess-opponent-insights",
+  "path": ".claude/skills/check-production/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/cristianrgreco/chess.com-lichess-opponent-insights",
+  "dir_name": "check-production",
+  "downloaded_at": "2026-12-31T06:41:36.469499Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: devops=2, product=2",
+    "score": 2,
+    "runner_up": "product",
+    "runner_up_score": 2,
+    "signals": [
+      "ci",
+      "deploy"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "cristianrgreco",
+  "source_url": "https://github.com/cristianrgreco/chess.com-lichess-opponent-insights/blob/main/.claude/skills/check-production/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/cristianrgreco/chess.com-lichess-opponent-insights/blob/main/.claude/skills/check-production/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Check how the deployed API and website are doing since a merge, deploy or release, from CI's live runs, CloudWatch metrics and the Lambda logs. Covers errors, failed lookups and slow requests. Use after merging to main, after publishing a release, or when asked how prod, the API or the site is doing. When the question is also about players, visitors or usage, or names the site, use review-usage as well.",
+  "content_fingerprint": "c8db83d81e1051065f7b648d3939825f7936f1d8e7c0ccff887df71f0a339ece"
+}

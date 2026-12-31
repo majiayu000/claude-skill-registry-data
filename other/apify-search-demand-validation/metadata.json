@@ -1,0 +1,37 @@
+{
+  "name": "apify-search-demand-validation",
+  "repo": "apify/awesome-skills",
+  "path": "skills/apify-search-demand-validation/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/apify/awesome-skills",
+  "dir_name": "apify-search-demand-validation",
+  "downloaded_at": "2026-12-31T05:58:35.807451Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: integration=2, marketing=2",
+    "score": 2,
+    "runner_up": "marketing",
+    "runner_up_score": 2,
+    "signals": [
+      "integration",
+      "oauth"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "apify",
+  "source_url": "https://github.com/apify/awesome-skills/blob/main/skills/apify-search-demand-validation/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/apify/awesome-skills/blob/main/skills/apify-search-demand-validation/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Check whether search demand for a term is real and rising, then measure the video supply already competing for it, using two Apify Actors: leekung125/google-trends-scraper for interest over time, interest by region and rising related queries, and leekung125/youtube-search-scraper for the ranked YouTube results the term returns today (rank held, views, duration, channel). Use when the user says \"is <term> trending\", \"validate demand before I stock this\", \"is this keyword rising or just seasonal\", \"search demand for X vs Y\", \"which US states search for X\", \"rising related searches for X\", \"what content already exists for this keyword\", \"how saturated is this YouTube niche\", \"should I make a video about X\", or \"demand and competition check\". No Google or YouTube API key is needed. Out of scope: absolute monthly search volumes (Google Trends publishes relative 0-100 values, not counts), ad keyword bids, YouTube transcripts, and video publish dates."
+}

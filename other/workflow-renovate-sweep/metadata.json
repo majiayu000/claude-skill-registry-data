@@ -1,0 +1,36 @@
+{
+  "name": "workflow-renovate-sweep",
+  "repo": "bitwise-media-group/skills",
+  "path": "plugins/workflow/skills/workflow-renovate-sweep/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/bitwise-media-group/skills",
+  "dir_name": "workflow-renovate-sweep",
+  "downloaded_at": "2026-12-31T06:14:39.059926Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "top category api scored 1, below minimum score 2",
+    "score": 1,
+    "runner_up": "bash",
+    "runner_up_score": 1,
+    "signals": [
+      "api"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "bitwise-media-group",
+  "source_url": "https://github.com/bitwise-media-group/skills/blob/main/plugins/workflow/skills/workflow-renovate-sweep/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/bitwise-media-group/skills/blob/main/plugins/workflow/skills/workflow-renovate-sweep/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Sweep every open Renovate pull request across a GitHub organization's repositories \u2014 approve the ones whose checks all pass, apply per-run migrations to matching dependency bumps (for example deleting workflow files a new reusable-workflow major drops, and linking the tracking issue the PR closes), fix PRs whose checks fail and push the fixes as GitHub-signed commits, approve pushed PRs with a second admin account to satisfy last-push-approval rules, and finish with an HTML report of what was done and why. Use when asked to review, triage, approve, unblock, fix, or clean up open Renovate PRs or dependency-update PRs org-wide or across many repositories, to approve green Renovate PRs, to fix failing Renovate checks, or to roll a breaking reusable-workflow upgrade through Renovate PRs. Not for a single non-Renovate PR review, Dependabot alerts, configuring Renovate itself, merging PRs, or code-scanning triage."
+}

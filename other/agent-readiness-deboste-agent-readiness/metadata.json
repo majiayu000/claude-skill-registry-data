@@ -1,0 +1,37 @@
+{
+  "name": "agent-readiness",
+  "repo": "deboste/agent-readiness",
+  "path": "skills/agent-readiness/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/deboste/agent-readiness",
+  "dir_name": "agent-readiness-deboste-agent-readiness",
+  "downloaded_at": "2026-12-31T06:50:13.138482Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-ml=2, bash=2",
+    "score": 2,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "ai",
+      "model"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "deboste",
+  "source_url": "https://github.com/deboste/agent-readiness/blob/main/skills/agent-readiness/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/deboste/agent-readiness/blob/main/skills/agent-readiness/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Compatibility name for Atlas Agent Readiness. Prefer atlas-agent-readiness if both are installed. Measure how ready a repository is for AI coding agents, on the Atlas AI SDLC scale (11 pillars, 6 levels, 80 criteria), then help close the gaps. Works on a single app, a monorepo with several apps, or a set of repositories, whatever the stack. Produces a report (Markdown, HTML, JSON, PDF) with evidence per criterion, a prioritised action plan, and on request fixes on a branch, tickets, or briefs for other agents. Use when asked to assess or audit agent readiness, AI readiness, repo readiness, \"is this repo ready for coding agents\", readiness report, readiness score or level, \"prepare this repository for agents\", or in French \"agent readiness\", \"pr\u00e9paration aux agents\", \"audit de pr\u00e9paration\", \"niveau de pr\u00e9paration du d\u00e9p\u00f4t\"."
+}

@@ -1,0 +1,39 @@
+{
+  "name": "synthesizing-review-findings",
+  "repo": "brandondees/code-quality-atlas",
+  "path": ".claude/skills/synthesizing-review-findings/SKILL.md",
+  "github_branch": "main",
+  "category": "quality",
+  "source": "github.com/brandondees/code-quality-atlas",
+  "dir_name": "synthesizing-review-findings-brandondees-code-quality-atlas",
+  "downloaded_at": "2026-12-31T06:19:28.823726Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "quality",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for quality: quality, lint, review",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "quality",
+      "lint",
+      "review"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "brandondees",
+  "source_url": "https://github.com/brandondees/code-quality-atlas/blob/main/.claude/skills/synthesizing-review-findings/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/brandondees/code-quality-atlas/blob/main/.claude/skills/synthesizing-review-findings/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Merges the findings of several code-quality-atlas lenses — and of any other review method run alongside them (the built-in code-review skill, a framework review like BMAD, linter output, or human notes) — into one review: deduplicates issues raised by more than one source, reconciles lenses that pull opposite ways (e.g. restraint vs. coverage, cache vs. profile), ranks by severity, and ends on a single block/approve verdict. Use after running any set of atlas review lenses (and any companion reviewers) on a change — typically 3-8 in standard review mode, uncapped in comprehensive mode — when assembling multi-source review output into one report, or when overlapping findings need deduplicating and prioritizing.",
+  "content_fingerprint": "ecdc53efe2d331ccc51849c5fbbecafd2097abcf5d457e4a61f61dfef58f6805"
+}

@@ -1,0 +1,38 @@
+{
+  "name": "init",
+  "repo": "buritica/sharpen",
+  "path": "plugins/sdlc/skills/init/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/buritica/sharpen",
+  "dir_name": "init-buritica-sharpen",
+  "downloaded_at": "2026-12-31T06:21:53.469106Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, shell, script",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "shell",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "buritica",
+  "source_url": "https://github.com/buritica/sharpen/blob/main/plugins/sdlc/skills/init/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/buritica/sharpen/blob/main/plugins/sdlc/skills/init/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Scaffold a repo's CI and deploy pipeline tailored to its stack \u2014 PR validation, path-gated jobs, the ci-pass required-check enforcement, changed-files pre-commit hooks, and a reversible deploy workflow (smoke check + rollback) when the repo ships a runtime. On an empty repo it first lays down the starting files (README, .gitignore, a 1Password .env.op template). Derives the idiomatic toolchain and the runtime-ownership model by reading the repo; assumes no language and no host. Idempotent."
+}

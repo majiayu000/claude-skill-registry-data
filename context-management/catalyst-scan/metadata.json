@@ -1,0 +1,37 @@
+{
+  "name": "catalyst-scan",
+  "repo": "agentii-ai/agentii-investment-intelligence",
+  "path": "plugins/agentii-plugin/skills/catalyst-scan/SKILL.md",
+  "github_branch": "main",
+  "category": "context-management",
+  "source": "github.com/agentii-ai/agentii-investment-intelligence",
+  "dir_name": "catalyst-scan",
+  "downloaded_at": "2026-12-31T05:37:06.815363Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "context-management",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for context-management: retrieval, memory",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "retrieval",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "agentii-ai",
+  "source_url": "https://github.com/agentii-ai/agentii-investment-intelligence/blob/main/plugins/agentii-plugin/skills/catalyst-scan/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/agentii-ai/agentii-investment-intelligence/blob/main/plugins/agentii-plugin/skills/catalyst-scan/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Catalyst scan \u2014 a cross-modality, date-window scan of every scheduled binary event over the covered universe or a caller-supplied watchlist (spec 055 FR-I01\u2013I06). Every row carries event type, date and its precision (exact / period_only / window), verification status (confirmed / reported / estimated), clock type, cash runway, the two-sided outcome framing and a source citation. Deterministic and byte-stable; ranks by event date and binary materiality, never by price momentum."
+}

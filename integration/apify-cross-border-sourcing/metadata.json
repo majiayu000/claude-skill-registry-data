@@ -1,0 +1,37 @@
+{
+  "name": "apify-cross-border-sourcing",
+  "repo": "apify/awesome-skills",
+  "path": "skills/apify-cross-border-sourcing/SKILL.md",
+  "github_branch": "main",
+  "category": "integration",
+  "source": "github.com/apify/awesome-skills",
+  "dir_name": "apify-cross-border-sourcing",
+  "downloaded_at": "2026-12-31T05:58:33.221594Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "integration",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for integration: integration, oauth",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "integration",
+      "oauth"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "apify",
+  "source_url": "https://github.com/apify/awesome-skills/blob/main/skills/apify-cross-border-sourcing/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/apify/awesome-skills/blob/main/skills/apify-cross-border-sourcing/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Find where a product comes from in China and what it costs at the source. Starts from AliExpress links, a product photo or just a keyword. Reads the AliExpress price and photo, runs a reverse image or keyword search on 1688.com (factory prices in CNY) and Alibaba.com (export prices in USD with MOQ), and returns a price ladder per product - retail vs. wholesale, MOQ, supplier, match quality - with the cost stated first. Can also compare the source price with live Amazon and TikTok Shop prices. Use when the user says \"find the supplier for this AliExpress product\", \"find this on 1688\", \"search 1688 for\", \"find Alibaba suppliers of\", \"source a product from China\", \"best sellers on AliExpress\", \"reverse image search supplier\", \"factory price of this listing\", \"dropshipping margin check\" or \"private label sourcing\". Does not buy, contact suppliers, translate whole listings or calculate landed cost with duties and freight."
+}

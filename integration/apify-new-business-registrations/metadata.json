@@ -1,0 +1,37 @@
+{
+  "name": "apify-new-business-registrations",
+  "repo": "apify/awesome-skills",
+  "path": "skills/apify-new-business-registrations/SKILL.md",
+  "github_branch": "main",
+  "category": "integration",
+  "source": "github.com/apify/awesome-skills",
+  "dir_name": "apify-new-business-registrations",
+  "downloaded_at": "2026-12-31T05:58:36.484935Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "integration",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for integration: integration, oauth",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "integration",
+      "oauth"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "apify",
+  "source_url": "https://github.com/apify/awesome-skills/blob/main/skills/apify-new-business-registrations/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/apify/awesome-skills/blob/main/skills/apify-new-business-registrations/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Build a list of businesses that were just registered or just licensed in a US state or city, from official open data, and add contact details where a website is known. Use when the user asks for \"new businesses in Denver this week\", \"newly registered LLCs in Texas\", \"new restaurant licences in Chicago\", \"new business leads for insurance, payroll, signage or web design\", \"who just opened in Seattle\", \"a weekly feed of new companies\", or wants to check whether a named company is on a state register. Picks the right register for the place (7 state registries, 8 city licence lists), says plainly when a state is not covered, estimates cost before running, reads partial failures from the run summary, and explains what a registration record can and cannot tell you (no website, no email, no owner name). Optional second step reads the published email, phone and social links from company websites the user supplies or confirms."
+}

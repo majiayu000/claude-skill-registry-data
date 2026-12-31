@@ -1,0 +1,37 @@
+{
+  "name": "non-tech",
+  "repo": "amirulhazym/hermes-agent-personal_assistant",
+  "path": "skills/communication/non-tech/SKILL.md",
+  "github_branch": "main",
+  "category": "forensics",
+  "source": "github.com/amirulhazym/hermes-agent-personal_assistant",
+  "dir_name": "non-tech",
+  "downloaded_at": "2026-12-31T05:54:18.513949Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "forensics",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for forensics: incident, evidence",
+    "score": 2,
+    "runner_up": "communication",
+    "runner_up_score": 1,
+    "signals": [
+      "incident",
+      "evidence"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "amirulhazym",
+  "source_url": "https://github.com/amirulhazym/hermes-agent-personal_assistant/blob/main/skills/communication/non-tech/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/amirulhazym/hermes-agent-personal_assistant/blob/main/skills/communication/non-tech/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Explain technical systems, reports, failures, and status in clear natural Manglish while preserving evidence, uncertainty, partial states, and technical meaning. Use only for explicit /non-tech commands or genuine confusion about the current topic."
+}

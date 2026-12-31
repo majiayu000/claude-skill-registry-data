@@ -1,0 +1,38 @@
+{
+  "name": "release-changelog",
+  "repo": "blnce-io/paperclip-old-fork",
+  "path": ".agents/skills/release-changelog/SKILL.md",
+  "github_branch": "master",
+  "category": "workflow",
+  "source": "github.com/blnce-io/paperclip-old-fork",
+  "dir_name": "release-changelog-blnce-io-paperclip-old-fork",
+  "downloaded_at": "2026-12-31T06:16:41.609613Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "workflow",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for workflow: workflow, process, automation",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "workflow",
+      "process",
+      "automation"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "blnce-io",
+  "source_url": "https://github.com/blnce-io/paperclip-old-fork/blob/master/.agents/skills/release-changelog/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/blnce-io/paperclip-old-fork/blob/master/.agents/skills/release-changelog/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Generate the stable Paperclip release changelog at releases/vYYYY.MDD.P.md by reading commits, changesets, and merged PR context since the last stable tag."
+}

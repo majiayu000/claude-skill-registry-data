@@ -1,0 +1,38 @@
+{
+  "name": "dev-server",
+  "repo": "alexandrbasis/claudops",
+  "path": "plugins/claudops/skills/dev-server/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/alexandrbasis/claudops",
+  "dir_name": "dev-server-alexandrbasis-claudops-2",
+  "downloaded_at": "2026-12-31T05:50:30.442425Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=3, development=3",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 3,
+    "signals": [
+      "bash",
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "alexandrbasis",
+  "source_url": "https://github.com/alexandrbasis/claudops/blob/main/plugins/claudops/skills/dev-server/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/alexandrbasis/claudops/blob/main/plugins/claudops/skills/dev-server/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Start any project's dev server and monitor it for errors in real-time. Universal \u2014 works with Node.js (Next.js, Vite, Remix, Astro, SvelteKit, Nuxt, Angular, Gatsby, Expo), Python (Django, Flask, FastAPI, Uvicorn), Ruby (Rails, Sinatra), Go, Rust (Cargo), Java (Spring Boot, Gradle, Maven), PHP (Laravel, Symfony), Elixir (Phoenix), and Docker Compose. Auto-detects the stack and package manager from project files. Uses the Monitor tool to stream only errors, warnings, and crashes \u2014 not routine request logs. Use this skill whenever the user says \"start dev server\", \"run dev\", \"start the app\", \"launch the server\", \"npm run dev\", \"cargo run\", \"python manage.py runserver\", \"rails server\", \"go run\", or anything that implies starting a local development server. Also trigger when the user asks to \"monitor the server\", \"watch the build\", \"check for errors while I work\", or simply \"dev\"."
+}

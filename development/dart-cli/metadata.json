@@ -1,0 +1,41 @@
+{
+  "name": "dart-cli",
+  "repo": "brunoulis/flutter-engineering-guardrails",
+  "path": "skills/dart-cli/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/brunoulis/flutter-engineering-guardrails",
+  "dir_name": "dart-cli",
+  "downloaded_at": "2026-12-31T06:20:38.454296Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for development: code, build, software, compile, debug, refactor",
+    "score": 6,
+    "runner_up": "bash",
+    "runner_up_score": 3,
+    "signals": [
+      "code",
+      "build",
+      "software",
+      "compile",
+      "debug",
+      "refactor"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "brunoulis",
+  "source_url": "https://github.com/brunoulis/flutter-engineering-guardrails/blob/main/skills/dart-cli/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/brunoulis/flutter-engineering-guardrails/blob/main/skills/dart-cli/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when building or refactoring pure-Dart CLI tools, console utilities, or scripts (exitCode instead of exit(N), CommandRunner/ArgParser from package:args, POSIX sysexits codes, stdout/stderr separation, SIGINT/SIGTERM shutdown, AOT dart compile exe, subprocess spawning) or cross-platform file path handling (package:path, package:file, Windows URI/backslash safety). Pure Dart; skip for Flutter UI."
+}

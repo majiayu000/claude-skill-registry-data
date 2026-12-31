@@ -1,0 +1,37 @@
+{
+  "name": "apify-website-lead-enrichment",
+  "repo": "apify/awesome-skills",
+  "path": "skills/apify-website-lead-enrichment/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/apify/awesome-skills",
+  "dir_name": "apify-website-lead-enrichment",
+  "downloaded_at": "2026-12-31T05:58:35.000141Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: integration=2, productivity=2",
+    "score": 2,
+    "runner_up": "productivity",
+    "runner_up_score": 2,
+    "signals": [
+      "integration",
+      "oauth"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "apify",
+  "source_url": "https://github.com/apify/awesome-skills/blob/main/skills/apify-website-lead-enrichment/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/apify/awesome-skills/blob/main/skills/apify-website-lead-enrichment/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Enrich a lead list you already have (a Google Maps export or Apify dataset, a directory or trade-show list, a CRM export, or a plain list of domains) by reading each company website once. Returns emails, phones, 13 social networks, a one-line company description, industry, B2B/B2C and tech stack, with exactly one output row per input row so results join back by placeId or any kept field. Places with no website, Instagram/Facebook/Yelp pages used as a website, dead domains and chain branches are handled explicitly and not charged. Use when the user says \"find emails for this list\", \"enrich my Google Maps leads\", \"add socials to these companies\", \"what do these companies do\", \"which of these sites use WordPress/Shopify\", \"enrich this CSV of domains\", or has a Google Maps dataset ID and wants contacts without re-scraping Maps."
+}

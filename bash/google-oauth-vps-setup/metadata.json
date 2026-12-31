@@ -1,0 +1,39 @@
+{
+  "name": "google-oauth-vps-setup",
+  "repo": "amirulhazym/hermes-agent-personal_assistant",
+  "path": "skills/devops/google-oauth-vps-setup/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/amirulhazym/hermes-agent-personal_assistant",
+  "dir_name": "google-oauth-vps-setup",
+  "downloaded_at": "2026-12-31T05:54:21.891060Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, script, cli",
+    "score": 3,
+    "runner_up": "security",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:list"
+    }
+  },
+  "author": "amirulhazym",
+  "source_url": "https://github.com/amirulhazym/hermes-agent-personal_assistant/blob/main/skills/devops/google-oauth-vps-setup/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/amirulhazym/hermes-agent-personal_assistant/blob/main/skills/devops/google-oauth-vps-setup/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "End-to-end Google Cloud OAuth setup on a headless VPS: GCP project security (no billing), API enablement, OAuth consent screen, Desktop app client, token exchange via setup.py, and gws CLI install. Covers common failure modes (PKCE mismatches, expired codes) and billing safety."
+}

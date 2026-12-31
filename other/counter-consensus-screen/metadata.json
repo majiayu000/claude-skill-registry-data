@@ -1,0 +1,37 @@
+{
+  "name": "counter-consensus-screen",
+  "repo": "agentii-ai/agentii-investment-intelligence",
+  "path": "plugins/agentii-plugin/skills/counter-consensus-screen/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/agentii-ai/agentii-investment-intelligence",
+  "dir_name": "counter-consensus-screen",
+  "downloaded_at": "2026-12-31T05:37:16.936759Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: context-management=2, data=2",
+    "score": 2,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "retrieval",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "agentii-ai",
+  "source_url": "https://github.com/agentii-ai/agentii-investment-intelligence/blob/main/plugins/agentii-plugin/skills/counter-consensus-screen/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/agentii-ai/agentii-investment-intelligence/blob/main/plugins/agentii-plugin/skills/counter-consensus-screen/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Counter-consensus screen \u2014 ranks covered med names by the SIZE of variant perception, not by absolute attractiveness (spec 055 FR-F02). Per name it reports the consensus-implied expectation, our expectation, the gap, the corroborating evidence and the falsifier. Runs at market_data_stage: none using company-level consensus (earnings calendar) plus the pipeline, catalyst, trial and document surfaces; it is not a momentum, quality or growth screen."
+}

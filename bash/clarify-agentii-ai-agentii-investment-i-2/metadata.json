@@ -1,0 +1,38 @@
+{
+  "name": "clarify",
+  "repo": "agentii-ai/agentii-investment-intelligence",
+  "path": "plugins/vertical-plugins/scenarios/skills/clarify/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/agentii-ai/agentii-investment-intelligence",
+  "dir_name": "clarify-agentii-ai-agentii-investment-i-2",
+  "downloaded_at": "2026-12-31T05:37:13.350351Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, shell, script",
+    "score": 3,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "bash",
+      "shell",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "agentii-ai",
+  "source_url": "https://github.com/agentii-ai/agentii-investment-intelligence/blob/main/plugins/vertical-plugins/scenarios/skills/clarify/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/agentii-ai/agentii-investment-intelligence/blob/main/plugins/vertical-plugins/scenarios/skills/clarify/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "The research-domain clarification skill \u2014 find underspecified items in a thesis spec.md (prose wrong_if, universe rows without rationale, missing budget/expiry/pins, ambiguous pillars), ask the human structured questions WITH options (max 5 per round), encode the answers back into spec.md's Clarifications section, and re-evaluate checklists/thesis-quality.md after every write (Q32 bidirectional maintenance)."
+}

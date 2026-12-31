@@ -1,0 +1,36 @@
+{
+  "name": "clean-restart-gateway",
+  "repo": "amirulhazym/hermes-agent-personal_assistant",
+  "path": "skills/devops/clean-restart-gateway/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/amirulhazym/hermes-agent-personal_assistant",
+  "dir_name": "clean-restart-gateway",
+  "downloaded_at": "2026-12-31T05:54:20.615438Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "top category agent scored 1, below minimum score 2",
+    "score": 1,
+    "runner_up": "bash",
+    "runner_up_score": 1,
+    "signals": [
+      "agent"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "amirulhazym",
+  "source_url": "https://github.com/amirulhazym/hermes-agent-personal_assistant/blob/main/skills/devops/clean-restart-gateway/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/amirulhazym/hermes-agent-personal_assistant/blob/main/skills/devops/clean-restart-gateway/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Clean restart of the Hermes gateway \u2014 deterministic, bounded, single-attempt. The methodology is a two-phase approach: Phase 1 configures the gateway for fast restart (restart_drain_timeout: 0) and does a one-time SIGKILL escalation, then Phase 2 is a clean SIGTERM-only graceful restart completing in ~10s. Post-restart verification checklist + outcome classification + hello-world proof."
+}

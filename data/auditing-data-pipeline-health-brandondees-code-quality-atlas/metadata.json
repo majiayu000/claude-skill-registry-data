@@ -1,0 +1,40 @@
+{
+  "name": "auditing-data-pipeline-health",
+  "repo": "brandondees/code-quality-atlas",
+  "path": ".claude/skills/auditing-data-pipeline-health/SKILL.md",
+  "github_branch": "main",
+  "category": "data",
+  "source": "github.com/brandondees/code-quality-atlas",
+  "dir_name": "auditing-data-pipeline-health-brandondees-code-quality-atlas",
+  "downloaded_at": "2026-12-31T06:19:29.973574Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "data",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for data: data, analytics, sql, pipeline",
+    "score": 4,
+    "runner_up": "documents",
+    "runner_up_score": 2,
+    "signals": [
+      "data",
+      "analytics",
+      "sql",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "brandondees",
+  "source_url": "https://github.com/brandondees/code-quality-atlas/blob/main/.claude/skills/auditing-data-pipeline-health/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/brandondees/code-quality-atlas/blob/main/.claude/skills/auditing-data-pipeline-health/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Audits the analytics/data plane's standing condition on a schedule rather than reviewing a change: declared contracts and published schemas that nothing tests the dataset against, repo-vs-registry divergence, test and expectation coverage across the model graph ranked by downstream fan-out, freshness expectations that are absent, lapsed, or too wide to fire, permanently-warning data tests, expired deprecation windows with live readers, orphaned models with no declared consumer, ungated registry subjects, soft-failed contract checks, and hardcoded table names that hide lineage. Reads the repo, not the warehouse — reports drift it cannot observe as declared-but-unverified and names the plane it could not reach. A repo-wide / scheduled audit; the scheduled companion to reviewing-data-transformations-and-contracts. Use when auditing data contracts, dbt/SQLMesh project health, data-test coverage, or pipeline drift. Skip when the repo has no SQL models, pipelines, data tests, or published data schemas.",
+  "content_fingerprint": "a8a589fba0392d940634ce22764049f95225ce761ed988936185bb1a309ffc00"
+}

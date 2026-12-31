@@ -1,0 +1,38 @@
+{
+  "name": "apify-domain-name-finder",
+  "repo": "apify/awesome-skills",
+  "path": "skills/apify-domain-name-finder/SKILL.md",
+  "github_branch": "main",
+  "category": "marketing",
+  "source": "github.com/apify/awesome-skills",
+  "dir_name": "apify-domain-name-finder",
+  "downloaded_at": "2026-12-31T05:58:30.662101Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "marketing",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for marketing: marketing, seo, brand",
+    "score": 3,
+    "runner_up": "ai-llm",
+    "runner_up_score": 2,
+    "signals": [
+      "marketing",
+      "seo",
+      "brand"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "apify",
+  "source_url": "https://github.com/apify/awesome-skills/blob/main/skills/apify-domain-name-finder/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/apify/awesome-skills/blob/main/skills/apify-domain-name-finder/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Brainstorm brandable domain names for a business, check which ones are free to register with automation-lab/domain-availability-checker (Server Actor HTTP interface first, batch run as fallback), then check the available ones for leftover SEO authority, backlinks and spam history with steadyfetch/domain-authority-checker (dropped domains can carry link equity or a toxic past). Ends with a shortlist of available domains ranked by brand fit, with an availability matrix across TLDs. Use when the user asks to \"find a domain name\", \"brainstorm domain ideas\", \"name my business / startup / product and check the domain\", \"is <name>.com available\", \"which TLDs are free for <name>\", or describes a business and wants name and domain ideas. Do NOT use for brand-protection / typosquatting monitoring at scale or expired-domain investing. Requires the Apify MCP server (preferred) or the Apify CLI."
+}

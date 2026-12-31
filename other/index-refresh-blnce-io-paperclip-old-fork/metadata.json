@@ -1,0 +1,37 @@
+{
+  "name": "index-refresh",
+  "repo": "blnce-io/paperclip-old-fork",
+  "path": "packages/plugins/plugin-llm-wiki/skills/index-refresh/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/blnce-io/paperclip-old-fork",
+  "dir_name": "index-refresh-blnce-io-paperclip-old-fork",
+  "downloaded_at": "2026-12-31T06:16:51.800266Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: productivity=2, quality=2",
+    "score": 2,
+    "runner_up": "quality",
+    "runner_up_score": 2,
+    "signals": [
+      "workflow",
+      "task"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "blnce-io",
+  "source_url": "https://github.com/blnce-io/paperclip-old-fork/blob/master/packages/plugins/plugin-llm-wiki/skills/index-refresh/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/blnce-io/paperclip-old-fork/blob/master/packages/plugins/plugin-llm-wiki/skills/index-refresh/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when an LLM Wiki operation issue requests an index refresh. Rebuild `wiki/index.md` from the actual wiki tree, reconcile missing/deleted entries, and log counts without editing page bodies."
+}

@@ -1,0 +1,39 @@
+{
+  "name": "reviewing-performance-and-efficiency",
+  "repo": "brandondees/code-quality-atlas",
+  "path": ".claude/skills/reviewing-performance-and-efficiency/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/brandondees/code-quality-atlas",
+  "dir_name": "reviewing-performance-and-efficiency-brandondees-code-quality-atlas",
+  "downloaded_at": "2026-12-31T06:19:34.310680Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: doc, docs, word",
+    "score": 3,
+    "runner_up": "quality",
+    "runner_up_score": 2,
+    "signals": [
+      "doc",
+      "docs",
+      "word"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "brandondees",
+  "source_url": "https://github.com/brandondees/code-quality-atlas/blob/main/.claude/skills/reviewing-performance-and-efficiency/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/brandondees/code-quality-atlas/blob/main/.claude/skills/reviewing-performance-and-efficiency/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Reviews changes for performance and efficiency problems: N+1 queries, await-in-loop and chatty per-item I/O, accidental O(n²) on hot paths, recomputed expensive values, caches without invalidation, buffering whole payloads instead of streaming, allocation pressure, bundle/startup bloat, and per-request cloud cost. Demands a profile before accepting optimization claims. Use when reviewing queries in loops, hot paths, caching, large payloads, or anything justified by \"performance.\"",
+  "content_fingerprint": "59eb0bd757e17d6acc5bbcda0748a43b72a1cf6677b5ffef0bfe73a498c02dcc"
+}

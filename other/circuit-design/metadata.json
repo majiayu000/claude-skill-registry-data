@@ -1,0 +1,38 @@
+{
+  "name": "circuit-design",
+  "repo": "Zane456/PCB-Agent-Teams",
+  "path": ".claude/skills/circuit-design/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/Zane456/PCB-Agent-Teams",
+  "dir_name": "circuit-design",
+  "downloaded_at": "2026-12-31T05:25:45.462915Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-llm=2, ai-ml=2",
+    "score": 2,
+    "runner_up": "ai-ml",
+    "runner_up_score": 2,
+    "signals": [
+      "ai",
+      "prompt"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Zane456",
+  "source_url": "https://github.com/Zane456/PCB-Agent-Teams/blob/main/.claude/skills/circuit-design/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Zane456/PCB-Agent-Teams/blob/main/.claude/skills/circuit-design/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Phase 1 circuit topology and anchor-component discussion expert. ALWAYS invoke this skill when the user wants to discuss circuit structure, pick a topology, choose anchor parts, or extend a project with a new subcircuit (project must already exist; if not, project-init first). Do not propose topologies, anchor parts, or subcircuits directly without consulting this skill first. Use this skill first. Strict component selection / verdict / library vendoring / BOM lock belong to component-selecting + component-preparing (post-freeze). Triggers: 帮我 设计电路 / 怎么搭这个回路 / 选什么拓扑 / 拓扑选哪个 / circuit design / topology selection / 讨论电路 / 回路怎么搭 / 前级怎么做 / 隔离怎么选 / 在 X 下加一个 Y 子电路 / extend project with subcircuit.",
+  "content_fingerprint": "903ba70f21ad5550461c46193e1d1556bf1a4b0d77fe468117737f7680d927d0"
+}

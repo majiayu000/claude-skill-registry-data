@@ -1,0 +1,38 @@
+{
+  "name": "meshlab",
+  "repo": "akillness/jeo-skills",
+  "path": ".agent-skills/meshlab/SKILL.md",
+  "github_branch": "main",
+  "category": "workflow",
+  "source": "github.com/akillness/jeo-skills",
+  "dir_name": "meshlab",
+  "downloaded_at": "2026-12-31T05:42:48.656543Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "workflow",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for workflow: workflow, process, pipeline",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "workflow",
+      "process",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "akillness",
+  "source_url": "https://github.com/akillness/jeo-skills/blob/main/.agent-skills/meshlab/SKILL.md",
+  "license": "GPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/akillness/jeo-skills/blob/main/.agent-skills/meshlab/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Operate cnr-isti-vclab/meshlab (MeshLab-2025.07, GPL-3.0), the open-source C++/Qt desktop mesh-processing system built on VCGlib for inspecting, cleaning, repairing, aligning, remeshing, reconstructing, and converting large unstructured 3D triangular meshes. Use when triaging 3D scan cleanup, screened Poisson or alpha-wrap reconstruction, decimation, boolean ops, ICP alignment, glTF/3MF/E57/COLLADA I/O, or building MeshLab from source with Qt 5.15, CMake, and Ninja. Do not use for MIT runtime vertex-cache/LOD optimization (meshoptimizer), skeletal rigging (mesh2motion), or Blender modeling/retopology (blender-skills, 3d-vibe-coding). Triggers on: meshlab, cnr-isti-vclab/meshlab, VCGlib, MeshLab-2025.07, screened Poisson reconstruction, mesh repair cleanup, 3D scan decimation."
+}

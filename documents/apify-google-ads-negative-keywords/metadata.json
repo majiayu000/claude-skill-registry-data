@@ -1,0 +1,37 @@
+{
+  "name": "apify-google-ads-negative-keywords",
+  "repo": "apify/awesome-skills",
+  "path": "skills/apify-google-ads-negative-keywords/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/apify/awesome-skills",
+  "dir_name": "apify-google-ads-negative-keywords",
+  "downloaded_at": "2026-12-31T05:58:37.172773Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: docs, word",
+    "score": 2,
+    "runner_up": "ai-llm",
+    "runner_up_score": 1,
+    "signals": [
+      "docs",
+      "word"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "apify",
+  "source_url": "https://github.com/apify/awesome-skills/blob/main/skills/apify-google-ads-negative-keywords/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/apify/awesome-skills/blob/main/skills/apify-google-ads-negative-keywords/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Build a negative keyword list for Google Ads before paying for the clicks. Collects the real searches Google suggests around what the user advertises (jobs, salaries, courses, DIY, free, templates, parts, meanings, other services), decides which words to exclude for that business, and checks every word against the searches of real buyers so it does not block them (\"free\" also blocks \"free estimate\"). Use when the user asks for \"negative keywords\", \"which searches should I exclude\", \"stop my ads showing for jobs or DIY searches\", \"clean up my Google Ads traffic\", \"irrelevant clicks\", or is about to launch a Search or Performance Max campaign and wants an exclusion list. Works for any country, language and trade. Not for search volume, CPC, or finding wasted spend in an existing account's search terms report."
+}

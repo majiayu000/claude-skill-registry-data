@@ -1,0 +1,39 @@
+{
+  "name": "reviewing-migration-and-data-safety",
+  "repo": "brandondees/code-quality-atlas",
+  "path": "skills/reviewing-migration-and-data-safety/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/brandondees/code-quality-atlas",
+  "dir_name": "reviewing-migration-and-data-safety",
+  "downloaded_at": "2026-12-31T06:19:28.664147Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: doc, docs, word",
+    "score": 3,
+    "runner_up": "quality",
+    "runner_up_score": 2,
+    "signals": [
+      "doc",
+      "docs",
+      "word"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "brandondees",
+  "source_url": "https://github.com/brandondees/code-quality-atlas/blob/main/skills/reviewing-migration-and-data-safety/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/brandondees/code-quality-atlas/blob/main/skills/reviewing-migration-and-data-safety/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Reviews schema migrations and data changes for safety: backward compatibility with the running app (expand/migrate/contract), table locks from NOT NULL/index/FK on large tables, unbatched backfills, missing dual-write during transitions, irreversible or destructive DDL, and integrity constraints left to app code. Use when reviewing migrations, ALTER TABLE, backfills, schema or data-format changes, or anything touching persistence. Skip when the change touches no schema, migration, backfill, or persisted data format — pure in-memory or stateless logic with no durable store behind it.",
+  "content_fingerprint": "6ca60eb6cfd5b96b1533124cf4e8f2eb4bb3be02d9ff7bd8a05f63e4f38bdfb0"
+}

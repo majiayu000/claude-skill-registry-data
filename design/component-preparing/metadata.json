@@ -1,0 +1,38 @@
+{
+  "name": "component-preparing",
+  "repo": "Zane456/PCB-Agent-Teams",
+  "path": ".claude/skills/component-preparing/SKILL.md",
+  "github_branch": "main",
+  "category": "design",
+  "source": "github.com/Zane456/PCB-Agent-Teams",
+  "dir_name": "component-preparing",
+  "downloaded_at": "2026-12-31T05:25:45.859859Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "design",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for design: design, component",
+    "score": 2,
+    "runner_up": "ai-llm",
+    "runner_up_score": 1,
+    "signals": [
+      "design",
+      "component"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Zane456",
+  "source_url": "https://github.com/Zane456/PCB-Agent-Teams/blob/main/.claude/skills/component-preparing/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Zane456/PCB-Agent-Teams/blob/main/.claude/skills/component-preparing/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Phase 2.5 expert — applicability review + shortlist confirmation + asset acquisition + BOM gate. ALWAYS invoke this skill after component-selecting outputs shortlist JSON: deep-review each top pick datasheet against the circuit role (5-dimension check) before user confirms, fetch datasheets, vendor library into lib_external/, write per-MPN evidence JSON, run verify_vendoring.py + check_readiness.py to emit .bom_readiness.json sentinel + procurement BOM CSV (draw-schematic entry gate). Do not download datasheets, write to lib_external/, skip the applicability review, or skip the BOM sentinel gate by hand. Use this skill first. Does not re-evaluate shortlist verdict (component-selecting owns that) and does not draw schematics. Triggers: 落资产 / 把 shortlist 落下来 / 适用性审查 / applicability review / 抓 datasheet / vendor library / Phase 2.5 / BOM 验货 / verify BOM / library readiness / 生成订货 CSV / pre-sch-render check.",
+  "content_fingerprint": "7d17e48b458ee35ca47ddd8c548402ff9ac2f2460450ba826802b8cd9a49fe92"
+}

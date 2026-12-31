@@ -1,0 +1,37 @@
+{
+  "name": "agents-file-coverage-gate",
+  "repo": "ccoalm/ccl-skills",
+  "path": "skills/agents-file-coverage-gate/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/ccoalm/ccl-skills",
+  "dir_name": "agents-file-coverage-gate",
+  "downloaded_at": "2026-12-31T06:27:59.238597Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, data=2",
+    "score": 2,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "ccoalm",
+  "source_url": "https://github.com/ccoalm/ccl-skills/blob/main/skills/agents-file-coverage-gate/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/ccoalm/ccl-skills/blob/main/skills/agents-file-coverage-gate/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Find source directories missing an AGENTS.md and scaffold them. Triggers: AGENTS.md coverage, \u67e5/\u8865 AGENTS.md, \u4e00\u952e\u8865 stub, CI \u5361\u5173. Writing one AGENTS.md \u2192 just edit it."
+}

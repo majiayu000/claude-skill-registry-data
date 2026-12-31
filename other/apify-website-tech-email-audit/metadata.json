@@ -1,0 +1,37 @@
+{
+  "name": "apify-website-tech-email-audit",
+  "repo": "apify/awesome-skills",
+  "path": "skills/apify-website-tech-email-audit/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/apify/awesome-skills",
+  "dir_name": "apify-website-tech-email-audit",
+  "downloaded_at": "2026-12-31T05:58:36.185721Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: communication=2, data=2",
+    "score": 2,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "email",
+      "chat"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "apify",
+  "source_url": "https://github.com/apify/awesome-skills/blob/main/skills/apify-website-tech-email-audit/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/apify/awesome-skills/blob/main/skills/apify-website-tech-email-audit/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Audit a list of company websites for their tech stack and email setup in one pass, then segment or qualify the list. Returns per domain the CMS or ecommerce platform, analytics, ad pixels, marketing automation, live chat, payments and CDN, plus the email provider (Google Workspace, Microsoft 365, Proofpoint...) and an SPF, DKIM and DMARC grade with the exact fix. Use when the user asks \"what tech does this site use\", \"detect the tech stack of these domains\", \"which of these companies run Shopify / WordPress / HubSpot\", \"find stores without Klaviyo\", \"who is running Meta ads\", \"which email provider does this company use\", \"check SPF DKIM DMARC for a list of domains\", \"are these domains ready for the Gmail and Yahoo bulk-sender rules\", \"segment my lead list by CMS\", or \"qualify prospects for a deliverability / web agency offer\". Routed Actors are built by the author (see Disclosure)."
+}

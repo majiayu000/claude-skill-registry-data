@@ -1,0 +1,39 @@
+{
+  "name": "auditing-config-and-build-hygiene",
+  "repo": "brandondees/code-quality-atlas",
+  "path": "skills/auditing-config-and-build-hygiene/SKILL.md",
+  "github_branch": "main",
+  "category": "quality",
+  "source": "github.com/brandondees/code-quality-atlas",
+  "dir_name": "auditing-config-and-build-hygiene",
+  "downloaded_at": "2026-12-31T06:19:26.974006Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "quality",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for quality: quality, review, validate",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "quality",
+      "review",
+      "validate"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "brandondees",
+  "source_url": "https://github.com/brandondees/code-quality-atlas/blob/main/skills/auditing-config-and-build-hygiene/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/brandondees/code-quality-atlas/blob/main/skills/auditing-config-and-build-hygiene/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Audits configuration and build/CI health: config schema-validated at startup and fail-fast, secrets out of config files, parity across environments, reproducible and hermetic builds, pinned toolchains and CI actions, cache correctness, flaky or slow pipelines, and unused or drifting config keys. A repo-wide / scheduled audit. Use when auditing CI pipelines, Dockerfiles, build scripts, env vars, or config files.",
+  "content_fingerprint": "5d8a705bd46e782d144543814db3fc15fcf41bcdbcca270f4f8b61e7c8d4222d"
+}

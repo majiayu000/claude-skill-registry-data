@@ -1,0 +1,38 @@
+{
+  "name": "component-selecting-JP",
+  "repo": "Zane456/PCB-Agent-Teams",
+  "path": ".claude/skills/component-selecting-JP/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/Zane456/PCB-Agent-Teams",
+  "dir_name": "component-selecting-jp",
+  "downloaded_at": "2026-12-31T05:25:46.287728Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, design=2",
+    "score": 2,
+    "runner_up": "design",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "Zane456",
+  "source_url": "https://github.com/Zane456/PCB-Agent-Teams/blob/main/.claude/skills/component-selecting-JP/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/Zane456/PCB-Agent-Teams/blob/main/.claude/skills/component-selecting-JP/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Component selecting expert (JP-only, deterministic API-only buyable gate). ALWAYS invoke this skill when picking ANY component for a JP-locale project — ICs, modules, connectors, isolated parts, AND generic passives (resistor / capacitor / inductor / ferrite_bead); turning a longlist into shortlist; or checking whether an MPN is locally buyable in Japan. Do not pick MPNs from memory, scrape vendor HTML, or quote stock/price without this skill. Use this skill first. Calls DigiKey JP + Mouser JP REST APIs + LCSC jlcsearch only; outputs verified shortlist JSON. Asset acquisition (datasheet / library / evidence / lib_external/ writes) belongs to component-preparing. Non-JP locales need a separate skill (component-selecting-CN / component-selecting-US, not yet implemented) — do not reuse this path.",
+  "content_fingerprint": "fb136214d6112094d62c17e5246e459269b9d89726e1dde39db8812ec6381717"
+}

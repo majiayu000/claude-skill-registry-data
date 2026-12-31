@@ -1,0 +1,37 @@
+{
+  "name": "company-lifecycle-report",
+  "repo": "agentii-ai/agentii-investment-intelligence",
+  "path": "plugins/agentii-plugin/skills/company-lifecycle-report/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/agentii-ai/agentii-investment-intelligence",
+  "dir_name": "company-lifecycle-report",
+  "downloaded_at": "2026-12-31T05:37:16.797012Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: context-management=2, data=2",
+    "score": 2,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "retrieval",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "agentii-ai",
+  "source_url": "https://github.com/agentii-ai/agentii-investment-intelligence/blob/main/plugins/agentii-plugin/skills/company-lifecycle-report/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/agentii-ai/agentii-investment-intelligence/blob/main/plugins/agentii-plugin/skills/company-lifecycle-report/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Company lifecycle report \u2014 the six-dimension single-company review standard (Biotech Stock Review 1.0). Fixes the company boundary and window (IPO first trade \u2192 last trade \u2192 close \u2192 delisting), puts the six dimensions on one date frame (A pipeline/approval, Q filings & call notices, B refinancing, C BD, D M&A, E quarterly earnings), adds \u2464 daily OHLCV and \u2465 quarterly actual-vs-consensus, builds the pipeline matrix, the full calendar, the pending-verification list and the computed measures, and ships the per-company JSON (the 1.0 data JSON verbatim), the 1.0 review.html, CSVs and the PPTX primary. Also runs the CT-only variant for private companies."
+}

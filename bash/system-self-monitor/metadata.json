@@ -1,0 +1,37 @@
+{
+  "name": "system-self-monitor",
+  "repo": "amirulhazym/hermes-agent-personal_assistant",
+  "path": "skills/devops/system-self-monitor/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/amirulhazym/hermes-agent-personal_assistant",
+  "dir_name": "system-self-monitor",
+  "downloaded_at": "2026-12-31T05:54:20.115924Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, script",
+    "score": 2,
+    "runner_up": "api",
+    "runner_up_score": 1,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "amirulhazym",
+  "source_url": "https://github.com/amirulhazym/hermes-agent-personal_assistant/blob/main/skills/devops/system-self-monitor/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/amirulhazym/hermes-agent-personal_assistant/blob/main/skills/devops/system-self-monitor/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Set up independent system monitoring using Linux system cron (not Hermes cron) with dual notification channels \u2014 primary (WhatsApp bridge) + backup (Telegram Bot API). Silent on success, alerts on failure with rate-limiting."
+}

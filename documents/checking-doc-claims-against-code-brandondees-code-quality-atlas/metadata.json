@@ -1,0 +1,40 @@
+{
+  "name": "checking-doc-claims-against-code",
+  "repo": "brandondees/code-quality-atlas",
+  "path": ".claude/skills/checking-doc-claims-against-code/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/brandondees/code-quality-atlas",
+  "dir_name": "checking-doc-claims-against-code-brandondees-code-quality-atlas",
+  "downloaded_at": "2026-12-31T06:19:32.035973Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for documents: doc, docs, word, documentation",
+    "score": 4,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "doc",
+      "docs",
+      "word",
+      "documentation"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "brandondees",
+  "source_url": "https://github.com/brandondees/code-quality-atlas/blob/main/.claude/skills/checking-doc-claims-against-code/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/brandondees/code-quality-atlas/blob/main/.claude/skills/checking-doc-claims-against-code/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Checks that what changed documentation says the system does is what the code does: for each added or edited sentence that asserts behaviour (always, never, nothing, only, by default, falls back to, takes precedence, holds no) in a README, docs page, plan, decision record, research write-up, changelog, or agent-instructions file, finds the code it describes at the reviewed head and verifies it; searches for the counterexample to every absence claim; traces precedence and fallback order through the resolver; checks summaries, headings, and results lines against the tables and sections they summarize; finds prose the diff's behaviour change made false; and applies the repo's own writing rules from the guideline files its REVIEW.md points to. Use when a change adds or edits documentation, plans, decision records, or READMEs, with or without code. Skip prose that makes no behavioural claim. Repo-wide doc health is #22's, code comments #7's, the PR description #24's.",
+  "content_fingerprint": "be21275431477dd25bb0bcdd7b0003874a4b0328493365eaa48c38d95332b5ad"
+}

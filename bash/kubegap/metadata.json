@@ -1,0 +1,40 @@
+{
+  "name": "kubegap",
+  "repo": "arqvdl/muse-skills-library",
+  "path": "skills/security/kubegap/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/arqvdl/muse-skills-library",
+  "dir_name": "kubegap",
+  "downloaded_at": "2026-12-31T06:01:44.619429Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, shell, script, cli",
+    "score": 4,
+    "runner_up": "security",
+    "runner_up_score": 3,
+    "signals": [
+      "bash",
+      "shell",
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "arqvdl",
+  "source_url": "https://github.com/arqvdl/muse-skills-library/blob/main/skills/security/kubegap/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/arqvdl/muse-skills-library/blob/main/skills/security/kubegap/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Kubernetes cluster operations gap audit — /kubegap [daily|full|setup|focus <area>|explain <finding-id>] [--context <name>] [--namespace <ns>] [--snapshot <date>] [--compare <A> <B>]. Collects, summarizes and first-pass evaluates the cluster of the current kube context, then the LLM analyzes the result and writes a Markdown report. daily (default) is a short run compared with the previous daily run; full collects everything and writes the full report; setup only asks the first-run questions again. Also use this skill for \"audit my cluster\", \"operations audit\", \"what changed since last run\", \"explain this finding\". EKS is the baseline; a small k3s cluster is a variant.",
+  "content_fingerprint": "514c31810d02ed5d87aa3c65e2af75a71f93e2f7e2125b77a0b32312e235ef70"
+}

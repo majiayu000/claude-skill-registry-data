@@ -1,0 +1,37 @@
+{
+  "name": "org-authoring",
+  "repo": "crewrig/crewrig",
+  "path": "artifacts/library/skills/org-authoring/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/crewrig/crewrig",
+  "dir_name": "org-authoring",
+  "downloaded_at": "2026-12-31T06:41:27.835696Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "crewrig",
+  "source_url": "https://github.com/crewrig/crewrig/blob/main/artifacts/library/skills/org-authoring/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/crewrig/crewrig/blob/main/artifacts/library/skills/org-authoring/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Creates, checks and builds one component of the organization directory: a skill, an agent, a command or a hook, and promotes a skill, an agent or a command from the sandbox tier to the organization after review. Use when the user asks to create, write, scaffold, add or build a skill, an agent, a command or a hook for the organization, or to promote a community component to the organization. Reads the format reference of the pinned CrewRig version first and writes no component from memory."
+}

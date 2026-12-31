@@ -1,0 +1,37 @@
+{
+  "name": "roast-me",
+  "repo": "av/skills",
+  "path": "roast-me/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/av/skills",
+  "dir_name": "roast-me",
+  "downloaded_at": "2026-12-31T06:06:05.328154Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-llm=2, bash=2",
+    "score": 2,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "prompt",
+      "prompting"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "av",
+  "source_url": "https://github.com/av/skills/blob/master/roast-me/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/av/skills/blob/master/roast-me/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Roast the user's prompting and agent instructions with receipts from their own past coding-agent sessions, then hand back fixes they can paste. Installs TraceQuest (viktor-com/tracequest), pulls the user's prompts out of those sessions (Claude Code, Codex, Cursor, OpenCode, Grok, Droid and more), has subagents analyse each trajectory (what was asked, what the agent did, where it went sideways and why), digs below single incidents into habits across wording, requirements, instructions, autonomy, task mix and how the user talks to agents, and delivers specific, receipt-backed advice as a cheeky, sassy roast built on exact comparisons, roasted and never blamed. Works in any harness. Use when the user says \"roast me\", \"roast my prompts\", \"how bad is my prompting\", \"critique how I talk to agents\", or wants honest feedback on their agent instructions."
+}

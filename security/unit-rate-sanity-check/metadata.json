@@ -1,0 +1,38 @@
+{
+  "name": "unit-rate-sanity-check",
+  "repo": "constructelligence-lab/construction-agent-skills",
+  "path": "skills/unit-rate-sanity-check/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/constructelligence-lab/construction-agent-skills",
+  "dir_name": "unit-rate-sanity-check",
+  "downloaded_at": "2026-12-31T06:39:25.986037Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: auth, audit",
+    "score": 2,
+    "runner_up": "ai-llm",
+    "runner_up_score": 1,
+    "signals": [
+      "auth",
+      "audit"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:string"
+    }
+  },
+  "author": "constructelligence-lab",
+  "source_url": "https://github.com/constructelligence-lab/construction-agent-skills/blob/main/skills/unit-rate-sanity-check/SKILL.md",
+  "license": "CC-BY-4.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/constructelligence-lab/construction-agent-skills/blob/main/skills/unit-rate-sanity-check/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Review an estimate or bill of quantities for internal consistency \u2014 quantity and rate mismatches, arithmetic errors, unit mix-ups, duplicated or missing items, outlier rates against similar lines \u2014 and say which figures to check before submission. Use when someone asks to sanity-check, review, audit or second-check an estimate, a priced BOQ, a cost plan or bid line items, or asks \"does this estimate look right?\". Does not provide market prices."
+}

@@ -1,0 +1,38 @@
+{
+  "name": "run-docs-researcher",
+  "repo": "costiash/claude-code-docs",
+  "path": "plugin/skills/run-docs-researcher/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/costiash/claude-code-docs",
+  "dir_name": "run-docs-researcher",
+  "downloaded_at": "2026-12-31T06:40:49.467332Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: docs, word, documentation",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "docs",
+      "word",
+      "documentation"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "costiash",
+  "source_url": "https://github.com/costiash/claude-code-docs/blob/main/plugin/skills/run-docs-researcher/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/costiash/claude-code-docs/blob/main/plugin/skills/run-docs-researcher/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Runs the docs-researcher agent on one Claude documentation question and returns its cited research report. Invoke it only from the claude-docs skill's Delegation step, which turns the report into the user's answer."
+}

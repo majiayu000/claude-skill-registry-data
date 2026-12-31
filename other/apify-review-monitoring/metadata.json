@@ -1,0 +1,36 @@
+{
+  "name": "apify-review-monitoring",
+  "repo": "apify/awesome-skills",
+  "path": "skills/apify-review-monitoring/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/apify/awesome-skills",
+  "dir_name": "apify-review-monitoring",
+  "downloaded_at": "2026-12-31T05:58:29.623728Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "top category agent scored 1, below minimum score 2",
+    "score": 1,
+    "runner_up": "ai-llm",
+    "runner_up_score": 1,
+    "signals": [
+      "agent"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "apify",
+  "source_url": "https://github.com/apify/awesome-skills/blob/main/skills/apify-review-monitoring/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/apify/awesome-skills/blob/main/skills/apify-review-monitoring/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Pull and monitor customer reviews of companies and software products from Trustpilot and Capterra, then summarise complaints, praise and reply behaviour. Trustpilot takes review URLs from any country site or plain domains, reads past the 200-review limit without a login, and adds a free company row with TrustScore and star distribution. Capterra takes product URLs or plain product names and returns ratings, pros, cons, reviewer role, company size and vendor replies. Both support only-new monitoring, so a weekly schedule returns just the new reviews. Routes to heyitsgautham/trustpilot-reviews-scraper and heyitsgautham/software-reviews-scraper. Use when the user asks for Trustpilot reviews, a company's TrustScore, 1-star complaints, reviews mentioning refunds or delivery, competitor review comparisons, Capterra reviews of SaaS tools, or a weekly digest of new reviews. Pay per review, no start fee, and summary rows are free."
+}

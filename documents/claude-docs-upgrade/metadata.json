@@ -1,0 +1,39 @@
+{
+  "name": "claude-docs-upgrade",
+  "repo": "costiash/claude-code-docs",
+  "path": "plugin/skills/claude-docs-upgrade/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/costiash/claude-code-docs",
+  "dir_name": "claude-docs-upgrade",
+  "downloaded_at": "2026-12-31T06:40:49.614240Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: doc, docs, word, documentation",
+    "score": 4,
+    "runner_up": "bash",
+    "runner_up_score": 3,
+    "signals": [
+      "doc",
+      "docs",
+      "word",
+      "documentation"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "costiash",
+  "source_url": "https://github.com/costiash/claude-code-docs/blob/main/plugin/skills/claude-docs-upgrade/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/costiash/claude-code-docs/blob/main/plugin/skills/claude-docs-upgrade/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Check whether recent changes in the Claude documentation affect the user's project. Use this skill only when the user runs `/docs upgrade-check` (or one of its `/docs` aliases) or explicitly asks whether recent doc changes break or affect their project. It diffs the docs manifest over a window (default 30 days), hands the diff to a checker that searches the project for the identifiers the changes rename, remove, or change, and returns a cited checklist of `file:line` locations with suggested edits; the checker has no Write or Edit tool and is instructed never to change the user's files."
+}

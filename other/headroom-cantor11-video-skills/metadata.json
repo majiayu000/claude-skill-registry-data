@@ -1,0 +1,39 @@
+{
+  "name": "headroom",
+  "repo": "cantor11/video-skills",
+  "path": "skills/07-quality-tokens-memory-and-anti-slop/headroom/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/cantor11/video-skills",
+  "dir_name": "headroom-cantor11-video-skills",
+  "downloaded_at": "2026-12-31T06:25:06.516696Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-llm=3, ai-ml=3",
+    "score": 3,
+    "runner_up": "ai-ml",
+    "runner_up_score": 3,
+    "signals": [
+      "ai",
+      "llm",
+      "prompt"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "cantor11",
+  "source_url": "https://github.com/cantor11/video-skills/blob/main/skills/07-quality-tokens-memory-and-anti-slop/headroom/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/cantor11/video-skills/blob/main/skills/07-quality-tokens-memory-and-anti-slop/headroom/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when a Python or TypeScript app sends large tool outputs, logs, JSON, search results or long chat history to an LLM and the task is to cut input tokens, reduce token cost, fit a context window, or trim tool results without losing errors. Adds the headroom-ai compress() call; in-process, no API key, no model download.",
+  "content_fingerprint": "c17d56c9b883176123440f6805b26f49b16839a41df4a82bb4ccb6f71460bf53"
+}

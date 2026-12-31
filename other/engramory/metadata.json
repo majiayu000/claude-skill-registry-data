@@ -1,0 +1,38 @@
+{
+  "name": "engramory",
+  "repo": "arqvdl/muse-skills-library",
+  "path": "skills/other/engramory/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/arqvdl/muse-skills-library",
+  "dir_name": "engramory",
+  "downloaded_at": "2026-12-31T06:01:40.255428Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: context-management=2, data=2",
+    "score": 2,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "context",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "arqvdl",
+  "source_url": "https://github.com/arqvdl/muse-skills-library/blob/main/skills/other/engramory/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/arqvdl/muse-skills-library/blob/main/skills/other/engramory/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Curated, file-based long-term memory for an AI agent. Use this skill (1) at the start of a task or when resuming unfinished work to recall via the memory index, (2) during a task to save durable user, feedback, project, or reference facts, (3) when a task finishes, to run the completion checkpoint — promote what is durable, retire what was only transient, and write nothing when nothing qualifies (an empty checkpoint still has to be decided) — and (4) before compacting, clearing context, or opening a fresh thread to sync the current goal, state, decisions, constraints, blockers, and next step. A turn that starts no work — a greeting, an acknowledgement — is not a task and needs none of this, but never judge that by length: a one-word reply continuing work underway inherits that task. Each memory is one small markdown file; a single always-loaded index (MEMORY.md) lists them. Works on any agent host that can read and write local files.",
+  "content_fingerprint": "48e0f4fbd1fada33819b4f646918eec938952c071f24470ff306f2eb261aa167"
+}

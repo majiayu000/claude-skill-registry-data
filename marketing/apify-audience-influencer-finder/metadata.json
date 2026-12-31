@@ -1,0 +1,39 @@
+{
+  "name": "apify-audience-influencer-finder",
+  "repo": "apify/awesome-skills",
+  "path": "skills/apify-audience-influencer-finder/SKILL.md",
+  "github_branch": "main",
+  "category": "marketing",
+  "source": "github.com/apify/awesome-skills",
+  "dir_name": "apify-audience-influencer-finder",
+  "downloaded_at": "2026-12-31T05:58:36.844737Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "marketing",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for marketing: marketing, social, campaign, brand",
+    "score": 4,
+    "runner_up": "integration",
+    "runner_up_score": 2,
+    "signals": [
+      "marketing",
+      "social",
+      "campaign",
+      "brand"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "apify",
+  "source_url": "https://github.com/apify/awesome-skills/blob/main/skills/apify-audience-influencer-finder/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/apify/awesome-skills/blob/main/skills/apify-audience-influencer-finder/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Find the creators a target audience already watches - start from the people the user sells to, not a channel type - on YouTube, TikTok, Bilibili and Douyin, and return them ranked and tiered, one row per person, each with a way to reach them (email, website, social profile, or WeChat, QQ and Weibo for Chinese creators), with the boundaries and the price shown in a free estimate before anything is searched. Use when the user says \"find influencers my customers follow\", \"which creators does my audience watch\", \"creators whose audience is new parents / truckers / home cooks, with contacts\", \"influencer discovery for a brand\", \"build an influencer outreach list with emails\", \"find KOLs on Bilibili and Douyin\", \"Chinese KOL contacts / WeChat\", \"TikTok creators with business emails for a campaign\" or \"the same list for the UK instead of the US\". Routes to one Actor, lexonia/lexonia-video-intel. Does not enrich a list of handles the user already has, search Instagram, or return a creator with no contact."
+}

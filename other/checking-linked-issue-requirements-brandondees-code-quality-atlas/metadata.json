@@ -1,0 +1,38 @@
+{
+  "name": "checking-linked-issue-requirements",
+  "repo": "brandondees/code-quality-atlas",
+  "path": ".claude/skills/checking-linked-issue-requirements/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/brandondees/code-quality-atlas",
+  "dir_name": "checking-linked-issue-requirements-brandondees-code-quality-atlas",
+  "downloaded_at": "2026-12-31T06:19:33.819893Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: documents=2, quality=2",
+    "score": 2,
+    "runner_up": "quality",
+    "runner_up_score": 2,
+    "signals": [
+      "docs",
+      "word"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "brandondees",
+  "source_url": "https://github.com/brandondees/code-quality-atlas/blob/main/.claude/skills/checking-linked-issue-requirements/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/brandondees/code-quality-atlas/blob/main/.claude/skills/checking-linked-issue-requirements/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Checks a change against the issue its pull request closes: restates each requirement, acceptance criterion and sub-task the issue states, as its comments last refined it, then checks each against the code at the head revision with a read or a grep and reports the ones not met, partly met or contradicted. Scopes first: items the PR body defers to another change, and items a later comment moved, withdrew or superseded, are not findings. Use when a pull request body closes an issue with a closing keyword and the issue's text is in the review's context. Over-delivery and keyword syntax are #24's, whether present code is correct #1's.",
+  "content_fingerprint": "e00a0c202c958ad6cb246df2b00507f3c1222e16410676f93545273a8f403252"
+}

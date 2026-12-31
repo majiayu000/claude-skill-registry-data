@@ -1,0 +1,38 @@
+{
+  "name": "research-expert",
+  "repo": "amirulhazym/hermes-agent-personal_assistant",
+  "path": "skills/experts/research-expert/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/amirulhazym/hermes-agent-personal_assistant",
+  "dir_name": "research-expert",
+  "downloaded_at": "2026-12-31T05:54:18.893906Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: security, auth, audit",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "security",
+      "auth",
+      "audit"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "amirulhazym",
+  "source_url": "https://github.com/amirulhazym/hermes-agent-personal_assistant/blob/main/skills/experts/research-expert/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/amirulhazym/hermes-agent-personal_assistant/blob/main/skills/experts/research-expert/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Domain owner for deep, cited, verified research. Use when the user asks to research, investigate, compare options, literature-scan, fact-check, find sources, or produce a research brief/report. Composes web search (Tavily\u2192DDGS), extract (hybrid-web/Playwright), and verification \u2014 does not invent sources."
+}

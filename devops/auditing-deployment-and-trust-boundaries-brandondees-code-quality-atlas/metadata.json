@@ -1,0 +1,41 @@
+{
+  "name": "auditing-deployment-and-trust-boundaries",
+  "repo": "brandondees/code-quality-atlas",
+  "path": ".claude/skills/auditing-deployment-and-trust-boundaries/SKILL.md",
+  "github_branch": "main",
+  "category": "devops",
+  "source": "github.com/brandondees/code-quality-atlas",
+  "dir_name": "auditing-deployment-and-trust-boundaries-brandondees-code-quality-atlas",
+  "downloaded_at": "2026-12-31T06:19:35.484451Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "devops",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for devops: ci, cd, deploy, infra, infrastructure",
+    "score": 5,
+    "runner_up": "security",
+    "runner_up_score": 3,
+    "signals": [
+      "ci",
+      "cd",
+      "deploy",
+      "infra",
+      "infrastructure"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "brandondees",
+  "source_url": "https://github.com/brandondees/code-quality-atlas/blob/main/.claude/skills/auditing-deployment-and-trust-boundaries/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/brandondees/code-quality-atlas/blob/main/.claude/skills/auditing-deployment-and-trust-boundaries/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Audits the deployment/execution wiring already committed in a repo, retrospectively and on a schedule: CI/CD jobs, cron/systemd/launchd units, git-sync-then-execute patterns, deploy scripts, and service-to-service trust in config — read for Poisoned Pipeline Execution (an unattended job executing attacker-influenced content from the branch it just fetched, with no trust gate), a deploy identity's blast radius versus what it deploys, credential-in-tree at rest, self-hosted-runner persistence risk, and the agent-action surface already wired into the repo. The repo-shaped, retrospective counterpart to reviewing-threat-model's design-time enumeration; delegates a code vuln to sweeping-for-security, an IaC resource's blast radius to auditing-infrastructure-as-code, pipeline hygiene to auditing-config-and-build-hygiene. A repo-wide / scheduled audit. Use on deploy scripts, CI/CD workflows, cron/systemd/launchd units, service-trust config, or agent-triggerable hooks/scripts. Skip only with none of those present.",
+  "content_fingerprint": "1b318add6629be98e708b575174cdc5c03e195edbb1d638ad17952b281c7f605"
+}

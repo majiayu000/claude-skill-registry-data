@@ -1,0 +1,37 @@
+{
+  "name": "cc-linear",
+  "repo": "alexandrbasis/claudops",
+  "path": "plugins/claudops/skills/cc-linear/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/alexandrbasis/claudops",
+  "dir_name": "cc-linear-alexandrbasis-claudops",
+  "downloaded_at": "2026-12-31T05:50:28.897487Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, productivity=2",
+    "score": 2,
+    "runner_up": "productivity",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "alexandrbasis",
+  "source_url": "https://github.com/alexandrbasis/claudops/blob/main/plugins/claudops/skills/cc-linear/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/alexandrbasis/claudops/blob/main/plugins/claudops/skills/cc-linear/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Execute Linear operations via direct GraphQL API \u2014 create issues, update status/priority/title, add comments, search tasks, manage labels, assign work, and link PRs. Use this skill when the user mentions Linear explicitly, or references a Linear-style identifier (uppercase team prefix + dash + number, e.g. ENG-123, OPS-7; the project's team key is in $LINEAR_TEAM_KEY). Trigger on phrases like \"create a Linear ticket/issue\", \"move TEAM-X to done/in progress/review\", \"update the Linear task status\", \"close the Linear issue\", \"what's in our Linear backlog\", \"assign this Linear issue to\", \"my Linear issues\", or any project management operation targeting Linear. Also trigger when other skills (ct, si, sr) need to sync state with Linear. Do not trigger on ambiguous \"create an issue\" when the user clearly means a GitHub Issue (repo context, `gh issue` commands, issues.md), unless they also reference Linear."
+}

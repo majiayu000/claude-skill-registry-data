@@ -1,0 +1,38 @@
+{
+  "name": "design-setup",
+  "repo": "appseconnect/appse-marketplace",
+  "path": "skills/design-setup/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/appseconnect/appse-marketplace",
+  "dir_name": "design-setup-appseconnect-appse-marketplace",
+  "downloaded_at": "2026-12-31T05:59:29.593487Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: design=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "design",
+      "figma"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "appseconnect",
+  "source_url": "https://github.com/appseconnect/appse-marketplace/blob/main/skills/design-setup/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/appseconnect/appse-marketplace/blob/main/skills/design-setup/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "One-step setup for the Product Designer on appse ai. Installs appse-core, appse-design (ds-design, ds-review, ds-prototype-init, ds-prototype) and appse-product (for /pm-research) for your AI tool (Cursor, Claude Code, or Claude with VS Code), then sets up the workspace — clones arise-specs and the prototype project (arise-prototype), adds them to arise-workspace.code-workspace and checks your design tool (Paper or Figma MCP — whichever arise-specs says the team uses). Run once per machine; run again any time to re-check a broken setup — it skips what is already done. Trigger on \"setup design\", \"init design\", \"set up design environment\", \"design-setup\", \"install design plugins\", or \"get my environment ready\".",
+  "content_fingerprint": "8954cb0b199149ce575daf1a2c93ca720b33ed408f4b2db9266c21e3a4231f69"
+}

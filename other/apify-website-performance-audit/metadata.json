@@ -1,0 +1,37 @@
+{
+  "name": "apify-website-performance-audit",
+  "repo": "apify/awesome-skills",
+  "path": "skills/apify-website-performance-audit/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/apify/awesome-skills",
+  "dir_name": "apify-website-performance-audit",
+  "downloaded_at": "2026-12-31T05:58:36.327965Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: performance=2, security=2",
+    "score": 2,
+    "runner_up": "security",
+    "runner_up_score": 2,
+    "signals": [
+      "performance",
+      "speed"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "apify",
+  "source_url": "https://github.com/apify/awesome-skills/blob/main/skills/apify-website-performance-audit/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/apify/awesome-skills/blob/main/skills/apify-website-performance-audit/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Audit a whole website's page speed with real Lighthouse runs. List the site's pages from its sitemaps with datatoolsforall/website-sitemap-extractor (robots.txt discovery, regex and lastmod filters, a hard per-site URL cap), then audit the chosen pages on mobile, desktop or both with datatoolsforall/bulk-lighthouse-pagespeed-audit: performance, accessibility, best-practices and SEO scores, lab LCP, CLS, TBT, FCP, Speed Index and TTFB, the top suggested fixes and pass/fail budgets per page. Use when the user says run Lighthouse on every page of my site, bulk PageSpeed test, audit all blog posts for Core Web Vitals, which pages are slowest, compare mobile vs desktop scores, check pages changed this month against a performance budget, or get all URLs from a sitemap and test them. Lab data only, no real-user INP. About $0.02 per audit and $0.20 per 1,000 sitemap URLs. Both routed Actors are built and monetized by the skill's author (see Disclosure); apify/sitemap-extractor is listed as an alternative."
+}

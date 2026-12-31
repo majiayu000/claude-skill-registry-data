@@ -1,0 +1,37 @@
+{
+  "name": "run-feature-scout",
+  "repo": "costiash/claude-code-docs",
+  "path": "plugin/skills/run-feature-scout/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/costiash/claude-code-docs",
+  "dir_name": "run-feature-scout",
+  "downloaded_at": "2026-12-31T06:40:48.864155Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: documents=2, product=2",
+    "score": 2,
+    "runner_up": "product",
+    "runner_up_score": 2,
+    "signals": [
+      "docs",
+      "word"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "costiash",
+  "source_url": "https://github.com/costiash/claude-code-docs/blob/main/plugin/skills/run-feature-scout/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/costiash/claude-code-docs/blob/main/plugin/skills/run-feature-scout/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Runs the feature-scout agent on a user's description of manual work, a file or folder that shows it, or both, and returns its ranked scout report. Invoke it only from the claude-docs-unlock skill's Step 3, which turns the report into the user's answer."
+}

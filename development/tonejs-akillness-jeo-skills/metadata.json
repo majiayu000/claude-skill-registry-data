@@ -1,0 +1,38 @@
+{
+  "name": "tonejs",
+  "repo": "akillness/jeo-skills",
+  "path": ".agent-skills/tonejs/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/akillness/jeo-skills",
+  "dir_name": "tonejs-akillness-jeo-skills",
+  "downloaded_at": "2026-12-31T05:42:47.850112Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: dev, framework, build",
+    "score": 3,
+    "runner_up": "ai-ml",
+    "runner_up_score": 2,
+    "signals": [
+      "dev",
+      "framework",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "akillness",
+  "source_url": "https://github.com/akillness/jeo-skills/blob/main/.agent-skills/tonejs/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/akillness/jeo-skills/blob/main/.agent-skills/tonejs/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Operate Tonejs/Tone.js (release 15.1.22 / dev 15.5.89, MIT), the Web Audio TypeScript framework for interactive browser synthesis, adaptive game soundtracks, and scheduled musical audio. Use when gating Web Audio autoplay with await Tone.start(), scheduling events on Tone.getTransport() (over deprecated Tone.Transport), building synth/Tone.Sampler/effects graphs, rendering offline ToneAudioBuffer stems via Tone.Offline (with explicit PCM WAV encoding and avoiding non-deterministic Math.random Tone.Noise) synced to timing.json, enforcing .dispose() cleanup, and restricting external CDN audio sample fetches. Route retro chiptune .rfx SFX to rfxgen, local AI music models to ace-step, and TTS to elevenlabs-tts. Triggers on: tonejs, Tone.js, Tone.getTransport, Tone.Transport, Tone.Offline, Tone.Sampler, Tone.PolySynth, web audio synth."
+}

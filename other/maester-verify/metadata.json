@@ -1,0 +1,37 @@
+{
+  "name": "maester-verify",
+  "repo": "codebend3r/maester",
+  "path": ".claude/skills/maester-verify/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/codebend3r/maester",
+  "dir_name": "maester-verify",
+  "downloaded_at": "2026-12-31T06:36:37.771550Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, testing=2",
+    "score": 2,
+    "runner_up": "testing",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "codebend3r",
+  "source_url": "https://github.com/codebend3r/maester/blob/main/.claude/skills/maester-verify/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/codebend3r/maester/blob/main/.claude/skills/maester-verify/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when `bun verify` should be run and watched on a live page: \"maester-verify\", \"run bun verify\", \"verify everything\", \"run all the checks\", \"show me the checks as they run\", \"which project fails lint\", \"how long does each check take\", or before a push when the user wants to see every check pass. Runs every check of every project (spelling, dead code and CSS, format, lint, types, unit and screen tests, builds, Lighthouse, accessibility) and shows each one live, with its time, its test count and whether Nx's cache had it. For app builds on this Mac, use `run-ci-builds`; for the end to end suites, `run-all-e2e`."
+}

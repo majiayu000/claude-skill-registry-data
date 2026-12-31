@@ -1,0 +1,39 @@
+{
+  "name": "paranoid",
+  "repo": "arqvdl/muse-skills-library",
+  "path": "skills/other/paranoid/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/arqvdl/muse-skills-library",
+  "dir_name": "paranoid",
+  "downloaded_at": "2026-12-31T06:01:37.362359Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: data=3, security=3",
+    "score": 3,
+    "runner_up": "security",
+    "runner_up_score": 3,
+    "signals": [
+      "data",
+      "sql",
+      "database"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "arqvdl",
+  "source_url": "https://github.com/arqvdl/muse-skills-library/blob/main/skills/other/paranoid/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/arqvdl/muse-skills-library/blob/main/skills/other/paranoid/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Write and review code as if it gets pentested tomorrow. Load this whenever code touches a trust boundary: authentication, authorization, user input, database access, secrets or environment variables, file uploads, outbound requests (fetch/webhooks), API or webhook endpoints, or anything that runs raw SQL/shell/HTML. Also load it when the user asks to security-review, harden, or \"hack\"/pentest their own app, or mentions Supabase/Firebase rules, IDOR, XSS, SSRF, injection, CORS, or leaked keys.",
+  "content_fingerprint": "c94d058b13fdbbc6a96fd698faf9a5afb1ee0aa18a140d03196088a7b580fd3e"
+}
