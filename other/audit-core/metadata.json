@@ -1,0 +1,38 @@
+{
+  "name": "audit-core",
+  "repo": "kindustries-erp/erp-api",
+  "path": ".agents/skills/modules/audit-core/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/kindustries-erp/erp-api",
+  "dir_name": "audit-core",
+  "downloaded_at": "2027-01-01T07:11:46.163462Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: api=2, data=2",
+    "score": 2,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "api",
+      "endpoint"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "kindustries-erp",
+  "source_url": "https://github.com/kindustries-erp/erp-api/blob/master/.agents/skills/modules/audit-core/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/kindustries-erp/erp-api/blob/master/.agents/skills/modules/audit-core/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Module tri thức Nhật ký Kiểm toán Hệ thống (Audit Logs & Zero-Trust Tracking) trong erp-api (audit-core). Chứa toàn bộ database schema (audit_logs, v2), composite indexes, DTOs, API endpoints, logic Async Batch Buffering, Payload Sanitizer, Retention ScheduledJob và tích hợp liên module với payment-vouchers, cashflow-vouchers & frontend activity timelines.",
+  "content_fingerprint": "0fa311eb855703b3d7fe056e6b675ac3d230b292981ee0bac73eacc3c0d26d12"
+}

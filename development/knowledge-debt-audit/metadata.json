@@ -1,0 +1,37 @@
+{
+  "name": "knowledge-debt-audit",
+  "repo": "jurgendn/agent-skills",
+  "path": "skills/learning-and-metacognition/knowledge-debt-audit/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/jurgendn/agent-skills",
+  "dir_name": "knowledge-debt-audit",
+  "downloaded_at": "2027-01-01T07:02:12.346158Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build",
+    "score": 2,
+    "runner_up": "ai-llm",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jurgendn",
+  "source_url": "https://github.com/jurgendn/agent-skills/blob/main/skills/learning-and-metacognition/knowledge-debt-audit/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jurgendn/agent-skills/blob/main/skills/learning-and-metacognition/knowledge-debt-audit/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Detect when AI assistance has produced output you cannot regenerate yourself, call the loan before it compounds, and re-probe repaid debt on a spaced, variable-cue schedule. \"Get the work done\" is not \"I understand it.\" Trigger when the user is about to BUILD ON an AI-produced result (\"before I extend this\", \"am I understanding this or just getting it done\", \"check whether I really get this\"), wants a standing audit (\"what am I in debt for\", \"what could I not rebuild alone\"), or starts a session or periodic review in a workspace with `debt-ledger.yaml`. Two modes \u2014 REACTIVE (circuit breaker at the borrow moment) and PERIODIC (statement of account plus due re-probes). Probe UNDERSTANDING of the load-bearing step, never RECALL of incidentals. Do NOT use to generate practice (concept-exercise-generator) or teach a concept fresh (professor-mentor-technical-teaching)."
+}

@@ -1,0 +1,38 @@
+{
+  "name": "optimize-npu",
+  "repo": "gufo-org/gufo",
+  "path": ".agents/skills/optimize-npu/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/gufo-org/gufo",
+  "dir_name": "optimize-npu",
+  "downloaded_at": "2027-01-01T06:22:11.252929Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=3, performance=3",
+    "score": 3,
+    "runner_up": "performance",
+    "runner_up_score": 3,
+    "signals": [
+      "dev",
+      "build",
+      "compile"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "gufo-org",
+  "source_url": "https://github.com/gufo-org/gufo/blob/main/.agents/skills/optimize-npu/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/gufo-org/gufo/blob/main/.agents/skills/optimize-npu/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Optimize Gufo inference on AMD XDNA2 NPUs (Strix Halo / Gorgon Halo / Strix Point via XRT and IRON) using host-vs-NPU profiling, XDNA2 hardware limits, generalized IRON/DMA/host tricks plus first-principles discovery, build-time guards, cross-OS parity, and independent numerical checks."
+}

@@ -1,0 +1,39 @@
+{
+  "name": "research-codebase",
+  "repo": "jurgendn/agent-skills",
+  "path": "skills/research-engineering/research-codebase/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/jurgendn/agent-skills",
+  "dir_name": "research-codebase",
+  "downloaded_at": "2027-01-01T07:02:05.659876Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for development: code, build, software, refactor",
+    "score": 4,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build",
+      "software",
+      "refactor"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jurgendn",
+  "source_url": "https://github.com/jurgendn/agent-skills/blob/main/skills/research-engineering/research-codebase/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jurgendn/agent-skills/blob/main/skills/research-engineering/research-codebase/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Set up and maintain a research-experiment harness so experiments run fast and every paper number traces to one command. Use when starting a new project, running a sweep, aggregating runs into a paper table, or cleaning up a codebase that has become hard to navigate. Trigger on \"how should I structure my code\", \"set up my project\", \"organize my experiments\", \"starting a new paper\", \"run all these configurations\", \"collect my results into a table\", \"my code is getting messy\", \"which run produced this number\", or \"I inherited this codebase\". Built for researchers who are strong in the mathematics and weak in software: it fixes a pipeline contract up front so adding an experiment is one line in a list, never an edit to shared code. Not for designing the training loop itself (pytorch-training-recipe / jax-training-recipe), reproducing one paper's method (paper-to-code), choosing which experiment to run or diagnosing overfitting (experiment-design), or auditing a released artifact (reproducibility-audit)."
+}

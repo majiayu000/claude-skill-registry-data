@@ -1,0 +1,38 @@
+{
+  "name": "do",
+  "repo": "juspay/vira",
+  "path": ".agents/skills/do/SKILL.md",
+  "github_branch": "main",
+  "category": "productivity",
+  "source": "github.com/juspay/vira",
+  "dir_name": "do-juspay-vira",
+  "downloaded_at": "2027-01-01T07:02:25.010372Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "productivity",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for productivity: workflow, task, planning",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "workflow",
+      "task",
+      "planning"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "juspay",
+  "source_url": "https://github.com/juspay/vira/blob/main/.agents/skills/do/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/juspay/vira/blob/main/.agents/skills/do/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Do a task end-to-end \u2014 implement, PR, CI loop, ship. ONLY invoke when the user explicitly types `/do` or `$do`; never auto-select from a natural-language request, even one that sounds like an end-to-end task."
+}

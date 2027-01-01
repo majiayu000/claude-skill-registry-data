@@ -1,0 +1,37 @@
+{
+  "name": "add-encoder",
+  "repo": "jejjohnson/geonnax",
+  "path": ".claude/skills/add-encoder/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/jejjohnson/geonnax",
+  "dir_name": "add-encoder",
+  "downloaded_at": "2027-01-01T06:53:18.950651Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: documents=2, testing=2",
+    "score": 2,
+    "runner_up": "testing",
+    "runner_up_score": 2,
+    "signals": [
+      "doc",
+      "docs"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jejjohnson",
+  "source_url": "https://github.com/jejjohnson/geonnax/blob/main/.claude/skills/add-encoder/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jejjohnson/geonnax/blob/main/.claude/skills/add-encoder/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Add a coordinate encoder or geographic helper to geonnax \u2014 a pure lon/lat function in geonnax.encoders on (N, 2) arrays plus its parameter-free single-example eqx.Module wrapper in geonnax.encoders (or a Slepian / spherical encoder in geonnax.encoders), with lon-then-lat ordering, explicit units, validation, docs, index and tests. Use when asked to add, port or implement a positional / coordinate / lon-lat / time / context encoding."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "teardown",
+  "repo": "dvwinck/capybara-toolbox",
+  "path": "plugins/housekeeping/skills/teardown/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/dvwinck/capybara-toolbox",
+  "dir_name": "teardown-dvwinck-capybara-toolbox",
+  "downloaded_at": "2027-01-01T05:48:20.565696Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "dvwinck",
+  "source_url": "https://github.com/dvwinck/capybara-toolbox/blob/master/plugins/housekeeping/skills/teardown/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/dvwinck/capybara-toolbox/blob/master/plugins/housekeeping/skills/teardown/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Takes down everything a finished issue left on this machine - dev servers, containers, networks, images, volumes, worktrees and local branches - and only when the latest version of its code is in an open or merged pull request. It checks that the work can really be closed, asks in the chat (never on a separate page), never deletes a shared environment, and keeps data that is not in the PR unless the user says otherwise. Use when the user asks to close, tear down or clean up after an issue, branch or worktree, for example \"faz o teardown da ABC-1234\", \"encerra essa issue\", \"derruba o ambiente dessa branch\", \"limpa tudo dessa issue\", \"tear down this issue\", \"clean up after this branch\", \"shut down this worktree's environment\". For many old branches at once use tidy-board instead. Triggers - /teardown or /housekeeping:teardown."
+}

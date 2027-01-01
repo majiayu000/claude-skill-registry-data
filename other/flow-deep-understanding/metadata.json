@@ -1,0 +1,37 @@
+{
+  "name": "flow-deep-understanding",
+  "repo": "jurgendn/agent-skills",
+  "path": "skills/research-workflows/flow-deep-understanding/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/jurgendn/agent-skills",
+  "dir_name": "flow-deep-understanding",
+  "downloaded_at": "2027-01-01T07:02:09.142331Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: productivity=2, workflow=2",
+    "score": 2,
+    "runner_up": "workflow",
+    "runner_up_score": 2,
+    "signals": [
+      "workflow",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jurgendn",
+  "source_url": "https://github.com/jurgendn/agent-skills/blob/main/skills/research-workflows/flow-deep-understanding/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jurgendn/agent-skills/blob/main/skills/research-workflows/flow-deep-understanding/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Orchestrate depth-first mastery of ONE specific object the user already partly knows \u2014 a paper, method, algorithm, theorem, derivation, or result \u2014 until they can re-derive it, criticize it, and find where it breaks. Use when the user says \"I want to really understand X\", \"help me understand this paper deeply\", \"I get the gist but not the mechanism\", \"walk me through this method\", \"defend/criticize this\", or \"tear this apart so I get it\". Routes through singleton skills and verifies gates with graded exercises. Also supports DISCUSSION MODE, where the user masters the object by explaining it to an honest novice, an opinionated lab mate, and a professor; trigger it on \"I learn better by discussing\", \"question me while I explain\", \"let's discuss instead of lecturing\", \"run this like a lab meeting\", or \"grill me on this paper\". Use flow-learn-new-topic for breadth-first onboarding into an area; use flow-idea-to-proof to formalize the user's own idea."
+}

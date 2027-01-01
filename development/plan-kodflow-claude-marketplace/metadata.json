@@ -1,0 +1,39 @@
+{
+  "name": "plan",
+  "repo": "kodflow/claude-marketplace",
+  "path": "codex/skills/plan/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/kodflow/claude-marketplace",
+  "dir_name": "plan-kodflow-claude-marketplace",
+  "downloaded_at": "2027-01-01T07:13:38.059577Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for development: dev, code, build, refactor",
+    "score": 4,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "dev",
+      "code",
+      "build",
+      "refactor"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "kodflow",
+  "source_url": "https://github.com/kodflow/claude-marketplace/blob/main/codex/skills/plan/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/kodflow/claude-marketplace/blob/main/codex/skills/plan/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Design an implementation plan from the codebase before any code: explore, compare approaches, write .claude/plans/<slug>.md with decisions, steps and runnable acceptance commands. Use when before a feature, refactor or migration that spans several files. Not for a one-file change whose steps are obvious, nor to judge an existing plan (/challenge)."
+}

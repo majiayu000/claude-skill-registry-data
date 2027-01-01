@@ -1,0 +1,37 @@
+{
+  "name": "add-conditioned-inr",
+  "repo": "jejjohnson/geonnax",
+  "path": ".claude/skills/add-conditioned-inr/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/jejjohnson/geonnax",
+  "dir_name": "add-conditioned-inr",
+  "downloaded_at": "2027-01-01T06:53:19.929755Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, testing=2",
+    "score": 2,
+    "runner_up": "testing",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jejjohnson",
+  "source_url": "https://github.com/jejjohnson/geonnax/blob/main/.claude/skills/add-conditioned-inr/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jejjohnson/geonnax/blob/main/.claude/skills/add-conditioned-inr/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Add or change a conditioned implicit neural representation in geonnax \u2014 a network whose layers are changed by a context or latent code, like ConditionedINR (a conditioner after each layer of an inner network) or HyperSIREN / GeneratedSiren (a SIREN whose weights a hypernetwork generates) \u2014 with docs, index and tests. Use when asked for a conditional INR, a hypernetwork-generated field or latent / context conditioning of a field in src/geonnax/_src/conditioning/. A new conditioner layer itself (concatenation, FiLM-like modulation, a hypernetwork layer) does not go here; it goes to gauss_flows_maps.conditioning, with gauss_flows's add-conditioner skill."
+}

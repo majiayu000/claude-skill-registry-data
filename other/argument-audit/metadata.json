@@ -1,0 +1,36 @@
+{
+  "name": "argument-audit",
+  "repo": "jurgendn/agent-skills",
+  "path": "skills/research-reasoning/argument-audit/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/jurgendn/agent-skills",
+  "dir_name": "argument-audit",
+  "downloaded_at": "2027-01-01T07:02:02.691487Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "top category ai-ml scored 1, below minimum score 2",
+    "score": 1,
+    "runner_up": "bash",
+    "runner_up_score": 1,
+    "signals": [
+      "ml"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jurgendn",
+  "source_url": "https://github.com/jurgendn/agent-skills/blob/main/skills/research-reasoning/argument-audit/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jurgendn/agent-skills/blob/main/skills/research-reasoning/argument-audit/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Interactively audit whether stated evidence or premises establish a claim in a proof, essay, research conclusion, or everyday argument. Use when the user asks \"does my evidence support this claim\", \"is this reasoning valid\", \"check the logic\", \"does the conclusion follow\", \"poke holes in my reasoning\", or provides a claim and its support. Proceed Socratically, one question at a time, then converge on a validity verdict plus the smallest fix or counterexample. Use theorem-and-claim-audit instead for a direct report-style audit of formal math or ML claims; citation-auditor to verify whether a source supports an attribution; paper-argument-planner to build a paper's full claim spine; and professor-critic to grade a finished artifact against a named reader."
+}

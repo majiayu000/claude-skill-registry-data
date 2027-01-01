@@ -1,0 +1,37 @@
+{
+  "name": "apply-sop-writer",
+  "repo": "jurgendn/agent-skills",
+  "path": "skills/academic-career/apply-sop-writer/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/jurgendn/agent-skills",
+  "dir_name": "apply-sop-writer",
+  "downloaded_at": "2027-01-01T07:02:02.288537Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-llm=2, planning=2",
+    "score": 2,
+    "runner_up": "planning",
+    "runner_up_score": 2,
+    "signals": [
+      "ai",
+      "prompt"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jurgendn",
+  "source_url": "https://github.com/jurgendn/agent-skills/blob/main/skills/academic-career/apply-sop-writer/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jurgendn/agent-skills/blob/main/skills/academic-career/apply-sop-writer/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Write, review, score, or revise a Statement of Purpose (SOP) or a letter of motivation (LOM, motivation letter) for PhD, research or taught master's, Erasmus Mundus, scholarship, fellowship, and research internship applications. Use whenever the user asks for an SOP, motivation letter, or application essay: strategy, structure, programme or research fit, faculty alignment, draft critique, or revision. It first decides which of the two documents is being written, from the official prompt rather than the title, then follows that path. Every review and plan checks the draft against the programme's declared theme, specialisation, or track, searching the web for the live official programme page when the target is not already known."
+}

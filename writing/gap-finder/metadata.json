@@ -1,0 +1,37 @@
+{
+  "name": "gap-finder",
+  "repo": "jurgendn/agent-skills",
+  "path": "skills/research-discovery/gap-finder/SKILL.md",
+  "github_branch": "main",
+  "category": "writing",
+  "source": "github.com/jurgendn/agent-skills",
+  "dir_name": "gap-finder",
+  "downloaded_at": "2027-01-01T07:02:02.111943Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "writing",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for writing: writer, copy",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 1,
+    "signals": [
+      "writer",
+      "copy"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jurgendn",
+  "source_url": "https://github.com/jurgendn/agent-skills/blob/main/skills/research-discovery/gap-finder/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jurgendn/agent-skills/blob/main/skills/research-discovery/gap-finder/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Find research gaps worth solving, in one paper or across a field, and check each is not already closed \u2014 unstated assumptions, loose bounds, missing guarantees, unjustified heuristics, unexplained results, settings no work covers. Trigger when the user shares a paper and asks for weaknesses, gaps, open problems, hidden assumptions or room to extend it; or gives a topic or set of papers and asks \"find the gap\", \"what is still open in X\", \"what could I work on in X\", \"find me a research question\". Also trigger on \"lemma autopsy\", \"weekly referee exercise\", or requests to weaken one hypothesis in a lemma and locate the first proof step that breaks before reading the authors' discussion. Do NOT use to map or summarise a literature (literature-triangulation), justify a gap already chosen (gap-motivation-builder), stress-test the user's own conjecture (theory-counterexample-hunter), write a peer review (peer-review-writer), or just find papers."
+}

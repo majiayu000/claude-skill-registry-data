@@ -1,0 +1,37 @@
+{
+  "name": "shift-left",
+  "repo": "iurysza/agent-skills",
+  "path": "skills/shift-left/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/iurysza/agent-skills",
+  "dir_name": "shift-left",
+  "downloaded_at": "2027-01-01T06:48:20.938191Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, quality=2",
+    "score": 2,
+    "runner_up": "quality",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "iurysza",
+  "source_url": "https://github.com/iurysza/agent-skills/blob/main/skills/shift-left/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/iurysza/agent-skills/blob/main/skills/shift-left/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Fixes an error the user caught, then adds the earliest check that could have caught it first and shows that check failing without the fix. Manually invoked. Use only when the user explicitly asks to shift left or invokes this skill."
+}

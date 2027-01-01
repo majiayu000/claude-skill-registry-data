@@ -1,0 +1,36 @@
+{
+  "name": "add-uncertainty-core",
+  "repo": "jejjohnson/geonnax",
+  "path": ".claude/skills/add-uncertainty-core/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/jejjohnson/geonnax",
+  "dir_name": "add-uncertainty-core",
+  "downloaded_at": "2027-01-01T06:53:20.072362Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "top category agent scored 1, below minimum score 2",
+    "score": 1,
+    "runner_up": "ai-ml",
+    "runner_up_score": 1,
+    "signals": [
+      "agent"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jejjohnson",
+  "source_url": "https://github.com/jejjohnson/geonnax/blob/main/.claude/skills/add-uncertainty-core/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jejjohnson/geonnax/blob/main/.claude/skills/add-uncertainty-core/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Add the deterministic core of an uncertainty-aware or probabilistic layer to geonnax \u2014 random-feature maps, GP output heads (SNGP / VSSGP style), spectral normalisation, BatchEnsemble / rank-1 layers, heteroscedastic, mixture-density or structured (CRF) output heads, input perturbations \u2014 as an eqx.Module whose named parameter fields a pyrox-nn wrapper can swap for NumPyro sites, with no numpyro import, explicit keys for Monte-Carlo passes, functional state updates, docs, index and tests. Use when asked to add, port or implement such a core, head or layer in src/geonnax."
+}

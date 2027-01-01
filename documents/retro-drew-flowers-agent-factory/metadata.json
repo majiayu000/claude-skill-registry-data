@@ -1,0 +1,37 @@
+{
+  "name": "retro",
+  "repo": "drew-flowers/agent-factory",
+  "path": "skills/retro/SKILL.md",
+  "github_branch": "master",
+  "category": "documents",
+  "source": "github.com/drew-flowers/agent-factory",
+  "dir_name": "retro-drew-flowers-agent-factory",
+  "downloaded_at": "2027-01-01T05:46:14.661133Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: doc, docs",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "doc",
+      "docs"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "drew-flowers",
+  "source_url": "https://github.com/drew-flowers/agent-factory/blob/master/skills/retro/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/drew-flowers/agent-factory/blob/master/skills/retro/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Look back at a milestone in a fresh context, find each cause that two or more cases share, and propose lessons to the owner in a PR of their own. Only run-milestone invokes this skill, before it opens the milestone PR. A person needs no command for a retro, because each milestone gets one."
+}

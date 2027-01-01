@@ -1,0 +1,37 @@
+{
+  "name": "findings-are-about-the-diff",
+  "repo": "drew-flowers/agent-factory",
+  "path": "skills/findings-are-about-the-diff/SKILL.md",
+  "github_branch": "master",
+  "category": "development",
+  "source": "github.com/drew-flowers/agent-factory",
+  "dir_name": "findings-are-about-the-diff",
+  "downloaded_at": "2027-01-01T05:46:20.746300Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build",
+    "score": 2,
+    "runner_up": "documents",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "drew-flowers",
+  "source_url": "https://github.com/drew-flowers/agent-factory/blob/master/skills/findings-are-about-the-diff/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/drew-flowers/agent-factory/blob/master/skills/findings-are-about-the-diff/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Principle: a finding on text or code that a PR doesn't add or change, and that the PR's change doesn't cause, doesn't block the PR: an old second copy of logic goes to the fix round of the milestone, and each other such finding is a note for the owner. Use when the verifier records a finding, and when the builder gets a finding from the verifier."
+}

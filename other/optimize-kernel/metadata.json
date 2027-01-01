@@ -1,0 +1,38 @@
+{
+  "name": "optimize-kernel",
+  "repo": "gufo-org/gufo",
+  "path": ".agents/skills/optimize-kernel/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/gufo-org/gufo",
+  "dir_name": "optimize-kernel",
+  "downloaded_at": "2027-01-01T06:22:11.417678Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=3, performance=3",
+    "score": 3,
+    "runner_up": "performance",
+    "runner_up_score": 3,
+    "signals": [
+      "code",
+      "build",
+      "compile"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "gufo-org",
+  "source_url": "https://github.com/gufo-org/gufo/blob/main/.agents/skills/optimize-kernel/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/gufo-org/gufo/blob/main/.agents/skills/optimize-kernel/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Optimize Gufo inference on RDNA 3.5 GPUs (gfx1151 Strix Halo / Gorgon Halo, gfx1150 Strix Point) using hardware rooflines, per-bucket profiles, generalized RDNA 3.5 tricks plus first-principles discovery beyond the catalog, strict numerical/mutation/UMA gates, and matched end-to-end A/B measurements."
+}

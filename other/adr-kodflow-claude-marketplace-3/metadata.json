@@ -1,0 +1,38 @@
+{
+  "name": "adr",
+  "repo": "kodflow/claude-marketplace",
+  "path": "codex/plugins/kodflow-review/skills/adr/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/kodflow/claude-marketplace",
+  "dir_name": "adr-kodflow-claude-marketplace-3",
+  "downloaded_at": "2027-01-01T07:13:46.573017Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=3, development=3",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 3,
+    "signals": [
+      "bash",
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "kodflow",
+  "source_url": "https://github.com/kodflow/claude-marketplace/blob/main/codex/plugins/kodflow-review/skills/adr/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/kodflow/claude-marketplace/blob/main/codex/plugins/kodflow-review/skills/adr/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Capture Architecture Decision Records. Detects decision moments, writes docs/adr/NNNN-title.md from a MADR-style template, and links the decision back to the code/PR. The template captures patterns and contracts but never the *why* \u2014 this fills that gap. Use when the moment a decision is made that a future maintainer would ask 'why' about \u2014 a technology chosen over an alternative, a boundary drawn, a constraint accepted. Also when reviewing a change whose rationale is not in the code."
+}

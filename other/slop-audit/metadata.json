@@ -1,0 +1,37 @@
+{
+  "name": "slop-audit",
+  "repo": "fossasia/arnstack",
+  "path": "skills/slop-audit/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/fossasia/arnstack",
+  "dir_name": "slop-audit",
+  "downloaded_at": "2027-01-01T06:07:14.865997Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, security=2",
+    "score": 2,
+    "runner_up": "security",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "fossasia",
+  "source_url": "https://github.com/fossasia/arnstack/blob/main/skills/slop-audit/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/fossasia/arnstack/blob/main/skills/slop-audit/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Perform a read-only, file-by-file audit for redundant code, ineffective tests and unnecessary complexity. Challenge each finding and estimate removable lines without inferring who wrote them."
+}

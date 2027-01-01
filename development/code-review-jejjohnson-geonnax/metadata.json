@@ -1,0 +1,37 @@
+{
+  "name": "code-review",
+  "repo": "jejjohnson/geonnax",
+  "path": ".github/skills/code-review/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/jejjohnson/geonnax",
+  "dir_name": "code-review-jejjohnson-geonnax",
+  "downloaded_at": "2027-01-01T06:53:20.406843Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jejjohnson",
+  "source_url": "https://github.com/jejjohnson/geonnax/blob/main/.github/skills/code-review/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jejjohnson/geonnax/blob/main/.github/skills/code-review/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Review a change or pull request in geonnax against CODE_REVIEW.md, the contracts in .claude/rules/code.md (Equinox modules and init, the basis contract, numerics and initialisation, the public API), the boundaries with pyrox and kernellib, and reuse of existing building blocks."
+}

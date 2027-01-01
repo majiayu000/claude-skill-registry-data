@@ -1,0 +1,37 @@
+{
+  "name": "onboard",
+  "repo": "drew-flowers/agent-factory",
+  "path": "skills/onboard/SKILL.md",
+  "github_branch": "master",
+  "category": "development",
+  "source": "github.com/drew-flowers/agent-factory",
+  "dir_name": "onboard-drew-flowers-agent-factory",
+  "downloaded_at": "2027-01-01T05:46:15.438832Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build",
+    "score": 2,
+    "runner_up": "ai-ml",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "drew-flowers",
+  "source_url": "https://github.com/drew-flowers/agent-factory/blob/master/skills/onboard/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/drew-flowers/agent-factory/blob/master/skills/onboard/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Bring a project to the state that the factory's skills expect, with its installed files, its check, its code standards, its terms and its domain model, and open one PR for the owner to merge. Run it again after an upgrade of the plugin. Use only when the owner asks for it or says yes to an offer to run it. A builder, a lander or a verifier never invokes it."
+}

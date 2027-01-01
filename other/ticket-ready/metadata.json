@@ -1,0 +1,37 @@
+{
+  "name": "ticket-ready",
+  "repo": "jaibencata/agentic-harness-dojo",
+  "path": "skills/ticket-ready/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/jaibencata/agentic-harness-dojo",
+  "dir_name": "ticket-ready",
+  "downloaded_at": "2027-01-01T06:49:49.706410Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: planning=2, productivity=2",
+    "score": 2,
+    "runner_up": "productivity",
+    "runner_up_score": 2,
+    "signals": [
+      "planning",
+      "plan"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jaibencata",
+  "source_url": "https://github.com/jaibencata/agentic-harness-dojo/blob/main/skills/ticket-ready/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jaibencata/agentic-harness-dojo/blob/main/skills/ticket-ready/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Check that a ticket is ready for an agent before planning, and draft questions back to its author when it isn't. Use when given a Linear or GitHub issue to work on (a link, owner/repo#n, or a tracker ID such as ENG-42), or when asked whether a ticket or task is agent-ready."
+}

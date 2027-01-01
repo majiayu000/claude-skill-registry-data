@@ -1,0 +1,37 @@
+{
+  "name": "playtest",
+  "repo": "dreamiurg/porthole",
+  "path": ".claude/skills/playtest/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/dreamiurg/porthole",
+  "dir_name": "playtest-dreamiurg-porthole",
+  "downloaded_at": "2027-01-01T05:46:04.227916Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, documents=2",
+    "score": 2,
+    "runner_up": "documents",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "shell"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "dreamiurg",
+  "source_url": "https://github.com/dreamiurg/porthole/blob/main/.claude/skills/playtest/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/dreamiurg/porthole/blob/main/.claude/skills/playtest/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "This skill should be used before calling any gameplay or UI change done, and when asked to \"playtest this\", \"would a kid understand it\", \"run the playtests\", \"why did the playtest fail or warn\" or to add a playtest scenario. It covers sending an independent playtester, acting on what they find, and the automated suite."
+}

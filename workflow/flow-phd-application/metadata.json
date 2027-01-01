@@ -1,0 +1,38 @@
+{
+  "name": "flow-phd-application",
+  "repo": "jurgendn/agent-skills",
+  "path": "skills/research-workflows/flow-phd-application/SKILL.md",
+  "github_branch": "main",
+  "category": "workflow",
+  "source": "github.com/jurgendn/agent-skills",
+  "dir_name": "flow-phd-application",
+  "downloaded_at": "2027-01-01T07:02:07.236332Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "workflow",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for workflow: workflow, process, pipeline",
+    "score": 3,
+    "runner_up": "business",
+    "runner_up_score": 1,
+    "signals": [
+      "workflow",
+      "process",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jurgendn",
+  "source_url": "https://github.com/jurgendn/agent-skills/blob/main/skills/research-workflows/flow-phd-application/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jurgendn/agent-skills/blob/main/skills/research-workflows/flow-phd-application/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Orchestrate a complete PhD / research-program application package end-to-end \u2014 from reading the applicant's materials through CV, program & faculty fit, SOP, recommender strategy, professor outreach, a final package audit, and interview preparation once shortlists arrive. Use whenever the user wants to drive the whole application rather than one piece: \"help me with my PhD applications\", \"where do I start with my application\", \"manage my application process\", \"I'm applying to PhD programs, what's the plan\", \"get my materials ready\", or hands over a folder of CV/transcripts/notes and asks for the path to submission. This is a ROUTER that sequences existing singleton skills with stage gates; it does not write the SOP, CV, or emails itself. For a single piece, invoke that skill directly (e.g. apply-sop-writer, apply-cv-builder). For driving a research paper use flow-paper-lifecycle."
+}

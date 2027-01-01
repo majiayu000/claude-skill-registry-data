@@ -1,0 +1,37 @@
+{
+  "name": "luchtmeetnet",
+  "repo": "j3lte/dutch-data",
+  "path": "skills/luchtmeetnet/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/j3lte/dutch-data",
+  "dir_name": "luchtmeetnet",
+  "downloaded_at": "2027-01-01T06:49:14.906600Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-ml=2, api=2",
+    "score": 2,
+    "runner_up": "api",
+    "runner_up_score": 2,
+    "signals": [
+      "ai",
+      "model"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "j3lte",
+  "source_url": "https://github.com/j3lte/dutch-data/blob/main/skills/luchtmeetnet/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/j3lte/dutch-data/blob/main/skills/luchtmeetnet/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Dutch air quality from Luchtmeetnet (RIVM and the regional environment agencies, lucht_* tools): the latest hourly NO2, PM10, PM2.5 and ozone and the luchtkwaliteitsindex (LKI 1-11 with klasse) at measuring stations or near an address, hourly or daily series of one station over up to 31 days (with min, max, mean, hours above a threshold), which stations exist near a place or measure a stof, and the modelled air quality at an address for now and the next ~20 hours. Use whenever the user asks about air quality in the Netherlands, even when Luchtmeetnet isn't named (\"luchtkwaliteit in Groningen\", \"hoe is de lucht in Utrecht nu\", \"fijnstof\", \"PM2.5 bij mijn huis\", \"stikstofdioxide langs de A10\", \"ozon vandaag\", \"is er smog\", \"wat is de LKI\", \"how is the air quality in Amsterdam\", \"where can I see the ozone level\"). Not for weather or temperature (KNMI, via overheid-data), water levels (rws), emission statistics per sector or year (cbs-data), or validated multi-year air quality archives (data.rivm.nl)."
+}

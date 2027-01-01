@@ -1,0 +1,39 @@
+{
+  "name": "code-design-judgment",
+  "repo": "jurgendn/agent-skills",
+  "path": "skills/coding-support/code-design-judgment/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/jurgendn/agent-skills",
+  "dir_name": "code-design-judgment",
+  "downloaded_at": "2027-01-01T07:02:03.968123Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for development: code, build, debug, refactor",
+    "score": 4,
+    "runner_up": "ai-ml",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "build",
+      "debug",
+      "refactor"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jurgendn",
+  "source_url": "https://github.com/jurgendn/agent-skills/blob/main/skills/coding-support/code-design-judgment/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jurgendn/agent-skills/blob/main/skills/coding-support/code-design-judgment/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Judge and improve the design of code: data models, ownership, invariants, and special cases. Use when designing a new module or data structure, when implementing a feature that adds another special case, flag, or duplicated field, when code \"keeps growing branches\", or for \"how should I model this\", \"is this design right\", \"this feels hacky\", \"should I add a flag\", \"is this refactor worth it\", \"why is this slow\". Decides the representation before the control flow, and names the mechanism before any performance change. Not line-level bug review (code-review), an over-engineering pass (ponytail-review), root-cause debugging (systematic-debugging), or research experiment harnesses (research-codebase)."
+}

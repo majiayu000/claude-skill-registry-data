@@ -1,0 +1,37 @@
+{
+  "name": "experiment-design",
+  "repo": "jurgendn/agent-skills",
+  "path": "skills/research-experimentation/experiment-design/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/jurgendn/agent-skills",
+  "dir_name": "experiment-design-jurgendn-agent-skills",
+  "downloaded_at": "2027-01-01T07:02:09.469005Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-ml=2, bash=2",
+    "score": 2,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "model",
+      "training"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jurgendn",
+  "source_url": "https://github.com/jurgendn/agent-skills/blob/main/skills/research-experimentation/experiment-design/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jurgendn/agent-skills/blob/main/skills/research-experimentation/experiment-design/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Design a minimal, decision-relevant experiment with fair baselines, explicit controls, and measurable success criteria \u2014 and diagnose a training run that has already gone wrong. Use before large-scale implementation or expensive training (benchmarking, hyperparameter sweeps, large-model training, or whenever a research claim requires rigorous empirical validation), and also when a run misbehaves \u2014 \"my loss diverged\", \"training collapsed\", \"the model won't overfit a tiny batch\", \"these gains look too good\", \"is this data leakage\", \"which hyperparameter should I try next\", \"how do I summarize these runs into a decision\", or \"is more data/compute still buying anything\" (fit that with the bundled scripts/fit_scaling_law.py rather than eyeballing a log-log plot)."
+}

@@ -1,0 +1,38 @@
+{
+  "name": "squash-commit",
+  "repo": "jejjohnson/geonnax",
+  "path": ".claude/skills/squash-commit/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/jejjohnson/geonnax",
+  "dir_name": "squash-commit",
+  "downloaded_at": "2027-01-01T06:53:19.433683Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build, refactor",
+    "score": 3,
+    "runner_up": "ai-ml",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "build",
+      "refactor"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jejjohnson",
+  "source_url": "https://github.com/jejjohnson/geonnax/blob/main/.claude/skills/squash-commit/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jejjohnson/geonnax/blob/main/.claude/skills/squash-commit/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Write a Conventional-Commits squash commit message for a geonnax pull request from its commits and description. Use when asked for a squash / merge commit message."
+}

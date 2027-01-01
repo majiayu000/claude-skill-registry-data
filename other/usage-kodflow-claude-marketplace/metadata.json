@@ -1,0 +1,37 @@
+{
+  "name": "usage",
+  "repo": "kodflow/claude-marketplace",
+  "path": "codex/skills/usage/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/kodflow/claude-marketplace",
+  "dir_name": "usage-kodflow-claude-marketplace",
+  "downloaded_at": "2027-01-01T07:13:39.625685Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: api=2, bash=2",
+    "score": 2,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "api",
+      "endpoint"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "kodflow",
+  "source_url": "https://github.com/kodflow/claude-marketplace/blob/main/codex/skills/usage/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/kodflow/claude-marketplace/blob/main/codex/skills/usage/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Price this machine's past Claude Code sessions from their transcripts: per week, main thread versus subagents, model and effort, expired caches, costliest windows. Local only. Use when a week felt expensive and nobody can say why, before or after changing the default model or effort, to size what subagents actually cost, or to find the sessions that keep reloading an expired cache. Local workstation only \u2014 never in CI."
+}

@@ -1,0 +1,38 @@
+{
+  "name": "auth-sessions",
+  "repo": "kindustries-erp/erp-api",
+  "path": ".agents/skills/modules/auth-sessions/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/kindustries-erp/erp-api",
+  "dir_name": "auth-sessions",
+  "downloaded_at": "2027-01-01T07:11:52.360215Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: api=2, security=2",
+    "score": 2,
+    "runner_up": "security",
+    "runner_up_score": 2,
+    "signals": [
+      "api",
+      "endpoint"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "kindustries-erp",
+  "source_url": "https://github.com/kindustries-erp/erp-api/blob/master/.agents/skills/modules/auth-sessions/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/kindustries-erp/erp-api/blob/master/.agents/skills/modules/auth-sessions/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Module backend Auth V2 tại /api/v2/auth-sessions (login, refresh, logout, impersonate, change-password, profile). Người dùng từ users_management, phiên trên bảng auth_sessions, JWT dùng chung với v1. Chạy song song /api/v1/auth. Đọc khi sửa đăng nhập, phiên, đổi mật khẩu hoặc luồng v1 gọi sang UsersAuthService.",
+  "content_fingerprint": "9a87c8d3e33749cf6feb1f2ae0949f79d586b12f9da06e49d0dc2aabf43d7a43"
+}

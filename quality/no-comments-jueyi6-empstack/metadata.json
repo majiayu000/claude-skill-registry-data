@@ -1,0 +1,37 @@
+{
+  "name": "no-comments",
+  "repo": "jueyi6/empstack",
+  "path": "plugin/skills/no-comments/SKILL.md",
+  "github_branch": "main",
+  "category": "quality",
+  "source": "github.com/jueyi6/empstack",
+  "dir_name": "no-comments-jueyi6-empstack",
+  "downloaded_at": "2027-01-01T07:01:19.087598Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "quality",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for quality: lint, review",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "lint",
+      "review"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jueyi6",
+  "source_url": "https://github.com/jueyi6/empstack/blob/main/plugin/skills/no-comments/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jueyi6/empstack/blob/main/plugin/skills/no-comments/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Cut needless comments from a diff with a reviewer agent that did not write them, and fix the workaround code it flags."
+}

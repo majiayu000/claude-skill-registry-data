@@ -1,0 +1,38 @@
+{
+  "name": "clean-whole-machine",
+  "repo": "johnkozaris/jko-claude-plugins",
+  "path": "plugins/machine-cleanup/skills/clean-whole-machine/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/johnkozaris/jko-claude-plugins",
+  "dir_name": "clean-whole-machine",
+  "downloaded_at": "2027-01-01T06:58:03.219191Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-ml=3, development=3",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 3,
+    "signals": [
+      "ai",
+      "ml",
+      "model"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "johnkozaris",
+  "source_url": "https://github.com/johnkozaris/jko-claude-plugins/blob/main/plugins/machine-cleanup/skills/clean-whole-machine/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/johnkozaris/jko-claude-plugins/blob/main/plugins/machine-cleanup/skills/clean-whole-machine/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Run a full, discovery-first forensic audit and guided cleanup of a macOS or Linux developer machine's memory, swap, processes, and disk space, with deep coverage of agentic coding tools (Claude Code, Copilot CLI, Codex, Antigravity, Cursor), build artifacts, toolchains, containers, emulators, local AI models, and OS bloat. Use when the machine is low on disk space, hitting RAM or swap limits, sluggish with runaway processes, or when the user asks to audit, investigate, or clean up the whole machine."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "survey-paper-writer",
+  "repo": "jurgendn/agent-skills",
+  "path": "skills/research-evidence/survey-paper-writer/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/jurgendn/agent-skills",
+  "dir_name": "survey-paper-writer",
+  "downloaded_at": "2027-01-01T07:02:04.776940Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, planning=2",
+    "score": 2,
+    "runner_up": "planning",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jurgendn",
+  "source_url": "https://github.com/jurgendn/agent-skills/blob/main/skills/research-evidence/survey-paper-writer/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jurgendn/agent-skills/blob/main/skills/research-evidence/survey-paper-writer/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Write, plan, or revise standalone survey, tutorial, review, or perspective papers whose main contribution is synthesizing a research area. Use when the user asks to write a survey paper, tutorial paper, review article, perspective article, field overview, taxonomy paper, roadmap, or future-directions paper; needs to turn many papers into a coherent synthesis; wants survey structure, taxonomy design, inclusion/exclusion criteria, visual field maps, tables, tutorial examples, or open-problem sections. If the user only needs a Related Work section inside an original research paper, use related-work-writer instead. If the literature has not been discovered or checked, use literature-triangulation first."
+}

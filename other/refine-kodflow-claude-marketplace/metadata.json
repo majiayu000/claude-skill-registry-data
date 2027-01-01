@@ -1,0 +1,37 @@
+{
+  "name": "refine",
+  "repo": "kodflow/claude-marketplace",
+  "path": "codex/skills/refine/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/kodflow/claude-marketplace",
+  "dir_name": "refine-kodflow-claude-marketplace",
+  "downloaded_at": "2027-01-01T07:13:40.510666Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "kodflow",
+  "source_url": "https://github.com/kodflow/claude-marketplace/blob/main/codex/skills/refine/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/kodflow/claude-marketplace/blob/main/codex/skills/refine/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Turn a settled plan, an existing contract or a short description into a contract for /goal: `.claude/goals/<slug>.md`, checked by a program, each criterion paired with the command that proves it, then the /goal line to type. One or two changes need no file, only the line. Use when the approach is settled and the work goes to /goal, or to check a contract edited by hand. Not to question a plan (/challenge), nor to make one (/plan)."
+}

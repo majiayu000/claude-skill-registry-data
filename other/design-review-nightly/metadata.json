@@ -1,0 +1,37 @@
+{
+  "name": "design-review-nightly",
+  "repo": "ferraroroberto/fleet-config",
+  "path": ".claude/skills/design-review-nightly/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/ferraroroberto/fleet-config",
+  "dir_name": "design-review-nightly",
+  "downloaded_at": "2027-01-01T06:03:02.473479Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "top category ai-ml scored 1, below minimum score 2",
+    "score": 1,
+    "runner_up": "bash",
+    "runner_up_score": 1,
+    "signals": [
+      "model"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "ferraroroberto",
+  "source_url": "https://github.com/ferraroroberto/fleet-config/blob/main/.claude/skills/design-review-nightly/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/ferraroroberto/fleet-config/blob/main/.claude/skills/design-review-nightly/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Run the design-review browser suite in full (every walk, about 14 min) on clean main and file one deduplicated issue when it fails. E.g. \"/design-review-nightly\". No model; runs nightly unattended.",
+  "content_fingerprint": "63011a4f8c7099b24dd7bb7d8d4b3b40b5567f1471b47eff31ad40e66ef798ed"
+}

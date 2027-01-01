@@ -1,0 +1,38 @@
+{
+  "name": "flow-paper-lifecycle",
+  "repo": "jurgendn/agent-skills",
+  "path": "skills/research-workflows/flow-paper-lifecycle/SKILL.md",
+  "github_branch": "main",
+  "category": "workflow",
+  "source": "github.com/jurgendn/agent-skills",
+  "dir_name": "flow-paper-lifecycle",
+  "downloaded_at": "2027-01-01T07:02:06.697624Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "workflow",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for workflow: workflow, process, pipeline",
+    "score": 3,
+    "runner_up": "creative",
+    "runner_up_score": 2,
+    "signals": [
+      "workflow",
+      "process",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jurgendn",
+  "source_url": "https://github.com/jurgendn/agent-skills/blob/main/skills/research-workflows/flow-paper-lifecycle/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jurgendn/agent-skills/blob/main/skills/research-workflows/flow-paper-lifecycle/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Orchestrate a research paper end-to-end \u2014 idea, literature grounding, experiments, implementation, results, writing, submission, rebuttal, artifact release. Use whenever the user wants to drive a whole paper rather than one stage: \"help me write this paper from scratch\", \"where am I in the paper process\", \"what should I do next on this project\", \"take this from idea to submission\", \"I have results, get me to a draft\", or hands over a project and asks for the path to a venue. Also owns the writing phase itself (stage 10): \"draft the introduction\", \"outline this paper\", \"turn this spine into a draft\", \"my first paper\". Otherwise a ROUTER that sequences singleton skills with stage gates; it does not do ideation or experiments itself. For one narrow section use that section's skill (abstract-and-intro-writer, method-section-writer, results-writeup); for PhD applications use flow-phd-application; for talks/decks use the presentation skills."
+}

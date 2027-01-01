@@ -1,0 +1,37 @@
+{
+  "name": "flow-idea-to-proof",
+  "repo": "jurgendn/agent-skills",
+  "path": "skills/research-workflows/flow-idea-to-proof/SKILL.md",
+  "github_branch": "main",
+  "category": "workflow",
+  "source": "github.com/jurgendn/agent-skills",
+  "dir_name": "flow-idea-to-proof",
+  "downloaded_at": "2027-01-01T07:02:04.448416Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "workflow",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for workflow: workflow, pipeline",
+    "score": 2,
+    "runner_up": "business",
+    "runner_up_score": 1,
+    "signals": [
+      "workflow",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jurgendn",
+  "source_url": "https://github.com/jurgendn/agent-skills/blob/main/skills/research-workflows/flow-idea-to-proof/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jurgendn/agent-skills/blob/main/skills/research-workflows/flow-idea-to-proof/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Orchestrate the path from a raw research idea to a formal claim with a defensible proof design \u2014 drawing the hypothesis out of the idea, stating it as a precise theorem/claim, and designing (and auditing) the proof strategy. Use whenever the user says \"help me turn this idea into a theorem\", \"I have a hunch, can we make it rigorous\", \"design a proof for this\", \"what would I need to prove this\", \"formalize this claim\", \"is this provable and how\", or hands over an informal conjecture they want to develop into a formal result. This is a ROUTER that sequences existing singleton skills; it does not write the proof itself. Use flow-learn-new-topic or flow-deep-understanding when the goal is to understand existing work rather than formalize the user's own idea. Use gap-finder when the starting point is an existing paper's weakness rather than a fresh idea."
+}

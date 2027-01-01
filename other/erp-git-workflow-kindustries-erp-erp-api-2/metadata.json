@@ -1,0 +1,37 @@
+{
+  "name": "erp-git-workflow",
+  "repo": "kindustries-erp/erp-api",
+  "path": ".claude/skills/erp-git-workflow/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/kindustries-erp/erp-api",
+  "dir_name": "erp-git-workflow-kindustries-erp-erp-api-2",
+  "downloaded_at": "2027-01-01T07:11:38.478557Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "top category agent scored 1, below minimum score 2",
+    "score": 1,
+    "runner_up": "api",
+    "runner_up_score": 1,
+    "signals": [
+      "agent"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "kindustries-erp",
+  "source_url": "https://github.com/kindustries-erp/erp-api/blob/master/.claude/skills/erp-git-workflow/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/kindustries-erp/erp-api/blob/master/.claude/skills/erp-git-workflow/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Quy trình chuẩn cho thao tác Git (commit, pull, push, rebase resolve) trong workspace ERP (erp-api và erp-web). Hỗ trợ relative paths đa workspace, tự động commit local changes trước khi pull rebase, bắt buộc chạy erp-local-changes-audit và sửa lỗi, chạy unit tests và fix lỗi trước khi commit/push, và quy trình commit -> pull --rebase -> resolve -> push an toàn.",
+  "content_fingerprint": "6ae0cabbbc5bd784d2adeae05c7321037a1ce12d757d48e67f4d831484aa09ea"
+}

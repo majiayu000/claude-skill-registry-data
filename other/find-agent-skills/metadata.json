@@ -1,0 +1,38 @@
+{
+  "name": "find-agent-skills",
+  "repo": "futantan/agent-skills.md",
+  "path": "skills/find-agent-skills/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/futantan/agent-skills.md",
+  "dir_name": "find-agent-skills",
+  "downloaded_at": "2027-01-01T06:09:42.186726Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, documents=2",
+    "score": 2,
+    "runner_up": "documents",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "futantan",
+  "source_url": "https://github.com/futantan/agent-skills.md/blob/main/skills/find-agent-skills/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/futantan/agent-skills.md/blob/main/skills/find-agent-skills/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Finds Agent Skills (SKILL.md folders) for a task by searching the agent-skills.md directory, reads each candidate before suggesting it, and gives the install command. Use when the user says \"find a skill for ...\", \"is there a skill that ...\", \"what skills exist for ...\", \"recommend a Claude skill\", or wants to add an ability to Claude Code, Codex, Cursor or another agent.",
+  "content_fingerprint": "936371f88e6c27337c5d13550ec7f5bfcf75c7b1a862ab46d2792da6437fa18b"
+}

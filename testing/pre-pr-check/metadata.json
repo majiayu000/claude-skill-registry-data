@@ -1,0 +1,38 @@
+{
+  "name": "pre-pr-check",
+  "repo": "jejjohnson/geonnax",
+  "path": ".claude/skills/pre-pr-check/SKILL.md",
+  "github_branch": "main",
+  "category": "testing",
+  "source": "github.com/jejjohnson/geonnax",
+  "dir_name": "pre-pr-check",
+  "downloaded_at": "2027-01-01T06:53:19.119330Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "testing",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for testing: test, pytest, integration",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "test",
+      "pytest",
+      "integration"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jejjohnson",
+  "source_url": "https://github.com/jejjohnson/geonnax/blob/main/.claude/skills/pre-pr-check/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jejjohnson/geonnax/blob/main/.claude/skills/pre-pr-check/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Run geonnax's full pre-PR verification \u2014 ruff lint and format on the whole repo, ty on src/geonnax, the fast test tier as CI runs it, the slow and integration tiers and doctests of what changed (a pull request does not run them), the capability index, the lockfile and the link-clean two-tool docs build. Use before committing, pushing or opening a pull request, and after any change to public API, dependencies, docstrings or docs."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "verify-pr",
+  "repo": "drew-flowers/agent-factory",
+  "path": "skills/verify-pr/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/drew-flowers/agent-factory",
+  "dir_name": "verify-pr",
+  "downloaded_at": "2027-01-01T05:46:15.793354Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "drew-flowers",
+  "source_url": "https://github.com/drew-flowers/agent-factory/blob/master/skills/verify-pr/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/drew-flowers/agent-factory/blob/master/skills/verify-pr/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Independently check a pull request against its GitHub issue, starting from no knowledge of how it was built, and record a pass or fail verdict for the merge gate. Use when a PR needs verifying before merge, including when work-issue asks for it."
+}

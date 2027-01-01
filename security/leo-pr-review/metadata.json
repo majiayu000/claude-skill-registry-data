@@ -1,0 +1,37 @@
+{
+  "name": "leo-pr-review",
+  "repo": "leonoronhas/leo-skills",
+  "path": "plugins/leo/skills/leo-pr-review/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/leonoronhas/leo-skills",
+  "dir_name": "leo-pr-review",
+  "downloaded_at": "2027-01-01T07:23:16.575986Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: security, auth",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "security",
+      "auth"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "leonoronhas",
+  "source_url": "https://github.com/leonoronhas/leo-skills/blob/main/plugins/leo/skills/leo-pr-review/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/leonoronhas/leo-skills/blob/main/plugins/leo/skills/leo-pr-review/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Review a pull request in CI against repo standards, written policy and its issue. Use for automated or manual review of a fixed base...head diff."
+}

@@ -1,0 +1,38 @@
+{
+  "name": "leo-setup",
+  "repo": "leonoronhas/leo-skills",
+  "path": "plugins/leo/skills/leo-setup/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/leonoronhas/leo-skills",
+  "dir_name": "leo-setup",
+  "downloaded_at": "2027-01-01T07:23:14.773964Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: dev, code, build",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "dev",
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "leonoronhas",
+  "source_url": "https://github.com/leonoronhas/leo-skills/blob/main/plugins/leo/skills/leo-setup/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/leonoronhas/leo-skills/blob/main/plugins/leo/skills/leo-setup/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use first in any repo without `.agents/leo.md`, or when project facts changed. Inspects the repo and writes the adapter every leo-* skill reads."
+}

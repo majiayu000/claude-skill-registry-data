@@ -1,0 +1,37 @@
+{
+  "name": "eval-skills",
+  "repo": "dzhng/crm.cli",
+  "path": ".agents/skills/eval-skills/SKILL.md",
+  "github_branch": "main",
+  "category": "productivity",
+  "source": "github.com/dzhng/crm.cli",
+  "dir_name": "eval-skills-dzhng-crm-cli",
+  "downloaded_at": "2027-01-01T05:48:38.806481Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "productivity",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for productivity: workflow, task",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "workflow",
+      "task"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "dzhng",
+  "source_url": "https://github.com/dzhng/crm.cli/blob/main/.agents/skills/eval-skills/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/dzhng/crm.cli/blob/main/.agents/skills/eval-skills/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Eval and improve a skill against golden cases \u2014 run the target skill blind in a fresh, context-free subagent on each example input, grade the artifact against the expected outcome, and let the gaps drive the edits. Use when the user wants to test/eval/improve/harden a skill, says \"this skill keeps producing X / keeps missing Y\", or hands a skill plus example input\u2192expected-output pairs. Pairs with [write-skills](../write-skills/SKILL.md) (the authoring principles every fix obeys)."
+}

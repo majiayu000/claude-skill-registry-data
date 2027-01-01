@@ -1,0 +1,37 @@
+{
+  "name": "release-preflight",
+  "repo": "gufo-org/gufo",
+  "path": ".agents/skills/release-preflight/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/gufo-org/gufo",
+  "dir_name": "release-preflight",
+  "downloaded_at": "2027-01-01T06:22:11.841475Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: documents=2, productivity=2",
+    "score": 2,
+    "runner_up": "productivity",
+    "runner_up_score": 2,
+    "signals": [
+      "docs",
+      "word"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "gufo-org",
+  "source_url": "https://github.com/gufo-org/gufo/blob/main/.agents/skills/release-preflight/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/gufo-org/gufo/blob/main/.agents/skills/release-preflight/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Create or refresh the pinned GitHub issue with the checklist to work through before a Gufo release. Reads what reached main since the last release tag, predicts the next version, and fills the checklist template with the models, bug reports and breaking changes that release really needs checked. Use when asked to prepare a release, open the preflight checklist, or find out what is left to check before releasing."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "review-pr",
+  "repo": "gufo-org/gufo",
+  "path": ".agents/skills/review-pr/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/gufo-org/gufo",
+  "dir_name": "review-pr-gufo-org-gufo",
+  "downloaded_at": "2027-01-01T06:22:10.700703Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: devops=2, forensics=2",
+    "score": 2,
+    "runner_up": "forensics",
+    "runner_up_score": 2,
+    "signals": [
+      "ci",
+      "infra"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "gufo-org",
+  "source_url": "https://github.com/gufo-org/gufo/blob/main/.agents/skills/review-pr/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/gufo-org/gufo/blob/main/.agents/skills/review-pr/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Review a Gufo pull request as a maintainer. Triage it into categories (model, serving, kernel-perf, cache, rust-port, ext-api, platform, formats, infra), claim it, rebase it on main, validate its claims on gfx1151, push fixes to the branch, then approve with evidence, label it and enable auto-merge. Use when asked to review, validate or \"take\" a PR."
+}

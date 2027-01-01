@@ -1,0 +1,37 @@
+{
+  "name": "recap",
+  "repo": "kodflow/claude-marketplace",
+  "path": "plugins/kodflow-workflow/skills/recap/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/kodflow/claude-marketplace",
+  "dir_name": "recap-kodflow-claude-marketplace",
+  "downloaded_at": "2027-01-01T07:13:45.468375Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, productivity=2",
+    "score": 2,
+    "runner_up": "productivity",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "kodflow",
+  "source_url": "https://github.com/kodflow/claude-marketplace/blob/main/plugins/kodflow-workflow/skills/recap/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/kodflow/claude-marketplace/blob/main/plugins/kodflow-workflow/skills/recap/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "One compact table of where the session's work stands \u2014 open epics and their tasks, running subagents, the PRs or MRs of tasks in progress with their CI \u2014 with a column saying who must act, you or an agent, and what waits on you first. --loop follows it and reprints it when something moves, --stop ends it."
+}

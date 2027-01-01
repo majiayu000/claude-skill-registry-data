@@ -1,0 +1,38 @@
+{
+  "name": "run-milestone",
+  "repo": "drew-flowers/agent-factory",
+  "path": "skills/run-milestone/SKILL.md",
+  "github_branch": "master",
+  "category": "development",
+  "source": "github.com/drew-flowers/agent-factory",
+  "dir_name": "run-milestone",
+  "downloaded_at": "2027-01-01T05:46:16.955700Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build, refactor",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build",
+      "refactor"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "drew-flowers",
+  "source_url": "https://github.com/drew-flowers/agent-factory/blob/master/skills/run-milestone/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/drew-flowers/agent-factory/blob/master/skills/run-milestone/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Work through a shaped GitHub milestone issue by issue, without the owner starting each one, then open one pull request for the owner to review. Use only when the owner asks to run, build or work through a milestone, or says yes to an offer to start one. A builder, a lander or a verifier never invokes it."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "add-layer",
+  "repo": "jejjohnson/geonnax",
+  "path": ".claude/skills/add-layer/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/jejjohnson/geonnax",
+  "dir_name": "add-layer",
+  "downloaded_at": "2027-01-01T06:53:18.447449Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jejjohnson",
+  "source_url": "https://github.com/jejjohnson/geonnax/blob/main/.claude/skills/add-layer/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jejjohnson/geonnax/blob/main/.claude/skills/add-layer/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Add a reusable building block to geonnax.layers \u2014 a convolution, residual / ConvNeXt block, normalisation, attention variant, spectral / spherical / wavelet transform or conv, or a factorized spectral-weight form \u2014 as a channel-first (C, *spatial) eqx.Module with an init(..., *, key) constructor, exported, documented, indexed and tested in 1-D to 3-D. Use when asked to add, port or implement a layer, block, attention or transform in src/geonnax/layers."
+}

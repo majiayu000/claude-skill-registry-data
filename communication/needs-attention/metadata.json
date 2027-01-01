@@ -1,0 +1,37 @@
+{
+  "name": "needs-attention",
+  "repo": "jsath/claude-skills",
+  "path": "skills/run-my-business/needs-attention/SKILL.md",
+  "github_branch": "main",
+  "category": "communication",
+  "source": "github.com/jsath/claude-skills",
+  "dir_name": "needs-attention",
+  "downloaded_at": "2027-01-01T07:00:51.039062Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "communication",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for communication: email, chat",
+    "score": 2,
+    "runner_up": "business",
+    "runner_up_score": 1,
+    "signals": [
+      "email",
+      "chat"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jsath",
+  "source_url": "https://github.com/jsath/claude-skills/blob/main/skills/run-my-business/needs-attention/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jsath/claude-skills/blob/main/skills/run-my-business/needs-attention/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Tells me what needs me today, from email, calendar, WhatsApp, Instagram DMs, notes and tasks, worst first. Use when I ask what needs my attention or what did I miss. Reads only."
+}

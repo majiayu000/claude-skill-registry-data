@@ -1,0 +1,38 @@
+{
+  "name": "literature-triangulation",
+  "repo": "jurgendn/agent-skills",
+  "path": "skills/research-evidence/literature-triangulation/SKILL.md",
+  "github_branch": "main",
+  "category": "writing",
+  "source": "github.com/jurgendn/agent-skills",
+  "dir_name": "literature-triangulation",
+  "downloaded_at": "2027-01-01T07:02:09.307703Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "writing",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for writing: writing, writer, blog",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "writing",
+      "writer",
+      "blog"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jurgendn",
+  "source_url": "https://github.com/jurgendn/agent-skills/blob/main/skills/research-evidence/literature-triangulation/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jurgendn/agent-skills/blob/main/skills/research-evidence/literature-triangulation/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Build a source-grounded map of a research topic by comparing papers, benchmarks, code, and genuine disagreements. Use whenever the user wants to understand a research area, not just find papers \u2014 including phrasings like \"what's the current state of X\", \"what should I read on Y\", \"is X still SOTA\", \"are there good baselines for Z\", \"what does the field believe about W\", \"survey this area for me\", \"what are the key papers on X\", \"compare these two approaches\", or \"is this claim actually well-supported\". Also use when the user is about to build on a method and should first verify the evidence base is solid. If the user already has a source map and wants polished Related Work prose, use related-work-writer instead. The skill's main job is preventing hallucinated consensus \u2014 confidently synthesized positions that aren't grounded in the actual sources."
+}

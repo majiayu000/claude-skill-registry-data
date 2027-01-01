@@ -1,0 +1,37 @@
+{
+  "name": "add-notebook",
+  "repo": "jejjohnson/geonnax",
+  "path": ".claude/skills/add-notebook/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/jejjohnson/geonnax",
+  "dir_name": "add-notebook",
+  "downloaded_at": "2027-01-01T06:53:19.285421Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-ml=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "model",
+      "training"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "jejjohnson",
+  "source_url": "https://github.com/jejjohnson/geonnax/blob/main/.claude/skills/add-notebook/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/jejjohnson/geonnax/blob/main/.claude/skills/add-notebook/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Add or update an executed example notebook in geonnax's docs \u2014 jupytext percent .py while drafting, an executed .ipynb as the committed source that mystmd renders without running it, a Colab badge and install cell, an entry in the toc of docs/myst.yml, ruff on the notebook cells, and a link-clean docs build. Use when asked to write, extend, re-run or fix a tutorial / example / demo notebook under docs/notebooks."
+}

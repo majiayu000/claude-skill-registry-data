@@ -1,0 +1,37 @@
+{
+  "name": "cbs-data",
+  "repo": "j3lte/dutch-data",
+  "path": "skills/cbs-data/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/j3lte/dutch-data",
+  "dir_name": "cbs-data",
+  "downloaded_at": "2027-01-01T06:49:13.967232Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-ml=2, api=2",
+    "score": 2,
+    "runner_up": "api",
+    "runner_up_score": 2,
+    "signals": [
+      "ai",
+      "model"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "j3lte",
+  "source_url": "https://github.com/j3lte/dutch-data/blob/main/skills/cbs-data/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/j3lte/dutch-data/blob/main/skills/cbs-data/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Query any CBS StatLine table (Statistics Netherlands open data, cbs_* tools) \u2014 search the ~6 000-table catalog, understand a table's dimensions, codes and measures, and fetch exactly the slice needed in as few requests as possible. Shortcuts for demographics (population by age, sex, year, provincie/gemeente), age pyramids, herkomst (country of origin), immigratie/emigratie, bevolkingsontwikkeling, Kerncijfers wijken en buurten and gebiedsindelingen (gemeente \u2192 provincie/COROP/GGD/veiligheidsregio). Use whenever the user asks for Dutch official statistics (\"hoeveel inwoners heeft\u2026\", \"aandeel 65-plussers per gemeente\", \"hoeveel immigranten kwamen er in 2024\", \"herkomst bevolking Rotterdam\", \"gemiddelde WOZ-waarde in mijn wijk\", \"welke gemeenten horen bij GGD Utrecht\", \"zoek een CBS-tabel over\u2026\", \"CBS cijfers over werkloosheid/inkomen/woningen/inflatie/bbp/\u2026\", \"how many people live in\u2026\", \"population of Dutch municipalities\"), even when CBS isn't named."
+}

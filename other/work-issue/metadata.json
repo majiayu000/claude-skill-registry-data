@@ -1,0 +1,38 @@
+{
+  "name": "work-issue",
+  "repo": "drew-flowers/agent-factory",
+  "path": "skills/work-issue/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/drew-flowers/agent-factory",
+  "dir_name": "work-issue",
+  "downloaded_at": "2027-01-01T05:46:16.073887Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=3, documents=3",
+    "score": 3,
+    "runner_up": "documents",
+    "runner_up_score": 3,
+    "signals": [
+      "code",
+      "build",
+      "refactor"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "drew-flowers",
+  "source_url": "https://github.com/drew-flowers/agent-factory/blob/master/skills/work-issue/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/drew-flowers/agent-factory/blob/master/skills/work-issue/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Build one shaped GitHub issue through to a verified pull request, writing and locking acceptance tests before any implementation, or, for an issue that changes only prose or a refactor, making the changes that its criteria name. Use when the owner asks to work on, pick up or build an issue or the next item in the backlog, or when run-milestone hands over an issue."
+}

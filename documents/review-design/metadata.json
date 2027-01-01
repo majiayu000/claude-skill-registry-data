@@ -1,0 +1,38 @@
+{
+  "name": "review-design",
+  "repo": "drew-flowers/agent-factory",
+  "path": "skills/review-design/SKILL.md",
+  "github_branch": "master",
+  "category": "documents",
+  "source": "github.com/drew-flowers/agent-factory",
+  "dir_name": "review-design",
+  "downloaded_at": "2027-01-01T05:46:16.693587Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: docs, word, markdown",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "docs",
+      "word",
+      "markdown"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "drew-flowers",
+  "source_url": "https://github.com/drew-flowers/agent-factory/blob/master/skills/review-design/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/drew-flowers/agent-factory/blob/master/skills/review-design/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Read all the source of a milestone's branch in a fresh context, and report each place that breaks a written standard of design, such as a code standard, a principle skill or a line of a spec. Use when run-milestone has closed each issue of a milestone, before it opens the milestone PR, or when the owner asks for a design review of a milestone."
+}

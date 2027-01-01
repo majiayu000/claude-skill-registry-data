@@ -1,0 +1,37 @@
+{
+  "name": "delivery-docs",
+  "repo": "faizkhairi/claude-code-blueprint",
+  "path": "skills/delivery-docs/SKILL.md",
+  "github_branch": "main",
+  "category": "writing",
+  "source": "github.com/faizkhairi/claude-code-blueprint",
+  "dir_name": "delivery-docs",
+  "downloaded_at": "2027-01-01T06:00:05.812154Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "writing",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for writing: writer, copy",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "writer",
+      "copy"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "faizkhairi",
+  "source_url": "https://github.com/faizkhairi/claude-code-blueprint/blob/main/skills/delivery-docs/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/faizkhairi/claude-code-blueprint/blob/main/skills/delivery-docs/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Keep a project's delivery documents complete, sourced and safe to hand over: a fixed set of nine (charter, requirements, risk log, issue log, change log, UAT plan, UAT report, go-live checklist, handover report), a status table that says what is missing, and drafts where every name, date, cost, scope item and approval has a source or a visible blank. Triggers on: 'what project documents are missing', 'write the handover report', 'project charter', 'update the project scope', 'risk log', 'UAT sign-off', 'go-live checklist', 'project handover'. Not for: one feature's requirements (elicit-requirements), release notes (changelog), the pre-deploy gate (deploy-check), repository status (status), README or API docs (the docs-writer agent)."
+}

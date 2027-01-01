@@ -1,0 +1,37 @@
+{
+  "name": "check-criteria",
+  "repo": "drew-flowers/agent-factory",
+  "path": "skills/check-criteria/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/drew-flowers/agent-factory",
+  "dir_name": "check-criteria",
+  "downloaded_at": "2027-01-01T05:46:17.299391Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "drew-flowers",
+  "source_url": "https://github.com/drew-flowers/agent-factory/blob/master/skills/check-criteria/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/drew-flowers/agent-factory/blob/master/skills/check-criteria/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Check the draft criteria of a changeset in a fresh context before the owner approves them, with the kinds of probe that the verifier uses, and list each criterion that the code, the locked tests, the specs or another criterion contradicts, each line of the specs or the skills that a draft issue changes and that no criterion names, each line of the domain model that no criterion and no out-of-scope line covers, and each word of the draft that is unclear, that names two things or that names one thing beside another word, and each class of the planned structure that gets a second job and each fact that two places would work out. Use when /shape has a draft changeset to show at gate 2, and when run-milestone has drafted a follow-up issue for an approval PR. Its list of the kinds of probe is also the list that verify-pr runs, except Model lines and Structure, and that work-issue runs in part."
+}
