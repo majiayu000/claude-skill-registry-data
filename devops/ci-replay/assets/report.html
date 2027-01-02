@@ -1,0 +1,1333 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-__SCRIPT_HASH__'; base-uri 'none'; form-action 'none'"
+    />
+    <meta name="referrer" content="no-referrer" />
+    <title>CI Replay</title>
+    <style>
+      :root {
+        --ink: #162d3b;
+        --soft: #536879;
+        --line: #d8e1e5;
+        --blue: #2856c9;
+        --red: #b33523;
+        --pale: #fff1eb;
+        --green: #006853;
+        --paper: #fff;
+        --mono: ui-monospace, SFMono-Regular, Consolas, monospace;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: #f4f6f8;
+        color: var(--ink);
+        font:
+          15px/1.5 -apple-system,
+          BlinkMacSystemFont,
+          "Segoe UI",
+          Arial,
+          sans-serif;
+        overflow-wrap: anywhere;
+        font-variant-numeric: tabular-nums;
+      }
+      button,
+      select,
+      input,
+      summary,
+      label {
+        cursor: pointer;
+      }
+      button,
+      select {
+        font: inherit;
+        color: inherit;
+        border: 1px solid var(--line);
+        border-radius: 7px;
+        background: white;
+        padding: 7px 12px;
+      }
+      button:hover,
+      select:hover,
+      label:hover {
+        border-color: var(--blue);
+      }
+      :focus-visible {
+        outline: 3px solid #6089f1;
+        outline-offset: 3px;
+      }
+      a,
+      .link {
+        color: var(--blue);
+        text-underline-offset: 3px;
+      }
+      .wrap {
+        width: min(1140px, 93%);
+        margin: auto;
+      }
+      header {
+        background: white;
+        border-bottom: 1px solid var(--line);
+      }
+      .flex,
+      header .wrap,
+      .brand,
+      .title,
+      .legend,
+      .chips,
+      .meta,
+      .foot,
+      .pick,
+      .evidence {
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+      header .wrap,
+      .title,
+      .meta {
+        justify-content: space-between;
+      }
+      header .wrap {
+        min-height: 66px;
+        padding: 10px 0;
+      }
+      .brand {
+        font-weight: 720;
+        font-size: 19px;
+        letter-spacing: -0.6px;
+        gap: 9px;
+      }
+      .mark {
+        width: 31px;
+        height: 31px;
+        background: var(--blue);
+        border-radius: 8px;
+        display: grid;
+        place-items: center;
+      }
+      .sep {
+        border-left: 1px solid var(--line);
+        padding-left: 16px;
+      }
+      #scope {
+        font: 13px var(--mono);
+        color: var(--soft);
+      }
+      #lang {
+        font-weight: 600;
+        font-size: 13px;
+      }
+      .meta {
+        margin: 25px 0 12px;
+        font-size: 14px;
+        color: var(--soft);
+      }
+      #flows {
+        min-width: 0;
+        max-width: 100%;
+        font-weight: 600;
+        color: var(--ink);
+      }
+      #flow {
+        font: 600 14px var(--mono);
+        color: var(--ink);
+      }
+      .label {
+        font: 600 12px/1.5 var(--mono);
+        letter-spacing: 0.075em;
+        text-transform: uppercase;
+        color: var(--soft);
+      }
+      .box {
+        background: var(--paper);
+        border: 1px solid var(--line);
+        border-radius: 14px;
+        margin: 0 0 18px;
+        box-shadow: 0 2px 4px #143d5a04;
+      }
+      .lead {
+        display: grid;
+        grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr);
+        align-items: stretch;
+      }
+      .lead > div {
+        padding: 26px 30px;
+      }
+      .controls {
+        border-left: 1px solid var(--line);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+      }
+      h1,
+      h2,
+      p {
+        margin: 0;
+      }
+      h1 {
+        font-size: clamp(28px, 3.2vw, 40px);
+        line-height: 1.16;
+        letter-spacing: -0.043em;
+        font-weight: 700;
+        margin: 8px 0 12px;
+      }
+      h2 {
+        font-size: 21px;
+        line-height: 1.25;
+        letter-spacing: -0.025em;
+      }
+      :lang(zh-CN) h1,
+      :lang(zh-CN) h2 {
+        letter-spacing: 0;
+      }
+      #answer {
+        color: var(--soft);
+        line-height: 1.5;
+      }
+      .warn {
+        color: var(--red);
+      }
+      .hint,
+      .legend,
+      .foot,
+      .details,
+      footer {
+        color: var(--soft);
+        font-size: 13px;
+      }
+      .chips {
+        gap: 8px;
+        margin: 11px 0;
+        max-height: 186px;
+        overflow: auto;
+        padding: 4px;
+      }
+      .pick {
+        gap: 7px;
+        min-width: 0;
+        max-width: 100%;
+        border: 1px solid #bdcce8;
+        background: #f1f6ff;
+        color: #173f9b;
+        border-radius: 7px;
+        font-size: 14px;
+        font-weight: 600;
+        padding: 8px 13px;
+      }
+      .pick span {
+        min-width: 0;
+      }
+      .pick.off {
+        background: white;
+        color: var(--soft);
+        border: 1px dashed #9aacba;
+      }
+      input {
+        margin: 0;
+        accent-color: var(--blue);
+        width: 16px;
+        height: 16px;
+        flex-shrink: 0;
+      }
+      #reset {
+        border: none;
+        padding: 5px;
+        color: var(--blue);
+        font-size: 13px;
+        font-weight: 600;
+        text-decoration: underline;
+        text-underline-offset: 3px;
+      }
+      #reset:disabled {
+        opacity: 0.55;
+        cursor: default;
+        text-decoration: none;
+      }
+      .title,
+      .head,
+      summary,
+      .foot,
+      .details,
+      .evidence {
+        padding: 16px 28px;
+      }
+      .title {
+        padding-block: 21px;
+        gap: 10px;
+      }
+      .legend {
+        gap: 14px;
+      }
+      .legend span {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+      }
+      .key {
+        display: inline-block;
+        width: 18px;
+        height: 9px;
+        background: var(--blue);
+        border-radius: 2px;
+      }
+      .gap {
+        background: repeating-linear-gradient(125deg, #dce5f6, #dce5f6 3px, #eff3fa 3px, #eff3fa 6px);
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: 1.15fr 1.5fr 3.3fr 1fr 1.1fr;
+        gap: 16px;
+        align-items: center;
+      }
+      .grid > * {
+        min-width: 0;
+      }
+      .head {
+        background: #f7f9fb;
+        border-top: 1px solid var(--line);
+        padding-block: 10px;
+        letter-spacing: 0.03em;
+        font-size: 11px;
+      }
+      details {
+        border-top: 1px solid var(--line);
+      }
+      summary {
+        list-style: none;
+        font-size: 14px;
+        font-weight: 550;
+      }
+      summary:hover {
+        background: #f8faff;
+      }
+      summary::-webkit-details-marker {
+        display: none;
+      }
+      .run {
+        font: 600 13px var(--mono);
+        display: flex;
+        align-items: center;
+        gap: 9px;
+      }
+      .run:before {
+        content: "";
+        display: inline-block;
+        width: 6px;
+        height: 6px;
+        flex-shrink: 0;
+        border-top: 2px solid;
+        border-right: 2px solid;
+        transform: rotate(45deg);
+        color: var(--soft);
+      }
+      details[open] .run:before {
+        transform: rotate(135deg);
+      }
+      .track {
+        height: 13px;
+        display: flex;
+        position: relative;
+        align-items: stretch;
+        background: #f1f4f6;
+        border-radius: 3px;
+      }
+      .first {
+        background: var(--blue);
+        border-radius: 3px 0 0 3px;
+      }
+      .tick {
+        position: absolute;
+        top: -3px;
+        height: 19px;
+        width: 2px;
+        border-radius: 2px;
+        background: var(--ink);
+      }
+      .duration {
+        font: 13px var(--mono);
+      }
+      .pill {
+        justify-self: start;
+        display: inline-block;
+        font-size: 12px;
+        font-weight: 650;
+        border-radius: 5px;
+        padding: 4px 9px;
+        background: #e1f5ee;
+        color: var(--green);
+      }
+      .lost .pill {
+        background: #ffe3d9;
+        color: #992413;
+      }
+      .keylost,
+      .lost .first,
+      .lost .tick {
+        background: var(--red);
+      }
+      .lost {
+        background: #fff9f6;
+        box-shadow: inset 3px 0 #d64f31;
+      }
+      .details {
+        padding: 0 28px 18px 45px;
+      }
+      .details div {
+        margin-top: 4px;
+      }
+      .details strong {
+        color: var(--ink);
+      }
+      .foot {
+        border-top: 1px solid var(--line);
+        justify-content: space-between;
+        gap: 6px;
+      }
+      .evidence {
+        display: block;
+        border-top: 1px solid var(--line);
+        font-size: 14px;
+        line-height: 1.85;
+      }
+      .evidence:first-child {
+        border: none;
+      }
+      .evidence summary {
+        padding: 0;
+        font-weight: 600;
+        list-style: revert;
+      }
+      .evidence p {
+        margin: 7px 0 0;
+      }
+      .evidence .uncompared {
+        border-left: 3px solid #b7680b;
+        background: #fff7e8;
+        padding: 6px 10px;
+      }
+      footer {
+        padding: 0 1px 28px;
+      }
+      [hidden] {
+        display: none !important;
+      }
+      @media (max-width: 790px) {
+        .lead {
+          display: block;
+        }
+        .lead > div {
+          padding: 20px;
+        }
+        .controls {
+          border: 0;
+          border-top: 1px solid var(--line);
+        }
+        .grid {
+          gap: 9px;
+          grid-template-columns: 1.3fr 1.4fr 2fr 0.85fr 1fr;
+        }
+        .title,
+        .head,
+        summary,
+        .foot,
+        .details,
+        .evidence {
+          padding-inline: 18px;
+        }
+        .legend {
+          gap: 8px;
+        }
+      }
+      @media (max-width: 620px) {
+        header .wrap {
+          gap: 5px;
+        }
+        .brand {
+          font-size: 17px;
+        }
+        .sep {
+          padding-left: 8px;
+        }
+        .brand + .sep {
+          border: none;
+        }
+        #scope {
+          font-size: 12px;
+          flex-basis: 100%;
+          order: 3;
+          padding: 0;
+          border: none;
+        }
+        .meta {
+          margin-top: 15px;
+          gap: 6px;
+          font-size: 13px;
+        }
+        .box {
+          margin-bottom: 12px;
+        }
+        .head {
+          display: none;
+        }
+        .grid {
+          grid-template-columns: 1fr auto;
+          gap: 8px;
+        }
+        .run {
+          grid-column: 1;
+        }
+        .pill {
+          grid-row: 1;
+          grid-column: 2;
+          justify-self: end;
+        }
+        .track {
+          grid-row: 3;
+          grid-column: 1/-1;
+          margin: 4px 0;
+        }
+        .duration {
+          grid-column: 2;
+          justify-self: end;
+          font-size: 12px;
+        }
+        .duration:before {
+          content: attr(data-caption) " ";
+          color: var(--soft);
+        }
+        .head.grid {
+          display: none;
+        }
+        .details {
+          padding-top: 0;
+        }
+        .title {
+          padding-block: 16px;
+        }
+        .legend {
+          font-size: 12px;
+        }
+      }
+      pre {
+        white-space: pre-wrap;
+        overflow-wrap: anywhere;
+      }
+      .lead .label:first-child,
+      #eyebrow {
+        color: var(--blue);
+      }
+      #example {
+        margin-top: 9px;
+      }
+      a {
+        white-space: nowrap;
+      }
+      #remaining {
+        margin-top: 6px;
+        font-size: 14px;
+      }
+      .actions,
+      #coverage {
+        display: flex;
+        gap: 10px;
+        align-items: center;
+        flex-wrap: wrap;
+      }
+      .actions {
+        margin-top: 18px;
+      }
+      .primary {
+        background: var(--blue);
+        color: white;
+        border-color: var(--blue);
+        font-weight: 600;
+      }
+      .primary:hover {
+        background: #173b9b;
+      }
+      .quiet {
+        padding: 0;
+        border: none;
+        background: none;
+        color: var(--blue);
+        font-weight: 600;
+      }
+      .quiet:hover {
+        text-decoration: underline;
+      }
+      #note {
+        margin-top: 12px;
+        color: var(--green);
+      }
+      #note.pending,
+      #expand {
+        color: #874a0a;
+      }
+      #expand {
+        margin-top: 8px;
+        font-size: 14px;
+      }
+      #coverage {
+        grid-column: 1/-1;
+        padding: 13px 29px;
+        border-top: 1px solid var(--line);
+        justify-content: space-between;
+        color: var(--soft);
+        font-size: 14px;
+      }
+      #metrics {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        padding: 21px 0 0;
+      }
+      #metrics > div {
+        padding: 0 25px;
+        border-left: 1px solid var(--line);
+      }
+      #metrics > div:first-child {
+        border: none;
+      }
+      #metrics strong {
+        display: block;
+        font-size: clamp(23px, 2.2vw, 30px);
+        margin: 2px 0;
+        letter-spacing: -0.03em;
+      }
+      #metrics span,
+      #metrics small,
+      #metrics p {
+        font-size: 13px;
+        color: var(--soft);
+      }
+      #metrics small {
+        display: block;
+      }
+      #metrics p {
+        grid-column: 1/-1;
+        padding: 13px 25px;
+        border-top: 1px solid var(--line);
+        margin-top: 18px;
+      }
+      .steps {
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+        margin: 8px 0;
+      }
+      .steps span {
+        background: #eff3fb;
+        border-radius: 5px;
+        padding: 4px 8px;
+        color: var(--ink);
+      }
+      #fix,
+      #verify {
+        padding: 23px 28px;
+        scroll-margin-top: 16px;
+      }
+      #plan > div {
+        display: grid;
+        grid-template-columns: 120px 1fr;
+        gap: 14px;
+        padding: 14px 0;
+        border-top: 1px solid var(--line);
+      }
+      #plan {
+        margin-top: 18px;
+      }
+      #plan p,
+      #verify p {
+        line-height: 1.65;
+        color: var(--soft);
+      }
+      #fix .title {
+        padding: 0;
+      }
+      #copied:empty {
+        display: none;
+      }
+      #prompt {
+        width: 100%;
+        min-height: 190px;
+        border: 1px solid var(--line);
+        border-radius: 6px;
+        font: inherit;
+        padding: 12px;
+      }
+      #verify p {
+        margin-top: 10px;
+      }
+      #verify span,
+      #verify strong {
+        display: block;
+        font-size: 14px;
+      }
+      #verify b {
+        color: var(--ink);
+      }
+      #verify details {
+        margin-top: 12px;
+        padding: 10px 0 0;
+      }
+      #verify h2 {
+        color: var(--blue);
+      }
+      .wrap section:focus {
+        outline-offset: 2px;
+      }
+      @media (max-width: 790px) {
+        #metrics {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+          row-gap: 16px;
+          padding-top: 16px;
+        }
+        #metrics p {
+          margin: 0;
+        }
+        #metrics > div,
+        #metrics p,
+        #coverage {
+          padding-inline: 16px;
+        }
+        #metrics > div:nth-child(3) {
+          border: none;
+        }
+        #fix,
+        #verify {
+          padding: 18px;
+        }
+        #plan > div {
+          display: block;
+        }
+        #plan p {
+          margin-top: 5px;
+        }
+        #metrics strong {
+          font-size: 22px;
+        }
+        .actions button,
+        #fix button {
+          font-size: 14px;
+        }
+      }
+      @media print {
+        body {
+          background: white;
+        }
+        .box,
+        details {
+          break-inside: avoid;
+        }
+        .actions,
+        #copy,
+        .quiet,
+        #reset,
+        #lang {
+          display: none;
+        }
+        * {
+          print-color-adjust: exact;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="wrap">
+        <div class="brand">
+          <span class="mark"
+            ><svg viewBox="0 0 28 28" width="25" height="25" aria-hidden="true">
+              <path
+                d="M10 6 3 14l7 8M17 6l-7 8 7 8M19 15h6"
+                fill="none"
+                stroke="white"
+                stroke-width="2.6"
+                stroke-linejoin="round"
+              /></svg></span
+          >CI Replay
+        </div>
+        <span id="scope" class="sep" style="flex-grow: 1"></span><button id="lang"></button>
+      </div>
+    </header>
+    <main class="wrap">
+      <noscript>Enable JavaScript for this local report. / 请启用 JavaScript 查看本地报告。</noscript>
+      <div class="meta">
+        <select id="flows" hidden></select
+        ><span id="flow"></span><span id="sample"></span>
+      </div>
+      <div class="box lead">
+        <div aria-live="polite">
+          <div class="label" id="eyebrow"></div>
+          <h1 id="verdict"></h1>
+          <p id="answer"></p>
+          <p id="remaining"></p>
+          <p id="example" class="hint"></p>
+          <p id="expand" hidden></p>
+          <div class="actions">
+            <button class="primary" id="openPlan"></button>
+            <button id="simulate"></button>
+            <button id="openEvidence" class="quiet"></button>
+            <button id="openVerify" class="quiet"></button>
+          </div>
+        </div>
+        <div class="controls">
+          <div class="meta" style="margin: 0">
+            <span class="label" id="label"></span><button id="reset"></button>
+          </div>
+          <div id="jobs" class="chips" role="group" aria-labelledby="label"></div>
+          <div class="hint" id="note"></div>
+        </div>
+        <div id="coverage"></div>
+      </div>
+      <section class="box" id="metrics"></section>
+      <section class="box" id="fix" tabindex="-1">
+        <div class="title">
+          <h2 id="fixTitle"></h2>
+          <div class="flex">
+            <span id="copied" role="status"></span><button id="copy"></button
+            ><button id="patch" class="primary"></button>
+          </div>
+        </div>
+        <div id="plan"></div>
+        <textarea id="prompt" readonly hidden></textarea>
+      </section>
+      <section class="box" id="verify" tabindex="-1"></section>
+      <section class="box" id="chart" tabindex="-1">
+        <div class="title">
+          <h2 id="timeline"></h2>
+          <div class="legend" id="legend"></div>
+        </div>
+        <div class="grid head label" id="cols"></div>
+        <div id="rows"></div>
+        <div class="foot" id="stats"></div>
+      </section>
+      <section class="box" id="more" tabindex="-1"></section>
+      <footer></footer>
+    </main>
+    <script type="application/json" id="payload">
+      <!--REPORT_DATA-->
+    </script>
+    <script>
+      "use strict";
+      const el = (id) => document.getElementById(id);
+      const data = JSON.parse(el("payload").textContent);
+      const entries = Object.entries(data.workflows).sort(
+        (a, b) =>
+          Number(!!b[1].verification) - Number(!!a[1].verification) ||
+          b[1].measurable - a[1].measurable ||
+          b[1].extra_attempts - a[1].extra_attempts,
+      );
+      const chosen = new Map();
+      let current = 0;
+      const noun = (n, s, p = s + "s") => n + " " + (n === 1 ? s : p);
+      const t = (en, zh) => (document.documentElement.lang === "en" ? en : zh);
+      function node(tag, text, cls) {
+        const x = document.createElement(tag);
+        if (cls) x.className = cls;
+        if (text != null) x.textContent = text;
+        return x;
+      }
+      const set = (id, value) => (el(id).textContent = value);
+      /* DECISIONS */
+      function time(s) {
+        if (s == null) return "—";
+        const seconds = Math.round(s);
+        return [
+          Math.floor(seconds / 3600) ? Math.floor(seconds / 3600) + t("h", "时") : "",
+          seconds >= 60 ? Math.floor((seconds % 3600) / 60) + t("m", "分") : "",
+          seconds < 60 || seconds % 60 ? (seconds % 60) + t("s", "秒") : "",
+        ]
+          .filter(Boolean)
+          .join(" ");
+      }
+      function link(id, job) {
+        const text = job ? t("Job ↗", "任务 ↗") : "#" + id;
+        if (data.synthetic) return node("span", "#" + id);
+        const a = node("a", text);
+        a.href = "https://github.com/" + data.repo + "/actions/runs/" + id + (job ? "/job/" + job : "");
+        a.target = "_blank";
+        a.rel = "noreferrer noopener";
+        return a;
+      }
+      function disclosure(label) {
+        const block = node("details", null, "evidence");
+        block.append(node("summary", label));
+        el("more").append(block);
+        return block;
+      }
+      function evidence(z) {
+        const area = el("more");
+        area.replaceChildren();
+        const gaps = z.missing.length + z.gate_only.length;
+        const excluded = disclosure(
+          t("Sample and exclusions", "样本与排除项") +
+            " · " +
+            (z.failed_once
+              ? z.measurable +
+                "/" +
+                z.failed_once +
+                t(
+                  z.failed_once === 1
+                    ? " single-attempt failure measured"
+                    : " single-attempt failures measured",
+                  " 次单轮失败可计时",
+                )
+              : t("No single-attempt failures", "没有单轮失败记录")),
+        );
+        excluded.append(
+          node(
+            "p",
+            t("PR · ", "PR · ") +
+              Object.entries(z.pr_outcomes)
+                .map(([k, v]) => statusLabel(k) + " × " + v)
+                .join("  ·  "),
+          ),
+        );
+        excluded.append(
+          node(
+            "p",
+            t("Push · ", "推送 · ") +
+              Object.entries(z.push_outcomes)
+                .map(([k, v]) => statusLabel(k) + " × " + v)
+                .join("  ·  "),
+          ),
+        );
+        if (z.unfinished_runs.length) {
+          excluded.append(node("p", t(
+            "Unfinished at capture. Check current jobs on GitHub. Run status alone gives no queue duration or cause.",
+            "采集时尚未结束。打开运行核对任务现状，单凭运行状态无法判断排队时长或原因。",
+          )));
+          for (const run of z.unfinished_runs) {
+            const p = node("p");
+            const event = run.event === "pull_request" ? "PR" : t("Push", "推送");
+            const attempt = t("attempt " + run.attempt, "第 " + run.attempt + " 次尝试");
+            p.append(link(run.run), " · ", event, " · ", attempt, " · ", statusLabel(run.status));
+            excluded.append(p);
+          }
+        }
+        for (const id of [...z.missing, ...z.gate_only]) {
+          const p = node("p");
+          p.append(
+            link(id),
+            "  " +
+              (z.unassigned[id]
+                ? t("Runner not assigned · reviewed", "未获得执行器 · 已核对")
+                : statusLabel(z.missing_reasons[id] || "gate_only")),
+          );
+          for (const job of z.unassigned[id] || []) p.append(" ", link(id, job));
+          excluded.append(p);
+        }
+        if (gaps || (!z.measurable && z.unfinished_runs.length)) excluded.open = true;
+        gateEvidence(z);
+        if (!data.synthetic && !data.review) {
+          const block = disclosure(t("Review workflow dependencies", "如何核实汇总任务"));
+          const key = entries[current][0];
+          const file = key.slice(key.indexOf(" ") + 1);
+          const id = Number(key.split(" ")[0]);
+          block.append(
+            node(
+              "p",
+              t(
+                "Inspect the workflow and its scripts. Only list jobs that repeat upstream results without running independent checks. Replace the revision with the reviewed 40-character commit SHA and gates with the checked names (or [] if none). Save as review.json and replay the same snapshot with --review review.json.",
+                "检查工作流和实际脚本，仅列出不执行独立检查、只转发上游结果的任务。填入核对过的 40 位提交标识，将 gates 替换成已确认的任务名数组，没有则填 []。保存为 review.json，再用原快照加 --review review.json 回放。",
+              ),
+            ),
+          );
+          block.append(
+            node(
+              "pre",
+              JSON.stringify(
+                { repo: data.repo, workflow_id: id, path: file, revision: null, gates: null },
+                null,
+                2,
+              ),
+            ),
+          );
+        }
+        if (z.reruns.length) {
+          const block = disclosure(
+            t(
+              "Reruns · " + noun(z.reruns.length, "run") + ", " + noun(z.extra_attempts, "extra attempt"),
+              "重跑记录 · " + z.reruns.length + " 次运行，" + z.extra_attempts + " 次额外尝试",
+            ),
+          );
+          block.append(
+            node(
+              "p",
+              t(
+                "First attempt → final result. Cancellation alone cannot establish flakiness.",
+                "首轮观察 → 最终结果。取消后通过不能证明测试不稳定。",
+              ),
+            ),
+          );
+          for (const r of z.reruns) {
+            const p = node("p");
+            p.append(
+              link(r.run),
+              "  " +
+                statusLabel(r.first_attempt) +
+                " → " +
+                statusLabel(r.final) +
+                "  ·  " +
+                r.attempts +
+                t(" attempts", " 次尝试") +
+                (r.first_failed_jobs.length ? "  ·  " + r.first_failed_jobs.join(", ") : ""),
+            );
+            block.append(p);
+          }
+        }
+        const pairSummary = [];
+        if (z.incomplete_pairs)
+          pairSummary.push(
+            t(
+              noun(z.incomplete_pairs, "pair") + " with gaps",
+              z.incomplete_pairs + " 组未完整比较",
+            ),
+          );
+        pairSummary.push(
+          z.comparable_pairs
+            ? t(
+                "Pairs with mismatches " + z.discordant_pairs + "/" + z.comparable_pairs,
+                "可比组中有差异的占 " + z.discordant_pairs + "/" + z.comparable_pairs,
+              )
+            : t("No comparable jobs", "没有可比任务"),
+        );
+        const pairs = disclosure(t("PR vs push", "PR 与推送") + " · " + pairSummary.join(" · "));
+        pairs.append(
+          node(
+            "p",
+            t(
+              "Only unique names with pass or fail results on both sides are compared. Check missing jobs, actual checkouts and environments before reusing results.",
+              "只比较两边都出现、名称唯一且结果为通过或失败的任务。复用结果前，请核对缺失的任务、实际检出版本和环境。",
+            ),
+          ),
+        );
+        const reasons = {
+          pr_only: t("PR only", "仅 PR 有记录"),
+          push_only: t("Push only", "仅推送有记录"),
+          ambiguous: t("Duplicate name", "任务重名"),
+          outcome: t("Other outcome", "状态不可比"),
+        };
+        for (const pair of z.pairs) {
+          const line = node("p");
+          line.append(t("PR run ", "PR 运行 "), link(pair.pr), t(" vs push run ", " 与推送运行 "), link(pair.push));
+          pairs.append(line);
+          if (pair.missing_job_lists.length) {
+            const sides = pair.missing_job_lists.map((s) => s === "pr" ? "PR" : t("push", "推送"));
+            line.append(" · " + t("Job list unavailable for ", "缺少任务列表 · ") + sides.join(" / "));
+            continue;
+          }
+          line.append(" · " + t(noun(pair.compared, "job") + " compared", "已比较 " + pair.compared + " 项"));
+          function showJob(job, reason, cls) {
+            const pr = job.pr_result === null ? t("absent", "无记录") : statusLabel(job.pr_result);
+            const push = job.push_result === null ? t("absent", "无记录") : statusLabel(job.push_result);
+            const row = node("p", null, cls);
+            row.append(
+              node("strong", job.name),
+              " · " + reason + " · PR " + pr + t(" / push ", " / 推送 ") + push,
+            );
+            pairs.append(row);
+          }
+          for (const job of pair.uncompared) showJob(job, reasons[job.reason], "uncompared");
+          for (const job of pair.differences) showJob(job, t("Mismatch", "结果不同"));
+          for (const job of pair.excluded_gates) showJob(job, t("Excluded summary", "已排除的汇总任务"));
+        }
+      }
+      function runRow(row, lost, scale, open) {
+        const details = node("details", null, lost ? "lost" : "");
+        details.dataset.run = row.run;
+        details.open = open;
+        const sum = node("summary", null, "grid");
+        const bar = node("div", null, "track");
+        const first = node("i", null, "first"),
+          gap = node("i", null, "gap"),
+          tick = node("i", null, "tick");
+        first.style.width = tick.style.left = (row.first_s / scale) * 100 + "%";
+        gap.style.width = (row.gap_s / scale) * 100 + "%";
+        bar.title = time(row.first_s) + " → " + time(row.last_s);
+        bar.append(first, gap, tick);
+        const duration = node("span", time(row.gap_s), "duration");
+        duration.dataset.caption = t("Job gap", "任务间隔");
+        sum.append(
+          node("span", "#" + row.run, "run"),
+          node("span", row.first_jobs.join(" + ")),
+          bar,
+          duration,
+          node("span", lost ? t("Hidden", "漏报") : t("Detected", "仍报错"), "pill"),
+        );
+        const extra = node("div", null, "details");
+        const line = node("div");
+        line.append(
+          t("First failed job ended ", "首个失败任务结束 "),
+          "+" + time(row.first_s),
+          t("  ·  Last finish ", "  ·  全部结束 "),
+          "+" + time(row.last_s),
+        );
+        if (!data.synthetic) line.append("  ·  ", link(row.run));
+        extra.append(line);
+        for (const f of row.failures) {
+          const text = node("div");
+          text.append(node("strong", f.name), "  +" + time(f.at_s));
+          if (!data.synthetic) text.append("  ", link(row.run, f.job));
+          for (const step of f.failed_steps)
+            text.append("  /  " + step.name + (step.at_s == null ? "" : " (+" + time(step.at_s) + ")"));
+          extra.append(text);
+          const steps = node("div", null, "steps");
+          for (const [label, seconds] of [
+            [t("After prerequisites", "前置任务后等待"), f.after_needs_s],
+            [t("Failed step to job end", "失败步骤结束到该任务结束"), f.step_tail_s],
+          ])
+            if (seconds != null) steps.append(node("span", label + "  " + time(seconds)));
+          if (f.setup_hint)
+            steps.append(node("span", t("Inspect checkout or setup first", "先检查检出或环境准备")));
+          if (steps.childNodes.length) extra.append(steps);
+          if (f.elapsed_s != null)
+            extra.append(
+              node(
+                "div",
+                t("Before start ", "启动前 ") +
+                  time(f.before_start_s) +
+                  t("  ·  Running ", "  ·  执行 ") +
+                  time(f.elapsed_s),
+              ),
+            );
+        }
+        details.append(sum, extra);
+        return details;
+      }
+      function compare(z, keep, names) {
+        const lost = z.timelines.filter((r) => !r.failures.some((f) => keep.has(f.name)));
+        const ids = new Set(lost.map((r) => r.run));
+        const n = z.measurable,
+          k = ids.size,
+          all = keep.size === names.length;
+        el("reset").disabled = all;
+        el("openEvidence").hidden = !n;
+        set("openEvidence", k ? t("Hidden runs ↓", "查看漏报 ↓") : t("Timeline ↓", "查看时间线 ↓"));
+        set(
+          "eyebrow",
+          all
+            ? t("Recommendation", "诊断建议")
+            : t("Simulation · keep existing coverage", "漏报模拟 · 建议保留现有检查"),
+        );
+        const job = z.signals[z.priority];
+        el("simulate").hidden = !all || !job;
+        set("simulate", t("Simulate removing this job", "模拟移除该任务"));
+        el("simulate").onclick = () => {
+          chosen.set(entries[current][0], new Set(names.filter((name) => name !== z.priority)));
+          render();
+          el("reset").focus();
+        };
+        repair(z, lost, keep);
+        const title = el("verdict");
+        title.className = "";
+        if (!n && z.unfinished_runs.length) {
+          title.textContent = t("Some runs were still open at capture", "采集时还有运行未结束");
+          set("answer", t(
+            "No replayable PR failures yet. Keep all checks. Select Inspect sample to see which runs were queued, running or waiting.",
+            "暂无可回放的 PR 失败记录。保留全部检查，点“核对样本”查看哪些运行还在排队、执行或等待。",
+          ));
+        } else if (!n) {
+          title.textContent = t("Insufficient failure history", "缺少可计时的失败记录");
+          set(
+            "answer",
+            t(
+              "Keep the current checks. Inspect cancellations, missing jobs and retries below.",
+              "保留现有检查，核对下方的取消记录、缺失任务和重跑。",
+            ),
+          );
+        } else if (k) {
+          title.replaceChildren(
+            node("span", k + t(" of ", " / ") + n, "warn"),
+            t(n === 1 ? " failure hidden" : " failures hidden", " 次失败会漏报"),
+          );
+          const removed = names.filter((name) => !keep.has(name)).join(" + ");
+          set(
+            "answer",
+            t("Removing ", "移除 ") +
+              removed +
+              t(
+                " would leave the affected runs without a recorded failure signal.",
+                " 后，这些运行将失去所有已记录的失败信号。",
+              ),
+          );
+        } else if (all) {
+          title.textContent = job
+            ? t("Keep this check in PRs", "建议保留这项检查")
+            : t("Review overlapping failures", "先核对同时报错的任务");
+          set(
+            "answer",
+            job
+              ? z.priority +
+                  t(
+                    " was the only failing name in " +
+                      job.count +
+                      " of " +
+                      n +
+                      " replayable runs. Try removing it below to see the lost evidence.",
+                    " 在 " +
+                      n +
+                      " 次可回放失败中有 " +
+                      job.count +
+                      " 次是唯一报错的任务名。可模拟移除它，查看会漏掉哪些失败。",
+                  )
+              : t("Deselect checks to see which failures disappear.", "取消勾选检查，查看哪些失败会漏报。"),
+          );
+        } else {
+          title.textContent = t("No hidden failures observed", "本次样本未发现漏报");
+          set(
+            "answer",
+            t(
+              "Another failure may be unrelated. Preserve required checks until coverage is verified.",
+              "其他报错可能与原问题无关。核实覆盖范围前，保留必需检查。",
+            ),
+          );
+        }
+        el("chart").hidden = !n;
+        const scale = z.timelines.reduce((max, r) => Math.max(max, r.last_s), 1);
+        const sorted = z.timelines
+          .slice()
+          .sort((a, b) => Number(ids.has(b.run)) - Number(ids.has(a.run)) || b.gap_s - a.gap_s);
+        el("rows").replaceChildren(...sorted.map((r, i) => runRow(r, ids.has(r.run), scale, i === 0)));
+        el("stats").replaceChildren(
+          node(
+            "span",
+            t("First failed job to finish · median  ", "首个失败任务结束到全部结束 · 中位数 ") +
+              time(z.medians.gap_s),
+          ),
+          node(
+            "span",
+            t("Time after failure is not measured savings.", "失败后的间隔不能当作实际节省的时间。"),
+          ),
+        );
+      }
+      function render() {
+        set("scope", (data.synthetic ? t("Synthetic demo", "合成示例") : data.repo) + "  /  " + data.branch);
+        set("lang", t("中文", "English"));
+        document.querySelector("footer").textContent = t(
+          "Local simulation only. Results assume unchanged job outcomes and dependencies. Keep private reports off public sites.",
+          "仅在本机模拟，假定任务结果和依赖不变。私有报告请勿公开。",
+        );
+        el("flows").setAttribute("aria-label", t("Workflow", "工作流"));
+        if (!entries.length) {
+          for (const x of document.querySelectorAll(
+            ".controls,.meta,#chart,#more,#fix,#verify,#metrics,.actions,#coverage",
+          ))
+            x.hidden = true;
+          set("verdict", t("No matching runs", "没有匹配的运行记录"));
+          set(
+            "answer",
+            t(
+              "Keep existing checks. Verify the repository, workflow and sample window.",
+              "保留现有检查。核对仓库、工作流和取样范围。",
+            ),
+          );
+          return;
+        }
+        const [key, z] = entries[current];
+        set("flow", key.slice(key.indexOf(" ") + 1));
+        el("flow").hidden = entries.length > 1;
+        el("flows").hidden = entries.length < 2;
+        set(
+          "sample",
+          (data.fetched && !Number.isNaN(Date.parse(data.fetched))
+            ? new Date(data.fetched).toLocaleDateString(document.documentElement.lang) + "  ·  "
+            : "") +
+            t(
+              noun(z.pr, "PR run") + "  ·  " + noun(z.push, "push", "pushes"),
+              z.pr + " 次 PR 运行  ·  " + z.push + " 次推送",
+            ),
+        );
+        set("label", t("Keep in PRs", "PR 保留的检查"));
+        set("fixTitle", t("Repair plan", "修复计划"));
+        set("openPlan", t("Review plan ↓", "查看修复计划 ↓"));
+        set(
+          "openVerify",
+          z.verification ? t("Verification ↓", "查看复验 ↓") : t("How to verify ↓", "如何复验 ↓"),
+        );
+        el("prompt").setAttribute("aria-label", t("Agent instructions", "给 Agent 的指令"));
+        set("copy", t("Copy diagnosis", "复制排查指令"));
+        set("patch", t("Copy local fix request", "复制本地修复指令"));
+        el("copy").onclick = () => copyPlan(false);
+        el("patch").onclick = () => copyPlan(true);
+        el("openEvidence").onclick = () => jump("chart");
+        el("openPlan").onclick = () => jump("fix");
+        el("openVerify").onclick = () => jump("verify");
+        coverage(z);
+        verification(z);
+        set("reset", t("Select all", "全选"));
+        set("timeline", t("Failure timeline", "失败时间线"));
+        const legend = el("legend");
+        legend.replaceChildren();
+        for (const [cls, txt] of [
+          ["", t("Until first failed job ends", "至首个失败任务结束")],
+          ["keylost", t("Hidden", "漏报")],
+          ["gap", t("Until all jobs finish", "到全部结束")],
+        ]) {
+          const item = node("span");
+          item.append(node("i", null, "key " + cls), txt);
+          legend.append(item);
+        }
+        const labels = t(
+          ["Run", "First failure", "Elapsed time", "Gap", "Result"],
+          ["运行", "首个失败任务", "经过时间", "任务间隔", "模拟结果"],
+        );
+        el("cols").replaceChildren(...labels.map((s) => node("span", s)));
+        const names = z.observed_pr_jobs.filter((n) => !data.gates.includes(n));
+        if (!chosen.has(key)) {
+          const w = z.what_if;
+          chosen.set(key, new Set(names.filter((n) => !w || (w.mode === "keep") === w.names.includes(n))));
+        }
+        const keep = chosen.get(key);
+        el("jobs").replaceChildren();
+        for (const name of names) {
+          const label = node("label", null, "pick");
+          const box = node("input");
+          box.type = "checkbox";
+          box.checked = keep.has(name);
+          label.classList.toggle("off", !box.checked);
+          box.onchange = () => {
+            if (box.checked) keep.add(name);
+            else keep.delete(name);
+            label.classList.toggle("off", !box.checked);
+            compare(z, keep, names);
+          };
+          label.append(box, node("span", name));
+          el("jobs").append(label);
+        }
+        gateNote(z);
+        el("reset").onclick = () => {
+          chosen.set(key, new Set(names));
+          render();
+        };
+        compare(z, keep, names);
+        evidence(z);
+      }
+      entries.forEach(([name, z], i) =>
+        el("flows").add(
+          new Option(
+            name.slice(name.indexOf(" ") + 1) + " · " + z.pr + " PR (" + name.split(" ")[0] + ")",
+            i,
+          ),
+        ),
+      );
+      el("flows").onchange = () => {
+        current = Number(el("flows").value);
+        render();
+      };
+      el("lang").onclick = () => {
+        document.documentElement.lang = t("zh-CN", "en");
+        render();
+      };
+      render();
+    </script>
+  </body>
+</html>
