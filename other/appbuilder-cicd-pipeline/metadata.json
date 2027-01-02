@@ -1,0 +1,39 @@
+{
+  "name": "appbuilder-cicd-pipeline",
+  "repo": "sharma-varun-norc/eds-aem-boilerplate",
+  "path": ".agents/skills/appbuilder-cicd-pipeline/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/sharma-varun-norc/eds-aem-boilerplate",
+  "dir_name": "appbuilder-cicd-pipeline",
+  "downloaded_at": "2027-01-02T10:23:36.352594Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: devops=4, workflow=4",
+    "score": 4,
+    "runner_up": "workflow",
+    "runner_up_score": 4,
+    "signals": [
+      "devops",
+      "ci",
+      "cd",
+      "deploy"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "sharma-varun-norc",
+  "source_url": "https://github.com/sharma-varun-norc/eds-aem-boilerplate/blob/main/.agents/skills/appbuilder-cicd-pipeline/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/sharma-varun-norc/eds-aem-boilerplate/blob/main/.agents/skills/appbuilder-cicd-pipeline/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Set up CI/CD pipelines for Adobe App Builder projects. Generates GitHub Actions workflows using adobe/aio-cli-setup-action@3 and adobe/aio-apps-action@3.3.0, plus patterns for Azure DevOps and GitLab CI. Handles OAuth S2S secrets injection, multi-workspace promotion (stage \u2192 prod), deploy gating with manifest validation. Use this skill whenever the user mentions CI/CD for App Builder, GitHub Actions for aio deploy, automated deployment pipelines, continuous integration, continuous delivery, deploy automation, multi-environment promotion, aio app add ci, or wants to automate their App Builder build and release process. Also trigger when users mention deploy workflows, release pipelines, or GitHub secrets for App Builder."
+}

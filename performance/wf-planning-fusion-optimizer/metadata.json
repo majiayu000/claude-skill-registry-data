@@ -1,0 +1,38 @@
+{
+  "name": "wf-planning-fusion-optimizer",
+  "repo": "sharma-varun-norc/eds-aem-boilerplate",
+  "path": ".agents/skills/wf-planning-fusion-optimizer/SKILL.md",
+  "github_branch": "main",
+  "category": "performance",
+  "source": "github.com/sharma-varun-norc/eds-aem-boilerplate",
+  "dir_name": "wf-planning-fusion-optimizer",
+  "downloaded_at": "2027-01-02T10:23:49.875786Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "performance",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for performance: performance, optimize, speed",
+    "score": 3,
+    "runner_up": "api",
+    "runner_up_score": 2,
+    "signals": [
+      "performance",
+      "optimize",
+      "speed"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "sharma-varun-norc",
+  "source_url": "https://github.com/sharma-varun-norc/eds-aem-boilerplate/blob/main/.agents/skills/wf-planning-fusion-optimizer/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/sharma-varun-norc/eds-aem-boilerplate/blob/main/.agents/skills/wf-planning-fusion-optimizer/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Review an exported Adobe Workfront Planning + Fusion scenario blueprint (.json) for performance, speed, resource use, and API call volume, and produce a prioritized optimization self-review. Use this whenever someone shares a Fusion scenario that uses Workfront Planning (Maestro) and wants it faster, cheaper, or more reliable: slow runs, long execution time, scenario timeouts, high operations consumption, too many API calls, or rate-limit / 429 errors, especially when it works in test but breaks under load or at scale. Trigger for phrases like \"make my Fusion scenario faster\", \"why is this Planning scenario so slow\", \"reduce operations or API calls\", \"our replication or sync scenario times out\", or \"review this blueprint\". It is specific to the Workfront Planning connector: if a scenario does not use Planning, it says so and does not apply. Read-only; it does not modify the blueprint."
+}

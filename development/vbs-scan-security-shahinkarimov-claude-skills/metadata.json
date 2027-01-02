@@ -1,0 +1,40 @@
+{
+  "name": "vbs-scan-security",
+  "repo": "shahinkarimov/claude-skills",
+  "path": "skills/vbs-scan-security/SKILL.md",
+  "github_branch": "master",
+  "category": "development",
+  "source": "github.com/shahinkarimov/claude-skills",
+  "dir_name": "vbs-scan-security-shahinkarimov-claude-skills",
+  "downloaded_at": "2027-01-02T10:21:47.510780Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for development: dev, code, framework, build",
+    "score": 4,
+    "runner_up": "agent",
+    "runner_up_score": 2,
+    "signals": [
+      "dev",
+      "code",
+      "framework",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "shahinkarimov",
+  "source_url": "https://github.com/shahinkarimov/claude-skills/blob/master/skills/vbs-scan-security/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/shahinkarimov/claude-skills/blob/master/skills/vbs-scan-security/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when scanning code for security vulnerabilities. Use when user says \"scan security\", \"kiểm tra bảo mật\", \"security audit\", \"review security\", or invokes `/vbs-scan-security`. Auto-delegates to sub-agents for large scans (>20 main-language files OR >30 total OR >14 days). Outputs bilingual reports (vi/en). Optional `--auto-fix` (agentic patch + verify loop) and `--sca` (live CVE lookup via OSV.dev).",
+  "content_fingerprint": "a48ab6f2e83df1d502c5453394486a14b9059bcccd5676dde629044ce6773b6a"
+}

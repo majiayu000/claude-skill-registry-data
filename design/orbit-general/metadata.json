@@ -1,0 +1,39 @@
+{
+  "name": "orbit-general",
+  "repo": "shahinkarimov/claude-skills",
+  "path": "skills/orbit-general/SKILL.md",
+  "github_branch": "master",
+  "category": "design",
+  "source": "github.com/shahinkarimov/claude-skills",
+  "dir_name": "orbit-general",
+  "downloaded_at": "2027-01-02T10:19:00.530125Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "design",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for design: design, ui, figma",
+    "score": 3,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "design",
+      "ui",
+      "figma"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "shahinkarimov",
+  "source_url": "https://github.com/shahinkarimov/claude-skills/blob/master/skills/orbit-general/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/shahinkarimov/claude-skills/blob/master/skills/orbit-general/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Open Orbit briefing skill — selected by the Orbit pipeline when the\nuser has two or more connectors connected. Pulls the past 24 hours of\nactivity from every authenticated connector (GitHub, Linear, Notion,\nSlack, 飞书, Calendar, Gmail, Drive, Sentry, Vercel, …) and renders a\nsingle adaptive bento-grid dashboard at the top of \"我的设计\". Each\nconnector module picks its own UI form (list, avatar stack, status\nring, heatmap, file grid, alert card, …) based on the data shape it\nreturns, so the layout scales as Orbit's connector ecosystem grows.\nThis skill should not be triggered manually — it is invoked by\nOrbit's daily-digest scheduler against the user's live connector\ndata.",
+  "content_fingerprint": "d01d6c7556d426c024d75cfb9860c8a47c157b27d34f7c4f8d51959cfc562c76"
+}

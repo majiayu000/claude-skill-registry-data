@@ -1,0 +1,38 @@
+{
+  "name": "ensure-agents-md",
+  "repo": "sharma-varun-norc/eds-aem-boilerplate",
+  "path": ".claude/skills/ensure-agents-md/SKILL.md",
+  "github_branch": "main",
+  "category": "design",
+  "source": "github.com/sharma-varun-norc/eds-aem-boilerplate",
+  "dir_name": "ensure-agents-md-sharma-varun-norc-eds-aem-boilerplate",
+  "downloaded_at": "2027-01-02T10:24:06.647599Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "design",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for design: ui, frontend, component",
+    "score": 3,
+    "runner_up": "api",
+    "runner_up_score": 2,
+    "signals": [
+      "ui",
+      "frontend",
+      "component"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "sharma-varun-norc",
+  "source_url": "https://github.com/sharma-varun-norc/eds-aem-boilerplate/blob/main/.claude/skills/ensure-agents-md/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/sharma-varun-norc/eds-aem-boilerplate/blob/main/.claude/skills/ensure-agents-md/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "**Run FIRST (before any other skill or task)** when workspace root has no AGENTS.md and the repo\nis an AEM 6.5 LTS (on-prem or Adobe Managed Services) project. Creates AGENTS.md and CLAUDE.md\n(tailored via pom.xml). Applies on every user request until AGENTS.md exists \u2014 not only the first\nchat. Never overwrites existing files."
+}

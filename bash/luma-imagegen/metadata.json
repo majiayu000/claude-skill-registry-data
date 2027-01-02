@@ -1,0 +1,40 @@
+{
+  "name": "luma-imagegen",
+  "repo": "shahinkarimov/claude-skills",
+  "path": "skills/luma-imagegen/SKILL.md",
+  "github_branch": "master",
+  "category": "bash",
+  "source": "github.com/shahinkarimov/claude-skills",
+  "dir_name": "luma-imagegen",
+  "downloaded_at": "2027-01-02T10:18:01.395705Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for bash: bash, shell, script, cli",
+    "score": 4,
+    "runner_up": "ai-llm",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "shell",
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "shahinkarimov",
+  "source_url": "https://github.com/shahinkarimov/claude-skills/blob/master/skills/luma-imagegen/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/shahinkarimov/claude-skills/blob/master/skills/luma-imagegen/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when the user asks to generate images via the Luma AI API (Dream Machine / Photon); collects a prompt and options interactively, then calls the API using the bundled script. Requires LUMA_API_KEY — will prompt the user if missing.",
+  "content_fingerprint": "dbfe315fb0f37403af417df522e79871fbca29422b760254d5b6607041754d6a"
+}

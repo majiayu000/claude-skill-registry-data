@@ -1,0 +1,38 @@
+{
+  "name": "migrate-from-openclaw",
+  "repo": "shahinkarimov/claude-skills",
+  "path": "skills/migrate-from-openclaw/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/shahinkarimov/claude-skills",
+  "dir_name": "migrate-from-openclaw",
+  "downloaded_at": "2027-01-02T10:18:18.746386Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, communication=2",
+    "score": 2,
+    "runner_up": "communication",
+    "runner_up_score": 2,
+    "signals": [
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "shahinkarimov",
+  "source_url": "https://github.com/shahinkarimov/claude-skills/blob/master/skills/migrate-from-openclaw/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/shahinkarimov/claude-skills/blob/master/skills/migrate-from-openclaw/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Migrate from OpenClaw to NanoClaw v2. Detects an existing OpenClaw installation, extracts identity, channel credentials, scheduled tasks, and other config, then guides interactive migration. Triggers on \"migrate from openclaw\", \"openclaw migration\", \"import from openclaw\".",
+  "content_fingerprint": "9910f7935952e9fcd86656cd6e1392f010ad144ff92451de45797b7496c1f549"
+}

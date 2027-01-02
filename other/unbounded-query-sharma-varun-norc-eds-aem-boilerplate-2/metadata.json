@@ -1,0 +1,37 @@
+{
+  "name": "unbounded-query",
+  "repo": "sharma-varun-norc/eds-aem-boilerplate",
+  "path": ".claude/skills/code-assessment/unbounded-query/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/sharma-varun-norc/eds-aem-boilerplate",
+  "dir_name": "unbounded-query-sharma-varun-norc-eds-aem-boilerplate-2",
+  "downloaded_at": "2027-01-02T10:24:02.455347Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: analysis=2, bash=2",
+    "score": 2,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "analysis",
+      "analyze"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "sharma-varun-norc",
+  "source_url": "https://github.com/sharma-varun-norc/eds-aem-boilerplate/blob/main/.claude/skills/code-assessment/unbounded-query/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/sharma-varun-norc/eds-aem-boilerplate/blob/main/.claude/skills/code-assessment/unbounded-query/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "AEM Cloud Service expert skill \u2014 handle an explicitly-unbounded query (`p.limit=-1` predicate or JCR `setLimit(-1)`): bound it when capping is provably safe, otherwise flag it for human pagination. Use for \"bound my query\", \"unbounded query\", \"query causing OOM\", or a scan that flags `p.limit=-1`. Top CSO OOM cause: an unbounded result set traversed in a loop fills the heap and saturates the instance. The analyzer locates the explicit markers; the recipe triages each by how the result is consumed \u2014 single-result \u2192 1, already-bounded list \u2192 N, iterate-all on the request path \u2192 escalate. Never silently cap a result the caller reads in full."
+}

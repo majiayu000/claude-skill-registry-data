@@ -1,0 +1,38 @@
+{
+  "name": "claude-migrate-memory-to-doc",
+  "repo": "shahinkarimov/claude-skills",
+  "path": "skills/claude-migrate-memory-to-doc/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/shahinkarimov/claude-skills",
+  "dir_name": "claude-migrate-memory-to-doc",
+  "downloaded_at": "2027-01-02T10:14:36.583043Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-ml=2, bash=2",
+    "score": 2,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "ai",
+      "model"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "shahinkarimov",
+  "source_url": "https://github.com/shahinkarimov/claude-skills/blob/master/skills/claude-migrate-memory-to-doc/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/shahinkarimov/claude-skills/blob/master/skills/claude-migrate-memory-to-doc/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Migrates Claude Code personal memory (the per-project memory/ directory) into tool-agnostic reference docs so other AI CLIs that auto-load AGENTS.md (Codex primarily) can read the same user profile and preferences. Use when the user says \"migrate my memory\", \"my memory is locked to Claude Code\", \"make Codex/Cursor read my profile\", or reports memory has grown bloated with content that should be shared across tools. Also use it to retire a project's auto memory entirely (turn it off, move everything into documents, archive the directory).",
+  "content_fingerprint": "df78bd14b318e4800abd5b4cfa2c6fe8af919a0d0d9ee17a4cc61e0e4818ce76"
+}

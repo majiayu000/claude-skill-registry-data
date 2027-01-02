@@ -1,0 +1,39 @@
+{
+  "name": "swarm",
+  "repo": "shahinkarimov/claude-skills",
+  "path": "skills/agent-swarm/SKILL.md",
+  "github_branch": "master",
+  "category": "orchestration",
+  "source": "github.com/shahinkarimov/claude-skills",
+  "dir_name": "agent-swarm-shahinkarimov-claude-skills",
+  "downloaded_at": "2027-01-02T10:13:28.842137Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "orchestration",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for orchestration: orchestration, orchestrator, multi-agent",
+    "score": 3,
+    "runner_up": "agent",
+    "runner_up_score": 2,
+    "signals": [
+      "orchestration",
+      "orchestrator",
+      "multi-agent"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "shahinkarimov",
+  "source_url": "https://github.com/shahinkarimov/claude-skills/blob/master/skills/agent-swarm/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/shahinkarimov/claude-skills/blob/master/skills/agent-swarm/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Autonomous agent-swarm orchestration for big multi-part work of any kind - software, game development, business operations, content, research. Use it when a task is multi-part, spans many files, assets or sources, or would go faster in parallel (features with several pieces, sweeps over many items, audits, migrations, market or competitor research, campaign drafts). Also use it when the user says swarm, fan out, parallelize, or \"stop making me manage sessions\". Swappable team packs (general, gamedev, business, software, content, research, or your own) set the roles, rules and verifiers; /swarm use <pack> switches, /swarm new <name> creates a custom one. Claude picks the execution tier itself: inline, subagents, a Workflow swarm (build -> verify -> fix), or a separate session. Invoke with /swarm <task>, or let Claude pick it up on its own.",
+  "content_fingerprint": "968d3ee4a829d7048678414a5b13fe09de652a099dd57aa313ed93ef29e48ac5"
+}

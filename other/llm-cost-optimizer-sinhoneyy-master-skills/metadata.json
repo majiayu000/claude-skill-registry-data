@@ -1,0 +1,39 @@
+{
+  "name": "llm-cost-optimizer",
+  "repo": "sinhoneyy/master-skills",
+  "path": "plugins/master-skills-ai-agent-builder/skills/llm-cost-optimizer/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/sinhoneyy/master-skills",
+  "dir_name": "llm-cost-optimizer-sinhoneyy-master-skills",
+  "downloaded_at": "2027-01-02T11:00:31.279501Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-llm=3, data=3",
+    "score": 3,
+    "runner_up": "data",
+    "runner_up_score": 3,
+    "signals": [
+      "ai",
+      "llm",
+      "prompt"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "sinhoneyy",
+  "source_url": "https://github.com/sinhoneyy/master-skills/blob/master/plugins/master-skills-ai-agent-builder/skills/llm-cost-optimizer/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/sinhoneyy/master-skills/blob/master/plugins/master-skills-ai-agent-builder/skills/llm-cost-optimizer/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use proactively whenever LLM API costs come up -- or should. Triggers include: 'my AI costs are too high', 'optimize token usage', 'which model should I use', 'LLM spend is out of control', 'implement prompt caching', 'we're about to launch an AI feature', 'build me an AI endpoint'. Don't wait for an explicit cost complaint -- if someone is building an AI feature, designing an LLM endpoint, or choosing between models, cost architecture belongs in the conversation. Apply immediately when any of these are true: a system prompt appears that exceeds a few hundred tokens, all requests are hitting the same model, max_tokens is not set, or no per-feature cost logging exists. NOT for RAG pipeline design (use rag-architect). NOT for improving prompt quality or effectiveness (use senior-prompt-engineer).",
+  "content_fingerprint": "c8f96b7fafe2d11988b12e77f724bc8bb9054c5b68a683d34a7ec1800e1e054e"
+}

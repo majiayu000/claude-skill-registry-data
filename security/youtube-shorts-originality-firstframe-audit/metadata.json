@@ -1,0 +1,38 @@
+{
+  "name": "youtube-shorts-originality-firstframe-audit",
+  "repo": "sickn33/agentic-awesome-skills",
+  "path": "skills/youtube-shorts-originality-firstframe-audit/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/sickn33/agentic-awesome-skills",
+  "dir_name": "youtube-shorts-originality-firstframe-audit",
+  "downloaded_at": "2027-01-02T10:57:04.571396Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: auth, audit",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "auth",
+      "audit"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:list"
+    }
+  },
+  "author": "sickn33",
+  "source_url": "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/youtube-shorts-originality-firstframe-audit/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/youtube-shorts-originality-firstframe-audit/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Audit a YouTube Short before upload with local FFmpeg: scan the first 3.2s for black frames and silence, render a 4-frame 0-3s hook strip PNG, then export a 1080x1920 master with source global metadata removed."
+}

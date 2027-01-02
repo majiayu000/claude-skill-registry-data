@@ -1,0 +1,38 @@
+{
+  "name": "migrate-header",
+  "repo": "sharma-varun-norc/eds-aem-boilerplate",
+  "path": ".claude/skills/migrate-header/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/sharma-varun-norc/eds-aem-boilerplate",
+  "dir_name": "migrate-header-sharma-varun-norc-eds-aem-boilerplate",
+  "downloaded_at": "2027-01-02T10:24:09.027070Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, shell, cli",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "shell",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "sharma-varun-norc",
+  "source_url": "https://github.com/sharma-varun-norc/eds-aem-boilerplate/blob/main/.claude/skills/migrate-header/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/sharma-varun-norc/eds-aem-boilerplate/blob/main/.claude/skills/migrate-header/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use this when rebuilding an existing website's header as the header block of an AEM Edge Delivery Services project so that it matches the source 1:1 \u2014 closed at every width, with every menu open, with the mobile menu open, and while scrolling. Captures the source header with the web CLI (`web header capture`), installs a configurable header block and its nav document, then runs a ladder of `web header check` commands against the live source until nothing differs. Triggers include \"migrate the header of <site>\", \"rebuild this header in EDS\", \"header 1:1 with the source\". For whole pages use page-import; to keep the source DOM as it is use snowflake; for other blocks use content-driven-development."
+}

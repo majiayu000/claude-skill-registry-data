@@ -1,0 +1,37 @@
+{
+  "name": "graf",
+  "repo": "sergiudanstan/superboris",
+  "path": "graf/SKILL.md",
+  "github_branch": "main",
+  "category": "ai-llm",
+  "source": "github.com/sergiudanstan/superboris",
+  "dir_name": "graf",
+  "downloaded_at": "2027-01-02T09:48:27.271003Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "ai-llm",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for ai-llm: llm, prompt",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "llm",
+      "prompt"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "sergiudanstan",
+  "source_url": "https://github.com/sergiudanstan/superboris/blob/main/graf/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/sergiudanstan/superboris/blob/main/graf/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Ruleaz\u0103 automat o sarcin\u0103 ca graf de agen\u021bi LLM \u00een herdr. \u00cent\u00e2i o echip\u0103 de anali\u0219ti (cerin\u021be, tehnic, risc) scrie analiza, apoi Claude scrie planul din ea, iar runner-ul graf.py deschide singur taburi herdr, doar cu agen\u021bi Claude (Haiku, Sonnet, Opus, Opus xhigh). Pentru fiecare nod ruleaz\u0103 bucla builder \u2192 verificare \u2192 critic (alt model dec\u00e2t builderul). Lucrarea respins\u0103 urc\u0103 automat la un model mai puternic. La tokeni epuiza\u021bi preia alt model Claude. Prima verificare, \u00eenainte de rulare: cota familiei Claude (`epuizat_pana`). Rularea se \u00eencheie cu un critic de sistem. Se folose\u0219te la \u201e/graf &lt;sarcina&gt;\u201d, \u201ef\u0103 asta cu agen\u021bii\u201d, \u201epune agen\u021bii la treab\u0103\u201d, \u201eruleaz\u0103 graful\u201d sau \u201ereia graful\u201d."
+}

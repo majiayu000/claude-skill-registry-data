@@ -1,0 +1,38 @@
+{
+  "name": "T1550_use-alternate-authentication-material",
+  "repo": "sha25x/vexor",
+  "path": ".vexor-skills/skill/mitre_attack/TA0005_defense-evasion/T1550_use-alternate-authentication-material/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/sha25x/vexor",
+  "dir_name": "t1550-use-alternate-authentication-material",
+  "downloaded_at": "2027-01-02T10:11:45.812282Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: auth, audit",
+    "score": 2,
+    "runner_up": "context-management",
+    "runner_up_score": 1,
+    "signals": [
+      "auth",
+      "audit"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:list"
+    }
+  },
+  "author": "sha25x",
+  "source_url": "https://github.com/sha25x/vexor/blob/main/.vexor-skills/skill/mitre_attack/TA0005_defense-evasion/T1550_use-alternate-authentication-material/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/sha25x/vexor/blob/main/.vexor-skills/skill/mitre_attack/TA0005_defense-evasion/T1550_use-alternate-authentication-material/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Adversaries may use alternate authentication material, such as password hashes, Kerberos tickets, and application access tokens, in order to move laterally within an environment and bypass normal s..."
+}

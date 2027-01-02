@@ -1,0 +1,38 @@
+{
+  "name": "module-regression",
+  "repo": "shahinkarimov/claude-skills",
+  "path": "skills/module-regression/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/shahinkarimov/claude-skills",
+  "dir_name": "module-regression-shahinkarimov-claude-skills",
+  "downloaded_at": "2027-01-02T10:18:26.711380Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-ml=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "ai",
+      "model"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "shahinkarimov",
+  "source_url": "https://github.com/shahinkarimov/claude-skills/blob/master/skills/module-regression/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/shahinkarimov/claude-skills/blob/master/skills/module-regression/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Govern cross-module regression in large repositories with a REGRESSION.md ledger that records each module's downstream consumers and executable acceptance command. After a change, run the changed module and every affected downstream command, and use observed exit codes as regression evidence under the project's delivery policy. Use for module regression, regression ledgers, impact audits, downstream verification, and changes where modifying A may break B.",
+  "content_fingerprint": "f32427b4208385840164f68afd77a20a5af1e7ab9063e5a75d740a5d3008c71a"
+}

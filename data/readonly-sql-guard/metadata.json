@@ -1,0 +1,40 @@
+{
+  "name": "readonly-sql-guard",
+  "repo": "shahinkarimov/claude-skills",
+  "path": "skills/readonly-sql-guard/SKILL.md",
+  "github_branch": "master",
+  "category": "data",
+  "source": "github.com/shahinkarimov/claude-skills",
+  "dir_name": "readonly-sql-guard",
+  "downloaded_at": "2027-01-02T10:19:56.661373Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "data",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for data: data, analytics, sql, database",
+    "score": 4,
+    "runner_up": "ai-llm",
+    "runner_up_score": 2,
+    "signals": [
+      "data",
+      "analytics",
+      "sql",
+      "database"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "shahinkarimov",
+  "source_url": "https://github.com/shahinkarimov/claude-skills/blob/master/skills/readonly-sql-guard/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/shahinkarimov/claude-skills/blob/master/skills/readonly-sql-guard/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Make an agent's database access provably read-only. Use when an agent runs caller-supplied SQL against a production/ERP/analytics database (a \"query\" MCP tool, text-to-SQL, an admin console), or when reviewing DB-access code for write/DDL/side-effect/transaction-escape risks. Checks what a statement CALLS, not just its shape.",
+  "content_fingerprint": "c518ab3003bdfa44023614499ae9d4dec732401f9152c88b798374dbc9b85e98"
+}

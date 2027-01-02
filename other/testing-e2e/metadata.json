@@ -1,0 +1,39 @@
+{
+  "name": "testing-e2e",
+  "repo": "spotify/confidence-cli",
+  "path": ".claude/skills/testing-e2e/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/spotify/confidence-cli",
+  "dir_name": "testing-e2e",
+  "downloaded_at": "2027-01-02T11:23:35.096394Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=3, testing=3",
+    "score": 3,
+    "runner_up": "testing",
+    "runner_up_score": 3,
+    "signals": [
+      "code",
+      "framework",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "spotify",
+  "source_url": "https://github.com/spotify/confidence-cli/blob/main/.claude/skills/testing-e2e/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/spotify/confidence-cli/blob/main/.claude/skills/testing-e2e/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "E2E test framework using node-pty, terminal sessions, mock servers, and navigation helpers. Framework lives in packages/testing/src/e2e/, imported via @spotify-confidence/testing/e2e.",
+  "content_fingerprint": "4d8c2afaa2d7d2d1298f0e0144fda55067315aff9fdf89d09d0d4e31433442b7"
+}

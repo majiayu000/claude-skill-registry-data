@@ -1,0 +1,37 @@
+{
+  "name": "diataxis-reference-writer",
+  "repo": "stateful-y/stateful-y-devkit",
+  "path": ".claude/skills/diataxis-reference-writer/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/stateful-y/stateful-y-devkit",
+  "dir_name": "diataxis-reference-writer",
+  "downloaded_at": "2027-01-02T11:25:32.171467Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, documents=2",
+    "score": 2,
+    "runner_up": "documents",
+    "runner_up_score": 2,
+    "signals": [
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "stateful-y",
+  "source_url": "https://github.com/stateful-y/stateful-y-devkit/blob/main/.claude/skills/diataxis-reference-writer/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/stateful-y/stateful-y-devkit/blob/main/.claude/skills/diataxis-reference-writer/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Generate and structure information-oriented reference documentation for Python packages following Di\u00e1taxis principles. Use when asked to write API reference docs, CLI reference, configuration reference, error code reference, or any documentation that provides austere technical description of the machinery. Triggers on \"write reference docs\", \"API documentation\", \"document the API\", \"CLI reference\", \"configuration reference\", \"error reference\", \"describe the interface\"."
+}

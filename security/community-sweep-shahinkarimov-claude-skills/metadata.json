@@ -1,0 +1,38 @@
+{
+  "name": "community-sweep",
+  "repo": "shahinkarimov/claude-skills",
+  "path": "skills/community-sweep/SKILL.md",
+  "github_branch": "master",
+  "category": "security",
+  "source": "github.com/shahinkarimov/claude-skills",
+  "dir_name": "community-sweep-shahinkarimov-claude-skills",
+  "downloaded_at": "2027-01-02T10:14:51.130977Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: security, auth",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "security",
+      "auth"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "shahinkarimov",
+  "source_url": "https://github.com/shahinkarimov/claude-skills/blob/master/skills/community-sweep/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/shahinkarimov/claude-skills/blob/master/skills/community-sweep/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Land community pull requests as the contributor and answer community issues on thedotmack/claude-mem. Takes stock of every open PR (the owner's own included, except the ones the owner marked experimental) and community issue, triages each against the owner's merge philosophy and the cmem.ai hosted-service boundary, finishes somewhat-aligned PRs on the contributor's own branch, squash-merges so the contributor stays the commit author on main, thanks them by name, closes fixed issues with credit to reporter and fixer, keeps the private ledger and contributor roster current, and reports what it decided. Use when asked to \"go through the PRs\", \"merge contributor PRs\", \"help contributors with their PRs\", \"land the new community PRs\", \"triage new issues and PRs\", \"run the community sweep\", \"keep the momentum\", or \"grow the community\".",
+  "content_fingerprint": "0653bb52fc4477fb3ed2fbe5f2cf486e30711da1e8abcd133fc2553102114e5b"
+}

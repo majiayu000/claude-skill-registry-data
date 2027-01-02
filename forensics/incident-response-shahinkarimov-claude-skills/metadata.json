@@ -1,0 +1,40 @@
+{
+  "name": "incident-response",
+  "repo": "shahinkarimov/claude-skills",
+  "path": "skills/incident-response/SKILL.md",
+  "github_branch": "master",
+  "category": "forensics",
+  "source": "github.com/shahinkarimov/claude-skills",
+  "dir_name": "incident-response-shahinkarimov-claude-skills",
+  "downloaded_at": "2027-01-02T10:17:23.406317Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "forensics",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for forensics: forensic, incident, evidence, triage",
+    "score": 4,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "forensic",
+      "incident",
+      "evidence",
+      "triage"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "shahinkarimov",
+  "source_url": "https://github.com/shahinkarimov/claude-skills/blob/master/skills/incident-response/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/shahinkarimov/claude-skills/blob/master/skills/incident-response/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Handle a suspected security breach: triage, SEV1-SEV4 severity, escalation and forensic evidence, per NIST SP 800-61. Use whenever the user thinks they were hacked, sees suspicious activity or a leaked key. Outages: incident-commander.",
+  "content_fingerprint": "7200aa428dc0a75f329a5892e7eec8dba871978bb06f3d5215fe9c4358ce3be0"
+}

@@ -1,0 +1,40 @@
+{
+  "name": "T1639_exfiltration-over-alternative-protocol",
+  "repo": "sha25x/vexor",
+  "path": ".vexor-skills/skill/mitre_attack_mobile/TA0036_exfiltration/T1639_exfiltration-over-alternative-protocol/SKILL.md",
+  "github_branch": "main",
+  "category": "platform",
+  "source": "github.com/sha25x/vexor",
+  "dir_name": "t1639-exfiltration-over-alternative-protocol",
+  "downloaded_at": "2027-01-02T10:13:03.698040Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "platform",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for platform: platform, device, android, ios",
+    "score": 4,
+    "runner_up": "data",
+    "runner_up_score": 1,
+    "signals": [
+      "platform",
+      "device",
+      "android",
+      "ios"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:list"
+    }
+  },
+  "author": "sha25x",
+  "source_url": "https://github.com/sha25x/vexor/blob/main/.vexor-skills/skill/mitre_attack_mobile/TA0036_exfiltration/T1639_exfiltration-over-alternative-protocol/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/sha25x/vexor/blob/main/.vexor-skills/skill/mitre_attack_mobile/TA0036_exfiltration/T1639_exfiltration-over-alternative-protocol/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Adversaries may steal data by exfiltrating it over a different protocol than that of the existing command and control channel."
+}

@@ -1,0 +1,39 @@
+{
+  "name": "promptfoo-evaluation",
+  "repo": "shahinkarimov/claude-skills",
+  "path": "skills/promptfoo-evaluation/SKILL.md",
+  "github_branch": "master",
+  "category": "bash",
+  "source": "github.com/shahinkarimov/claude-skills",
+  "dir_name": "promptfoo-evaluation",
+  "downloaded_at": "2027-01-02T10:19:40.671393Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, script, cli",
+    "score": 3,
+    "runner_up": "ai-llm",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "shahinkarimov",
+  "source_url": "https://github.com/shahinkarimov/claude-skills/blob/master/skills/promptfoo-evaluation/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/shahinkarimov/claude-skills/blob/master/skills/promptfoo-evaluation/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Configures and runs LLM evaluation using Promptfoo framework. Use when setting up prompt testing, creating evaluation configs (promptfooconfig.yaml), writing Python custom assertions, implementing llm-rubric for LLM-as-judge, or managing few-shot examples in prompts. Triggers on keywords like \"promptfoo\", \"eval\", \"LLM evaluation\", \"prompt testing\", or \"model comparison\".",
+  "content_fingerprint": "59e0939166e9d7297fe16cb1be48ef01dd493d5a3fe4e3ae5ff76bfaee8db180"
+}

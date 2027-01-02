@@ -1,0 +1,40 @@
+{
+  "name": "secure-workflow-guide",
+  "repo": "steeldeck/SteelDeck",
+  "path": ".claude/skills/secure-workflow-guide/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/steeldeck/SteelDeck",
+  "dir_name": "secure-workflow-guide-steeldeck-steeldeck",
+  "downloaded_at": "2027-01-02T11:26:02.577378Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for security: security, auth, crypto, fuzzing",
+    "score": 4,
+    "runner_up": "quality",
+    "runner_up_score": 2,
+    "signals": [
+      "security",
+      "auth",
+      "crypto",
+      "fuzzing"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "steeldeck",
+  "source_url": "https://github.com/steeldeck/SteelDeck/blob/main/.claude/skills/secure-workflow-guide/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/steeldeck/SteelDeck/blob/main/.claude/skills/secure-workflow-guide/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Guides through Trail of Bits' 5-step secure development workflow. Runs Slither scans, checks special features (upgradeability/ERC conformance/token integration), generates visual security diagrams, helps document security properties for fuzzing/verification, and reviews manual security areas. Use when securing a smart contract end to end rather than hunting one bug, checking a project on every check-in or before deployment, triaging a Slither report, or asking where to start on smart contract security.",
+  "content_fingerprint": "76e583eec0ddf96564382ee131f31d3d29b824bcced333e6289ffb9f458b6fed"
+}

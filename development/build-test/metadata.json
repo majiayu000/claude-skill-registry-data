@@ -1,0 +1,39 @@
+{
+  "name": "build-test",
+  "repo": "shahinkarimov/claude-skills",
+  "path": "skills/build-test/SKILL.md",
+  "github_branch": "master",
+  "category": "development",
+  "source": "github.com/shahinkarimov/claude-skills",
+  "dir_name": "build-test",
+  "downloaded_at": "2027-01-02T10:14:18.003666Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, framework, build",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "framework",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "shahinkarimov",
+  "source_url": "https://github.com/shahinkarimov/claude-skills/blob/master/skills/build-test/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/shahinkarimov/claude-skills/blob/master/skills/build-test/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Run the project's build / typecheck / lint / test commands and emit the build.passing + tests.passing signals devloop convergence reads.",
+  "content_fingerprint": "fae22c56df461a1285a6fc1b05f46a27460d18c1a6abb6f8810fad5e899e7172"
+}

@@ -1,0 +1,40 @@
+{
+  "name": "design-system-extract",
+  "repo": "shahinkarimov/claude-skills",
+  "path": "skills/design-system-extract/SKILL.md",
+  "github_branch": "master",
+  "category": "design",
+  "source": "github.com/shahinkarimov/claude-skills",
+  "dir_name": "design-system-extract",
+  "downloaded_at": "2027-01-02T10:15:32.187263Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "design",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for design: design, css, component, tailwind",
+    "score": 4,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "design",
+      "css",
+      "component",
+      "tailwind"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "shahinkarimov",
+  "source_url": "https://github.com/shahinkarimov/claude-skills/blob/master/skills/design-system-extract/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/shahinkarimov/claude-skills/blob/master/skills/design-system-extract/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Extract design tokens — color, typography, spacing, radii, shadows, motion, breakpoints — from a codebase, brand guide or screenshots into a tokens file in the project's own format (CSS variables, Tailwind theme, TypeScript or DTCG JSON), and report where the product disagrees with itself. Use when a project has no tokens yet, when asked to \"extract tokens\" or \"build a design system from the code\", or before measuring design-system adoption.",
+  "content_fingerprint": "8695284747b08cd7b2a429cc577d04a41bea94cfd865a09a6a38cee6e6422807"
+}

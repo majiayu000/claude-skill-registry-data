@@ -1,0 +1,39 @@
+{
+  "name": "usd-cli",
+  "repo": "shahinkarimov/claude-skills",
+  "path": "skills/usd-cli/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/shahinkarimov/claude-skills",
+  "dir_name": "usd-cli",
+  "downloaded_at": "2027-01-02T10:21:44.814229Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, productivity=2",
+    "score": 2,
+    "runner_up": "productivity",
+    "runner_up_score": 2,
+    "signals": [
+      "shell",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:list"
+    }
+  },
+  "author": "shahinkarimov",
+  "source_url": "https://github.com/shahinkarimov/claude-skills/blob/master/skills/usd-cli/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/shahinkarimov/claude-skills/blob/master/skills/usd-cli/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Run explicit low-level USD scene inspection, editing, rendering, material binding, physics authoring, and raw validation with the in-tree usd-cli package. Use when the user asks for direct scene mechanics on a USD/USDA/USDC/USDZ asset or asks to set up usd-cli. Domain workflows must route to their content-workflow-* skill; usd-cli never owns workflow policy, orchestration, artifacts, recovery, or acceptance.",
+  "content_fingerprint": "7fa7c568f7253aa57cadf9fd25c97ac96d62c43933dbe8ca2ad54671fa4c5254"
+}

@@ -1,0 +1,39 @@
+{
+  "name": "doc-to-skill-converter",
+  "repo": "shahinkarimov/claude-skills",
+  "path": "skills/doc-to-skill-converter/SKILL.md",
+  "github_branch": "master",
+  "category": "documents",
+  "source": "github.com/shahinkarimov/claude-skills",
+  "dir_name": "doc-to-skill-converter",
+  "downloaded_at": "2027-01-02T10:15:42.952147Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: doc, docs, documentation",
+    "score": 3,
+    "runner_up": "api",
+    "runner_up_score": 2,
+    "signals": [
+      "doc",
+      "docs",
+      "documentation"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "shahinkarimov",
+  "source_url": "https://github.com/shahinkarimov/claude-skills/blob/master/skills/doc-to-skill-converter/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/shahinkarimov/claude-skills/blob/master/skills/doc-to-skill-converter/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Crawls and extracts technical documentation, API guides, or GitHub repositories, and compiles them into a clean, reusable SKILL.md package. Inspired by yusufkaraaslan/Skill_Seekers. Use when teaching the agent a new library, SDK, game engine, or proprietary internal API.",
+  "content_fingerprint": "b5dea71f5007880a226dafa50784176ede24c3e74cf291af04e8690c0370e25d"
+}

@@ -1,0 +1,38 @@
+{
+  "name": "qa-docs",
+  "repo": "stateful-y/stateful-y-devkit",
+  "path": "plugins/stateful-y/skills/qa-docs/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/stateful-y/stateful-y-devkit",
+  "dir_name": "qa-docs",
+  "downloaded_at": "2027-01-02T11:25:29.704439Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: docs, word, documentation",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "docs",
+      "word",
+      "documentation"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "stateful-y",
+  "source_url": "https://github.com/stateful-y/stateful-y-devkit/blob/main/plugins/stateful-y/skills/qa-docs/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/stateful-y/stateful-y-devkit/blob/main/plugins/stateful-y/skills/qa-docs/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Run a multi-agent QA review of the documentation of a Python package for code correctness, API links, glossary, cross-references, clarity, accuracy and companion notebooks, per Diataxis quadrant. This is the docs dimension of the qa skill. Use when the request contains the word QA or names qa-docs. Do not use for any other request to review, check or look at something, such as 'are the docs correct' or 'review this page': do that work directly. For any review of a branch or of changes before a push or merge, use pr-review. To write or plan docs, use the diataxis skills. For several dimensions at once, use qa."
+}

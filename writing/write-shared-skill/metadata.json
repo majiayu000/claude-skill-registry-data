@@ -1,0 +1,37 @@
+{
+  "name": "write-shared-skill",
+  "repo": "stateful-y/stateful-y-devkit",
+  "path": "plugins/stateful-y/skills/write-shared-skill/SKILL.md",
+  "github_branch": "main",
+  "category": "writing",
+  "source": "github.com/stateful-y/stateful-y-devkit",
+  "dir_name": "write-shared-skill",
+  "downloaded_at": "2027-01-02T11:25:33.663016Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "writing",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for writing: writing, copy",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "writing",
+      "copy"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "stateful-y",
+  "source_url": "https://github.com/stateful-y/stateful-y-devkit/blob/main/plugins/stateful-y/skills/write-shared-skill/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/stateful-y/stateful-y-devkit/blob/main/plugins/stateful-y/skills/write-shared-skill/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Write a skill for the shared stateful-y plugin: a new skill, a moved skill, or a revision, with a review and eval runs. Use when the user wants to create a shared agent skill, share a skill across stateful-y repositories, or add a skill to stateful-y-devkit. Also use it to change, improve or fix a skill of the stateful-y plugin, even if the user does not name this skill. Do not use it for the generated openspec-* skills, which a script writes."
+}

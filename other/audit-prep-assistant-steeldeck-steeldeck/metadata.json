@@ -1,0 +1,38 @@
+{
+  "name": "audit-prep-assistant",
+  "repo": "steeldeck/SteelDeck",
+  "path": ".claude/skills/audit-prep-assistant/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/steeldeck/SteelDeck",
+  "dir_name": "audit-prep-assistant-steeldeck-steeldeck",
+  "downloaded_at": "2027-01-02T11:25:55.638533Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: analysis=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "analysis",
+      "analyze"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "steeldeck",
+  "source_url": "https://github.com/steeldeck/SteelDeck/blob/main/.claude/skills/audit-prep-assistant/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/steeldeck/SteelDeck/blob/main/.claude/skills/audit-prep-assistant/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Prepares codebases for security review using Trail of Bits' checklist. Helps set review goals, runs static analysis tools, increases test coverage, removes dead code, ensures accessibility, and generates documentation (flowcharts, user stories, inline comments). Use when preparing your own codebase to be audited by someone else, getting a repository review-ready before an external security review, deciding what to fix before auditors start, or asking what assessors need from a project. For understanding unfamiliar code you are about to audit, use audit-context-building instead.",
+  "content_fingerprint": "e979aa3caa896090bd27f24092999eedc132ab9a5df73e88ba91fe370116a782"
+}

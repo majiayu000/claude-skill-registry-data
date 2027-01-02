@@ -1,0 +1,37 @@
+{
+  "name": "code-assessment",
+  "repo": "sharma-varun-norc/eds-aem-boilerplate",
+  "path": ".agents/skills/code-assessment/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/sharma-varun-norc/eds-aem-boilerplate",
+  "dir_name": "code-assessment",
+  "downloaded_at": "2027-01-02T10:23:39.450971Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: api=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "api",
+      "sdk"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "sharma-varun-norc",
+  "source_url": "https://github.com/sharma-varun-norc/eds-aem-boilerplate/blob/main/.agents/skills/code-assessment/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/sharma-varun-norc/eds-aem-boilerplate/blob/main/.agents/skills/code-assessment/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Detect, review, and fix code-quality and correctness issues in an AEM as a Cloud Service\nproject \u2014 locally, with no external services or network calls. Use whenever a user wants to\ncheck, review, assess, audit, scan, modernize, upgrade, or fix AEM Java, Sling Models, OSGi,\nor Maven code \u2014 for example: \"check my Sling Models are implemented correctly\", \"review my\n@Inject usage\", \"are my Maven dependencies up to date\", \"scan this AEM project for issues\",\n\"modernize my Sling Models\", or \"fix code-quality problems\". Name the files to assess, or ask\nit to scan the repo; it detects issues, plans, and \u2014 only when you ask \u2014 applies surgical\nedits on a branch or in place, then verifies with mvn compile. It recognises the intent and\nhandles each issue type itself, reporting anything it cannot yet fix."
+}

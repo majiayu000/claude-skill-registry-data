@@ -1,0 +1,38 @@
+{
+  "name": "qa-source",
+  "repo": "stateful-y/stateful-y-devkit",
+  "path": "plugins/stateful-y/skills/qa-source/SKILL.md",
+  "github_branch": "main",
+  "category": "quality",
+  "source": "github.com/stateful-y/stateful-y-devkit",
+  "dir_name": "qa-source",
+  "downloaded_at": "2027-01-02T11:25:30.612958Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "quality",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for quality: quality, review, validate",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "quality",
+      "review",
+      "validate"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "stateful-y",
+  "source_url": "https://github.com/stateful-y/stateful-y-devkit/blob/main/plugins/stateful-y/skills/qa-source/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/stateful-y/stateful-y-devkit/blob/main/plugins/stateful-y/skills/qa-source/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Run a multi-agent QA review of the source code of a Python package for dead code, library idioms, error handling, contradictions, duplication, naming, needless complexity and comments. This is the source dimension of the qa skill. Use when the request contains the word QA or names qa-source. Do not use for any other request to review, check or look at something, such as 'read through this module' or 'fix this function': do that work directly. For any review of a branch or of changes before a push or merge, use pr-review. For several dimensions at once, use qa."
+}

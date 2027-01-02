@@ -1,0 +1,38 @@
+{
+  "name": "incident-reporting-navigator",
+  "repo": "shahinkarimov/claude-skills",
+  "path": "skills/incident-reporting-navigator/SKILL.md",
+  "github_branch": "master",
+  "category": "security",
+  "source": "github.com/shahinkarimov/claude-skills",
+  "dir_name": "incident-reporting-navigator",
+  "downloaded_at": "2027-01-02T10:17:23.104055Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: security, auth, vulnerability",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "security",
+      "auth",
+      "vulnerability"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "shahinkarimov",
+  "source_url": "https://github.com/shahinkarimov/claude-skills/blob/master/skills/incident-reporting-navigator/SKILL.md",
+  "license": "CC-BY-4.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/shahinkarimov/claude-skills/blob/master/skills/incident-reporting-navigator/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when a security incident, data breach, or actively exploited vulnerability raises the question \"who must we notify, where, and by when?\" Screens one incident across the EU reporting regimes \u2014 NIS2, GDPR, DORA, and the Cyber Resilience Act \u2014 determines which duties fire for each involved entity's roles, resolves the receiving authority per regime and member state from served national law, and produces a deadline table in which every duty, authority, and deadline is cited from official publisher text fetched live through the Ansvar Gateway MCP connector. Never answers from model memory."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "adobe-before-and-after-image-edit",
+  "repo": "sharma-varun-norc/eds-aem-boilerplate",
+  "path": ".claude/skills/adobe-before-and-after-image-edit/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/sharma-varun-norc/eds-aem-boilerplate",
+  "dir_name": "adobe-before-and-after-image-edit-sharma-varun-norc-eds-aem-boilerplate",
+  "downloaded_at": "2027-01-02T10:23:52.659901Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-llm=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "ai",
+      "prompt"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "sharma-varun-norc",
+  "source_url": "https://github.com/sharma-varun-norc/eds-aem-boilerplate/blob/main/.claude/skills/adobe-before-and-after-image-edit/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/sharma-varun-norc/eds-aem-boilerplate/blob/main/.claude/skills/adobe-before-and-after-image-edit/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Builds a labeled side-by-side before-and-after comparison from an original photo and its already-edited version. Use this skill whenever the user has two versions of an image and wants them shown together \u2014 \"make a before and after\", \"put the original next to my edit\", \"side-by-side of my retouch\", \"before/after for my portfolio or client\", \"compare these two versions\" \u2014 even if they never say \"before and after\". Compare-only: it needs both images and never edits them. Shows an in-chat Before/After preview; where previews don't render, it builds one side-by-side PNG (if Pillow is already installed) or returns two labeled links. Creates a shareable Firefly Board on request. Gen AI: \u274c"
+}

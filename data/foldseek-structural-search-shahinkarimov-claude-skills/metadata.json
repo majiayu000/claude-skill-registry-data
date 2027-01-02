@@ -1,0 +1,38 @@
+{
+  "name": "foldseek-structural-search",
+  "repo": "shahinkarimov/claude-skills",
+  "path": "skills/foldseek-structural-search/SKILL.md",
+  "github_branch": "master",
+  "category": "data",
+  "source": "github.com/shahinkarimov/claude-skills",
+  "dir_name": "foldseek-structural-search-shahinkarimov-claude-skills",
+  "downloaded_at": "2027-01-02T10:16:18.186659Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "data",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for data: data, database",
+    "score": 2,
+    "runner_up": "api",
+    "runner_up_score": 1,
+    "signals": [
+      "data",
+      "database"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "shahinkarimov",
+  "source_url": "https://github.com/shahinkarimov/claude-skills/blob/master/skills/foldseek-structural-search/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/shahinkarimov/claude-skills/blob/master/skills/foldseek-structural-search/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Performs 3D structural searches of proteins against various databases (PDB, AlphaFold, CATH, MGnify, etc.) using the Foldseek API. Use ONLY when the user provides a physical 3D coordinate file (.cif, .mmcif, or .pdb) and wants to find structurally similar proteins. Do NOT use if the user only provides a protein sequence, gene name, or UniProt ID.",
+  "content_fingerprint": "63a0650765968e0b2413c8f1bbba3ad6e0cdf58aaa7acdb5879e2957f326cfa4"
+}

@@ -1,0 +1,38 @@
+{
+  "name": "T1558.003_kerberoasting",
+  "repo": "sha25x/vexor",
+  "path": ".vexor-skills/skill/mitre_attack/TA0006_credential-access/T1558.003_kerberoasting/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/sha25x/vexor",
+  "dir_name": "t1558-003-kerberoasting-sha25x-vexor",
+  "downloaded_at": "2027-01-02T10:12:01.429964Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, security=2",
+    "score": 2,
+    "runner_up": "security",
+    "runner_up_score": 2,
+    "signals": [
+      "build",
+      "compile"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:list"
+    }
+  },
+  "author": "sha25x",
+  "source_url": "https://github.com/sha25x/vexor/blob/main/.vexor-skills/skill/mitre_attack/TA0006_credential-access/T1558.003_kerberoasting/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/sha25x/vexor/blob/main/.vexor-skills/skill/mitre_attack/TA0006_credential-access/T1558.003_kerberoasting/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Adversaries may abuse a valid Kerberos ticket-granting ticket (TGT) or sniff network traffic to obtain a ticket-granting service (TGS) ticket that may be vulnerable to Brute Force."
+}

@@ -1,0 +1,39 @@
+{
+  "name": "review-tests",
+  "repo": "standard-envs/standard-environments",
+  "path": "packages/plugins/code-review/evals/team-tasks/ge-x540-llm-judge/environment/skills/review-tests/SKILL.md",
+  "github_branch": "main",
+  "category": "testing",
+  "source": "github.com/standard-envs/standard-environments",
+  "dir_name": "review-tests-standard-envs-standard-environment-9",
+  "downloaded_at": "2027-01-02T11:24:50.386435Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "testing",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for testing: test, tdd, integration, e2e",
+    "score": 4,
+    "runner_up": "development",
+    "runner_up_score": 3,
+    "signals": [
+      "test",
+      "tdd",
+      "integration",
+      "e2e"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "standard-envs",
+  "source_url": "https://github.com/standard-envs/standard-environments/blob/main/packages/plugins/code-review/evals/team-tasks/ge-x540-llm-judge/environment/skills/review-tests/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/standard-envs/standard-environments/blob/main/packages/plugins/code-review/evals/team-tasks/ge-x540-llm-judge/environment/skills/review-tests/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when a code change between a base and a head commit must be checked for whether its tests would actually catch a regression, covering untested new behaviour, tests that cannot fail, and brittle or nondeterministic tests."
+}

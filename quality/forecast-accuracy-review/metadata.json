@@ -1,0 +1,39 @@
+{
+  "name": "forecast-accuracy-review",
+  "repo": "shahinkarimov/claude-skills",
+  "path": "skills/forecast-accuracy-review/SKILL.md",
+  "github_branch": "master",
+  "category": "quality",
+  "source": "github.com/shahinkarimov/claude-skills",
+  "dir_name": "forecast-accuracy-review",
+  "downloaded_at": "2027-01-02T10:16:19.012453Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "quality",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for quality: quality, review, validate",
+    "score": 3,
+    "runner_up": "ai-ml",
+    "runner_up_score": 2,
+    "signals": [
+      "quality",
+      "review",
+      "validate"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "shahinkarimov",
+  "source_url": "https://github.com/shahinkarimov/claude-skills/blob/master/skills/forecast-accuracy-review/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/shahinkarimov/claude-skills/blob/master/skills/forecast-accuracy-review/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Evaluate demand-forecast quality honestly - WMAPE, bias and Forecast Value Added against a naive benchmark over a rolling-origin backtest. Use when the user mentions forecast accuracy, MAPE, demand planning performance, tahmin doğruluğu, talep tahmini, or asks whether a forecasting process or tool is worth it. Differentiator - judges the process (value added vs doing nothing), not just the model.",
+  "content_fingerprint": "68c227546e42abe6fb0f72196c016054d623f57d64cd11f3718ba410cc07be2f"
+}

@@ -1,0 +1,39 @@
+{
+  "name": "less-code",
+  "repo": "spin-stack/skills",
+  "path": "plugins/less-code/skills/less-code/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/spin-stack/skills",
+  "dir_name": "less-code",
+  "downloaded_at": "2027-01-02T11:23:04.056488Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for security: security, auth, crypto, audit",
+    "score": 4,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "security",
+      "auth",
+      "crypto",
+      "audit"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "spin-stack",
+  "source_url": "https://github.com/spin-stack/skills/blob/main/plugins/less-code/skills/less-code/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/spin-stack/skills/blob/main/plugins/less-code/skills/less-code/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Review a diff, some files or a package for needless complexity (KISS, YAGNI): unused code, idle layers, decisions written twice, hand-written code the standard library or a library already has. Every finding is checked against the code and the repository's own rules (REVIEW.md, linters). Edits only when asked to apply, delete or reduce. Not for a whole repository, a security audit or performance."
+}

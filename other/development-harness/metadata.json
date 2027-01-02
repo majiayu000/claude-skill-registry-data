@@ -1,0 +1,39 @@
+{
+  "name": "development-harness",
+  "repo": "spotify/confidence-cli",
+  "path": ".claude/skills/development-harness/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/spotify/confidence-cli",
+  "dir_name": "development-harness",
+  "downloaded_at": "2027-01-02T11:23:35.713063Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=3, testing=3",
+    "score": 3,
+    "runner_up": "testing",
+    "runner_up_score": 3,
+    "signals": [
+      "framework",
+      "build",
+      "refactor"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "spotify",
+  "source_url": "https://github.com/spotify/confidence-cli/blob/main/.claude/skills/development-harness/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/spotify/confidence-cli/blob/main/.claude/skills/development-harness/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Quality gates, commit conventions, pre-commit hooks, and CI/CD processes for the Confidence CLI monorepo",
+  "content_fingerprint": "206330d0f5b021356515eb7ff539ac677f0b3d422226e858f5d035a092f5faa0"
+}

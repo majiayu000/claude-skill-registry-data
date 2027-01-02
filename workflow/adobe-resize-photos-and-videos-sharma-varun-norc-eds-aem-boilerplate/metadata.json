@@ -1,0 +1,37 @@
+{
+  "name": "adobe-resize-photos-and-videos",
+  "repo": "sharma-varun-norc/eds-aem-boilerplate",
+  "path": ".claude/skills/adobe-resize-photos-and-videos/SKILL.md",
+  "github_branch": "main",
+  "category": "workflow",
+  "source": "github.com/sharma-varun-norc/eds-aem-boilerplate",
+  "dir_name": "adobe-resize-photos-and-videos-sharma-varun-norc-eds-aem-boilerplate",
+  "downloaded_at": "2027-01-02T10:23:54.653546Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "workflow",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for workflow: workflow, pipeline",
+    "score": 2,
+    "runner_up": "ai-llm",
+    "runner_up_score": 1,
+    "signals": [
+      "workflow",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "sharma-varun-norc",
+  "source_url": "https://github.com/sharma-varun-norc/eds-aem-boilerplate/blob/main/.claude/skills/adobe-resize-photos-and-videos/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/sharma-varun-norc/eds-aem-boilerplate/blob/main/.claude/skills/adobe-resize-photos-and-videos/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Resize photos and videos to exact pixel dimensions or aspect ratios using Adobe tools. Use this skill whenever a user wants to resize, scale, or change the dimensions of an image or video file \u2014 including phrases like \"resize this to 1920x1080\", \"make this 4K\", \"scale to 800x600\", \"change the aspect ratio to 16:9\", \"resize my video\", \"make the image smaller\", \"crop to square\", \"fit this to a specific size\", \"resize for print\", \"resize for web\", \"make it 300 DPI ready\", \"change canvas size\", \"resize a batch of photos\", or any request specifying target dimensions (W\u00d7H, ratio, or named size like \"4K\", \"HD\", \"A4\"). Also triggers for: \"make this fit a specific size\", \"resize to [any dimension]\", \"I need this at [WxH]\", \"scale my video down\", \"change resolution\", \"downscale\", \"upscale\". NOT for social media platform sets (use adobe-create-social-variations for that). Uses image_crop_and_resize for photos, video_resize for videos."
+}

@@ -1,0 +1,40 @@
+{
+  "name": "ov-resources",
+  "repo": "shahinkarimov/claude-skills",
+  "path": "skills/ov-resources/SKILL.md",
+  "github_branch": "master",
+  "category": "documents",
+  "source": "github.com/shahinkarimov/claude-skills",
+  "dir_name": "ov-resources",
+  "downloaded_at": "2027-01-02T10:19:03.673807Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for documents: doc, docs, pdf, word",
+    "score": 4,
+    "runner_up": "analysis",
+    "runner_up_score": 1,
+    "signals": [
+      "doc",
+      "docs",
+      "pdf",
+      "word"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "shahinkarimov",
+  "source_url": "https://github.com/shahinkarimov/claude-skills/blob/master/skills/ov-resources/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/shahinkarimov/claude-skills/blob/master/skills/ov-resources/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Search and read documents, repos, URLs, and other resources stored in OpenViking under viking://resources/. Use whenever the user asks about docs, specs, codebases, papers, or notes that were added to OpenViking (\"check the docs\", \"what does our design doc say\", \"find it in OpenViking\"), or when a task needs reference material this session does not have. Covers picking between find, grep, glob, and list, and drilling from a hit down to the exact file.",
+  "content_fingerprint": "d749155d26d47c29d4c87d497043f7bf8e01ea70e4b8758c9515f853bc11bd4c"
+}
