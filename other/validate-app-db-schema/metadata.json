@@ -1,0 +1,38 @@
+{
+  "name": "validate-app-db-schema",
+  "repo": "rajbos/ai-engineering-fluency",
+  "path": ".claude/skills/validate-app-db-schema/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/rajbos/ai-engineering-fluency",
+  "dir_name": "validate-app-db-schema",
+  "downloaded_at": "2027-01-02T06:25:43.569836Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: data=3, workflow=3",
+    "score": 3,
+    "runner_up": "workflow",
+    "runner_up_score": 3,
+    "signals": [
+      "data",
+      "sql",
+      "database"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "rajbos",
+  "source_url": "https://github.com/rajbos/ai-engineering-fluency/blob/main/.claude/skills/validate-app-db-schema/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/rajbos/ai-engineering-fluency/blob/main/.claude/skills/validate-app-db-schema/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Validate that ~/.copilot/data.db has the required schema for session hierarchy (workspace_parent_links, workspaces, sessions tables and columns). Runs an actual today's-data query so schema regressions are caught early. Use when data.db schema changes may have broken hierarchy enrichment, or on a periodic schedule to detect breaking changes."
+}

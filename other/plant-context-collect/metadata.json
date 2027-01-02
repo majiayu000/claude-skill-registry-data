@@ -1,0 +1,36 @@
+{
+  "name": "plant-context-collect",
+  "repo": "nolte/kamerplanter-goose",
+  "path": ".claude/skills/plant-context-collect/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/nolte/kamerplanter-goose",
+  "dir_name": "plant-context-collect",
+  "downloaded_at": "2027-01-02T05:55:25.798135Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "top category analysis scored 1, below minimum score 2",
+    "score": 1,
+    "runner_up": "context-management",
+    "runner_up_score": 1,
+    "signals": [
+      "analysis"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "nolte",
+  "source_url": "https://github.com/nolte/kamerplanter-goose/blob/master/.claude/skills/plant-context-collect/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/nolte/kamerplanter-goose/blob/master/.claude/skills/plant-context-collect/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Collects and normalises the full analysis context for one Kamerplanter plant instance \u2014 instance master data, species baseline, resolved growth phase, care history, and IPM history \u2014 over the kamerplanter MCP server. Use when a recipe or another skill must judge an observation against what is normal for this specific plant, for example before reading a diary photo, before assessing a nutrient question, or when asked to establish what a plant's current state should look like. Returns a structured context block plus an explicit list of the fields that were absent."
+}

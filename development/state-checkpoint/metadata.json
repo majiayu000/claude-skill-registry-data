@@ -1,0 +1,39 @@
+{
+  "name": "state-checkpoint",
+  "repo": "rcelebrone/Security-Agent-Developer",
+  "path": ".claude/skills/state-checkpoint/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/rcelebrone/Security-Agent-Developer",
+  "dir_name": "state-checkpoint",
+  "downloaded_at": "2027-01-02T06:28:01.302566Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build, compile",
+    "score": 3,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "build",
+      "compile"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "rcelebrone",
+  "source_url": "https://github.com/rcelebrone/Security-Agent-Developer/blob/main/.claude/skills/state-checkpoint/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/rcelebrone/Security-Agent-Developer/blob/main/.claude/skills/state-checkpoint/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Reversão automática de estado (rollback via Git). Cria snapshots antes de modificações e restaura o ambiente imediatamente à versão funcional anterior caso as alterações do agente (em comandos como dot-agent-fix-bug ou dot-agent-new-feature) falhem nos testes locais ou na compilação. Use para \"criar checkpoint\", \"rollback automático\", \"restaurar estado funcional\" ou \"reverter alterações\".",
+  "content_fingerprint": "343df43c83d9716f05d34bfc9d28e6db666c1ead3757632acb81e0e2210ff79d"
+}

@@ -1,0 +1,38 @@
+{
+  "name": "inspect-db",
+  "repo": "okisdev/ai-reference",
+  "path": "skills/inspect-db/SKILL.md",
+  "github_branch": "master",
+  "category": "data",
+  "source": "github.com/okisdev/ai-reference",
+  "dir_name": "inspect-db",
+  "downloaded_at": "2027-01-02T06:01:18.789922Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "data",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for data: data, sql, database",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "data",
+      "sql",
+      "database"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "okisdev",
+  "source_url": "https://github.com/okisdev/ai-reference/blob/master/skills/inspect-db/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/okisdev/ai-reference/blob/master/skills/inspect-db/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Inspect a live database with real SQL before reasoning from ORM schema files or writing any ad hoc SQL against it, resolving the connection from the project's own configuration and staying read-only unless explicitly asked to write."
+}

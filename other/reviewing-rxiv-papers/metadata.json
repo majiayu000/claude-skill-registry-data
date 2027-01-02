@@ -1,0 +1,37 @@
+{
+  "name": "reviewing-rxiv-papers",
+  "repo": "oaustegard/claude-skills",
+  "path": "reviewing-rxiv-papers/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/oaustegard/claude-skills",
+  "dir_name": "reviewing-rxiv-papers",
+  "downloaded_at": "2027-01-02T05:58:21.388144Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-ml=2, bash=2",
+    "score": 2,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "ai",
+      "model"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "oaustegard",
+  "source_url": "https://github.com/oaustegard/claude-skills/blob/main/reviewing-rxiv-papers/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/oaustegard/claude-skills/blob/main/reviewing-rxiv-papers/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Reviews a paper published on rxiv (papers as AT Protocol records) and writes the review as a com.minomobi.rxiv.review record: fetches the pinned version, checks claims one by one, grounds every quote in the source, publishes on go-ahead. Use for \"review this rxiv paper\", \"audit the paper at rxiv.mino.mobi\", \"what reviews does this rxiv paper have\", \"write a review record\"."
+}

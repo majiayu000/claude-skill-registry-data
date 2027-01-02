@@ -1,0 +1,37 @@
+{
+  "name": "agronomy-review",
+  "repo": "nolte/kamerplanter-goose",
+  "path": ".claude/skills/agronomy-review/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/nolte/kamerplanter-goose",
+  "dir_name": "agronomy-review",
+  "downloaded_at": "2027-01-02T05:55:21.779308Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: data=2, writing=2",
+    "score": 2,
+    "runner_up": "writing",
+    "runner_up_score": 2,
+    "signals": [
+      "data",
+      "database"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "nolte",
+  "source_url": "https://github.com/nolte/kamerplanter-goose/blob/master/.claude/skills/agronomy-review/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/nolte/kamerplanter-goose/blob/master/.claude/skills/agronomy-review/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Reviews a recipe, a process spec, or a run's real output as a plant scientist with twenty years in controlled-environment growing, reporting where its advice is biologically wrong, unsafe, or asserts a species-specific value nobody verified. Use when a recipe's agronomic soundness must be checked before it runs against a real garden, or when a report's claims need a qualified reader. Every correction carries three independent sources (a toxicity warning needs one reliable one); anything it cannot support becomes an open research point rather than a softer claim."
+}

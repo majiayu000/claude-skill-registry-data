@@ -1,0 +1,37 @@
+{
+  "name": "maxims-check",
+  "repo": "mark-brannan/claude",
+  "path": "skills/maxims-check/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/mark-brannan/claude",
+  "dir_name": "maxims-check",
+  "downloaded_at": "2027-01-02T05:23:37.725628Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: agent=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "agent",
+      "sub-agent"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "mark-brannan",
+  "source_url": "https://github.com/mark-brannan/claude/blob/main/skills/maxims-check/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/mark-brannan/claude/blob/main/skills/maxims-check/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Read one target (a PR first, or any file, directory or design doc) for breaks of the software maxims in checks/ (POLA, KISS, DRY, YAGNI, SOLID and the rest) and return one table of breaks, cost and rival maxims. Findings, never a verdict. Use on \"/maxims-check\", \"what here would surprise me\", \"check this PR for DRY/YAGNI\". Not for effect on people (/arete-check) or PR comments (/critical-review)."
+}

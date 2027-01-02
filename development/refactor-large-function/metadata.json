@@ -1,0 +1,38 @@
+{
+  "name": "refactor-large-function",
+  "repo": "rajbos/ai-engineering-fluency",
+  "path": ".claude/skills/refactor-large-function/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/rajbos/ai-engineering-fluency",
+  "dir_name": "refactor-large-function",
+  "downloaded_at": "2027-01-02T06:25:43.842467Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, compile, refactor",
+    "score": 3,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "compile",
+      "refactor"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "rajbos",
+  "source_url": "https://github.com/rajbos/ai-engineering-fluency/blob/main/.claude/skills/refactor-large-function/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/rajbos/ai-engineering-fluency/blob/main/.claude/skills/refactor-large-function/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Pick one large function flagged by ESLint max-lines-per-function and refactor it into smaller, focused helpers without breaking tests."
+}

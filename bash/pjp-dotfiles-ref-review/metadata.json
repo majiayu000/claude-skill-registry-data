@@ -1,0 +1,40 @@
+{
+  "name": "pjp-dotfiles-ref-review",
+  "repo": "pollenjp/dotfiles",
+  "path": ".claude/skills/pjp-dotfiles-ref-review/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/pollenjp/dotfiles",
+  "dir_name": "pjp-dotfiles-ref-review",
+  "downloaded_at": "2027-01-02T06:16:50.442844Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for bash: bash, shell, script, cli",
+    "score": 4,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "shell",
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "pollenjp",
+  "source_url": "https://github.com/pollenjp/dotfiles/blob/main/.claude/skills/pjp-dotfiles-ref-review/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/pollenjp/dotfiles/blob/main/.claude/skills/pjp-dotfiles-ref-review/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "この repo (dotfiles) で PR を出す前 (gh pr create・gh pr ready の前) と、review を頼まれたときに使う。diff で変えた名前の 参照元 (呼ぶ側) と、文字で結ばれた所 (言語をまたぐ label・環境変数・欄、雛形と配った写し、README と skill に同じことを 書いた所、版の固定) を rg と LSP で洗い、同じ diff で直したかを確かめ、終えたら HEAD に印を付ける (印の無い HEAD では hook が gh pr create・gh pr ready を止める)。",
+  "content_fingerprint": "6aa3958430be4e0833f25c3d459da5a6b301f7a29b421912e4695cac3a145543"
+}

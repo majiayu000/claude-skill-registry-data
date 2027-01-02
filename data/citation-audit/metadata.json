@@ -1,0 +1,38 @@
+{
+  "name": "citation-audit",
+  "repo": "quzhiii/thesis-skills",
+  "path": "skills/citation-audit/SKILL.md",
+  "github_branch": "main",
+  "category": "data",
+  "source": "github.com/quzhiii/thesis-skills",
+  "dir_name": "citation-audit",
+  "downloaded_at": "2027-01-02T06:25:05.674705Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "data",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for data: data, database, pipeline",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "data",
+      "database",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "quzhiii",
+  "source_url": "https://github.com/quzhiii/thesis-skills/blob/main/skills/citation-audit/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/quzhiii/thesis-skills/blob/main/skills/citation-audit/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Deep local bib/cite consistency audit for LaTeX projects: missing, duplicate and unused bibliography keys, field completeness, claim-citation support triage, hallucination-risk evidence and a reference audit ledger. External metadata database queries are a separate explicit opt-in; everything that cannot be confirmed stays UNKNOWN and is never labeled fabricated, and no citation is ever edited automatically. Use when the user asks to audit references, check \u5f15\u7528\u4e00\u81f4\u6027, find missing/duplicate citations, verify \u53c2\u8003\u6587\u732e\u771f\u5b9e\u6027 or build a citation ledger for advisor review. Reuses the deterministic thesis-skills engines (integrity, risk, ledger); no full-text search service, no network by default."
+}

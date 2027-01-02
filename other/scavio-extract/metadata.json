@@ -1,0 +1,37 @@
+{
+  "name": "scavio-extract",
+  "repo": "scavio-ai/scavio-plugins",
+  "path": "plugins/scavio/skills/scavio-extract/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/scavio-ai/scavio-plugins",
+  "dir_name": "scavio-extract",
+  "downloaded_at": "2027-01-02T06:43:09.103314Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: documents=2, writing=2",
+    "score": 2,
+    "runner_up": "writing",
+    "runner_up_score": 2,
+    "signals": [
+      "docs",
+      "markdown"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "scavio-ai",
+  "source_url": "https://github.com/scavio-ai/scavio-plugins/blob/main/plugins/scavio/skills/scavio-extract/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/scavio-ai/scavio-plugins/blob/main/plugins/scavio/skills/scavio-extract/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when the user pastes a link or asks to read, summarize, quote or convert a web page, list a site's pages, or read several pages or a whole docs site - returns public pages as clean Markdown, plain text or HTML through Scavio."
+}

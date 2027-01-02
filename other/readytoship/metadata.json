@@ -1,0 +1,39 @@
+{
+  "name": "readytoship",
+  "repo": "msr2604/readytoship",
+  "path": "skills/readytoship/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/msr2604/readytoship",
+  "dir_name": "readytoship",
+  "downloaded_at": "2027-01-02T05:43:33.368250Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=4, platform=4",
+    "score": 4,
+    "runner_up": "platform",
+    "runner_up_score": 4,
+    "signals": [
+      "code",
+      "framework",
+      "build",
+      "debug"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "msr2604",
+  "source_url": "https://github.com/msr2604/readytoship/blob/main/skills/readytoship/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/msr2604/readytoship/blob/main/skills/readytoship/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Checks a built Android or iOS app (.aab, .apk, .ipa or .app) against current Google Play and App Store rules with the readytoship CLI, and explains how to fix what it finds. Use before uploading or submitting a mobile build; after changing targetSdk, minSdk, Info.plist, permissions, privacy manifests, native libraries, or Flutter, React Native or other SDK versions; or when Google Play or App Store Connect rejected a build."
+}

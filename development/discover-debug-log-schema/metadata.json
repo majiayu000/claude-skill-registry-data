@@ -1,0 +1,38 @@
+{
+  "name": "discover-debug-log-schema",
+  "repo": "rajbos/ai-engineering-fluency",
+  "path": ".claude/skills/discover-debug-log-schema/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/rajbos/ai-engineering-fluency",
+  "dir_name": "discover-debug-log-schema",
+  "downloaded_at": "2027-01-02T06:25:44.237102Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build, debug",
+    "score": 3,
+    "runner_up": "ai-llm",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build",
+      "debug"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "rajbos",
+  "source_url": "https://github.com/rajbos/ai-engineering-fluency/blob/main/.claude/skills/discover-debug-log-schema/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/rajbos/ai-engineering-fluency/blob/main/.claude/skills/discover-debug-log-schema/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Enumerate the real schema of VS Code Copilot Chat's debug logs (workspaceStorage/*/GitHub.copilot-chat/debug-logs/*/main.jsonl) from files on the current machine \u2014 every event type and field, flagged by whether this repo reads it \u2014 and verify the exact-AIU billing contract the extension depends on is still intact. Use after a Copilot Chat update, when exact costs look wrong or have silently become estimates, or to find event types and fields we could start using."
+}

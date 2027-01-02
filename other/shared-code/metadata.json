@@ -1,0 +1,37 @@
+{
+  "name": "shared-code",
+  "repo": "naomiaro/waveform-playlist",
+  "path": ".claude/skills/shared-code/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/naomiaro/waveform-playlist",
+  "dir_name": "shared-code",
+  "downloaded_at": "2027-01-02T05:46:42.489208Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: design=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "design",
+      "component"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "naomiaro",
+  "source_url": "https://github.com/naomiaro/waveform-playlist/blob/main/.claude/skills/shared-code/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/naomiaro/waveform-playlist/blob/main/.claude/skills/shared-code/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when writing, changing or fixing a rule in ANY package - a validation, a limit, a default, a formula, a parser, a fetch or timeout policy, a mapping of states to colours, a key binding, a table of names, an error message's condition, not a literal that only styles one view - before writing it, to put it in core (or engine, or the @dawcore/<feature> package of a feature that has one) from the first line and to find every existing copy; when adding or fixing behaviour in one of the two editors (React in packages/react; web components in packages/dawcore) that the other also has; when a bug is fixed on one side only; when a review or an issue says the two editors behave differently; before asking the maintainer anything about how one editor should behave (the two always match, and the skill says which behaviour both get without asking); when a design is about to offer \"a copy in each package\" as an option; and when a test file copies another package's tests."
+}

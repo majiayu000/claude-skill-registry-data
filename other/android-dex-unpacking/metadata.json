@@ -1,0 +1,38 @@
+{
+  "name": "android-dex-unpacking",
+  "repo": "muyang520/MuProbe-Agent",
+  "path": "skills/android-dex-unpacking/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/muyang520/MuProbe-Agent",
+  "dir_name": "android-dex-unpacking",
+  "downloaded_at": "2027-01-02T05:44:18.793389Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=3, development=3",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 3,
+    "signals": [
+      "bash",
+      "shell",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "muyang520",
+  "source_url": "https://github.com/muyang520/MuProbe-Agent/blob/main/skills/android-dex-unpacking/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/muyang520/MuProbe-Agent/blob/main/skills/android-dex-unpacking/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Identifies commercial Android APK packers (360, Tencent Legu, Bangcle, IJiami, NetEase Yidun, etc.), APK Signature Schemes (V1/V2/V3), and guides memory DEX dumping or instruction-extraction recovery during authorized security audits. Use when JADX shows only StubApp/ProxyApplication, business classes are missing, or repackaged APKs crash on startup."
+}

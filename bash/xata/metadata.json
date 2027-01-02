@@ -1,0 +1,39 @@
+{
+  "name": "xata",
+  "repo": "n2g7/agent-skills",
+  "path": "skills/database/xata/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/n2g7/agent-skills",
+  "dir_name": "xata",
+  "downloaded_at": "2027-01-02T05:45:39.952208Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, shell, script, cli",
+    "score": 4,
+    "runner_up": "data",
+    "runner_up_score": 3,
+    "signals": [
+      "bash",
+      "shell",
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "n2g7",
+  "source_url": "https://github.com/n2g7/agent-skills/blob/main/skills/database/xata/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/n2g7/agent-skills/blob/main/skills/database/xata/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Xata is a managed PostgreSQL platform with instant copy-on-write database branching, zero-downtime schema migrations (pgroll), data anonymization and scale to zero. Use when the user wants to create a Xata project or branch, get a Postgres connection string, give a coding agent or pull request its own isolated database, run `xata roll` migrations, clone a production database, or asks about the old Xata TypeScript SDK (retired February 2026)."
+}

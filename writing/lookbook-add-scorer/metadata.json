@@ -1,0 +1,37 @@
+{
+  "name": "lookbook-add-scorer",
+  "repo": "reeleehq/lookbook",
+  "path": ".claude/skills/lookbook-add-scorer/SKILL.md",
+  "github_branch": "main",
+  "category": "writing",
+  "source": "github.com/reeleehq/lookbook",
+  "dir_name": "lookbook-add-scorer",
+  "downloaded_at": "2027-01-02T06:30:26.122912Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "writing",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for writing: writing, copy",
+    "score": 2,
+    "runner_up": "ai-ml",
+    "runner_up_score": 1,
+    "signals": [
+      "writing",
+      "copy"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "reeleehq",
+  "source_url": "https://github.com/reeleehq/lookbook/blob/main/.claude/skills/lookbook-add-scorer/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/reeleehq/lookbook/blob/main/.claude/skills/lookbook-add-scorer/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when adding a new per-image metric (scorer) to lookbook \u2014 wrapping a model from pyiqa/insightface/CLIP, adding technical metrics like noise or compression detection, or any \"score one image\" annotation producer. Triggers on \"add a scorer\", \"wrap pyiqa model X\", \"add a metric for Y\", \"score images by Z\"."
+}

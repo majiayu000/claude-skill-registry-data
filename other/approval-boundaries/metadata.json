@@ -1,0 +1,37 @@
+{
+  "name": "approval-boundaries",
+  "repo": "reply-team/jason-ai",
+  "path": "skills/business/approval-boundaries/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/reply-team/jason-ai",
+  "dir_name": "approval-boundaries",
+  "downloaded_at": "2027-01-02T06:31:33.697940Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: business=2, planning=2",
+    "score": 2,
+    "runner_up": "planning",
+    "runner_up_score": 2,
+    "signals": [
+      "business",
+      "operations"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "reply-team",
+  "source_url": "https://github.com/reply-team/jason-ai/blob/main/skills/business/approval-boundaries/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/reply-team/jason-ai/blob/main/skills/business/approval-boundaries/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Where an agent must stop and ask the user before acting, how an operation's approval class is derived from its reversibility and its reach, what a valid confirmation looks like, and the one case where acting first is correct. Covers previews, retries and idempotency keys, unattended runs, standing approvals and anomaly stop-rules. Use before any operation that reaches a real person, when deciding whether an approval still applies, or when configuring an agent to run without a human present."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "looot-landing-page-teardown",
+  "repo": "loootai/looot-skills",
+  "path": "skills/looot-landing-page-teardown/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/loootai/looot-skills",
+  "dir_name": "looot-landing-page-teardown",
+  "downloaded_at": "2027-01-02T05:13:48.227076Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: api=2, documents=2",
+    "score": 2,
+    "runner_up": "documents",
+    "runner_up_score": 2,
+    "signals": [
+      "api",
+      "endpoint"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "loootai",
+  "source_url": "https://github.com/loootai/looot-skills/blob/main/skills/looot-landing-page-teardown/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/loootai/looot-skills/blob/main/skills/looot-landing-page-teardown/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Reads a landing page and lists its tech stack, headline, offer, proof and call to action, then suggests what to test. Use when the user says things like \"open this landing page and list its tech stack, headline, offer, proof and call to action, then tell me what to test against it\", \"tear down a landing page\" or \"landing page teardown\". Runs through looot, billed per call."
+}

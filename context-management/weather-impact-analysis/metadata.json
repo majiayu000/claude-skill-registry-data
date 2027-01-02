@@ -1,0 +1,37 @@
+{
+  "name": "weather-impact-analysis",
+  "repo": "nolte/kamerplanter-goose",
+  "path": ".claude/skills/weather-impact-analysis/SKILL.md",
+  "github_branch": "master",
+  "category": "context-management",
+  "source": "github.com/nolte/kamerplanter-goose",
+  "dir_name": "weather-impact-analysis",
+  "downloaded_at": "2027-01-02T05:55:28.162595Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "context-management",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for context-management: context, retrieval",
+    "score": 2,
+    "runner_up": "analysis",
+    "runner_up_score": 1,
+    "signals": [
+      "context",
+      "retrieval"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "nolte",
+  "source_url": "https://github.com/nolte/kamerplanter-goose/blob/master/.claude/skills/weather-impact-analysis/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/nolte/kamerplanter-goose/blob/master/.claude/skills/weather-impact-analysis/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Turns the weather and forecast a person supplies, and optionally one Home Assistant weather reading, into exposures for one plant: per factor (temperature extremes, rainfall, wind, humidity, heat and cold events, forecast changes) exposure, no exposure in the supplied data, or no source, each with the threshold it was judged against and the area it is likely to affect (care, health, harvest timing). Use when a recipe must say what the weather means for named plants, or when the daily check needs the weather domain. Never turns weather into a plant symptom or into evidence about the plant's present state, keeps symptoms in a block of their own linked only as consistent with, never averages two weather sources, and reports every factor as no source when nothing was supplied."
+}

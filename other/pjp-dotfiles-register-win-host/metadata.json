@@ -1,0 +1,37 @@
+{
+  "name": "pjp-dotfiles-register-win-host",
+  "repo": "pollenjp/dotfiles",
+  "path": "nix/files/claude/skills/pjp-dotfiles-register-win-host/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/pollenjp/dotfiles",
+  "dir_name": "pjp-dotfiles-register-win-host",
+  "downloaded_at": "2027-01-02T06:16:51.776896Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "top category ai-llm scored 1, below minimum score 2",
+    "score": 1,
+    "runner_up": "ai-ml",
+    "runner_up_score": 1,
+    "signals": [
+      "ai"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "pollenjp",
+  "source_url": "https://github.com/pollenjp/dotfiles/blob/main/nix/files/claude/skills/pjp-dotfiles-register-win-host/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/pollenjp/dotfiles/blob/main/nix/files/claude/skills/pjp-dotfiles-register-win-host/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Windows の PC のホストの値を、手元の %USERPROFILE%\\.config\\dotfiles\\host.toml から dotfiles-private の win/hosts/<Windows のユーザー名>@<PC の名前>.toml へ移す (登録する) とき・登録した値を直すときに読む。新しい Windows の PC の手順の 5. (ホストの値を個人の設定にし、dotfiles-private に足す) をするとき、Windows で「この PC を dotfiles-private に登録して」「host.toml を dotfiles-private の管理に移して」「この PC の group を all にして」「この PC に道具 (windowsXxx) を足して」と言われたとき、dotfiles check が 「ホストの値が 2 つある」と出したときにも読む。Linux・macOS・WSL の home-manager のホスト (nix/hosts/*.nix) は pjp-dotfiles-register-host の側。",
+  "content_fingerprint": "57ace59d3b973c61cf52464cdf51c6df84b4d0db1457dae58a195c0b8211b458"
+}

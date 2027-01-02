@@ -1,0 +1,36 @@
+{
+  "name": "pr-review-readiness",
+  "repo": "rajbos/ai-engineering-fluency",
+  "path": ".github/skills/pr-review-readiness/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/rajbos/ai-engineering-fluency",
+  "dir_name": "pr-review-readiness-rajbos-ai-engineering-fluen",
+  "downloaded_at": "2027-01-02T06:25:46.673234Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "top category agent scored 1, below minimum score 2",
+    "score": 1,
+    "runner_up": "api",
+    "runner_up_score": 1,
+    "signals": [
+      "agent"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "rajbos",
+  "source_url": "https://github.com/rajbos/ai-engineering-fluency/blob/main/.github/skills/pr-review-readiness/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/rajbos/ai-engineering-fluency/blob/main/.github/skills/pr-review-readiness/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Determine whether GitHub's native automatic Copilot PR review (copilot-pull-request-reviewer[bot]) has finished for a PR's current head commit, before acting on \"no review comments\" or replying to/resolving review threads. Use before treating a PR's review state as final while driving it to green or handling a PR-activity webhook event."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "harvest-planning",
+  "repo": "nolte/kamerplanter-goose",
+  "path": ".claude/skills/harvest-planning/SKILL.md",
+  "github_branch": "master",
+  "category": "planning",
+  "source": "github.com/nolte/kamerplanter-goose",
+  "dir_name": "harvest-planning",
+  "downloaded_at": "2027-01-02T05:55:22.520398Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "planning",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for planning: planning, plan",
+    "score": 2,
+    "runner_up": "analysis",
+    "runner_up_score": 1,
+    "signals": [
+      "planning",
+      "plan"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "nolte",
+  "source_url": "https://github.com/nolte/kamerplanter-goose/blob/master/.claude/skills/harvest-planning/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/nolte/kamerplanter-goose/blob/master/.claude/skills/harvest-planning/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Judges whether one plant is ready to harvest \u2014 ready, approaching, not ready, not harvestable, or insufficient evidence \u2014 from an observed maturity indicator weighed against the harvest months of its growing period, its position against the cultivar's days to maturity and the growth-stage hand-off, adds a pre-harvest safety-interval gate from treatments the person says were applied, and, for up to five plants, orders them into a harvest plan with windows, workload counts and storage constraints. Use when a recipe must say whether a plant can be picked, or when several plants' harvests must be sequenced. Never decides from the calendar or the plant's age alone, never computes a harvest date from days to maturity, never invents a yield, a storage limit or an effort, and records nothing."
+}

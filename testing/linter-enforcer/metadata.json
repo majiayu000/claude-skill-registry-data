@@ -1,0 +1,39 @@
+{
+  "name": "linter-enforcer",
+  "repo": "rcelebrone/Security-Agent-Developer",
+  "path": ".claude/skills/linter-enforcer/SKILL.md",
+  "github_branch": "main",
+  "category": "testing",
+  "source": "github.com/rcelebrone/Security-Agent-Developer",
+  "dir_name": "linter-enforcer",
+  "downloaded_at": "2027-01-02T06:28:01.138768Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "testing",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for testing: test, qa, tdd",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "test",
+      "qa",
+      "tdd"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "rcelebrone",
+  "source_url": "https://github.com/rcelebrone/Security-Agent-Developer/blob/main/.claude/skills/linter-enforcer/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/rcelebrone/Security-Agent-Developer/blob/main/.claude/skills/linter-enforcer/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Validação sintática e de formatação estrita via ferramentas CLI nativas (ESLint, Prettier, Ruff, Biome, Clippy, etc.). Portão determinístico duro que bloqueia código antes da revisão probabilística (code-review). Use para \"validar lint\", \"checar formatação\" ou \"executar linter\".",
+  "content_fingerprint": "0fe7b54599c73e83621866bf7cdeb972900ecd1d810470ec0105d371e00be260"
+}

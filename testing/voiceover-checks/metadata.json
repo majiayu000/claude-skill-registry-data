@@ -1,0 +1,38 @@
+{
+  "name": "voiceover-checks",
+  "repo": "naomiaro/waveform-playlist",
+  "path": ".claude/skills/voiceover-checks/SKILL.md",
+  "github_branch": "main",
+  "category": "testing",
+  "source": "github.com/naomiaro/waveform-playlist",
+  "dir_name": "voiceover-checks",
+  "downloaded_at": "2027-01-02T05:46:45.178142Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "testing",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for testing: test, e2e, playwright",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "test",
+      "e2e",
+      "playwright"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "naomiaro",
+  "source_url": "https://github.com/naomiaro/waveform-playlist/blob/main/.claude/skills/voiceover-checks/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/naomiaro/waveform-playlist/blob/main/.claude/skills/voiceover-checks/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when a change has to be heard with VoiceOver on a Mac - a live region, an alert, a label, a focus move - when a session in a terminal has to find out what VoiceOver really says in Chrome or Safari, when a message is on the page but seems not to be spoken, or when `last phrase` over AppleScript hangs or is refused."
+}

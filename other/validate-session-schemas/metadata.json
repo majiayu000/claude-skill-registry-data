@@ -1,0 +1,37 @@
+{
+  "name": "validate-session-schemas",
+  "repo": "rajbos/ai-engineering-fluency",
+  "path": ".claude/skills/validate-session-schemas/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/rajbos/ai-engineering-fluency",
+  "dir_name": "validate-session-schemas",
+  "downloaded_at": "2027-01-02T06:25:44.098694Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-ml=2, analysis=2",
+    "score": 2,
+    "runner_up": "analysis",
+    "runner_up_score": 2,
+    "signals": [
+      "ai",
+      "model"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "rajbos",
+  "source_url": "https://github.com/rajbos/ai-engineering-fluency/blob/main/.claude/skills/validate-session-schemas/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/rajbos/ai-engineering-fluency/blob/main/.claude/skills/validate-session-schemas/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Loop over recent local AI-coding session log files for every supported file-based platform (Copilot Chat, Copilot CLI, JetBrains, Claude Code, Gemini CLI, Antigravity, OpenCode, Mistral Vibe) and validate they still match the documented schema, while surfacing newly-discovered fields we could start using. Use after an editor/CLI update, when adding a parser, or on a schedule to catch schema drift early."
+}

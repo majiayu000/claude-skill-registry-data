@@ -1,0 +1,40 @@
+{
+  "name": "mobile-auto-re-orchestrator",
+  "repo": "muyang520/MuProbe-Agent",
+  "path": "skills/mobile-auto-re-orchestrator/SKILL.md",
+  "github_branch": "main",
+  "category": "platform",
+  "source": "github.com/muyang520/MuProbe-Agent",
+  "dir_name": "mobile-auto-re-orchestrator",
+  "downloaded_at": "2027-01-02T05:44:19.204060Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "platform",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for platform: platform, device, adb, android, ios",
+    "score": 5,
+    "runner_up": "development",
+    "runner_up_score": 3,
+    "signals": [
+      "platform",
+      "device",
+      "adb",
+      "android",
+      "ios"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "muyang520",
+  "source_url": "https://github.com/muyang520/MuProbe-Agent/blob/main/skills/mobile-auto-re-orchestrator/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/muyang520/MuProbe-Agent/blob/main/skills/mobile-auto-re-orchestrator/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Orchestrates an authorized, evidence-driven Android or iOS reverse-engineering loop across APK/IPA intake, real-device screen reading and controlled taps, mitmproxy traffic capture, logcat/device logs, JADX/IDA static pivots, FairPlay and ARM64/LLDB pivots, Frida ground-truth vectors, and a mandatory 1:1 expected-versus-actual verification gate. Use when an agent must operate a test device end to end instead of only running isolated reverse-engineering tools."
+}

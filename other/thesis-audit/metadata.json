@@ -1,0 +1,37 @@
+{
+  "name": "thesis-audit",
+  "repo": "quzhiii/thesis-skills",
+  "path": "skills/thesis-audit/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/quzhiii/thesis-skills",
+  "dir_name": "thesis-audit",
+  "downloaded_at": "2027-01-02T06:25:05.526607Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, data=2",
+    "score": 2,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "quzhiii",
+  "source_url": "https://github.com/quzhiii/thesis-skills/blob/main/skills/thesis-audit/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/quzhiii/thesis-skills/blob/main/skills/thesis-audit/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Read-only pre-submission audit for LaTeX theses and papers: checks citation integrity, missing/duplicate bibliography keys, broken references, format, language and structure findings, then produces a prioritized, evidence-linked issue list and an openable HTML report bundle. Use when the user asks to check a thesis or paper before submission, find remaining problems, audit references/format/structure, run \u63d0\u4ea4\u524d\u68c0\u67e5 / \u8bba\u6587\u4f53\u68c0 / \u67e5\u6f0f, or asks \"what issues are left before I submit, don't change anything yet\". Runs deterministic local Python checkers; never edits the thesis; no LaTeX or network required."
+}

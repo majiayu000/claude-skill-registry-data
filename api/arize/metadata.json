@@ -1,0 +1,38 @@
+{
+  "name": "arize",
+  "repo": "n2g7/agent-skills",
+  "path": "skills/ai-llm/arize/SKILL.md",
+  "github_branch": "main",
+  "category": "api",
+  "source": "github.com/n2g7/agent-skills",
+  "dir_name": "arize",
+  "downloaded_at": "2027-01-02T05:45:35.026616Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "api",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for api: api, sdk, endpoint",
+    "score": 3,
+    "runner_up": "ai-llm",
+    "runner_up_score": 2,
+    "signals": [
+      "api",
+      "sdk",
+      "endpoint"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "n2g7",
+  "source_url": "https://github.com/n2g7/agent-skills/blob/main/skills/ai-llm/arize/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/n2g7/agent-skills/blob/main/skills/ai-llm/arize/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Arize is an AI observability platform, and Phoenix is its open-source tracing and evaluation tool for LLM applications. Use this skill when the user wants to trace OpenAI or LangChain calls, run a local Phoenix server, score RAG answers for faithfulness, debug slow or wrong LLM responses, or send OpenTelemetry traces to Arize for production monitoring."
+}

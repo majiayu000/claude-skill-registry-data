@@ -1,0 +1,39 @@
+{
+  "name": "frontend-testing",
+  "repo": "rostyslav-melnychuk-official/meridian-workspace",
+  "path": ".claude/skills/frontend-testing/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/rostyslav-melnychuk-official/meridian-workspace",
+  "dir_name": "frontend-testing",
+  "downloaded_at": "2027-01-02T06:36:49.310190Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: design=3, testing=3",
+    "score": 3,
+    "runner_up": "testing",
+    "runner_up_score": 3,
+    "signals": [
+      "ui",
+      "frontend",
+      "component"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "rostyslav-melnychuk-official",
+  "source_url": "https://github.com/rostyslav-melnychuk-official/meridian-workspace/blob/main/.claude/skills/frontend-testing/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/rostyslav-melnychuk-official/meridian-workspace/blob/main/.claude/skills/frontend-testing/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Testing strategy for Meridian's web app. Covers Storybook story tests and local-only visual regression for the UI kit package, Vitest + Testing Library for form components, feature UI (snapshot per state + behaviour), hooks (renderHook with QueryClientProvider, stubbed fetch with json/problem helpers, live events), the renderInForm helper for forms, no unit tests for containers, where user-flow e2e lives (apps/e2e, see e2e-testing), and naming tests after the OpenSpec scenario they cover. Use when writing or reviewing tests in apps/web or deciding what kind of test a frontend change needs.",
+  "content_fingerprint": "9d05656ed9dfd83e71c73a67824ae587c6b152103b337cf09525bfd044157006"
+}

@@ -1,0 +1,37 @@
+{
+  "name": "trace-delegate",
+  "repo": "nikolai-vysotskyi/trace-mcp",
+  "path": "skills/trace-delegate/SKILL.md",
+  "github_branch": "master",
+  "category": "development",
+  "source": "github.com/nikolai-vysotskyi/trace-mcp",
+  "dir_name": "trace-delegate",
+  "downloaded_at": "2027-01-02T05:52:53.937405Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, debug",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "debug"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "nikolai-vysotskyi",
+  "source_url": "https://github.com/nikolai-vysotskyi/trace-mcp/blob/master/skills/trace-delegate/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/nikolai-vysotskyi/trace-mcp/blob/master/skills/trace-delegate/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Hand a self-contained code change to `trace-mcp oneshot` instead of exploring and editing yourself, or instead of starting a subagent or worker for it. Use FIRST when the user asks to implement, fix, extend or create something that can be stated in one paragraph with a checkable result. It uses a fraction of the tokens. Not for questions, debugging that needs running the app, or changes that depend on this conversation and cannot be restated."
+}

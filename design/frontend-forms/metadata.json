@@ -1,0 +1,39 @@
+{
+  "name": "frontend-forms",
+  "repo": "rostyslav-melnychuk-official/meridian-workspace",
+  "path": ".claude/skills/frontend-forms/SKILL.md",
+  "github_branch": "main",
+  "category": "design",
+  "source": "github.com/rostyslav-melnychuk-official/meridian-workspace",
+  "dir_name": "frontend-forms",
+  "downloaded_at": "2027-01-02T06:36:48.372780Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "design",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for design: ui, frontend, component",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "ui",
+      "frontend",
+      "component"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "rostyslav-melnychuk-official",
+  "source_url": "https://github.com/rostyslav-melnychuk-official/meridian-workspace/blob/main/.claude/skills/frontend-forms/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/rostyslav-melnychuk-official/meridian-workspace/blob/main/.claude/skills/frontend-forms/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "How to build forms in Meridian's web app. Covers the flat-props pattern (hook owns the React Hook Form instance and submit mutation, container wraps UI in FormProvider, feature UI owns its <form> and layout without importing React Hook Form), shared form components in src/shared/form bound by name, validation with Zod schemas from @meridian/api-schemas using message IDs, and mapping server errors (ApiError.code, VALIDATION_FAILED field errors) onto fields or a form error. Use when adding or changing any form, input field, or form component.",
+  "content_fingerprint": "d560461972fea1212edd3ec5e92f69deac74ebc0051fb35fae32cb875fe8cc6b"
+}

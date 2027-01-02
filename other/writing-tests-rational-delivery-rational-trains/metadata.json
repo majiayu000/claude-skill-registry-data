@@ -1,0 +1,38 @@
+{
+  "name": "writing-tests",
+  "repo": "rational-delivery/rational-trains",
+  "path": ".claude/skills/writing-tests/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/rational-delivery/rational-trains",
+  "dir_name": "writing-tests-rational-delivery-rational-trains",
+  "downloaded_at": "2027-01-02T06:27:24.698803Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, testing=2",
+    "score": 2,
+    "runner_up": "testing",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "rational-delivery",
+  "source_url": "https://github.com/rational-delivery/rational-trains/blob/main/.claude/skills/writing-tests/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/rational-delivery/rational-trains/blob/main/.claude/skills/writing-tests/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "How a test is written so it fails on the bug and never on a slow or busy machine. Pick the cheapest level that can fail on it, wait on the event and never on time, never write into the shared tree, keep a file small. Use before writing or changing a test, when a test is flaky or slow, or when the owner writes \"how should this be tested\", \"writing tests\", \"flaky test\", \"как писать тесты\", \"тест мигает\". Advice for the author; the reviewers check its two hard rules.",
+  "content_fingerprint": "a4a18e93ddd442b17f4bfcd39970a5b2e4b8c273ef83fda6be1041b029286c1e"
+}

@@ -1,0 +1,39 @@
+{
+  "name": "anti-analysis-bypass",
+  "repo": "muyang520/MuProbe-Agent",
+  "path": "skills/anti-analysis-bypass/SKILL.md",
+  "github_branch": "main",
+  "category": "platform",
+  "source": "github.com/muyang520/MuProbe-Agent",
+  "dir_name": "anti-analysis-bypass",
+  "downloaded_at": "2027-01-02T05:44:18.483801Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "platform",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for platform: device, adb, android, ios",
+    "score": 4,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "device",
+      "adb",
+      "android",
+      "ios"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "muyang520",
+  "source_url": "https://github.com/muyang520/MuProbe-Agent/blob/main/skills/anti-analysis-bypass/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/muyang520/MuProbe-Agent/blob/main/skills/anti-analysis-bypass/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Diagnoses anti-Frida, anti-debugging, Root/Jailbreak detection, emulator checks, and hardware Key Attestation boundaries on Android and iOS during authorized security assessments. Use when attaching Frida or LLDB crashes the app (SIGABRT/SIGSEGV/exit_group), or when apps block rooted/jailbroken test devices."
+}

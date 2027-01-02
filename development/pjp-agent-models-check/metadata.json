@@ -1,0 +1,38 @@
+{
+  "name": "pjp-agent-models-check",
+  "repo": "pollenjp/dotfiles",
+  "path": ".claude/skills/pjp-agent-models-check/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/pollenjp/dotfiles",
+  "dir_name": "pjp-agent-models-check",
+  "downloaded_at": "2027-01-02T06:16:50.288748Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, debug",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "debug"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "pollenjp",
+  "source_url": "https://github.com/pollenjp/dotfiles/blob/main/.claude/skills/pjp-agent-models-check/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/pollenjp/dotfiles/blob/main/.claude/skills/pjp-agent-models-check/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "agent-selector (c・cs・a・x。nix/pkgs/agent-selector) の model と effort の選択肢・既定を、claude・codex・agy の今のモデルの一覧と 突き合わせて表にし、直すと決まったら PR を出す、この repo の点検 (月 1 回と、CLI の版を上げたとき)。「モデルの一覧を点検して」 「新しいモデルが出ていないか見て」「agent-selector のモデルを新しくして」「/pjp-agent-models-check」と言われたとき、定期に回す skill (pjp-periodic) が呼んだとき、claude・codex・agy の版 (nix/pkgs/claude-code・nix/pkgs/codex の releases.json・win/agy) を上げたとき・上げる PR を 出すとき、agent-selector の model・effort の選択肢や既定を直すときに読む。",
+  "content_fingerprint": "ad52776e4cb7378fae5b223a6ea885802b846ecc9fb9b765eacdf8233f0f5b3e"
+}

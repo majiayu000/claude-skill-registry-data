@@ -1,0 +1,39 @@
+{
+  "name": "pjp-hc-hub",
+  "repo": "pollenjp/dotfiles",
+  "path": "nix/files/claude/skills/pjp-hc-hub/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/pollenjp/dotfiles",
+  "dir_name": "pjp-hc-hub",
+  "downloaded_at": "2027-01-02T06:16:49.437306Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: dev, code, build",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "dev",
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "pollenjp",
+  "source_url": "https://github.com/pollenjp/dotfiles/blob/main/nix/files/claude/skills/pjp-hc-hub/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/pollenjp/dotfiles/blob/main/nix/files/claude/skills/pjp-hc-hub/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "herdr-app と hc のハブ (`~/h`。Windows は `%USERPROFILE%\\h`) かその worktree にいる会話 (`HC_TERMINAL_ID` がある) で、最初に読む。 `pjp hub hello` が NG や !! を出した・Write / Edit が hook (`pjp hub guard`) に止められた・panel (mod `pjp-hub-panel`) に問いや 子の進み具合や図を出す・panel の印 (×・押した段) を読む・panel を開き直す・space の行の印 (mod `pjp-spaces`) を直す・herdr-app を 上げて取り込む・ハブを作る (`pjp hub init`)・ハブの worktree を片付けるときも読む。`HC_TERMINAL_ID` の無い T3 Code の会話は pjp-t3-hub、Orca の会話 (`ORCA_WORKTREE_ID`) は pjp-orca-hub",
+  "content_fingerprint": "190d1f2ff0ecba9d2f2b62b392951f50fef5af2931028eafa5a032028cddc32c"
+}

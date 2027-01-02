@@ -1,0 +1,37 @@
+{
+  "name": "lookbook-dev",
+  "repo": "reeleehq/lookbook",
+  "path": ".claude/skills/lookbook-dev/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/reeleehq/lookbook",
+  "dir_name": "lookbook-dev",
+  "downloaded_at": "2027-01-02T06:30:24.927345Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-ml=2, data=2",
+    "score": 2,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "model",
+      "training"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "reeleehq",
+  "source_url": "https://github.com/reeleehq/lookbook/blob/main/.claude/skills/lookbook-dev/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/reeleehq/lookbook/blob/main/.claude/skills/lookbook-dev/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when developing or modifying the lookbook package \u2014 extending the curation pipeline, adding scorers/selectors/embedders, working with the manifest, swapping storage backends. Triggers on lookbook architecture questions, \"how do I add a scorer\", \"where does the manifest live\", \"what's the registry pattern\", or any work inside the lookbook repo."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "looot-website-agent-readiness-check",
+  "repo": "loootai/looot-skills",
+  "path": "skills/looot-website-agent-readiness-check/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/loootai/looot-skills",
+  "dir_name": "looot-website-agent-readiness-check",
+  "downloaded_at": "2027-01-02T05:13:48.706878Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: api=2, marketing=2",
+    "score": 2,
+    "runner_up": "marketing",
+    "runner_up_score": 2,
+    "signals": [
+      "api",
+      "endpoint"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "loootai",
+  "source_url": "https://github.com/loootai/looot-skills/blob/main/skills/looot-website-agent-readiness-check/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/loootai/looot-skills/blob/main/skills/looot-website-agent-readiness-check/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Scores a website from 0 to 100 on 19 checks for AI agents, gives a level from 0 to 5 and the fix for each failing check. Use when the user says things like \"check how ready https://example.com is for AI agents with the job web.agent.readiness, and list the score, the level and every failing check with its fix\", \"check website agent readiness\" or \"website agent readiness check\". Runs through looot, billed per call."
+}

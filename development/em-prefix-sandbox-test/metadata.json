@@ -1,0 +1,39 @@
+{
+  "name": "em-prefix-sandbox-test",
+  "repo": "lu-zero/portage-cli",
+  "path": ".vibe/skills/em-prefix-sandbox-test/SKILL.md",
+  "github_branch": "master",
+  "category": "development",
+  "source": "github.com/lu-zero/portage-cli",
+  "dir_name": "em-prefix-sandbox-test",
+  "downloaded_at": "2027-01-02T05:14:55.915966Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for development: code, build, compile, debug",
+    "score": 4,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build",
+      "compile",
+      "debug"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "lu-zero",
+  "source_url": "https://github.com/lu-zero/portage-cli/blob/master/.vibe/skills/em-prefix-sandbox-test/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/lu-zero/portage-cli/blob/master/.vibe/skills/em-prefix-sandbox-test/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Real (non-pretend) smoke test that em's --prefix topology still works \u2014 layout bootstrap, an actual compile+install, VDB registration, and the `em active` flow \u2014 inside a fresh crossdev-stages sandbox. Use after any change to CLI parsing, root/topology resolution, or privilege handling, and before merging a branch that touches those (e.g. deciding whether to swap em's CLI parser). Also use when the user asks to \"test --prefix\", \"check the sandbox\", or \"run the prefix regression test\"."
+}

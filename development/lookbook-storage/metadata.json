@@ -1,0 +1,37 @@
+{
+  "name": "lookbook-storage",
+  "repo": "reeleehq/lookbook",
+  "path": ".claude/skills/lookbook-storage/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/reeleehq/lookbook",
+  "dir_name": "lookbook-storage",
+  "downloaded_at": "2027-01-02T06:30:25.659016Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, debug",
+    "score": 2,
+    "runner_up": "context-management",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "debug"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "reeleehq",
+  "source_url": "https://github.com/reeleehq/lookbook/blob/main/.claude/skills/lookbook-storage/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/reeleehq/lookbook/blob/main/.claude/skills/lookbook-storage/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when working on lookbook persistence \u2014 swapping storage backends (filesystem, SQLite, S3, Mongo, Redis), debugging the manifest, designing a new store codec, or wiring stores for tests. Triggers on questions about lookbook.store, get_stores(), the repository pattern, manifest persistence, or \"where does lookbook save its data\"."
+}

@@ -1,0 +1,38 @@
+{
+  "name": "site-foundation-audit",
+  "repo": "marketingskills/seo",
+  "path": "skills/site-foundation-audit/SKILL.md",
+  "github_branch": "main",
+  "category": "ai-ml",
+  "source": "github.com/marketingskills/seo",
+  "dir_name": "site-foundation-audit",
+  "downloaded_at": "2027-01-02T05:23:55.355185Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "ai-ml",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for ai-ml: ai, model, training",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "ai",
+      "model",
+      "training"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "marketingskills",
+  "source_url": "https://github.com/marketingskills/seo/blob/main/skills/site-foundation-audit/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/marketingskills/seo/blob/main/skills/site-foundation-audit/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Audit a live website's technical SEO and AI-search foundation using a deterministic Python script: raw HTML text without JS, live robots.txt (including Cloudflare-managed blocks), live AI search crawlers (OAI-SearchBot, Claude-SearchBot, PerplexityBot, Bingbot) vs training bots (GPTBot, ClaudeBot, Google-Extended), www redirect, canonicals, sitemap, and JSON-LD checks. Use before launching a site, after a CDN/Cloudflare change, or when diagnosing missing AI or Google visibility."
+}

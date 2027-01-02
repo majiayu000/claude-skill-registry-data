@@ -1,0 +1,38 @@
+{
+  "name": "make-ugc-ads",
+  "repo": "novoads/agent-skills",
+  "path": "skills/make-ugc-ads/SKILL.md",
+  "github_branch": "main",
+  "category": "ai-llm",
+  "source": "github.com/novoads/agent-skills",
+  "dir_name": "make-ugc-ads",
+  "downloaded_at": "2027-01-02T05:56:18.928074Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "ai-llm",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for ai-llm: ai, prompt, prompting",
+    "score": 3,
+    "runner_up": "ai-ml",
+    "runner_up_score": 2,
+    "signals": [
+      "ai",
+      "prompt",
+      "prompting"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "novoads",
+  "source_url": "https://github.com/novoads/agent-skills/blob/main/skills/make-ugc-ads/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/novoads/agent-skills/blob/main/skills/make-ugc-ads/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Makes a funny short UGC video ad for what the user sells out of one of twelve finished ads, whose scripts and film requests are in this folder: it keeps the idea, writes it new for their product or service, and films it in one call on Muse Video 2 through the Novoads REST API. Use for an ad \"like one of your examples\", one of the twelve by name (Croissant Hair, That's My Husband, Are You The Chicken?), \"a funny ad for my shop\", \"an ad people watch to the end\", \"ideas for a UGC ad\", a street interview ad or a podcast ad. Writes the script and the film request with no API key, then prices the film live and asks before it spends. Not for an ad with a script or a plan already, or a plain one where somebody talks about the product (novoads-api, where it is installed); not for somebody else's video ad (clone-video-ad); not for an app with a screen recording (hook-app-ad)."
+}

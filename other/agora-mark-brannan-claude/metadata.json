@@ -1,0 +1,36 @@
+{
+  "name": "agora",
+  "repo": "mark-brannan/claude",
+  "path": "skills/agora/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/mark-brannan/claude",
+  "dir_name": "agora-mark-brannan-claude",
+  "downloaded_at": "2027-01-02T05:23:35.119483Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "top category agent scored 1, below minimum score 2",
+    "score": 1,
+    "runner_up": "ai-ml",
+    "runner_up_score": 1,
+    "signals": [
+      "agent"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "mark-brannan",
+  "source_url": "https://github.com/mark-brannan/claude/blob/main/skills/agora/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/mark-brannan/claude/blob/main/skills/agora/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Run an agora sitting \u2014 the quick decisions, in batch, one fresh subagent per item, the user rules. Use on \"/agora\", \"/agora briefs\" (the briefs alone, ahead of a sitting), \"walk the decision cards\", \"what needs deciding\", or when the user says they have the headspace to rule on a queue of open decisions. Not for toil; that is grind. Not for a hard multi-turn question; \"confer\" is a closed answer here, and it sends the item to a one-off confer session, never straight to a curia."
+}

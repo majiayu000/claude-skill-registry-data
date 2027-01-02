@@ -1,0 +1,38 @@
+{
+  "name": "pjp-dotfiles-deps",
+  "repo": "pollenjp/dotfiles",
+  "path": ".claude/skills/pjp-dotfiles-deps/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/pollenjp/dotfiles",
+  "dir_name": "pjp-dotfiles-deps",
+  "downloaded_at": "2027-01-02T06:16:49.264159Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build",
+    "score": 2,
+    "runner_up": "bash",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "pollenjp",
+  "source_url": "https://github.com/pollenjp/dotfiles/blob/main/.claude/skills/pjp-dotfiles-deps/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/pollenjp/dotfiles/blob/main/.claude/skills/pjp-dotfiles-deps/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "dotfiles (この repo) の依存の更新の、repo 固有の手順と設定。依存の更新の skill (repo の手入れの pack) が、この repo を流すときに段ごとに読む。 「dotfiles を更新して」「dotfiles の依存を上げて」「dotfiles に package update して」「Windows に固定した版を上げて」と言われてこの skill を 先に開いたら、ここから始めず、依存の更新の skill の流れで進める。閉包スキャンが whitelist に無い findings で止めたとき、Windows に固定した 版 (win/ で入れる OpenSSH・Claude Code・herdr-app などの道具と、bootstrap の Git for Windows・gh・PowerShell 7・Visual Studio Build Tools・ rustup) の上げ先を聞くとき、merge の後の反映 (setup・mise の go と node・Windows のアプリ) を案内するときに読む。",
+  "content_fingerprint": "a80fedb7c7ec91d80179f052c09f6b6e5e166b624b5276897ff270b6832bcf17"
+}

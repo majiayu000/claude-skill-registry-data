@@ -1,0 +1,38 @@
+{
+  "name": "script-security-review",
+  "repo": "mindstone/rebel-system",
+  "path": "skills/coding/script-security-review/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/mindstone/rebel-system",
+  "dir_name": "script-security-review",
+  "downloaded_at": "2027-01-02T05:36:41.635312Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=3, security=3",
+    "score": 3,
+    "runner_up": "security",
+    "runner_up_score": 3,
+    "signals": [
+      "bash",
+      "shell",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "mindstone",
+  "source_url": "https://github.com/mindstone/rebel-system/blob/main/skills/coding/script-security-review/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/mindstone/rebel-system/blob/main/skills/coding/script-security-review/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Security review checklist for scripts and dependencies. This skill should be used when creating, reviewing, or packaging scripts (JavaScript/Node.js, Python, Bash) that will be distributed or executed, especially those with external dependencies."
+}

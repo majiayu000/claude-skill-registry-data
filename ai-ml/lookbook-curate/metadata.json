@@ -1,0 +1,38 @@
+{
+  "name": "lookbook-curate",
+  "repo": "reeleehq/lookbook",
+  "path": ".claude/skills/lookbook-curate/SKILL.md",
+  "github_branch": "main",
+  "category": "ai-ml",
+  "source": "github.com/reeleehq/lookbook",
+  "dir_name": "lookbook-curate",
+  "downloaded_at": "2027-01-02T06:30:25.472749Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "ai-ml",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for ai-ml: ml, model, training",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "ml",
+      "model",
+      "training"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "reeleehq",
+  "source_url": "https://github.com/reeleehq/lookbook/blob/main/.claude/skills/lookbook-curate/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/reeleehq/lookbook/blob/main/.claude/skills/lookbook-curate/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when the user wants to curate a folder of images into a smaller training set \u2014 for character LoRAs, product LoRAs, style LoRAs, or any \"pick K best from N candidates\" image-selection task. Triggers on \"curate these images\", \"pick K for LoRA training\", \"choose images for character LoRA\", \"filter my photo dump\", \"select diverse training images\", \"build a training set\". Also use to drive lookbook over MCP/HTTP from an agent."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "aws-ses",
+  "repo": "n2g7/agent-skills",
+  "path": "skills/aws/aws-ses/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/n2g7/agent-skills",
+  "dir_name": "aws-ses",
+  "downloaded_at": "2027-01-02T05:45:31.617001Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, cli",
+    "score": 2,
+    "runner_up": "ai-ml",
+    "runner_up_score": 1,
+    "signals": [
+      "bash",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "n2g7",
+  "source_url": "https://github.com/n2g7/agent-skills/blob/main/skills/aws/aws-ses/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/n2g7/agent-skills/blob/main/skills/aws/aws-ses/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Amazon SES (Simple Email Service) sends and receives email through AWS: transactional and\nmarketing mail, templates, bounce and complaint tracking, and inbound mail processing.\nUse when a user asks to send email with SES, verify a domain or set up DKIM, move an SES\naccount out of the sandbox, create or bulk-send email templates, add an attachment or\nunsubscribe header, handle bounces and complaints with SNS, manage the suppression list,\nor store incoming mail in S3 with receipt rules. Covers the SES v2 API (aws sesv2, boto3\nsesv2)."
+}

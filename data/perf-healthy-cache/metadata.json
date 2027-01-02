@@ -1,0 +1,38 @@
+{
+  "name": "perf-healthy-cache",
+  "repo": "rgward/bobsql",
+  "path": ".github/skills/perf-healthy-cache/SKILL.md",
+  "github_branch": "main",
+  "category": "data",
+  "source": "github.com/rgward/bobsql",
+  "dir_name": "perf-healthy-cache",
+  "downloaded_at": "2027-01-02T06:32:48.005096Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "data",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for data: data, sql, database",
+    "score": 3,
+    "runner_up": "forensics",
+    "runner_up_score": 2,
+    "signals": [
+      "data",
+      "sql",
+      "database"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "rgward",
+  "source_url": "https://github.com/rgward/bobsql/blob/main/.github/skills/perf-healthy-cache/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/rgward/bobsql/blob/main/.github/skills/perf-healthy-cache/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Assess whether high SQL memory usage is a healthy full buffer pool rather than pressure. Use when cache stays full but CPU, rereads, churn and user latency do not indicate an incident."
+}

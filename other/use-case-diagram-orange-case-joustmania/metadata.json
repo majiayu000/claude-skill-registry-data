@@ -1,0 +1,38 @@
+{
+  "name": "use-case-diagram",
+  "repo": "orange-case/JoustMania",
+  "path": ".agents/skills/use-case-diagram/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/orange-case/JoustMania",
+  "dir_name": "use-case-diagram-orange-case-joustmania",
+  "downloaded_at": "2027-01-02T06:06:17.752014Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-ml=2, business=2",
+    "score": 2,
+    "runner_up": "business",
+    "runner_up_score": 2,
+    "signals": [
+      "ai",
+      "model"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "orange-case",
+  "source_url": "https://github.com/orange-case/JoustMania/blob/main/.agents/skills/use-case-diagram/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/orange-case/JoustMania/blob/main/.agents/skills/use-case-diagram/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Creates or updates PlantUML use case diagrams (docs/use_cases.puml) from the requirements catalog: identifies primary and secondary actors, derives one use case per user goal with a UC-XXX id traced to its functional requirements, draws include and extend relationships, and keeps a split by module. Use when the user asks to \"create a use case diagram\", \"draw a UML use case diagram\", \"map actors to use cases\", \"add a use case to the diagram\", \"generate a .puml file\", or mentions PlantUML, use case overview, actor diagram, or system use cases. Class, sequence, and ER diagrams are not use case diagrams; the entity model is /entity-model.",
+  "content_fingerprint": "9ca10bcb579164c6b3bc8d1441d7ba09b1b1a795ce441fc8af8734a9218c4988"
+}

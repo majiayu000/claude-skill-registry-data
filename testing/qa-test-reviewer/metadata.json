@@ -1,0 +1,39 @@
+{
+  "name": "qa-test-reviewer",
+  "repo": "nickeynikolovv/qa-automation-pro-skill",
+  "path": "skills/qa-test-reviewer/SKILL.md",
+  "github_branch": "main",
+  "category": "testing",
+  "source": "github.com/nickeynikolovv/qa-automation-pro-skill",
+  "dir_name": "qa-test-reviewer",
+  "downloaded_at": "2027-01-02T05:51:49.104601Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "testing",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for testing: test, qa, jest, playwright",
+    "score": 4,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "test",
+      "qa",
+      "jest",
+      "playwright"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "nickeynikolovv",
+  "source_url": "https://github.com/nickeynikolovv/qa-automation-pro-skill/blob/main/skills/qa-test-reviewer/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/nickeynikolovv/qa-automation-pro-skill/blob/main/skills/qa-test-reviewer/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Read-only senior review of test automation code (Playwright + TypeScript, Jest + Axios, database checks, auth and sessions, visual and accessibility suites, contract tests, CI and reporting). Finds flaky patterns, weak or missing assertions, brittle locators, coupling, session and secret leaks, contract gaps and coverage holes, verifies every finding against the code, and returns a prioritised report with concrete fixes and a scorecard. Never edits files. Use after writing or changing automated tests, before merging a test PR, after a migration to Playwright, or to audit an existing automation framework."
+}

@@ -1,0 +1,38 @@
+{
+  "name": "deduplicate-code",
+  "repo": "rajbos/ai-engineering-fluency",
+  "path": ".claude/skills/deduplicate-code/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/rajbos/ai-engineering-fluency",
+  "dir_name": "deduplicate-code",
+  "downloaded_at": "2027-01-02T06:25:41.186732Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, script, cli",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "rajbos",
+  "source_url": "https://github.com/rajbos/ai-engineering-fluency/blob/main/.claude/skills/deduplicate-code/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/rajbos/ai-engineering-fluency/blob/main/.claude/skills/deduplicate-code/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Detect copy-pasted code blocks across the shared source (vscode-extension/src, the repo-root src/, cli/src, sharing-server/src, desktop/src, release-video/src) with the dependency-free check-code-duplication.js detector, then pick one duplicate group and extract a shared helper to eliminate it, keeping all tests green. Use when a PR review notes duplication, when the CI step summary's \"Code Duplication Analysis\" grows, or when asked to reduce code duplication / DRY up the codebase."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "perf-memory-grants",
+  "repo": "rgward/bobsql",
+  "path": ".github/skills/perf-memory-grants/SKILL.md",
+  "github_branch": "main",
+  "category": "performance",
+  "source": "github.com/rgward/bobsql",
+  "dir_name": "perf-memory-grants",
+  "downloaded_at": "2027-01-02T06:32:48.146620Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "performance",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for performance: performance, latency",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "performance",
+      "latency"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "rgward",
+  "source_url": "https://github.com/rgward/bobsql/blob/main/.github/skills/perf-memory-grants/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/rgward/bobsql/blob/main/.github/skills/perf-memory-grants/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Investigate RESOURCE_SEMAPHORE waits, queued query memory grants, oversized grants, or sort/hash spills on SQL Server and Azure SQL. Distinguish query workspace memory from buffer pool pressure."
+}

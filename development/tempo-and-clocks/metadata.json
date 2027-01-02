@@ -1,0 +1,37 @@
+{
+  "name": "tempo-and-clocks",
+  "repo": "naomiaro/waveform-playlist",
+  "path": ".claude/skills/tempo-and-clocks/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/naomiaro/waveform-playlist",
+  "dir_name": "tempo-and-clocks",
+  "downloaded_at": "2027-01-02T05:46:44.998161Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build",
+    "score": 2,
+    "runner_up": "design",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "naomiaro",
+  "source_url": "https://github.com/naomiaro/waveform-playlist/blob/main/.claude/skills/tempo-and-clocks/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/naomiaro/waveform-playlist/blob/main/.claude/skills/tempo-and-clocks/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when changing, designing or reviewing code that converts between seconds, samples, ticks, beats and bars, or that decides what moves when a tempo changes - a tempo map, a tempo ramp, a time signature list, the metronome, beat snapping, the beats ruler, MIDI note times or a MIDI file's tempo - when adding sync with something outside the page (MIDI clock, song position, timecode, a second audio device), and when two things that should line up drift, jitter or sit at a constant offset. For a tempo map worked out from a recording use beat-detection, for time stretch warp-markers."
+}

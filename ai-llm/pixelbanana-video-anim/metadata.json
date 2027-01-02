@@ -1,0 +1,37 @@
+{
+  "name": "pixelbanana-video-anim",
+  "repo": "pkid9212/pixelbanana-skills",
+  "path": "pixelbanana-video-anim/SKILL.md",
+  "github_branch": "main",
+  "category": "ai-llm",
+  "source": "github.com/pkid9212/pixelbanana-skills",
+  "dir_name": "pixelbanana-video-anim",
+  "downloaded_at": "2027-01-02T06:14:59.515924Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "ai-llm",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for ai-llm: ai, prompt",
+    "score": 2,
+    "runner_up": "ai-ml",
+    "runner_up_score": 1,
+    "signals": [
+      "ai",
+      "prompt"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "pkid9212",
+  "source_url": "https://github.com/pkid9212/pixelbanana-skills/blob/main/pixelbanana-video-anim/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/pkid9212/pixelbanana-skills/blob/main/pixelbanana-video-anim/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Turn one pixel art character into 8-direction idle + walk animation GIFs with a single Gemini video. pixelbanana draws the character (resent until it is at the asked resolution), Nano Banana draws all 8 directions at once in a 3x3 grid (2048 px result), Gemini video (Veo) animates the 8 directions laid out 4x2 (every direction idles in place for 4 s, the upper body rising very slightly and slowly with no change in height, then walks in place for 4 s), and both parts are read back onto the pixel grid as idle and walk sprite sheets + GIFs. Use for requests like \"/pixelbanana-video-anim 32 cute girl mage\" or \"make an 8-direction walk GIF from a video\". Needs the pixelbanana and pixelbanana-anim skills."
+}

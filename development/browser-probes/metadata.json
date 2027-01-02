@@ -1,0 +1,40 @@
+{
+  "name": "browser-probes",
+  "repo": "naomiaro/waveform-playlist",
+  "path": ".claude/skills/browser-probes/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/naomiaro/waveform-playlist",
+  "dir_name": "browser-probes",
+  "downloaded_at": "2027-01-02T05:46:44.273549Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for development: dev, code, build, compile, debug",
+    "score": 5,
+    "runner_up": "testing",
+    "runner_up_score": 3,
+    "signals": [
+      "dev",
+      "code",
+      "build",
+      "compile",
+      "debug"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "naomiaro",
+  "source_url": "https://github.com/naomiaro/waveform-playlist/blob/main/.claude/skills/browser-probes/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/naomiaro/waveform-playlist/blob/main/.claude/skills/browser-probes/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when measuring or checking behaviour in a real browser outside the e2e suite - an ad-hoc Playwright script, the probes/ scripts, a chrome-devtools, claude-in-chrome or Playwright MCP session - to count React renders or engine rebuilds, time a drag, compare two branches, tap the audio graph, verify exported audio, check keyboard and focus behaviour, measure the memory of a page action, run a page in a release Safari or Firefox, or test typing with a real input method (IME)."
+}

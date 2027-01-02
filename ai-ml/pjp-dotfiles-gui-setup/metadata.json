@@ -1,0 +1,38 @@
+{
+  "name": "pjp-dotfiles-gui-setup",
+  "repo": "pollenjp/dotfiles",
+  "path": "nix/files/claude/skills/pjp-dotfiles-gui-setup/SKILL.md",
+  "github_branch": "main",
+  "category": "ai-ml",
+  "source": "github.com/pollenjp/dotfiles",
+  "dir_name": "pjp-dotfiles-gui-setup",
+  "downloaded_at": "2027-01-02T06:16:51.269506Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "ai-ml",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for ai-ml: ai, model",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "ai",
+      "model"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "pollenjp",
+  "source_url": "https://github.com/pollenjp/dotfiles/blob/main/nix/files/claude/skills/pjp-dotfiles-gui-setup/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/pollenjp/dotfiles/blob/main/nix/files/claude/skills/pjp-dotfiles-gui-setup/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Windows の dotfiles 段 2（画面設定。レジストリや CLI で変えられない設定）を、Cua Driver MCP 経由で安全に自動操作するレシピ。 dotfiles check / apply の出力に `[段 2: 画面]` の ⚠ が出たとき、「画面設定を自動でやって」「段 2 の画面設定を進めて」 「Claude Desktop のトレイと自動起動を OFF にして」「Link Picker を既定のブラウザにして」「Orca / T3 Code の画面設定をして」と 頼まれたときに読む。",
+  "content_fingerprint": "c89549b058bf5bedd67af5cbd0b986ba257bdf88c97935483ee798d965ff29a9"
+}

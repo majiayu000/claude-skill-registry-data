@@ -1,0 +1,37 @@
+{
+  "name": "iada",
+  "repo": "mark-brannan/claude",
+  "path": "skills/iada/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/mark-brannan/claude",
+  "dir_name": "iada",
+  "downloaded_at": "2027-01-02T05:23:34.241404Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: api=2, data=2",
+    "score": 2,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "api",
+      "endpoint"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "mark-brannan",
+  "source_url": "https://github.com/mark-brannan/claude/blob/main/skills/iada/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/mark-brannan/claude/blob/main/skills/iada/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Rank the parts of a system by how many parties must change when each part changes (Identifiers, then API, then Data, then Architecture) and catch inversions where a cheap-to-change layer has leaked into an expensive one. Use when designing or reviewing identifiers, REST or package APIs, schemas, storage, or a data model; when someone says \"/iada\" or asks whether a change is safe or a name is stable; or when a design question turns on \"what would this cost to change later\"."
+}

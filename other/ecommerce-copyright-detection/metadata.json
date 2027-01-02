@@ -1,0 +1,38 @@
+{
+  "name": "ecommerce-copyright-detection",
+  "repo": "nexscope-ai/nexscope-ecommerce-skills",
+  "path": "ecommerce-copyright-detection/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/nexscope-ai/nexscope-ecommerce-skills",
+  "dir_name": "ecommerce-copyright-detection",
+  "downloaded_at": "2027-01-02T05:50:31.515834Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: api=2, data=2",
+    "score": 2,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "api",
+      "endpoint"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "nexscope-ai",
+  "source_url": "https://github.com/nexscope-ai/nexscope-ecommerce-skills/blob/main/ecommerce-copyright-detection/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/nexscope-ai/nexscope-ecommerce-skills/blob/main/ecommerce-copyright-detection/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Detect image copyright infringement risks by comparing against a database of registered copyrighted works with similarity scoring, TRO litigation history, and radar-based infringement assessment. Triggered when users mention copyright detection, image infringement check, copyright risk analysis, TRO risk, copyright similarity search, rights owner lookup, or copyright compliance verification. Even if the user does not explicitly say \"copyright,\" this skill should be triggered whenever the need involves checking whether an image may infringe registered copyright works.",
+  "content_fingerprint": "d164877768a6e18bad1a2840f4bea686d3cfa95aa1b939e5f8f0731e7474812b"
+}

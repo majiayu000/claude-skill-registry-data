@@ -1,0 +1,40 @@
+{
+  "name": "coverage-gate",
+  "repo": "rcelebrone/Security-Agent-Developer",
+  "path": ".claude/skills/coverage-gate/SKILL.md",
+  "github_branch": "main",
+  "category": "testing",
+  "source": "github.com/rcelebrone/Security-Agent-Developer",
+  "dir_name": "coverage-gate",
+  "downloaded_at": "2027-01-02T06:28:00.214156Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "testing",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for testing: test, qa, jest, pytest",
+    "score": 4,
+    "runner_up": "productivity",
+    "runner_up_score": 2,
+    "signals": [
+      "test",
+      "qa",
+      "jest",
+      "pytest"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "rcelebrone",
+  "source_url": "https://github.com/rcelebrone/Security-Agent-Developer/blob/main/.claude/skills/coverage-gate/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/rcelebrone/Security-Agent-Developer/blob/main/.claude/skills/coverage-gate/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Verificação determinística de cobertura de testes. Rejeita automaticamente qualquer submissão se a porcentagem de cobertura cair (regressão) ou violar o threshold mínimo. Trabalha em conjunto com o QA Specialist e a skill test-scaffold. Use para \"checar cobertura\", \"validar coverage\" ou \"gate de testes\".",
+  "content_fingerprint": "44a45fabf375e57ad06db029a675be259f1e3981553b09aedb2a510d52f8098d"
+}

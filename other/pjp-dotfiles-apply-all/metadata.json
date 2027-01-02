@@ -1,0 +1,37 @@
+{
+  "name": "pjp-dotfiles-apply-all",
+  "repo": "pollenjp/dotfiles",
+  "path": "nix/files/claude/skills/pjp-dotfiles-apply-all/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/pollenjp/dotfiles",
+  "dir_name": "pjp-dotfiles-apply-all",
+  "downloaded_at": "2027-01-02T06:16:51.103201Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "top category ai-ml scored 1, below minimum score 2",
+    "score": 1,
+    "runner_up": "bash",
+    "runner_up_score": 1,
+    "signals": [
+      "model"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "pollenjp",
+  "source_url": "https://github.com/pollenjp/dotfiles/blob/main/nix/files/claude/skills/pjp-dotfiles-apply-all/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/pollenjp/dotfiles/blob/main/nix/files/claude/skills/pjp-dotfiles-apply-all/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "この PC と hc でつながっている全マシンに、dotfiles の最新化・version 差分と migration 確認・適用を 4 段階で並列実行する。全マシンに setup と Windows の runner を流す重い操作なので、ユーザーが名指ししたときだけ使う",
+  "content_fingerprint": "f0f8484673c7dc9b35cf7b8992b356da0e79a8ddcfe6211ade1153a6abba0288"
+}

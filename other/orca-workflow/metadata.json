@@ -1,0 +1,37 @@
+{
+  "name": "orca-workflow",
+  "repo": "maxexcloo/agents",
+  "path": "skills/orca-workflow/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/maxexcloo/agents",
+  "dir_name": "orca-workflow",
+  "downloaded_at": "2027-01-02T05:27:54.430087Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: communication=2, orchestration=2",
+    "score": 2,
+    "runner_up": "orchestration",
+    "runner_up_score": 2,
+    "signals": [
+      "messaging",
+      "chat"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "maxexcloo",
+  "source_url": "https://github.com/maxexcloo/agents/blob/main/skills/orca-workflow/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/maxexcloo/agents/blob/main/skills/orca-workflow/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Apply the owner's Orca conventions when orchestrating a project, creating worktrees, starting workers, managing Orca workspaces, coordinating across sessions or hosts, or searching past agent sessions. Exclude Orca command syntax (use orca-cli), worker messaging mechanics (use orchestration) and dispatched workers doing their own task."
+}

@@ -1,0 +1,39 @@
+{
+  "name": "ios-macho-re",
+  "repo": "muyang520/MuProbe-Agent",
+  "path": "skills/ios-macho-re/SKILL.md",
+  "github_branch": "main",
+  "category": "platform",
+  "source": "github.com/muyang520/MuProbe-Agent",
+  "dir_name": "ios-macho-re",
+  "downloaded_at": "2027-01-02T05:44:17.897801Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "platform",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for platform: platform, device, android, ios",
+    "score": 4,
+    "runner_up": "bash",
+    "runner_up_score": 3,
+    "signals": [
+      "platform",
+      "device",
+      "android",
+      "ios"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "muyang520",
+  "source_url": "https://github.com/muyang520/MuProbe-Agent/blob/main/skills/ios-macho-re/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/muyang520/MuProbe-Agent/blob/main/skills/ios-macho-re/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "End-to-end iOS IPA and Mach-O reverse engineering workflow for authorized security testing. Use when given an iOS bundle ID, installed app, .ipa, or Mach-O binary to check FairPlay cryptid across main and embedded frameworks, pull/verify an authorized decrypted IPA, auto-route tech stacks (ObjC, Swift, Flutter, UniApp, React Native Hermes, Unity IL2CPP), run Frida 17 iOS crypto/HTTP/pinning/anti-detect/runtime scripts, or compute LLDB/IDA ASLR slides. Do not use for Android APKs or .so libraries (use android-dex-unpacking or so-jni-triage)."
+}

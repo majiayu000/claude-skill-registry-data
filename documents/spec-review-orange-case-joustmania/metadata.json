@@ -1,0 +1,39 @@
+{
+  "name": "spec-review",
+  "repo": "orange-case/JoustMania",
+  "path": "scripts/aiup/spec-review/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/orange-case/JoustMania",
+  "dir_name": "spec-review-orange-case-joustmania",
+  "downloaded_at": "2027-01-02T06:06:16.262445Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: docs, word, documentation",
+    "score": 3,
+    "runner_up": "ai-llm",
+    "runner_up_score": 2,
+    "signals": [
+      "docs",
+      "word",
+      "documentation"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "orange-case",
+  "source_url": "https://github.com/orange-case/JoustMania/blob/main/scripts/aiup/spec-review/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/orange-case/JoustMania/blob/main/scripts/aiup/spec-review/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Reviews the specification artifacts in docs/ (requirements, use case diagram, use cases, test cases, BPMN models, entity model, glossary, ADRs) against each other: a deterministic lint that can block a build (missing specifications, duplicate or unresolved ids, uncovered FRs, unmapped BPMN activities, actor mismatches, weak words, glossary synonyms, blocking questions, unlinked ADRs) and an advisory semantic review (contradicting or duplicated rules, wrong level of detail, missing alternative flows, untestable rules, ambiguity), plus a traceability matrix, requirement coverage, an HTML report, and a change impact analysis of what a changed requirement, rule, or use case affects. Use when the user asks to \"review the specs\", \"lint the use cases\", \"find contradictions\", \"is this use case ready\", \"show the traceability matrix\", \"which use cases realize FR-014\", \"are all requirements covered\", \"HTML report\", \"what does FR-014 affect\", \"impact analysis\", or wants a CI spec gate. It never edits a specification.",
+  "content_fingerprint": "861311a7b4d5cdbed1497aa2a628a8fd89739669b312b63d7d48bac6dcd6b8d9"
+}

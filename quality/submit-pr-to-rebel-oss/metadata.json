@@ -1,0 +1,38 @@
+{
+  "name": "submit-pr-to-rebel-oss",
+  "repo": "mindstone/rebel-system",
+  "path": "skills/coding/submit-pr-to-rebel-oss/SKILL.md",
+  "github_branch": "main",
+  "category": "quality",
+  "source": "github.com/mindstone/rebel-system",
+  "dir_name": "submit-pr-to-rebel-oss",
+  "downloaded_at": "2027-01-02T05:36:41.346687Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "quality",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for quality: quality, review, validate",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "quality",
+      "review",
+      "validate"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "mindstone",
+  "source_url": "https://github.com/mindstone/rebel-system/blob/main/skills/coding/submit-pr-to-rebel-oss/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/mindstone/rebel-system/blob/main/skills/coding/submit-pr-to-rebel-oss/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Generic, parameterized flow for opening a pull request against a Rebel open-source repository. Called from a parent skill (e.g. build-custom-mcp-server, extend-mcp-server) once local changes are ready to ship. Covers fork, branch, commit (via GitHub Git Data API for atomic multi-file commits), push, and PR open. Uses the GitHub REST API + OAuth by default; gh CLI is a documented alternative. Does not cover CI triage, review responses, rebasing, or merge \u2014 those belong to a follow-up workflow."
+}

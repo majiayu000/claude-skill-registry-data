@@ -1,0 +1,37 @@
+{
+  "name": "perf-buffer-churn",
+  "repo": "rgward/bobsql",
+  "path": ".github/skills/perf-buffer-churn/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/rgward/bobsql",
+  "dir_name": "perf-buffer-churn",
+  "downloaded_at": "2027-01-02T06:32:47.758169Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: forensics=2, performance=2",
+    "score": 2,
+    "runner_up": "performance",
+    "runner_up_score": 2,
+    "signals": [
+      "incident",
+      "evidence"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "rgward",
+  "source_url": "https://github.com/rgward/bobsql/blob/main/.github/skills/perf-buffer-churn/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/rgward/bobsql/blob/main/.github/skills/perf-buffer-churn/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Investigate SQL buffer pool churn, repeated physical rereads, working-set pressure, or falling page life expectancy on SQL Server and Azure SQL. Do not diagnose pressure from memory percentage alone."
+}

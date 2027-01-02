@@ -1,0 +1,38 @@
+{
+  "name": "design-eval",
+  "repo": "microsoft/power-platform-skills",
+  "path": "plugins/power-pages/skills/design-eval/SKILL.md",
+  "github_branch": "main",
+  "category": "design",
+  "source": "github.com/microsoft/power-platform-skills",
+  "dir_name": "design-eval",
+  "downloaded_at": "2027-01-02T05:34:13.812860Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "design",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for design: design, ui, component",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "design",
+      "ui",
+      "component"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "microsoft",
+  "source_url": "https://github.com/microsoft/power-platform-skills/blob/main/plugins/power-pages/skills/design-eval/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/microsoft/power-platform-skills/blob/main/plugins/power-pages/skills/design-eval/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Evaluates the design quality of a Power Pages code site (SPA) and helps fix what it finds. Captures every page at desktop and mobile widths, measures accessibility, responsiveness, typography, color, spacing, imagery and motion, has an independent reviewer judge the screenshots against a fixed design checklist, and computes 1-5 scores for Message & Persuasion, Usability & Accessibility and Visual Craft & Brand, plus critical gates and a verdict. Writes an HTML report and opens it, shows the top major issues, fixes the ones the user picks, and offers to evaluate again. Use when the user wants to run a design evaluation, design validation, design or UI quality check, design audit, or grade or score their site's design, or after create-site finishes."
+}

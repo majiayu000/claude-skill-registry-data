@@ -1,0 +1,38 @@
+{
+  "name": "release-video",
+  "repo": "rajbos/ai-engineering-fluency",
+  "path": ".claude/skills/release-video/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/rajbos/ai-engineering-fluency",
+  "dir_name": "release-video",
+  "downloaded_at": "2027-01-02T06:25:40.196782Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build, compile",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build",
+      "compile"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "rajbos",
+  "source_url": "https://github.com/rajbos/ai-engineering-fluency/blob/main/.claude/skills/release-video/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/rajbos/ai-engineering-fluency/blob/main/.claude/skills/release-video/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Make the narrated release-notes video for the VS Code extension with the local generator in release-video/ (What's New catalog -> screenshots -> narration -> MP4). Covers which releases to include (ask the user for the last version an earlier video covered; never assume only the newest bump), switching to the maintainer's cloned voice via the Mistral engine, and the plan -> edit -> build loop. Use when asked to make, render, re-render or prepare a release video, product-update video, or \"video for the release notes\". Runs locally only; there is no CI workflow for it."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "web-research",
+  "repo": "malob/nix-config",
+  "path": "configs/claude/skills/web-research/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/malob/nix-config",
+  "dir_name": "web-research-malob-nix-config",
+  "downloaded_at": "2027-01-02T05:20:41.068037Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, productivity=2",
+    "score": 2,
+    "runner_up": "productivity",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "malob",
+  "source_url": "https://github.com/malob/nix-config/blob/master/configs/claude/skills/web-research/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/malob/nix-config/blob/master/configs/claude/skills/web-research/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use this skill for any web access -- both searching the web and fetching specific URLs. Triggers on: - Fetching a URL: any time the user provides a URL to read, view, scrape, or extract from\n  (\"read this page\", \"what does this say\", \"look at this link\", \"check this docs page\",\n  \"fetch\", \"open\", \"scrape\")\n- Web search & research: \"look up\", \"search for\", \"find information\", \"look into\",\n  \"investigate\", \"compare\", \"find out about\", \"what do people think about\",\n  \"what are the best\", \"research\"\n- Anywhere Exa, Firecrawl, or Reddit tools would help, including single-page fetches. Also invocable explicitly by deep-research team members via the Skill tool."
+}

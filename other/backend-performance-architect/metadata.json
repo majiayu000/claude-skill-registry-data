@@ -1,0 +1,38 @@
+{
+  "name": "backend-performance-architect",
+  "repo": "ralvarez-ai/ralvaskills",
+  "path": "skills/quality/backend-performance-architect/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/ralvarez-ai/ralvaskills",
+  "dir_name": "backend-performance-architect",
+  "downloaded_at": "2027-01-02T06:26:20.710661Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: data=3, performance=3",
+    "score": 3,
+    "runner_up": "performance",
+    "runner_up_score": 3,
+    "signals": [
+      "data",
+      "sql",
+      "database"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "ralvarez-ai",
+  "source_url": "https://github.com/ralvarez-ai/ralvaskills/blob/main/skills/quality/backend-performance-architect/SKILL.md",
+  "license": "GPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/ralvarez-ai/ralvaskills/blob/main/skills/quality/backend-performance-architect/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Backend latency and throughput design ordered by impact: remove work (cache, queues, outbox, precompute), query/index shape, network hops, tail controls (deadlines, retries, backpressure), DB scaling, and Go transport choices. Use when a service is slow, p99 misses, a load test is coming, or considering a faster framework, replica, or shard."
+}

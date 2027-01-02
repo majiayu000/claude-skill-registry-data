@@ -1,0 +1,38 @@
+{
+  "name": "dependency-updates",
+  "repo": "naomiaro/waveform-playlist",
+  "path": ".claude/skills/dependency-updates/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/naomiaro/waveform-playlist",
+  "dir_name": "dependency-updates",
+  "downloaded_at": "2027-01-02T05:46:45.502714Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: dev, code, build",
+    "score": 3,
+    "runner_up": "creative",
+    "runner_up_score": 1,
+    "signals": [
+      "dev",
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "naomiaro",
+  "source_url": "https://github.com/naomiaro/waveform-playlist/blob/main/.claude/skills/dependency-updates/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/naomiaro/waveform-playlist/blob/main/.claude/skills/dependency-updates/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when handling a Dependabot alert or PR, running pnpm update, adding or removing a pnpm.overrides entry, adding or editing a patch of a dependency (pnpm.patchedDependencies, patches/), moving a dependency between dependencies and peerDependencies, adding or removing a dependency or peer of a package, or importing a deep path of a dependency (`pkg/dist/...`)."
+}

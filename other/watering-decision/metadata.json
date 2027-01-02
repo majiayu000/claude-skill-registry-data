@@ -1,0 +1,36 @@
+{
+  "name": "watering-decision",
+  "repo": "nolte/kamerplanter-goose",
+  "path": ".claude/skills/watering-decision/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/nolte/kamerplanter-goose",
+  "dir_name": "watering-decision",
+  "downloaded_at": "2027-01-02T05:55:23.421684Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "top category context-management scored 1, below minimum score 2",
+    "score": 1,
+    "runner_up": "data",
+    "runner_up_score": 1,
+    "signals": [
+      "context"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "nolte",
+  "source_url": "https://github.com/nolte/kamerplanter-goose/blob/master/.claude/skills/watering-decision/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/nolte/kamerplanter-goose/blob/master/.claude/skills/watering-decision/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Turns what is known about one plant into a watering decision for a person: water now, wait, or insufficient evidence, with the evidence about the plant's present state it rests on, confidence, uncertainty and missing data. Use when a recipe must say whether to water a plant, or when the daily check needs the watering domain. Never returns water now because a reminder is due, an interval has elapsed or the plant is expected to be dry; reads the phase's watering interval and the species requirements as priors that decide nothing alone; ends at insufficient evidence when nothing is known about the plant's present state, which is the ordinary result; and calls no tool: the decision is a function of the blocks it is given."
+}

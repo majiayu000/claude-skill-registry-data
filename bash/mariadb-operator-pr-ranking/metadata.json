@@ -1,0 +1,37 @@
+{
+  "name": "mariadb-operator-pr-ranking",
+  "repo": "mariadb-operator/mariadb-operator",
+  "path": ".agents/skills/mariadb-operator-pr-ranking/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/mariadb-operator/mariadb-operator",
+  "dir_name": "mariadb-operator-pr-ranking",
+  "downloaded_at": "2027-01-02T05:23:26.840046Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, cli",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "bash",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "mariadb-operator",
+  "source_url": "https://github.com/mariadb-operator/mariadb-operator/blob/main/.agents/skills/mariadb-operator-pr-ranking/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/mariadb-operator/mariadb-operator/blob/main/.agents/skills/mariadb-operator-pr-ranking/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Rank open pull requests by merge priority for a target \u2014 a release PR, a branch, a milestone, or the open queue in general. Enumerate the open PR pool, exclude what is already merged, superseded, draft, bot-driven or out of scope, triage the rest on size, risk, test coverage and maintainability, deep-verify the finalists against their diffs, and produce a tiered ranking \u2014 ready to land, review-first, deep-scrutiny, and exclude \u2014 with a risk level and the landing action (merge as-is, rebase, cherry-pick, or retarget) per PR. Use whenever the user asks to rank, shortlist, prioritize or triage open PRs \u2014 \"rank the PRs for the next release\", \"which PRs should we merge first\", \"build a ranking of PRs suitable for #2055\", \"what can we cherry-pick into the release branch\", \"triage the open PRs\" \u2014 even if they do not name a target explicitly (default to ranking open PRs targeting main by merge priority, and state that assumption). Do not use for reviewing a single PR (use mariadb-operator-pr-review) or for writing release notes (use mariadb-operator-release-notes)."
+}

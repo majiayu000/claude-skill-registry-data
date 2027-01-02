@@ -1,0 +1,37 @@
+{
+  "name": "garden-context",
+  "repo": "nolte/kamerplanter-goose",
+  "path": ".claude/skills/garden-context/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/nolte/kamerplanter-goose",
+  "dir_name": "garden-context",
+  "downloaded_at": "2027-01-02T05:55:20.903915Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: planning=2, productivity=2",
+    "score": 2,
+    "runner_up": "productivity",
+    "runner_up_score": 2,
+    "signals": [
+      "planning",
+      "plan"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "nolte",
+  "source_url": "https://github.com/nolte/kamerplanter-goose/blob/master/.claude/skills/garden-context/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/nolte/kamerplanter-goose/blob/master/.claude/skills/garden-context/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Collects and normalises the context of one Kamerplanter garden over the kamerplanter MCP server \u2014 site and location keys, crops and cultivars, planting runs, growth stage, substrates, due care tasks \u2014 and reports every field as present or absent with its source or its reason. Use when a recipe or another skill must know what a garden holds before advising on it, before planning anything across plants, or when asked what is and is not known about a garden. Never fills a field it could not read: beds, containers, weather and user goals have no source in the measured catalog and come back absent."
+}

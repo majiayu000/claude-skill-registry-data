@@ -1,0 +1,37 @@
+{
+  "name": "state-ownership",
+  "repo": "naomiaro/waveform-playlist",
+  "path": ".claude/skills/state-ownership/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/naomiaro/waveform-playlist",
+  "dir_name": "state-ownership",
+  "downloaded_at": "2027-01-02T05:46:44.662638Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: design=2, planning=2",
+    "score": 2,
+    "runner_up": "planning",
+    "runner_up_score": 2,
+    "signals": [
+      "design",
+      "component"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "naomiaro",
+  "source_url": "https://github.com/naomiaro/waveform-playlist/blob/main/.claude/skills/state-ownership/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/naomiaro/waveform-playlist/blob/main/.claude/skills/state-ownership/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when designing, planning or reviewing a change in packages/ that adds, moves or shares state - a prop paired with a change callback, a provider or context value, a store or cache, engine or adapter state mirrored in React, undo history, a value two components or two packages both read or change - and when a bug looks like state reverting, a lost update, a value that is stale after loading, or two parts of the system disagreeing."
+}

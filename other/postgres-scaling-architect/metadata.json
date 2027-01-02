@@ -1,0 +1,39 @@
+{
+  "name": "postgres-scaling-architect",
+  "repo": "ralvarez-ai/ralvaskills",
+  "path": "skills/databases/postgres-scaling-architect/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/ralvarez-ai/ralvaskills",
+  "dir_name": "postgres-scaling-architect",
+  "downloaded_at": "2027-01-02T06:26:20.562371Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: data=4, performance=4",
+    "score": 4,
+    "runner_up": "performance",
+    "runner_up_score": 4,
+    "signals": [
+      "data",
+      "analytics",
+      "sql",
+      "database"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "ralvarez-ai",
+  "source_url": "https://github.com/ralvarez-ai/ralvaskills/blob/main/skills/databases/postgres-scaling-architect/SKILL.md",
+  "license": "GPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/ralvarez-ai/ralvaskills/blob/main/skills/databases/postgres-scaling-architect/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "PostgreSQL scaling playbook from thousands to millions of TPS (Go/pgx examples): tier decision matrix, PgBouncer transaction-mode pooling, Tier 2 decoupling (caches, read replicas, 202 async writes, CDC analytics offload, partitioning), and Tier 3 horizontal sharding (app hashing, Citus/PgDog, workload isolation, load shedding). Use when a single primary nears its write ceiling or before adding replicas, queues or shards."
+}

@@ -1,0 +1,38 @@
+{
+  "name": "intermediary-adr-session",
+  "repo": "pelchers/MockTrialGame",
+  "path": ".codex/skills/intermediary-adr-session/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/pelchers/MockTrialGame",
+  "dir_name": "intermediary-adr-session",
+  "downloaded_at": "2027-01-02T06:11:42.628633Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: documents=2, product=2",
+    "score": 2,
+    "runner_up": "product",
+    "runner_up_score": 2,
+    "signals": [
+      "word",
+      "markdown"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "pelchers",
+  "source_url": "https://github.com/pelchers/MockTrialGame/blob/main/.codex/skills/intermediary-adr-session/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/pelchers/MockTrialGame/blob/main/.codex/skills/intermediary-adr-session/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Open, run and close an intermediary ADR session, the on-demand session placed after a review round (an evaluate cycle, the full site audit, a hardening walk) that records every open action across the ADR in one register sorted by kind (code now, code after a call, calls, outside connections, legal, deploy, testing, sign-offs, ADR drift) and then carries out the agent's own items as phases. Use when the user asks for a deep status pass, \"what's left\", \"categorize the actions left\", or asks to document such a pass as an intermediary ADR, and when working, checking or closing an INTERMEDIARY_AFTER_<round> session.",
+  "content_fingerprint": "766462af01a3feae0282e670fe1dc8bade301079c6c9e6bc30b5f476bffe559e"
+}

@@ -1,0 +1,39 @@
+{
+  "name": "protocol-sign-reconstruct",
+  "repo": "muyang520/MuProbe-Agent",
+  "path": "skills/protocol-sign-reconstruct/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/muyang520/MuProbe-Agent",
+  "dir_name": "protocol-sign-reconstruct",
+  "downloaded_at": "2027-01-02T05:44:19.062001Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: security, auth, crypto, audit",
+    "score": 4,
+    "runner_up": "api",
+    "runner_up_score": 3,
+    "signals": [
+      "security",
+      "auth",
+      "crypto",
+      "audit"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "muyang520",
+  "source_url": "https://github.com/muyang520/MuProbe-Agent/blob/main/skills/protocol-sign-reconstruct/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/muyang520/MuProbe-Agent/blob/main/skills/protocol-sign-reconstruct/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Reconstructs and verifies mobile app HTTP API signatures, headers (sign/token/nonce), and encrypted payloads into standalone Python scripts during authorized security audits. Use when diffing mitmproxy/Burp requests, tracing OkHttp/Retrofit/NSURLSession interceptors to Java/ObjC/JNI crypto routines, or verifying AES/HMAC/RSA/Protobuf Python implementations against captured ground-truth test vectors."
+}
