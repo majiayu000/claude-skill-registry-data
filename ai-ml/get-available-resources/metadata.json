@@ -1,0 +1,38 @@
+{
+  "name": "get-available-resources",
+  "repo": "superhealth/skills-hub",
+  "path": "skills/k-dense-ai/get-available-resources/SKILL.md",
+  "github_branch": "master",
+  "category": "ai-ml",
+  "source": "github.com/superhealth/skills-hub",
+  "dir_name": "get-available-resources",
+  "downloaded_at": "2027-01-02T13:01:59.365453Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "ai-ml",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for ai-ml: ai, model, training",
+    "score": 3,
+    "runner_up": "analysis",
+    "runner_up_score": 2,
+    "signals": [
+      "ai",
+      "model",
+      "training"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "superhealth",
+  "source_url": "https://github.com/superhealth/skills-hub/blob/master/skills/k-dense-ai/get-available-resources/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/superhealth/skills-hub/blob/master/skills/k-dense-ai/get-available-resources/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "This skill should be used at the start of any computationally intensive scientific task to detect and report available system resources (CPU cores, GPUs, memory, disk space). It creates a JSON file with resource information and strategic recommendations that inform computational approach decisions such as whether to use parallel processing (joblib, multiprocessing), out-of-core computing (Dask, Zarr), GPU acceleration (PyTorch, JAX), or memory-efficient strategies. Use this skill before running analyses, training models, processing large datasets, or any task where resource constraints matter."
+}

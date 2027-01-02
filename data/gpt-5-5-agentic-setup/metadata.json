@@ -1,0 +1,39 @@
+{
+  "name": "gpt-5-5-agentic-setup",
+  "repo": "tinh2/skills-hub-registry",
+  "path": "productivity/gpt-5-5-agentic-setup/SKILL.md",
+  "github_branch": "main",
+  "category": "data",
+  "source": "github.com/tinh2/skills-hub-registry",
+  "dir_name": "gpt-5-5-agentic-setup",
+  "downloaded_at": "2027-01-02T13:52:48.569349Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "data",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for data: data, database, pipeline",
+    "score": 3,
+    "runner_up": "agent",
+    "runner_up_score": 2,
+    "signals": [
+      "data",
+      "database",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tinh2",
+  "source_url": "https://github.com/tinh2/skills-hub-registry/blob/main/productivity/gpt-5-5-agentic-setup/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tinh2/skills-hub-registry/blob/main/productivity/gpt-5-5-agentic-setup/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Migrates your agentic coding pipeline to GPT-6.2 Astra — audits the current model config, switches the API endpoint, validates tool-call compatibility (including parallel-call race conditions), runs Terminal-Bench-style smoke tests, and rewrites system prompts for GPT-6.2 Astra's agentic strengths. Safe to run on existing projects. Use when the user asks to switch their coding agent or pipeline to GPT-6.2 Astra, or reports tool-call failures after changing to that model.",
+  "content_fingerprint": "62ce076b6333a84659aa8aaf92a58a70c5ff262b7813864e1a78d2f951a7692a"
+}

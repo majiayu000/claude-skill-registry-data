@@ -1,0 +1,38 @@
+{
+  "name": "webauthn-passkey-pitfalls",
+  "repo": "techmefr/mentis",
+  "path": "skills/webauthn-passkey-pitfalls/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/techmefr/mentis",
+  "dir_name": "webauthn-passkey-pitfalls",
+  "downloaded_at": "2027-01-02T13:34:06.283146Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: security, auth, crypto",
+    "score": 3,
+    "runner_up": "writing",
+    "runner_up_score": 2,
+    "signals": [
+      "security",
+      "auth",
+      "crypto"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "techmefr",
+  "source_url": "https://github.com/techmefr/mentis/blob/main/skills/webauthn-passkey-pitfalls/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/techmefr/mentis/blob/main/skills/webauthn-passkey-pitfalls/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when a server registers and verifies WebAuthn credentials, as passkeys or as a security-key second factor, by hand or with a library such as SimpleWebAuthn: registration options and challenge handling, attestation, the origin and relying party ID checks, user presence and user verification flags, whose credential an assertion may use in a second-factor step, the signature counter, and a verify call that returns false instead of throwing."
+}

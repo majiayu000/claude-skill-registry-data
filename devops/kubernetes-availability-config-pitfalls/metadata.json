@@ -1,0 +1,38 @@
+{
+  "name": "kubernetes-availability-config-pitfalls",
+  "repo": "techmefr/mentis",
+  "path": "skills/kubernetes-availability-config-pitfalls/SKILL.md",
+  "github_branch": "main",
+  "category": "devops",
+  "source": "github.com/techmefr/mentis",
+  "dir_name": "kubernetes-availability-config-pitfalls",
+  "downloaded_at": "2027-01-02T13:33:32.124660Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "devops",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for devops: ci, kubernetes, deploy",
+    "score": 3,
+    "runner_up": "productivity",
+    "runner_up_score": 2,
+    "signals": [
+      "ci",
+      "kubernetes",
+      "deploy"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "techmefr",
+  "source_url": "https://github.com/techmefr/mentis/blob/main/skills/kubernetes-availability-config-pitfalls/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/techmefr/mentis/blob/main/skills/kubernetes-availability-config-pitfalls/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when Kubernetes manifests are written or reviewed for availability and configuration rather than pod runtime: PodDisruptionBudget values that block a drain, topology spread constraints and anti-affinity (DoNotSchedule leaving pods Pending), replicas under an HPA, ConfigMap and Secret changes that do not restart workloads (env versus mounted files, subPath, immutable objects, a reload controller), secrets in environment variables, selectors and references that match nothing, deprecated apiVersions, and linting manifests in CI."
+}

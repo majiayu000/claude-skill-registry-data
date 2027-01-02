@@ -1,0 +1,38 @@
+{
+  "name": "terraform-hcl-authoring-pitfalls",
+  "repo": "techmefr/mentis",
+  "path": "skills/terraform-hcl-authoring-pitfalls/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/techmefr/mentis",
+  "dir_name": "terraform-hcl-authoring-pitfalls",
+  "downloaded_at": "2027-01-02T13:34:02.038366Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: data=3, development=3",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 3,
+    "signals": [
+      "data",
+      "database",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "techmefr",
+  "source_url": "https://github.com/techmefr/mentis/blob/main/skills/terraform-hcl-authoring-pitfalls/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/techmefr/mentis/blob/main/skills/terraform-hcl-authoring-pitfalls/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when Terraform or OpenTofu HCL is written or reviewed for policies, templates, repeated blocks, lifecycle settings or deployment: jsonencode, yamlencode and policy-document data sources instead of heredocs, templatefile, dynamic blocks and the optional-block form, separate security-group rule resources versus inline rules, prevent_destroy and where it lives, create_before_destroy and unique names, ignore_changes scope, replace_triggered_by, provisioners and baked images, and image tags."
+}

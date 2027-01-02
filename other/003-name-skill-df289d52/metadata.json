@@ -1,0 +1,38 @@
+{
+  "name": "create-backlog-item",
+  "repo": "tools-only/X-Skills",
+  "path": "content-creation/003-name-skill_df289d52/skill.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/tools-only/X-Skills",
+  "dir_name": "003-name-skill-df289d52",
+  "downloaded_at": "2027-01-02T14:20:59.480710Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: agent=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "agent",
+      "autonomous-agent"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tools-only",
+  "source_url": "https://github.com/tools-only/X-Skills/blob/main/content-creation/003-name-skill_df289d52/skill.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tools-only/X-Skills/blob/main/content-creation/003-name-skill_df289d52/skill.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Create a new item in .claude/BACKLOG.md. No args: guided intake via AskUserQuestion. With 'quick {title}': inline capture from user description. With '--auto {title}': fully autonomous — derives all fields from research files and task context, skips all AskUserQuestion calls, logs decisions made. Writes item to correct priority section, updates frontmatter counts, offers GitHub Issue creation for P0/P1. Enforces required fields (title, priority, description) and duplicate detection before writing.",
+  "content_fingerprint": "9a3f2363942417dec70ade6478e642e9e350b5031eae5ea680e42cd93b62f060"
+}

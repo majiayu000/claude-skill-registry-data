@@ -1,0 +1,39 @@
+{
+  "name": "start-milestone",
+  "repo": "tools-only/X-Skills",
+  "path": "automation/workflow/215-name-skill_a46079fe/skill.md",
+  "github_branch": "main",
+  "category": "productivity",
+  "source": "github.com/tools-only/X-Skills",
+  "dir_name": "215-name-skill-a46079fe",
+  "downloaded_at": "2027-01-02T14:10:38.567213Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "productivity",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for productivity: automation, workflow, planning",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "automation",
+      "workflow",
+      "planning"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tools-only",
+  "source_url": "https://github.com/tools-only/X-Skills/blob/main/automation/workflow/215-name-skill_a46079fe/skill.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tools-only/X-Skills/blob/main/automation/workflow/215-name-skill_a46079fe/skill.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Begin active work on a GitHub milestone. Args: {milestone-number}. Lists all open issues in the milestone, shows current label state, asks for confirmation, then bulk-transitions status labels from 'status:needs-grooming' to 'status:in-progress' and updates GitHub Projects V2 Status to 'In Progress'. Use after group-items-to-milestone when the team is ready to begin the sprint or release cycle.",
+  "content_fingerprint": "0b84e69afd2b9c91f33d186a6fe30e2f7663352821aa19825050512116a28f71"
+}

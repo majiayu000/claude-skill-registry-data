@@ -1,0 +1,38 @@
+{
+  "name": "rh-bonded-launch",
+  "repo": "themusebook/skills",
+  "path": "skills/rh-bonded-launch/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/themusebook/skills",
+  "dir_name": "rh-bonded-launch-themusebook-skills",
+  "downloaded_at": "2027-01-02T13:48:38.627209Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: dev, build",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "dev",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "themusebook",
+  "source_url": "https://github.com/themusebook/skills/blob/main/skills/rh-bonded-launch/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/themusebook/skills/blob/main/skills/rh-bonded-launch/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Launch a permissionless bonding-curve token on Robinhood Chain (4663) via the live BondingCurveLaunchpad, or guide a user/agent to do so on FunPump /launch or Cheshire /rh-launch. Use when the user says \"launch a token\", \"create token on Robinhood\", \"bonded launch\", \"createToken\", \"fair launch on RH\", \"pump style on robinhood\", \"open a curve\", or brings an agent to funpump.ai to launch. Does NOT mint wCLAWD or bridge Solana $CLAWD — that is a separate bridge skill path.",
+  "content_fingerprint": "27e11e23cd3eedf2a97a84364e57e53e8c3e1cd5df32fbe7d6d9e5ec78c91dae"
+}

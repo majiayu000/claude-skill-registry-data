@@ -1,0 +1,38 @@
+{
+  "name": "research-framework-figure",
+  "repo": "tdryhf/fantastic-enigm",
+  "path": "skills/karanb192_awesome-claude-skills-list/Nero1688_claude-academic-skills/skills/research-framework-figure/SKILL.md",
+  "github_branch": "claude/clever-dijkstra-da4afb",
+  "category": "other",
+  "source": "github.com/tdryhf/fantastic-enigm",
+  "dir_name": "research-framework-figure",
+  "downloaded_at": "2027-01-02T13:19:32.460055Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, documents=2",
+    "score": 2,
+    "runner_up": "documents",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "framework"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tdryhf",
+  "source_url": "https://github.com/tdryhf/fantastic-enigm/blob/claude%2Fclever-dijkstra-da4afb/skills/karanb192_awesome-claude-skills-list/Nero1688_claude-academic-skills/skills/research-framework-figure/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tdryhf/fantastic-enigm/blob/claude%2Fclever-dijkstra-da4afb/skills/karanb192_awesome-claude-skills-list/Nero1688_claude-academic-skills/skills/research-framework-figure/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "研究架構圖（概念模型圖）產生器。把研究假說畫成投稿與口試等級的架構圖：中介模型 X→M→Y、調節模型、被調節的中介、序列中介，以及台灣商管論文最常用的『中介＋雙控制變數框』版式（每個依變數各一組控制變數，以虛線彎箭頭接入）。輸入一份 JSON 規格，輸出可再編輯的向量圖：SVG（零依賴、可用 Illustrator/Inkscape 編修、可直接插入 Word）與 PPTX（原生圖形，口試前可在 PowerPoint 內直接改字改框）。內建字型紀律：中文標楷體、英數 Times New Roman，並在字型缺漏時誠實告知而非假裝已套用。何時用：論文第三章要畫研究架構圖、口試簡報要放概念模型、假說路徑圖要重畫或改版、審稿人要求補架構圖時。觸發詞：研究架構圖、架構圖、概念模型、概念性架構、研究模型圖、假說圖、路徑圖、中介模型圖、調節模型圖、被調節的中介、moderated mediation、序列中介、mediation diagram、conceptual model、conceptual framework、研究框架、變數關係圖、H1 H2 H3 圖、畫模型圖、模型示意圖、控制變數框。另支援 sample_flow 版式：PRISMA 流程圖、樣本篩選流程圖、樣本刪減圖、樣本流程、attrition。與 management-figure 劃界：那個畫『統計結果圖』（係數森林圖、交互作用圖、轉折點圖、邊際效果圖——已經有跑出來的係數才用），本 skill 畫『理論架構圖』（還沒跑資料就能畫的假說關係圖）；有係數要視覺化找那個，要畫假說關係找我。與 causal-inference-architect 劃界：那個決定識別策略與估計量（DiD/IV/RDD 的方法論），本 skill 只負責把已定的模型畫成圖。與 academic-pptx 劃界：那個管簡報整體內容與結構，本 skill 產出單張架構圖供其嵌入。",
+  "content_fingerprint": "a2df8be2266cab14372ad4788b0a2b48a80c88a20b900f25c8083bffa26b593f"
+}

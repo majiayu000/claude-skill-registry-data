@@ -1,0 +1,40 @@
+{
+  "name": "plan-to-issues",
+  "repo": "tinh2/skills-hub-registry",
+  "path": "productivity/plan-to-issues/SKILL.md",
+  "github_branch": "main",
+  "category": "product",
+  "source": "github.com/tinh2/skills-hub-registry",
+  "dir_name": "plan-to-issues",
+  "downloaded_at": "2027-01-02T13:52:49.416726Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "product",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for product: product, prd, roadmap, feature",
+    "score": 4,
+    "runner_up": "api",
+    "runner_up_score": 2,
+    "signals": [
+      "product",
+      "prd",
+      "roadmap",
+      "feature"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tinh2",
+  "source_url": "https://github.com/tinh2/skills-hub-registry/blob/main/productivity/plan-to-issues/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tinh2/skills-hub-registry/blob/main/productivity/plan-to-issues/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Convert a plan, PRD, spec, or roadmap document into tracked GitHub issues with a dependency graph: parses the plan into atomic work items (each independently shippable, one day or less, with acceptance criteria), detects dependency cycles before creating anything. Use when the user asks to turn a plan, PRD, or roadmap into GitHub issues, or says break this spec into tickets.",
+  "content_fingerprint": "b707614fa280b39a3aee100dc2838f322e25d26b9deb26b8a710a98190fcb42c"
+}

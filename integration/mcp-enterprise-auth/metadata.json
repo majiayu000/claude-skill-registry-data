@@ -1,0 +1,39 @@
+{
+  "name": "mcp-enterprise-auth",
+  "repo": "tinh2/skills-hub-registry",
+  "path": "integration/mcp-enterprise-auth/SKILL.md",
+  "github_branch": "main",
+  "category": "integration",
+  "source": "github.com/tinh2/skills-hub-registry",
+  "dir_name": "mcp-enterprise-auth",
+  "downloaded_at": "2027-01-02T13:52:40.800451Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "integration",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for integration: integration, connector, oauth",
+    "score": 3,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "integration",
+      "connector",
+      "oauth"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tinh2",
+  "source_url": "https://github.com/tinh2/skills-hub-registry/blob/main/integration/mcp-enterprise-auth/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tinh2/skills-hub-registry/blob/main/integration/mcp-enterprise-auth/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Audit and configure enterprise-managed MCP authorization (EMA) for organizations using Okta and Claude Team/Enterprise. Inventories current connector state, generates Okta provisioning configuration, validates scope assignments by IdP group, and produces a per-connector access report. Works across Claude Chat, Claude Code, and Cowork. Use when the user asks to roll out MCP connectors through Okta, restrict connectors by IdP group, or audit who can access which Claude connector.",
+  "content_fingerprint": "1764bd4f839ae13a5fbaf664a92ea2302a66cf1072a06c8b092d20d23fe04969"
+}

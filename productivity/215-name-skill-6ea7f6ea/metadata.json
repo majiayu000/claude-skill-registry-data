@@ -1,0 +1,40 @@
+{
+  "name": "slurm-job-script-generator",
+  "repo": "tools-only/X-Skills",
+  "path": "automation/scripting/215-name-skill_6ea7f6ea/skill.md",
+  "github_branch": "main",
+  "category": "productivity",
+  "source": "github.com/tools-only/X-Skills",
+  "dir_name": "215-name-skill-6ea7f6ea",
+  "downloaded_at": "2027-01-02T14:07:35.072313Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "productivity",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for productivity: automation, workflow, task, memory",
+    "score": 4,
+    "runner_up": "bash",
+    "runner_up_score": 3,
+    "signals": [
+      "automation",
+      "workflow",
+      "task",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tools-only",
+  "source_url": "https://github.com/tools-only/X-Skills/blob/main/automation/scripting/215-name-skill_6ea7f6ea/skill.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tools-only/X-Skills/blob/main/automation/scripting/215-name-skill_6ea7f6ea/skill.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Generate SLURM `sbatch` job scripts and sanity-check HPC resource requests (nodes, tasks, CPUs, memory, GPUs) for simulation runs. Use when preparing submission scripts, deciding MPI vs MPI+OpenMP layouts, standardizing `#SBATCH` directives, or debugging job launch configuration (`sbatch`/`srun`).",
+  "content_fingerprint": "01b37018dff508ec0ac1dee45d61a194e08c5d88c77bcaa159545e997707a707"
+}

@@ -1,0 +1,38 @@
+{
+  "name": "jvm-resilience-observability",
+  "repo": "techmefr/mentis",
+  "path": "skills/jvm-resilience-observability/SKILL.md",
+  "github_branch": "main",
+  "category": "data",
+  "source": "github.com/techmefr/mentis",
+  "dir_name": "jvm-resilience-observability",
+  "downloaded_at": "2027-01-02T13:33:30.780846Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "data",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for data: data, database, pipeline",
+    "score": 3,
+    "runner_up": "devops",
+    "runner_up_score": 2,
+    "signals": [
+      "data",
+      "database",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "techmefr",
+  "source_url": "https://github.com/techmefr/mentis/blob/main/skills/jvm-resilience-observability/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/techmefr/mentis/blob/main/skills/jvm-resilience-observability/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when a Java or Spring Boot service calls another system or must be operated: timeouts on HTTP clients and the connection pool, Resilience4j retry, circuit breaker, bulkhead and time limiter and the order they wrap each other, fallbacks, and then the operating side on Spring Boot with Micrometer: a correlation id in the logging context and whether it survives a thread hand-off, meter tag cardinality, liveness versus readiness probes, graceful shutdown, structured JSON logs."
+}

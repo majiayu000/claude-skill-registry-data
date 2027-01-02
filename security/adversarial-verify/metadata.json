@@ -1,0 +1,39 @@
+{
+  "name": "adversarial-verify",
+  "repo": "tonydzi/second-brain-starter-kit",
+  "path": "skills/adversarial-verify/SKILL.md",
+  "github_branch": "master",
+  "category": "security",
+  "source": "github.com/tonydzi/second-brain-starter-kit",
+  "dir_name": "adversarial-verify",
+  "downloaded_at": "2027-01-02T14:04:47.182370Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for security: security, auth, crypto, vulnerability",
+    "score": 4,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "security",
+      "auth",
+      "crypto",
+      "vulnerability"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tonydzi",
+  "source_url": "https://github.com/tonydzi/second-brain-starter-kit/blob/master/skills/adversarial-verify/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tonydzi/second-brain-starter-kit/blob/master/skills/adversarial-verify/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Adversarial check of a claimed bug or vulnerability by two fresh verifiers from different model vendors: a finding survives only if neither can refute it and one writes a concrete exploit path from attacker input to damage. Use when a reviewer, scanner or model reports a bug, security hole or \"test is broken\" and you must confirm it before showing it to a human. Triggers: \"/adversarial-verify\", \"is this really a bug\", \"verify this finding\", \"red team the finding\". Not for build or test acceptance (use prove-build-works)."
+}

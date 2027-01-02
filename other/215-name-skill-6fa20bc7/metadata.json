@@ -1,0 +1,37 @@
+{
+  "name": "find-CBasePlayerController_Respawn",
+  "repo": "tools-only/X-Skills",
+  "path": "automation/scripting/215-name-skill_6fa20bc7/skill.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/tools-only/X-Skills",
+  "dir_name": "215-name-skill-6fa20bc7",
+  "downloaded_at": "2027-01-02T14:07:35.414539Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "top category ai-ml scored 1, below minimum score 2",
+    "score": 1,
+    "runner_up": "analysis",
+    "runner_up_score": 1,
+    "signals": [
+      "model"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tools-only",
+  "source_url": "https://github.com/tools-only/X-Skills/blob/main/automation/scripting/215-name-skill_6fa20bc7/skill.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tools-only/X-Skills/blob/main/automation/scripting/215-name-skill_6fa20bc7/skill.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Find and identify the CBasePlayerController_Respawn virtual function call in CS2 binary using IDA Pro MCP.\nUse this skill when reverse engineering CS2 server.dll or server.so to locate the Respawn vfunc call\nby searching for the \"GMR_BeginRound\" log string, tracing to the CCSGameRules_BeginRound function,\nand identifying the Respawn vfunc call in the player respawn loop.\nTrigger: CBasePlayerController_Respawn",
+  "content_fingerprint": "290a4fdbd68d57f7ad40302accfafe8eda0fe39f8f09923078880cc49805816c"
+}

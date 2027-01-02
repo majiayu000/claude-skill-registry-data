@@ -1,0 +1,38 @@
+{
+  "name": "agent-context-hygiene-pitfalls",
+  "repo": "techmefr/mentis",
+  "path": "skills/agent-context-hygiene-pitfalls/SKILL.md",
+  "github_branch": "main",
+  "category": "context-management",
+  "source": "github.com/techmefr/mentis",
+  "dir_name": "agent-context-hygiene-pitfalls",
+  "downloaded_at": "2027-01-02T13:33:04.811998Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "context-management",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for context-management: context, retrieval, compaction",
+    "score": 3,
+    "runner_up": "ai-llm",
+    "runner_up_score": 2,
+    "signals": [
+      "context",
+      "retrieval",
+      "compaction"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "techmefr",
+  "source_url": "https://github.com/techmefr/mentis/blob/main/skills/agent-context-hygiene-pitfalls/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/techmefr/mentis/blob/main/skills/agent-context-hygiene-pitfalls/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when an agent's results get worse as its context grows, or before a long-running agent's context is designed: the five degradation patterns (important text lost in the middle, poisoning by a wrong claim, distraction by irrelevant material, confusion between tasks, clash between contradicting sources), diagnosing them before blaming the model (variance, prompt quality, the cliff shape), recovering from poisoning by truncating, and the write, select, compress and isolate mitigations with compaction placed before the onset."
+}

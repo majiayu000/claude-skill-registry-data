@@ -1,0 +1,40 @@
+{
+  "name": "deep-security-audit",
+  "repo": "tdryhf/fantastic-enigm",
+  "path": "skills/karanb192_awesome-claude-skills-list/ravindrakele_claude-skills/plugins/deep-security-audit/skills/deep-security-audit/SKILL.md",
+  "github_branch": "claude/clever-dijkstra-da4afb",
+  "category": "security",
+  "source": "github.com/tdryhf/fantastic-enigm",
+  "dir_name": "deep-security-audit",
+  "downloaded_at": "2027-01-02T13:21:51.143140Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: security, auth, audit, pentest",
+    "score": 4,
+    "runner_up": "data",
+    "runner_up_score": 3,
+    "signals": [
+      "security",
+      "auth",
+      "audit",
+      "pentest"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tdryhf",
+  "source_url": "https://github.com/tdryhf/fantastic-enigm/blob/claude%2Fclever-dijkstra-da4afb/skills/karanb192_awesome-claude-skills-list/ravindrakele_claude-skills/plugins/deep-security-audit/skills/deep-security-audit/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tdryhf/fantastic-enigm/blob/claude%2Fclever-dijkstra-da4afb/skills/karanb192_awesome-claude-skills-list/ravindrakele_claude-skills/plugins/deep-security-audit/skills/deep-security-audit/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Deep, multi-agent security audit of a codebase — WordPress plugin, Laravel, Next.js, Node/Express, Django/Rails, or any app. Detects the framework, maps the REAL attack surface (routes, handlers, auth, sinks), then fans out scoped finder agents that READ and understand the code (not just grep), adversarially verifies every finding (proves the guard is genuinely absent + traces reachability), scores honest CVSS 3.1, dedupes, and produces a ranked report. Use whenever the user asks to find security issues / vulnerabilities, run a security audit or pentest, \"is this secure\", \"scan this plugin/app/repo\", or review auth / SSRF / IDOR / injection / secrets. READ-ONLY by default — never edits, commits, or exploits live systems.",
+  "content_fingerprint": "69e9b3693759a8385498f20fe15d5b4a3bd1bba6c3a78441f980f00c487bf24a"
+}

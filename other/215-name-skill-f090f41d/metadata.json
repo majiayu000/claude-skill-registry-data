@@ -1,0 +1,38 @@
+{
+  "name": "find-CBaseEntity_IsAlive-AND-CBaseEntity_GetEyePosition-AND-CBasePlayerPawn_GetEyePosition",
+  "repo": "tools-only/X-Skills",
+  "path": "automation/scripting/215-name-skill_f090f41d/skill.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/tools-only/X-Skills",
+  "dir_name": "215-name-skill-f090f41d",
+  "downloaded_at": "2027-01-02T14:08:09.817562Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: productivity=2, workflow=2",
+    "score": 2,
+    "runner_up": "workflow",
+    "runner_up_score": 2,
+    "signals": [
+      "automation",
+      "workflow"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tools-only",
+  "source_url": "https://github.com/tools-only/X-Skills/blob/main/automation/scripting/215-name-skill_f090f41d/skill.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tools-only/X-Skills/blob/main/automation/scripting/215-name-skill_f090f41d/skill.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Find and identify the CBaseEntity_IsAlive, CBaseEntity_GetEyePosition and CBasePlayerPawn_GetEyePosition virtual functions in CS2 binary using IDA Pro MCP.\nUse this skill when reverse engineering CS2 server.dll or libserver.so to locate these functions.\nCBaseEntity_IsAlive checks m_lifeState == 0 (LIFE_ALIVE).\nCBasePlayerPawn_GetEyePosition retrieves the player eye position via camera services.\nTrigger: CBaseEntity_IsAlive, CBasePlayerPawn_GetEyePosition, IsAlive, GetEyePosition",
+  "content_fingerprint": "9b80323faf256f53c663678742013270713efe93576aeef911d61ce2c8e76212"
+}

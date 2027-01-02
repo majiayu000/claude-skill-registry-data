@@ -1,0 +1,39 @@
+{
+  "name": "subscription-metering-and-entitlements-pitfalls",
+  "repo": "techmefr/mentis",
+  "path": "skills/subscription-metering-and-entitlements-pitfalls/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/techmefr/mentis",
+  "dir_name": "subscription-metering-and-entitlements-pitfalls",
+  "downloaded_at": "2027-01-02T13:33:59.895186Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for development: code, build, software, debug",
+    "score": 4,
+    "runner_up": "product",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build",
+      "software",
+      "debug"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "techmefr",
+  "source_url": "https://github.com/techmefr/mentis/blob/main/skills/subscription-metering-and-entitlements-pitfalls/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/techmefr/mentis/blob/main/skills/subscription-metering-and-entitlements-pitfalls/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when a server-side subscription or usage-billing engine is designed or debugged: usage events and their deduplication, event time versus ingest time and late usage, attribution of usage to a customer, aggregation that matches the price metric, graduated versus volume tiers, balances and grants as derived caches, entitlements as the access answer kept apart from the schedule and from the invoice, cancellation where access and billing end on different dates, plan-change timing and billing anchors, previewing an invoice before a change, and dunning as an account-level state machine with a timer. Method only; payments and tax law are not legal advice."
+}

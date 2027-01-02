@@ -1,0 +1,40 @@
+{
+  "name": "playwright-e2e-pitfalls",
+  "repo": "techmefr/mentis",
+  "path": "skills/playwright-e2e-pitfalls/SKILL.md",
+  "github_branch": "main",
+  "category": "testing",
+  "source": "github.com/techmefr/mentis",
+  "dir_name": "playwright-e2e-pitfalls",
+  "downloaded_at": "2027-01-02T13:33:48.618918Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "testing",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for testing: test, qa, jest, e2e, playwright",
+    "score": 5,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "test",
+      "qa",
+      "jest",
+      "e2e",
+      "playwright"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "techmefr",
+  "source_url": "https://github.com/techmefr/mentis/blob/main/skills/playwright-e2e-pitfalls/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/techmefr/mentis/blob/main/skills/playwright-e2e-pitfalls/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when a Playwright end-to-end test or its config is written or reviewed: locators (role and label first, positional methods, the test id decision), web-first assertions versus resolve-once reads, fixed waits, missing await and swallowed failures, force clicks, element handles, test isolation (fresh context, beforeAll, shared data, one account per worker, storageState and its gitignore), mocking only what you do not own, and CI settings (forbidOnly, retries, webServer, trace, browser matrix, lint rules)."
+}

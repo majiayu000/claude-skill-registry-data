@@ -1,0 +1,39 @@
+{
+  "name": "llm-provider-whisper-v1-tool-pro",
+  "repo": "thcjp/hermes-skills",
+  "path": "hermes-skills/Automation/paid/llm-provider-whisper-v1-tool-pro/SKILL.md",
+  "github_branch": "main",
+  "category": "ai-llm",
+  "source": "github.com/thcjp/hermes-skills",
+  "dir_name": "llm-provider-whisper-v1-tool-pro",
+  "downloaded_at": "2027-01-02T13:39:07.972872Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "ai-llm",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for ai-llm: llm, prompt",
+    "score": 2,
+    "runner_up": "ai-ml",
+    "runner_up_score": 1,
+    "signals": [
+      "llm",
+      "prompt"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:list"
+    }
+  },
+  "author": "thcjp",
+  "source_url": "https://github.com/thcjp/hermes-skills/blob/main/hermes-skills/Automation/paid/llm-provider-whisper-v1-tool-pro/SKILL.md",
+  "license": "Proprietary",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/thcjp/hermes-skills/blob/main/hermes-skills/Automation/paid/llm-provider-whisper-v1-tool-pro/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "基于 Whisper v1 稳定版本的企业级语音转文字工具(专业版)。核心能力:\n- 涵盖免费版全部能力(v1 稳定 CLI、多格式输出、翻译)\n- 批量处理:目录递归与任务队列\n- 模型管理:多版本预加载与热切换\n- 性能调优:GPU 加速、半精度推理、批处理\n- 自定义词典:initial_prompt 注入领域术语\n- 服务化部署:FastAPI 封装,支持远程调用\n- 质量评估:置信度分析与校对流程\n- 任务监控:进度追踪与日志审计\n\n适用场景:\n- 企业会议纪要自动化\n- 视频/播客批量字幕生成...",
+  "content_fingerprint": "2c228cfb33a3f3ff44251ea5e7f4f3fd83bf6641be4f2a2bc43757c72fa25d91"
+}

@@ -1,0 +1,38 @@
+{
+  "name": "unslop-reasoning",
+  "repo": "tdryhf/fantastic-enigm",
+  "path": "skills/karanb192_awesome-claude-skills-list/MohamedAbdallah-14_unslop/plugins/unslop/skills/unslop-reasoning/SKILL.md",
+  "github_branch": "claude/clever-dijkstra-da4afb",
+  "category": "ai-ml",
+  "source": "github.com/tdryhf/fantastic-enigm",
+  "dir_name": "unslop-reasoning",
+  "downloaded_at": "2027-01-02T13:19:24.535309Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "ai-ml",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for ai-ml: ai, model",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "ai",
+      "model"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tdryhf",
+  "source_url": "https://github.com/tdryhf/fantastic-enigm/blob/claude%2Fclever-dijkstra-da4afb/skills/karanb192_awesome-claude-skills-list/MohamedAbdallah-14_unslop/plugins/unslop/skills/unslop-reasoning/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tdryhf/fantastic-enigm/blob/claude%2Fclever-dijkstra-da4afb/skills/karanb192_awesome-claude-skills-list/MohamedAbdallah-14_unslop/plugins/unslop/skills/unslop-reasoning/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Strip AI-slop patterns from reasoning traces (chain-of-thought, extended thinking, agent decomposition) — not final prose. Reasoning text has its own slop catalog that regular unslop doesn't target: over-explaining the question, over-hedging, over-decomposing trivial problems into 6-bullet substeps, infinite-loop rationalization. Trigger: /unslop-reasoning, \"clean up my reasoning\", \"fix this chain of thought\", \"this CoT sounds robotic\". Applies to reasoning output; does not override regular /unslop mode.",
+  "content_fingerprint": "03ac4c874475bb38207b387663e6687b3a013202f0aa6ec77a6588cf09cc3ad3"
+}

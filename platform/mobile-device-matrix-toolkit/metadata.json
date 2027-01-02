@@ -1,0 +1,39 @@
+{
+  "name": "mobile-device-matrix-toolkit",
+  "repo": "testland/qa",
+  "path": "plugins/qa-mobile/skills/mobile-device-matrix-toolkit/SKILL.md",
+  "github_branch": "main",
+  "category": "platform",
+  "source": "github.com/testland/qa",
+  "dir_name": "mobile-device-matrix-toolkit",
+  "downloaded_at": "2027-01-02T13:35:54.540159Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "platform",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for platform: platform, device, android, ios",
+    "score": 4,
+    "runner_up": "productivity",
+    "runner_up_score": 2,
+    "signals": [
+      "platform",
+      "device",
+      "android",
+      "ios"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "testland",
+  "source_url": "https://github.com/testland/qa/blob/main/plugins/qa-mobile/skills/mobile-device-matrix-toolkit/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/testland/qa/blob/main/plugins/qa-mobile/skills/mobile-device-matrix-toolkit/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when deciding which iOS and Android devices and OS versions to test on at each stage to control CI cost: smoke per PR, regression per merge, full farm at release. Generates Appium configs per device from one YAML, runs a GitHub Actions matrix and merges JUnit results into one table."
+}

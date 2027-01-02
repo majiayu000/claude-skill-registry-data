@@ -1,0 +1,41 @@
+{
+  "name": "thesis-consistency-audit",
+  "repo": "tdryhf/fantastic-enigm",
+  "path": "skills/karanb192_awesome-claude-skills-list/Nero1688_claude-academic-skills/skills/thesis-consistency-audit/SKILL.md",
+  "github_branch": "claude/clever-dijkstra-da4afb",
+  "category": "documents",
+  "source": "github.com/tdryhf/fantastic-enigm",
+  "dir_name": "thesis-consistency-audit",
+  "downloaded_at": "2027-01-02T13:19:34.082652Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for documents: word, excel, pptx, xlsx, docx",
+    "score": 5,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "word",
+      "excel",
+      "pptx",
+      "xlsx",
+      "docx"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tdryhf",
+  "source_url": "https://github.com/tdryhf/fantastic-enigm/blob/claude%2Fclever-dijkstra-da4afb/skills/karanb192_awesome-claude-skills-list/Nero1688_claude-academic-skills/skills/thesis-consistency-audit/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tdryhf/fantastic-enigm/blob/claude%2Fclever-dijkstra-da4afb/skills/karanb192_awesome-claude-skills-list/Nero1688_claude-academic-skills/skills/thesis-consistency-audit/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "對管理／財務／策略的量化碩博論文做系統化『內部一致性稽核』，在投稿或口試前抓出會被審查委員打點的自相矛盾。附 scripts/audit_docx.py 做 .docx 機械對帳（表格加總、跨表樣本數、不可能值、離群、敘述↔迴歸 N 落差），另附 scripts/anonymize_office.py 做**雙盲投稿前的身分資訊稽核與清除**（core.xml 作者、app.xml 機構、custom.xml 計畫編號、註解作者、追蹤修訂作者——Word「檢查文件」不一定清得掉這些，是 desk reject 常見原因）。機械層外依 references/audit_checklist.md 人工核對。六維度：假設↔迴歸表對齊、樣本數一致性（篩選→敘述→迴歸）、篩選聲明↔敘述統計、資料品質界限（不可能值/離群/縮尾/相關逾0.9/同值重複）、文字↔表格數字、APA 引用與表註一致。觸發詞：一致性稽核、論文對帳、審稿、proofreading、雙盲、雙盲審查、匿名投稿、去識別、作者資訊、檔案屬性、中繼資料、metadata、desk reject、符號一致性、迴歸表檢查、樣本數對不上、假設對齊、表格檢查、引用一致、投稿前檢查、口試前檢查。與 q1-journal-reviewer 劃界：本 skill 做論文內部數字/表格/引用的機械對帳，reviewer 做學術貢獻與方法論的實質評斷。與 citation-verifier 劃界：引用只做內文↔清單雙向對帳，深度幻覺/真實性查驗轉 citation-verifier 或 check-citations。",
+  "content_fingerprint": "d5c816ccc84b0a547dfc852f17bc7e43f3fe184b5d30768e9eba337ff78b9530"
+}

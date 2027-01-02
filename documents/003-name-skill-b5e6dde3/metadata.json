@@ -1,0 +1,41 @@
+{
+  "name": "user-docs-to-ai-skill",
+  "repo": "tools-only/X-Skills",
+  "path": "daily-assistant/003-name-skill_b5e6dde3/skill.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/tools-only/X-Skills",
+  "dir_name": "003-name-skill-b5e6dde3",
+  "downloaded_at": "2027-01-02T14:25:29.780829Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for documents: doc, docs, word, markdown, documentation",
+    "score": 5,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "doc",
+      "docs",
+      "word",
+      "markdown",
+      "documentation"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tools-only",
+  "source_url": "https://github.com/tools-only/X-Skills/blob/main/daily-assistant/003-name-skill_b5e6dde3/skill.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tools-only/X-Skills/blob/main/daily-assistant/003-name-skill_b5e6dde3/skill.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Converts user-facing documentation (how-to guides, tutorials, API references, examples) into Claude Code skill directories — SKILL.md with valid frontmatter plus thematically grouped references/*.md files. Use when given a docs directory to transform into an AI skill, when building expert-level Claude knowledge from library or tool documentation, or when the user asks to create a skill from existing docs. Produces output equivalent in quality to fastmcp-creator.",
+  "content_fingerprint": "a544d49bfb243d0bd071bec8eef11309f587926b62e2cea85d2aaaba68ed55a4"
+}

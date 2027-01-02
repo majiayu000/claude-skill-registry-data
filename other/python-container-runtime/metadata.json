@@ -1,0 +1,38 @@
+{
+  "name": "python-container-runtime",
+  "repo": "techmefr/mentis",
+  "path": "skills/python-container-runtime/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/techmefr/mentis",
+  "dir_name": "python-container-runtime",
+  "downloaded_at": "2027-01-02T13:33:50.644765Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=3, devops=3",
+    "score": 3,
+    "runner_up": "devops",
+    "runner_up_score": 3,
+    "signals": [
+      "dev",
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "techmefr",
+  "source_url": "https://github.com/techmefr/mentis/blob/main/skills/python-container-runtime/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/techmefr/mentis/blob/main/skills/python-container-runtime/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when a Python service is packaged or started in a container: a Dockerfile for a Python app built with uv (multi-stage, dependency layer before source, lockfile install, bytecode, non-root user, no dev dependencies, a host virtual environment leaking into the image, interpreter path matching between stages) and how the process starts (exec-form command so the termination signal reaches the app, dev server versus production server, one process per container versus worker processes, proxy headers)."
+}

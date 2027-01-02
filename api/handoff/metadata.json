@@ -1,0 +1,39 @@
+{
+  "name": "agent-orchestration-handoff",
+  "repo": "themusebook/skills",
+  "path": "public/api/skills/agent-orchestration/handoff/SKILL.md",
+  "github_branch": "main",
+  "category": "api",
+  "source": "github.com/themusebook/skills",
+  "dir_name": "handoff",
+  "downloaded_at": "2027-01-02T13:45:22.421663Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "api",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for api: api, sdk, endpoint",
+    "score": 3,
+    "runner_up": "context-management",
+    "runner_up_score": 2,
+    "signals": [
+      "api",
+      "sdk",
+      "endpoint"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "themusebook",
+  "source_url": "https://github.com/themusebook/skills/blob/main/public/api/skills/agent-orchestration/handoff/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/themusebook/skills/blob/main/public/api/skills/agent-orchestration/handoff/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Compact the current conversation into a single, detailed handoff message — everything that happened, why it happened, and what's left — output in a code block so it can be copy-pasted into a fresh agent session. Use when hitting context limits, switching focus, ending a work session, or partitioning a task across fresh contexts.",
+  "content_fingerprint": "581a15cb953c8d6e4545105a882b474f8b48527d9ec8a3e1c940b8523e127dbd"
+}

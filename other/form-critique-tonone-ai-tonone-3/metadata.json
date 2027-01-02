@@ -1,0 +1,39 @@
+{
+  "name": "form-critique",
+  "repo": "tonone-ai/tonone",
+  "path": "skills/form-critique/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/tonone-ai/tonone",
+  "dir_name": "form-critique-tonone-ai-tonone-3",
+  "downloaded_at": "2027-01-02T14:01:53.088203Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=3, design=3",
+    "score": 3,
+    "runner_up": "design",
+    "runner_up_score": 3,
+    "signals": [
+      "bash",
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:list"
+    }
+  },
+  "author": "tonone-ai",
+  "source_url": "https://github.com/tonone-ai/tonone/blob/main/skills/form-critique/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tonone-ai/tonone/blob/main/skills/form-critique/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Expert 5-dimension design critique, scored 0-10 with a punch list. Use when asked to \"critique this design\", \"expert review\", \"score my design\", \"design feedback\", or \"review this UI\". Unlike /form-audit (technical consistency QA), this judges craft. Isolated reviewer plus detector evidence. \"as a report\" for HTML."
+}

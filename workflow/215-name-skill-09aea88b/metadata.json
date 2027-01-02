@@ -1,0 +1,39 @@
+{
+  "name": "human-checkpoint",
+  "repo": "tools-only/X-Skills",
+  "path": "automation/workflow/215-name-skill_09aea88b/skill.md",
+  "github_branch": "main",
+  "category": "workflow",
+  "source": "github.com/tools-only/X-Skills",
+  "dir_name": "215-name-skill-09aea88b",
+  "downloaded_at": "2027-01-02T14:09:16.687633Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "workflow",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for workflow: workflow, automation, pipeline",
+    "score": 3,
+    "runner_up": "documents",
+    "runner_up_score": 2,
+    "signals": [
+      "workflow",
+      "automation",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tools-only",
+  "source_url": "https://github.com/tools-only/X-Skills/blob/main/automation/workflow/215-name-skill_09aea88b/skill.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tools-only/X-Skills/blob/main/automation/workflow/215-name-skill_09aea88b/skill.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Record a human sign-off at a declared checkpoint (tick `Approve C*` in `DECISIONS.md`) so the pipeline can resume.\n**Trigger**: approve checkpoint, human approval, sign off, HITL, Approve C2, 审批, 签字, 人类检查点.\n**Use when**: A unit has `owner=HUMAN` and is BLOCKED waiting for a checkbox in `DECISIONS.md`.\n**Skip if**: The approval is already recorded (the checkbox is ticked).\n**Network**: none.\n**Guardrail**: Do not modify any content artifacts; only update `DECISIONS.md` (and optionally append a short sign-off note).",
+  "content_fingerprint": "4ad716f34a700054e01733ef1c459479f5a273898262132286631d460e81fac5"
+}

@@ -1,0 +1,38 @@
+{
+  "name": "github-pr-merge",
+  "repo": "superhealth/skills-hub",
+  "path": "skills/bae-changhyun/github-pr-merge/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/superhealth/skills-hub",
+  "dir_name": "github-pr-merge",
+  "downloaded_at": "2027-01-02T12:57:00.663299Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: productivity=2, quality=2",
+    "score": 2,
+    "runner_up": "quality",
+    "runner_up_score": 2,
+    "signals": [
+      "workflow",
+      "task"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "superhealth",
+  "source_url": "https://github.com/superhealth/skills-hub/blob/master/skills/bae-changhyun/github-pr-merge/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/superhealth/skills-hub/blob/master/skills/bae-changhyun/github-pr-merge/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "MUST use this skill when user asks to merge PR, close PR, finalize PR, or mentions \"PR 머지/병합\". This skill OVERRIDES default PR merge behavior. Runs pre-merge validation (tests, lint, CI, comments), confirms with user, merges with proper format, handles post-merge cleanup.",
+  "content_fingerprint": "d7dc2dc0be2601fe923332a7267ff5425aad9e580782e34932862c1fda1a5209"
+}

@@ -1,0 +1,38 @@
+{
+  "name": "programmatic-video-pitfalls",
+  "repo": "techmefr/mentis",
+  "path": "skills/programmatic-video-pitfalls/SKILL.md",
+  "github_branch": "main",
+  "category": "design",
+  "source": "github.com/techmefr/mentis",
+  "dir_name": "programmatic-video-pitfalls",
+  "downloaded_at": "2027-01-02T13:33:49.770817Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "design",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for design: design, component, animation",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "design",
+      "component",
+      "animation"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "techmefr",
+  "source_url": "https://github.com/techmefr/mentis/blob/main/skills/programmatic-video-pitfalls/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/techmefr/mentis/blob/main/skills/programmatic-video-pitfalls/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when a video is rendered from code (a frame-by-frame renderer driven by HTML, React or a script) or such a project is reviewed: two renders differ, a frame is blank or flickers, an animation is written to play on its own, a render is started before anyone has looked at a frame, an approach is chosen before the need is clear, or a framework is adopted without reading its licence. Every frame a pure function of time, one paused seekable timeline, the end state laid out first, a lint, snapshot, preview, render-after-approval sequence, and a licence gate."
+}

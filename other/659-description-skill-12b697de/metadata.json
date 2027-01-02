@@ -1,0 +1,38 @@
+{
+  "name": "659-description-skill-12b697de",
+  "repo": "tools-only/X-Skills",
+  "path": "daily-assistant/659-description-skill_12b697de/skill.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/tools-only/X-Skills",
+  "dir_name": "659-description-skill-12b697de",
+  "downloaded_at": "2027-01-02T14:27:47.089903Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: context-management=2, orchestration=2",
+    "score": 2,
+    "runner_up": "orchestration",
+    "runner_up_score": 2,
+    "signals": [
+      "context",
+      "context-window"
+    ],
+    "semantic_sources": {
+      "name": "metadata",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tools-only",
+  "source_url": "https://github.com/tools-only/X-Skills/blob/main/daily-assistant/659-description-skill_12b697de/skill.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tools-only/X-Skills/blob/main/daily-assistant/659-description-skill_12b697de/skill.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Orchestrator context window discipline enforcement. Prevents the orchestrator from reading source files it will not edit, running diagnostic commands that waste context, and rationalizing delegation bypasses. Use when setting up orchestrator guardrails, reviewing delegation discipline, or diagnosing context window waste in multi-agent workflows. Activates PreToolUse hooks that surface decision points before source file reads and diagnostic command execution.",
+  "content_fingerprint": "53ad0fa78014026c7466be4567329dac3e96b102177f975f62100f97b015a4a2"
+}

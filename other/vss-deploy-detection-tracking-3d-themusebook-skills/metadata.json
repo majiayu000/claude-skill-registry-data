@@ -1,0 +1,37 @@
+{
+  "name": "vss-deploy-detection-tracking-3d",
+  "repo": "themusebook/skills",
+  "path": "skills/nvidia/vss-deploy-detection-tracking-3d/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/themusebook/skills",
+  "dir_name": "vss-deploy-detection-tracking-3d-themusebook-skills",
+  "downloaded_at": "2027-01-02T13:48:27.415096Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-llm=2, data=2",
+    "score": 2,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "ai",
+      "llm"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "themusebook",
+  "source_url": "https://github.com/themusebook/skills/blob/main/skills/nvidia/vss-deploy-detection-tracking-3d/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/themusebook/skills/blob/main/skills/nvidia/vss-deploy-detection-tracking-3d/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Deploy and operate the RTVI-CV-3D microservice as MV3DT (`MODE=mv3dt`): per-camera DeepStream perception plus BEV Fusion over calibrated cameras. Supports the bundled sample dataset, custom video files, and RTSP streams, and chains to `vss-generate-video-calibration` when calibration is missing. Use `vss-deploy-profile` for the full warehouse blueprint and `vss-deploy-detection-tracking-2d` for single-camera 2D detection."
+}

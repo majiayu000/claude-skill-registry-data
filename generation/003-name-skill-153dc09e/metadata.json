@@ -1,0 +1,38 @@
+{
+  "name": "subsection-polisher",
+  "repo": "tools-only/X-Skills",
+  "path": "content-creation/003-name-skill_153dc09e/skill.md",
+  "github_branch": "main",
+  "category": "generation",
+  "source": "github.com/tools-only/X-Skills",
+  "dir_name": "003-name-skill-153dc09e",
+  "downloaded_at": "2027-01-02T14:19:02.415367Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "generation",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for generation: generator, boilerplate",
+    "score": 2,
+    "runner_up": "ai-llm",
+    "runner_up_score": 1,
+    "signals": [
+      "generator",
+      "boilerplate"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tools-only",
+  "source_url": "https://github.com/tools-only/X-Skills/blob/main/content-creation/003-name-skill_153dc09e/skill.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tools-only/X-Skills/blob/main/content-creation/003-name-skill_153dc09e/skill.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Polish a single H3 unit file under `sections/` into survey-grade prose (de-template + contrast/eval/limitation), without changing citation keys.\n**Trigger**: subsection polisher, per-subsection polish, polish section file, 小节润色, 去模板, 结构化段落.\n**Use when**: `sections/S*.md` exists but reads rigid/template-y; you want to fix quality locally before `section-merger`.\n**Skip if**: subsection files are missing, evidence packs are incomplete, or `Approve C2` is not recorded.\n**Network**: none.\n**Guardrail**: do not invent facts/citations; do not add/remove citation keys; keep citations within the same H3; keep citations subsection-scoped.",
+  "content_fingerprint": "4436c7af49761d955ee10a45dbe42babddd42222e56776d389f1aba48b0ee12b"
+}

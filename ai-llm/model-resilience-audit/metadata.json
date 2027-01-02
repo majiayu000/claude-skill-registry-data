@@ -1,0 +1,39 @@
+{
+  "name": "model-resilience-audit",
+  "repo": "tinh2/skills-hub-registry",
+  "path": "ops/model-resilience-audit/SKILL.md",
+  "github_branch": "main",
+  "category": "ai-llm",
+  "source": "github.com/tinh2/skills-hub-registry",
+  "dir_name": "model-resilience-audit",
+  "downloaded_at": "2027-01-02T13:52:45.618354Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "ai-llm",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for ai-llm: ai, llm, prompt",
+    "score": 3,
+    "runner_up": "ai-ml",
+    "runner_up_score": 2,
+    "signals": [
+      "ai",
+      "llm",
+      "prompt"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tinh2",
+  "source_url": "https://github.com/tinh2/skills-hub-registry/blob/main/ops/model-resilience-audit/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tinh2/skills-hub-registry/blob/main/ops/model-resilience-audit/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Scans your codebase for hardcoded AI model references, identifies context-window assumption violations, assesses fallback coverage, and generates a compliance-risk report with a one-file model rotation config. Run after any model suspension event or before adopting a new frontier model. Use when the user asks 'where do we hardcode model names', a provider deprecates or suspends a model, or they want a fallback plan for LLM outages.",
+  "content_fingerprint": "6852d779fc1c7cb80a9e436cedfc6819d77d3eeb7a61b635bea0bd57d607f162"
+}

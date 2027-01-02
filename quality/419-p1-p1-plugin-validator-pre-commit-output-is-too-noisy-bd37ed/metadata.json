@@ -1,0 +1,37 @@
+{
+  "name": "P1: plugin-validator pre-commit output is too noisy",
+  "repo": "tools-only/X-Skills",
+  "path": "automation/scripting/419-p1-p1-plugin-validator-pre-commit-output-is-too-noisy_bd37edca/skill.md",
+  "github_branch": "main",
+  "category": "quality",
+  "source": "github.com/tools-only/X-Skills",
+  "dir_name": "419-p1-p1-plugin-validator-pre-commit-output-is-too-noisy-bd37ed",
+  "downloaded_at": "2027-01-02T14:08:40.157073Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "quality",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for quality: review, validate",
+    "score": 2,
+    "runner_up": "bash",
+    "runner_up_score": 1,
+    "signals": [
+      "review",
+      "validate"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tools-only",
+  "source_url": "https://github.com/tools-only/X-Skills/blob/main/automation/scripting/419-p1-p1-plugin-validator-pre-commit-output-is-too-noisy_bd37edca/skill.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tools-only/X-Skills/blob/main/automation/scripting/419-p1-p1-plugin-validator-pre-commit-output-is-too-noisy_bd37edca/skill.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Running `prek --all-files` produces pages of plugin-validator output \u2014 every file in the repo gets validated, and pre-existing warnings/errors (broken links, SK006 complexity, missing trigger phrases) for files unrelated to the current change drown out actionable information. The validator needs a review of its pre-commit integration to reduce noise."
+}

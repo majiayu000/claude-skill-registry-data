@@ -1,0 +1,38 @@
+{
+  "name": "t2i-prompt-dialect",
+  "repo": "tdryhf/oo",
+  "path": "skills/karanb192_awesome-claude-skills-list/MohamedAbdallah-14_prompt-to-asset/plugins/prompt-to-asset/skills/t2i-prompt-dialect/SKILL.md",
+  "github_branch": "main",
+  "category": "ai-llm",
+  "source": "github.com/tdryhf/oo",
+  "dir_name": "t2i-prompt-dialect-tdryhf-oo-4",
+  "downloaded_at": "2027-01-02T13:27:25.138956Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "ai-llm",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for ai-llm: ai, prompt, prompting",
+    "score": 3,
+    "runner_up": "ai-ml",
+    "runner_up_score": 2,
+    "signals": [
+      "ai",
+      "prompt",
+      "prompting"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tdryhf",
+  "source_url": "https://github.com/tdryhf/oo/blob/main/skills/karanb192_awesome-claude-skills-list/MohamedAbdallah-14_prompt-to-asset/plugins/prompt-to-asset/skills/t2i-prompt-dialect/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tdryhf/oo/blob/main/skills/karanb192_awesome-claude-skills-list/MohamedAbdallah-14_prompt-to-asset/plugins/prompt-to-asset/skills/t2i-prompt-dialect/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Rewrite an asset brief into the exact prompt dialect of the target image model (OpenAI gpt-image-1, Google Imagen/Gemini, SDXL, Flux.1/Flux.2, Midjourney, Ideogram, Recraft). Handles negative-prompt translation, token budgets, transparency quirks, brand-palette injection, and text-in-image ceilings so that `asset_generate_*` submissions succeed on the first try."
+}

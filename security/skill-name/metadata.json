@@ -1,0 +1,42 @@
+{
+  "name": "skill-name",
+  "repo": "superhealth/skills-hub",
+  "path": "skills/agentsecops/skill-name/SKILL.md",
+  "github_branch": "master",
+  "category": "security",
+  "source": "github.com/superhealth/skills-hub",
+  "dir_name": "skill-name",
+  "downloaded_at": "2027-01-02T12:56:04.419100Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for security: security, auth, vulnerability, audit, owasp",
+    "score": 5,
+    "runner_up": "quality",
+    "runner_up_score": 3,
+    "signals": [
+      "security",
+      "auth",
+      "vulnerability",
+      "audit",
+      "owasp"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:list"
+    }
+  },
+  "author": "superhealth",
+  "source_url": "https://github.com/superhealth/skills-hub/blob/master/skills/agentsecops/skill-name/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/superhealth/skills-hub/blob/master/skills/agentsecops/skill-name/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "[REQUIRED] Comprehensive description of what this skill does and when to use it. Include: (1) Primary functionality, (2) Specific use cases, (3) Security operations context. Must include specific \"Use when:\" clause for skill discovery. Example: \"SAST vulnerability analysis and remediation guidance using Semgrep and industry security standards. Use when: (1) Analyzing static code for security vulnerabilities, (2) Prioritizing security findings by severity, (3) Providing secure coding remediation, (4) Integrating security checks into CI/CD pipelines.\" Maximum 1024 characters.",
+  "content_fingerprint": "aa3bd38c7536e5ecd2946eef0102cb434feb3e8a6bd33e46d028f9c1d1633a5d"
+}

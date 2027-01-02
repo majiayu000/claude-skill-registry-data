@@ -1,0 +1,39 @@
+{
+  "name": "oee-pipeline",
+  "repo": "tinh2/skills-hub-registry",
+  "path": "analysis/oee-pipeline/SKILL.md",
+  "github_branch": "main",
+  "category": "data",
+  "source": "github.com/tinh2/skills-hub-registry",
+  "dir_name": "oee-pipeline",
+  "downloaded_at": "2027-01-02T13:52:06.019958Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "data",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for data: data, sql, pipeline",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "data",
+      "sql",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tinh2",
+  "source_url": "https://github.com/tinh2/skills-hub-registry/blob/main/analysis/oee-pipeline/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tinh2/skills-hub-registry/blob/main/analysis/oee-pipeline/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Generate a production-grade OEE (Overall Equipment Effectiveness) measurement pipeline for a manufacturing line — data ingestion from MQTT/OPC-UA/Modbus/CSV, A×P×Q calculation engine, Six Big Losses categorizer, MTBF/MTTR/TEEP metrics, Grafana or Streamlit dashboard. Use when the user asks to measure OEE on a production line, build a downtime or Six Big Losses dashboard, or ingest machine data from MQTT or OPC-UA.",
+  "content_fingerprint": "0dba1eb92c573fd74d11c13030c7e54602c3263555f5f53a098badeda779884c"
+}

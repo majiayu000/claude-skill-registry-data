@@ -1,0 +1,38 @@
+{
+  "name": "ocr",
+  "repo": "superhealth/skills-hub",
+  "path": "skills/bae-changhyun/ocr/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/superhealth/skills-hub",
+  "dir_name": "ocr-superhealth-skills-hub",
+  "downloaded_at": "2027-01-02T12:57:00.984545Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: documents=2, productivity=2",
+    "score": 2,
+    "runner_up": "productivity",
+    "runner_up_score": 2,
+    "signals": [
+      "pdf",
+      "markdown"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "superhealth",
+  "source_url": "https://github.com/superhealth/skills-hub/blob/master/skills/bae-changhyun/ocr/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/superhealth/skills-hub/blob/master/skills/bae-changhyun/ocr/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "PDF/이미지를 Claude vision으로 OCR하여 마크다운 변환. MUST use this skill when user: (1) asks to convert PDF/image to markdown, (2) asks to OCR any file, (3) sends PDF/image file and asks to extract/read/변환/추출, (4) mentions 'OCR', 'PDF 변환', '이미지 변환', '텍스트 추출'. This skill uses Task agent to protect main context - NEVER process files directly in main context.",
+  "content_fingerprint": "b40365573da3b938a1923b44191a8231477e6b2e3701b9889c4db737d6e2875f"
+}

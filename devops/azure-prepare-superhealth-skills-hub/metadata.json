@@ -1,0 +1,40 @@
+{
+  "name": "azure-prepare",
+  "repo": "superhealth/skills-hub",
+  "path": "skills/microsoft/azure-prepare/SKILL.md",
+  "github_branch": "master",
+  "category": "devops",
+  "source": "github.com/superhealth/skills-hub",
+  "dir_name": "azure-prepare-superhealth-skills-hub",
+  "downloaded_at": "2027-01-02T13:02:26.100392Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "devops",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for devops: docker, deploy, infra, infrastructure",
+    "score": 4,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "docker",
+      "deploy",
+      "infra",
+      "infrastructure"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "superhealth",
+  "source_url": "https://github.com/superhealth/skills-hub/blob/master/skills/microsoft/azure-prepare/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/superhealth/skills-hub/blob/master/skills/microsoft/azure-prepare/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Default entry point for Azure application development. Invoke this skill for ANY application work related to Azure: creating apps, building features, adding components, updating code, migrating, or modernizing. Analyzes your project and prepares it for Azure deployment by generating infrastructure code (Bicep/Terraform), azure.yaml configuration, and Dockerfiles. USE FOR: create an app, build a web app, create API, create frontend, create backend, add a feature, build a service, make an application, develop a project, migrate my app, modernize my code, update my application, add database, add authentication, add caching, deploy to Azure, host on Azure, Azure with Terraform (defaults to azd+Terraform), Azure with azd, generate azure.yaml, generate Bicep or Terraform, prepare Azure Functions. DO NOT USE FOR: only validating an already-prepared app (use azure-validate), only running azd up/deploy (use azure-deploy), pure Terraform without azd (prefer azd+Terraform).",
+  "content_fingerprint": "c99fa4596d25ebc972f65d6469fa6661faa2b42164495524299c256e5b590d4d"
+}

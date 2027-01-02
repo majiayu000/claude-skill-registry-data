@@ -1,0 +1,40 @@
+{
+  "name": "alerts",
+  "repo": "tools-only/X-Skills",
+  "path": "daily-assistant/024-alerts_825a5f10/skill.md",
+  "github_branch": "main",
+  "category": "productivity",
+  "source": "github.com/tools-only/X-Skills",
+  "dir_name": "024-alerts-825a5f10",
+  "downloaded_at": "2027-01-02T14:25:47.671480Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "productivity",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for productivity: workflow, task, planning, memory",
+    "score": 4,
+    "runner_up": "documents",
+    "runner_up_score": 3,
+    "signals": [
+      "workflow",
+      "task",
+      "planning",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tools-only",
+  "source_url": "https://github.com/tools-only/X-Skills/blob/main/daily-assistant/024-alerts_825a5f10/skill.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tools-only/X-Skills/blob/main/daily-assistant/024-alerts_825a5f10/skill.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "System health and alerts reporting skill. This skill should be used at session\nstart to surface pending alerts, or anytime the user wants to check system health.\nTriggers: \"alerts\", \"check alerts\", \"what needs attention\", \"system health\",\n\"show warnings\", \"pending issues\". Default mode (--limited) checks Code Health,\nSecurity, and Session Context. Use --full for comprehensive reporting including\nDocumentation Health and Roadmap/Planning.",
+  "content_fingerprint": "9d77f5ecafaed0995f8153bf94242b19b4f2734472e08effeef0f3476f2de29d"
+}

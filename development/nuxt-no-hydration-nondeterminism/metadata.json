@@ -1,0 +1,37 @@
+{
+  "name": "nuxt-no-hydration-nondeterminism",
+  "repo": "techmefr/mentis",
+  "path": "skills/nuxt-no-hydration-nondeterminism/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/techmefr/mentis",
+  "dir_name": "nuxt-no-hydration-nondeterminism",
+  "downloaded_at": "2027-01-02T13:33:45.942757Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build",
+    "score": 2,
+    "runner_up": "bash",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "techmefr",
+  "source_url": "https://github.com/techmefr/mentis/blob/main/skills/nuxt-no-hydration-nondeterminism/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/techmefr/mentis/blob/main/skills/nuxt-no-hydration-nondeterminism/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when a synchronous setup() or a computed reads Date.now(), Math.random(), or window/document/navigator/localStorage: never \u2014 isolate it in onMounted, import.meta.client, or ClientOnly."
+}

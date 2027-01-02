@@ -1,0 +1,37 @@
+{
+  "name": "llm-cost-latency-control-pitfalls",
+  "repo": "techmefr/mentis",
+  "path": "skills/llm-cost-latency-control-pitfalls/SKILL.md",
+  "github_branch": "main",
+  "category": "ai-llm",
+  "source": "github.com/techmefr/mentis",
+  "dir_name": "llm-cost-latency-control-pitfalls",
+  "downloaded_at": "2027-01-02T13:33:39.460702Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "ai-llm",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for ai-llm: llm, prompt",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "llm",
+      "prompt"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "techmefr",
+  "source_url": "https://github.com/techmefr/mentis/blob/main/skills/llm-cost-latency-control-pitfalls/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/techmefr/mentis/blob/main/skills/llm-cost-latency-control-pitfalls/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when an application's model calls are too slow or too expensive, or when one is designed with that in mind: prompt layout and caching of repeated prefixes (and the cache that silently never hits), token budgets on input and output, routing easy work to a smaller model and its failure modes, streaming and batching, and timeouts, retries and concurrency that multiply cost under load instead of absorbing it."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "review-dependencies",
+  "repo": "tobihagemann/turbo",
+  "path": "claude/skills/review-dependencies/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/tobihagemann/turbo",
+  "dir_name": "review-dependencies",
+  "downloaded_at": "2027-01-02T13:54:33.900021Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: productivity=2, workflow=2",
+    "score": 2,
+    "runner_up": "workflow",
+    "runner_up_score": 2,
+    "signals": [
+      "automation",
+      "workflow"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tobihagemann",
+  "source_url": "https://github.com/tobihagemann/turbo/blob/main/claude/skills/review-dependencies/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tobihagemann/turbo/blob/main/claude/skills/review-dependencies/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Find outdated or vulnerable dependencies and GitHub Actions pins without upgrading them. Use when the user asks to \"review dependencies\", \"check for outdated packages\", or \"scan dependencies\"."
+}

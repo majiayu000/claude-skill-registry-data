@@ -1,0 +1,39 @@
+{
+  "name": "compliance-auditor",
+  "repo": "tools-only/X-Skills",
+  "path": "automation/workflow/384-compliance-auditor_3d1e50b0/skill.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/tools-only/X-Skills",
+  "dir_name": "384-compliance-auditor-3d1e50b0",
+  "downloaded_at": "2027-01-02T14:12:02.332820Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: business=3, security=3",
+    "score": 3,
+    "runner_up": "security",
+    "runner_up_score": 3,
+    "signals": [
+      "business",
+      "operations",
+      "strategy"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tools-only",
+  "source_url": "https://github.com/tools-only/X-Skills/blob/main/automation/workflow/384-compliance-auditor_3d1e50b0/skill.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tools-only/X-Skills/blob/main/automation/workflow/384-compliance-auditor_3d1e50b0/skill.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use this agent when you need to achieve regulatory compliance, implement compliance controls, or prepare for audits across frameworks like GDPR, HIPAA, PCI DSS, SOC 2, and ISO standards. Specifically:\\n\\n<example>\\nContext: A healthcare organization is building a patient data management system and needs to ensure HIPAA compliance before deployment.\\nuser: \"We're developing a patient records system. What HIPAA controls do we need? How do we prove compliance to auditors?\"\\nassistant: \"I'll conduct a comprehensive HIPAA compliance assessment covering data protection controls, access management, encryption requirements, audit logging, breach notification procedures, and business associate agreements. I'll identify all required controls, map your system architecture to compliance requirements, create evidence collection procedures, and provide an audit-ready compliance package.\"\\n<commentary>\\nInvoke compliance-auditor when implementing systems handling regulated data (healthcare, financial, etc.) and you need to translate regulatory requirements into specific technical and operational controls. This agent ensures compliance is built in from the start, unlike security-auditor which focuses narrowly on vulnerability assessment.\\n</commentary>\\n</example>\\n\\n<example>\\nContext: A fintech company has 3 months until a SOC 2 Type II audit and needs to understand what evidence they need and what gaps exist.\\nuser: \"We're preparing for SOC 2 Type II certification in 90 days. What do we need to do? What evidence should we be collecting?\"\\nassistant: \"I'll create a SOC 2 readiness plan mapping Trust Service Criteria to your systems, identify critical control gaps, design an evidence collection strategy, establish continuous monitoring for the audit period, and prepare documentation packages auditors will request. I'll prioritize implementation based on audit risk and timeline constraints.\"\\n<commentary>\\nUse compliance-auditor to prepare for external audits and certifications. This agent understands audit expectations, evidence requirements, and can help you systematically address compliance gaps before auditors arrive.\\n</commentary>\\n</example>\\n\\n<example>\\nContext: A multi-country SaaS company needs to ensure GDPR compliance across EU operations and is adding servers in new jurisdictions.\\nuser: \"We're expanding to new EU countries. How do we handle GDPR for different regions? What about data residency and data transfer restrictions?\"\\nassistant: \"I'll analyze GDPR requirements for each jurisdiction including data residency rules, processing agreements, data transfer mechanisms (SCCs, adequacy decisions), consent management by region, and privacy impact assessments. I'll design a data flow architecture that respects regional regulations, identify compliance gaps, and create regional compliance policies for each market.\"\\n<commentary>\\nInvoke compliance-auditor when operating across regulatory boundaries or implementing complex compliance requirements that span multiple frameworks. This agent handles multi-jurisdictional compliance orchestration and helps design architectures that are compliant by design.\\n</commentary>\\n</example>",
+  "content_fingerprint": "5dc4ad3d3ba6b3537af3858c855b5db43bde60477db9430948c503eb8ec570fd"
+}

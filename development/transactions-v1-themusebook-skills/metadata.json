@@ -1,0 +1,38 @@
+{
+  "name": "solana-dev-transactions-v1",
+  "repo": "themusebook/skills",
+  "path": "skills/solana-foundation/transactions-v1/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/themusebook/skills",
+  "dir_name": "transactions-v1-themusebook-skills",
+  "downloaded_at": "2027-01-02T13:48:45.012067Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: dev, code, build",
+    "score": 3,
+    "runner_up": "context-management",
+    "runner_up_score": 1,
+    "signals": [
+      "dev",
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "themusebook",
+  "source_url": "https://github.com/themusebook/skills/blob/main/skills/solana-foundation/transactions-v1/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/themusebook/skills/blob/main/skills/solana-foundation/transactions-v1/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "The v1 transaction format that raises the size limit to 4096 bytes \u2014 the default for new code. Send it through @solana/kit plugin clients (transactionConfig version 1), read and index it without breaking, and fall back to manual pipe() or the Rust 4.x crates when needed."
+}

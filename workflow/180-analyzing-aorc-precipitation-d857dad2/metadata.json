@@ -1,0 +1,39 @@
+{
+  "name": "analyzing-aorc-precipitation",
+  "repo": "tools-only/X-Skills",
+  "path": "automation/180-analyzing-aorc-precipitation_d857dad2/skill.md",
+  "github_branch": "main",
+  "category": "workflow",
+  "source": "github.com/tools-only/X-Skills",
+  "dir_name": "180-analyzing-aorc-precipitation-d857dad2",
+  "downloaded_at": "2027-01-02T14:06:34.526023Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "workflow",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for workflow: workflow, process, automation",
+    "score": 3,
+    "runner_up": "productivity",
+    "runner_up_score": 2,
+    "signals": [
+      "workflow",
+      "process",
+      "automation"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tools-only",
+  "source_url": "https://github.com/tools-only/X-Skills/blob/main/automation/180-analyzing-aorc-precipitation_d857dad2/skill.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tools-only/X-Skills/blob/main/automation/180-analyzing-aorc-precipitation_d857dad2/skill.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Retrieves and processes AORC precipitation data for HEC-RAS/HMS models.\nHandles spatial averaging over watersheds, temporal aggregation, DSS export,\nand Atlas 14 design storms. Use when working with historical precipitation,\nAORC data, calibration workflows, design storm generation, rainfall analysis,\nSCS Type II distributions, AEP events, 100-year storms, or generating\nprecipitation boundary conditions for rain-on-grid models.\nTriggers: precipitation, AORC, Atlas 14, design storm, rainfall, SCS Type II, AEP, 100-year, rain-on-grid, hyetograph, temporal distribution, areal reduction, calibration, historical precipitation.",
+  "content_fingerprint": "20c22bb8432c3b3025ce1598c9b98c791091640ebefb0fda3b10a415455b8be1"
+}

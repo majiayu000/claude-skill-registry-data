@@ -1,0 +1,37 @@
+{
+  "name": "secret-leak-response-pitfalls",
+  "repo": "techmefr/mentis",
+  "path": "skills/secret-leak-response-pitfalls/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/techmefr/mentis",
+  "dir_name": "secret-leak-response-pitfalls",
+  "downloaded_at": "2027-01-02T13:33:57.487216Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: forensics=2, security=2",
+    "score": 2,
+    "runner_up": "security",
+    "runner_up_score": 2,
+    "signals": [
+      "incident",
+      "evidence"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "techmefr",
+  "source_url": "https://github.com/techmefr/mentis/blob/main/skills/secret-leak-response-pitfalls/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/techmefr/mentis/blob/main/skills/secret-leak-response-pitfalls/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when setting up secret scanning (a pre-commit hook, a CI scan, a baseline, an allow comment) or when a credential has been committed, logged or pasted: why a local hook is a convenience and CI the backstop, what scanners miss by default, the response order, and the traps in revoking."
+}

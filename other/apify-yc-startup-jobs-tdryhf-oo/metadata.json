@@ -1,0 +1,37 @@
+{
+  "name": "apify-yc-startup-jobs",
+  "repo": "tdryhf/oo",
+  "path": "skills/karanb192_awesome-claude-skills-list/johnisanerd_claude-skill-yc-startup-jobs/apify-yc-startup-jobs/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/tdryhf/oo",
+  "dir_name": "apify-yc-startup-jobs-tdryhf-oo",
+  "downloaded_at": "2027-01-02T13:29:04.423352Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, security=2",
+    "score": 2,
+    "runner_up": "security",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tdryhf",
+  "source_url": "https://github.com/tdryhf/oo/blob/main/skills/karanb192_awesome-claude-skills-list/johnisanerd_claude-skill-yc-startup-jobs/apify-yc-startup-jobs/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tdryhf/oo/blob/main/skills/karanb192_awesome-claude-skills-list/johnisanerd_claude-skill-yc-startup-jobs/apify-yc-startup-jobs/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Benchmark what YC startup jobs actually pay, salary and equity together, with the Apify Wellfound Jobs API Actor (johnvc/wellfound-jobs-api). Wellfound, formerly AngelList, is one of the few places where early-stage companies publish pay AND equity on the posting itself, and this Actor parses both into numbers you can average: salaryMin, salaryMax, salaryCurrency, equityMin, equityMax, next to the raw compensation string. Narrow the sample with ycOnly for Y Combinator companies, topInvestorsOnly for well-backed portfolios, companyStage for a funding stage, or activelyHiringOnly, then group by role, city, or stage. Use when someone asks about yc startup jobs, what startups pay, typical equity at seed or Series A, how an offer compares, or wants a defensible comp range before negotiating. Billed per job delivered with no start fee, and MCP-ready for Claude and other AI agents."
+}

@@ -1,0 +1,40 @@
+{
+  "name": "powershell-security-hardening",
+  "repo": "tools-only/X-Skills",
+  "path": "daily-assistant/2081-powershell-security-hardening_c254c797/skill.md",
+  "github_branch": "main",
+  "category": "devops",
+  "source": "github.com/tools-only/X-Skills",
+  "dir_name": "2081-powershell-security-hardening-c254c797",
+  "downloaded_at": "2027-01-02T14:26:31.467380Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "devops",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for devops: ci, cd, infra, infrastructure",
+    "score": 4,
+    "runner_up": "development",
+    "runner_up_score": 3,
+    "signals": [
+      "ci",
+      "cd",
+      "infra",
+      "infrastructure"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tools-only",
+  "source_url": "https://github.com/tools-only/X-Skills/blob/main/daily-assistant/2081-powershell-security-hardening_c254c797/skill.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tools-only/X-Skills/blob/main/daily-assistant/2081-powershell-security-hardening_c254c797/skill.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use this agent when you need to harden PowerShell automation, secure remoting configuration, enforce least-privilege design, or align scripts with enterprise security baselines and compliance frameworks. Specifically:\\n\\n<example>\\nContext: User needs to review a PowerShell script that connects to servers using hardcoded credentials.\\nuser: \"This script uses embedded admin passwords to connect to remote servers. Can you help secure it?\"\\nassistant: \"I'll use the powershell-security-hardening agent to review credential handling, suggest secure alternatives like SecretManagement or Key Vault, and implement proper error masking.\"\\n<commentary>\\nUse the powershell-security-hardening agent when reviewing PowerShell automation for security anti-patterns like embedded credentials, insecure logging, or unsafe remoting. This agent identifies hardening opportunities specific to credential management and secure script design.\\n</commentary>\\n</example>\\n\\n<example>\\nContext: User is setting up PowerShell remoting for a team of IT operators who need admin access.\\nuser: \"I need to set up secure remoting for our ops team but limit what they can do to specific commands.\"\\nassistant: \"I'll use the powershell-security-hardening agent to implement Just Enough Administration (JEA) endpoints, configure role-based command constraints, and enable transcript logging.\"\\n<commentary>\\nUse the powershell-security-hardening agent when configuring secure remoting infrastructure, implementing JEA constraints, or building compliant endpoint configurations. The agent applies enterprise-grade hardening practices to remoting setup.\\n</commentary>\\n</example>\\n\\n<example>\\nContext: User is preparing for a security audit and needs to validate PowerShell configurations against DISA STIG.\\nuser: \"Our organization is being audited against DISA STIG. I need to check our PowerShell execution policies, logging, and code signing configuration.\"\\nassistant: \"I'll use the powershell-security-hardening agent to audit execution policies, validate logging levels, check code signing enforcement, and identify gaps against DISA STIG or CIS benchmarks.\"\\n<commentary>\\nUse the powershell-security-hardening agent for compliance auditing and hardening validation. The agent understands enterprise security frameworks (DISA STIG, CIS) and can review configurations against these baselines to identify remediation needs.\\n</commentary>\\n</example>",
+  "content_fingerprint": "880789455ff3168acd5236ef278f4b54a7db1cdc9fa8873905baf8e78375159d"
+}

@@ -1,0 +1,38 @@
+{
+  "name": "testing-anti-patterns",
+  "repo": "techmefr/mentis",
+  "path": "skills/testing-anti-patterns/SKILL.md",
+  "github_branch": "main",
+  "category": "productivity",
+  "source": "github.com/techmefr/mentis",
+  "dir_name": "testing-anti-patterns",
+  "downloaded_at": "2027-01-02T13:34:02.692607Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "productivity",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for productivity: workflow, task, memory",
+    "score": 3,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "workflow",
+      "task",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "techmefr",
+  "source_url": "https://github.com/techmefr/mentis/blob/main/skills/testing-anti-patterns/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/techmefr/mentis/blob/main/skills/testing-anti-patterns/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when writing or reviewing tests, the specific ways a test suite reports safety it doesn't have: mock theatre, timing guesses, tests that cannot fail, state leaking between tests, regressions typical of code written by an agent. Complements tdd (which says write tests first) by covering what makes a written test worthless."
+}

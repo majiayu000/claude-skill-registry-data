@@ -1,0 +1,39 @@
+{
+  "name": "frontend-ux-antipattern-review-pitfalls",
+  "repo": "techmefr/mentis",
+  "path": "skills/frontend-ux-antipattern-review-pitfalls/SKILL.md",
+  "github_branch": "main",
+  "category": "design",
+  "source": "github.com/techmefr/mentis",
+  "dir_name": "frontend-ux-antipattern-review-pitfalls",
+  "downloaded_at": "2027-01-02T13:33:25.635672Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "design",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for design: ui, ux, frontend, component",
+    "score": 4,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "ui",
+      "ux",
+      "frontend",
+      "component"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "techmefr",
+  "source_url": "https://github.com/techmefr/mentis/blob/main/skills/frontend-ux-antipattern-review-pitfalls/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/techmefr/mentis/blob/main/skills/frontend-ux-antipattern-review-pitfalls/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when frontend UI code (components, pages, forms, interactive flows) is reviewed or written and the review should catch state and recovery defects: layout that shifts under the pointer, no feedback within 100 ms, optimistic updates that silently revert, errors with no way forward, disabled controls with no reason, blocked paste, required fields marked only after failure, hostile input formatters, focus stolen mid-typing, duplicate toasts, modals that cannot be dismissed, destructive actions with no confirmation or undo, redirects that drop the target, state missing from the URL, lost scroll position, double submits, stale responses overwriting newer input, session expiry mid-task, z-index chaos, updates that reset preferences, stale feature flags."
+}

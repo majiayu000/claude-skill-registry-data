@@ -1,0 +1,37 @@
+{
+  "name": "a11y-lint-wiring-pitfalls",
+  "repo": "techmefr/mentis",
+  "path": "skills/a11y-lint-wiring-pitfalls/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/techmefr/mentis",
+  "dir_name": "a11y-lint-wiring-pitfalls",
+  "downloaded_at": "2027-01-02T13:33:04.244371Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: productivity=2, workflow=2",
+    "score": 2,
+    "runner_up": "workflow",
+    "runner_up_score": 2,
+    "signals": [
+      "workflow",
+      "task"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "techmefr",
+  "source_url": "https://github.com/techmefr/mentis/blob/main/skills/a11y-lint-wiring-pitfalls/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/techmefr/mentis/blob/main/skills/a11y-lint-wiring-pitfalls/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when accessibility lint rules are added to a JSX or Vue project or a lint run is quiet for the wrong reason: wrapper components the rules cannot see until they are declared, polymorphic components, label rules and their component and depth options, flat-config scoping and globals, presets that leave rules off, label association by nesting versus for and id, deterministic ids, anchors that act as buttons, click handlers without key handlers, autofocus, and deprecated rules not to enable."
+}

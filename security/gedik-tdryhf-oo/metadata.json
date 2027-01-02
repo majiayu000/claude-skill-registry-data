@@ -1,0 +1,40 @@
+{
+  "name": "gedik",
+  "repo": "tdryhf/oo",
+  "path": "skills/karanb192_awesome-claude-skills-list/onur-kesim_gedik/skills/gedik/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/tdryhf/oo",
+  "dir_name": "gedik-tdryhf-oo",
+  "downloaded_at": "2027-01-02T13:29:48.797604Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for security: security, auth, audit, owasp, pentest",
+    "score": 5,
+    "runner_up": "ai-llm",
+    "runner_up_score": 3,
+    "signals": [
+      "security",
+      "auth",
+      "audit",
+      "owasp",
+      "pentest"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tdryhf",
+  "source_url": "https://github.com/tdryhf/oo/blob/main/skills/karanb192_awesome-claude-skills-list/onur-kesim_gedik/skills/gedik/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tdryhf/oo/blob/main/skills/karanb192_awesome-claude-skills-list/onur-kesim_gedik/skills/gedik/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Breaks your own code, artifacts, and configuration like an attacker to find gedik \u2014 so they can be closed. First MEASURES the architecture (triage T1-T12), then opens only that architecture's surface - A client/offline/mobile (Android, iOS) \u00b7 B server/API/DB/identity (injection variants, IDOR, OAuth/MFA, CORS, webhook, rate limiting, business logic, WebSocket, GraphQL, request smuggling, fail-open) \u00b7 C BaaS-RLS (Supabase/Firebase, PostgREST) \u00b7 D AI/LLM (prompt injection, tool authorization, vector/embedding, MCP) \u00b7 E shipped-artifact hygiene - plus code review + mechanical scanning, dependency/CVE, CI-CD/repo hygiene and test-suite mutation. Triggers - find vulnerabilities, security audit, pentest my project, check RLS, prompt injection audit, is my test suite blind, CORS check, did a secret leak, OWASP. Every finding comes with a working PoC; what isn't measured isn't counted clean. Read-only - does not fix, reports. Reads your own project or any public source; touches a live target only with an in-scope authorization (your own statement or a published bug-bounty/VDP scope). Only when invoked."
+}

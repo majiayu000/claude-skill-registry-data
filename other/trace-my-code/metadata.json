@@ -1,0 +1,39 @@
+{
+  "name": "trace-my-code",
+  "repo": "tdryhf/fantastic-enigm",
+  "path": "skills/karanb192_awesome-claude-skills-list/kgohil_trace-my-code/skills/trace-my-code/SKILL.md",
+  "github_branch": "claude/clever-dijkstra-da4afb",
+  "category": "other",
+  "source": "github.com/tdryhf/fantastic-enigm",
+  "dir_name": "trace-my-code",
+  "downloaded_at": "2027-01-02T13:21:03.361139Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=4, documents=4",
+    "score": 4,
+    "runner_up": "documents",
+    "runner_up_score": 4,
+    "signals": [
+      "code",
+      "build",
+      "compile",
+      "refactor"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tdryhf",
+  "source_url": "https://github.com/tdryhf/fantastic-enigm/blob/claude%2Fclever-dijkstra-da4afb/skills/karanb192_awesome-claude-skills-list/kgohil_trace-my-code/skills/trace-my-code/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tdryhf/fantastic-enigm/blob/claude%2Fclever-dijkstra-da4afb/skills/karanb192_awesome-claude-skills-list/kgohil_trace-my-code/skills/trace-my-code/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Build and maintain a living trace of a codebase \u2014 the domain flow plus the underlying code structure and patterns \u2014 as curated Markdown that gives a coding agent the right, always-current context to develop features, follow existing patterns, and refactor safely without re-reading the whole repo. Use this whenever you map or document how a feature/flow works end to end, author or update a DOMAIN/ARCHITECTURE/DATA_FLOW doc or an ADR, record an architecture decision, onboard to or trace an unfamiliar area, link a service's docs to the services it talks to, or refresh docs after code changed \u2014 even if the user does not say \"trace-my-code\" by name. Strongly prefer this over ad-hoc doc edits or crawling files blind whenever you need to understand or document how the system is built. Triggers on: \"trace this flow\", \"how does X work end to end\", \"map the codebase\", \"document this module\", \"write an ADR\", \"record this decision\", \"the docs are stale\", \"keep docs in sync\", \"onboard me to this repo\", \"link this service to its dependencies\". NOT for: in-code type/DDD value-object design, or prose unrelated to architecture/domain documentation."
+}

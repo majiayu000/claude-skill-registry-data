@@ -1,0 +1,37 @@
+{
+  "name": "ledger-pending-and-batch-ordering-pitfalls",
+  "repo": "techmefr/mentis",
+  "path": "skills/ledger-pending-and-batch-ordering-pitfalls/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/techmefr/mentis",
+  "dir_name": "ledger-pending-and-batch-ordering-pitfalls",
+  "downloaded_at": "2027-01-02T13:33:38.991001Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: auth, audit",
+    "score": 2,
+    "runner_up": "business",
+    "runner_up_score": 1,
+    "signals": [
+      "auth",
+      "audit"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "techmefr",
+  "source_url": "https://github.com/techmefr/mentis/blob/main/skills/ledger-pending-and-batch-ordering-pitfalls/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/techmefr/mentis/blob/main/skills/ledger-pending-and-batch-ordering-pitfalls/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when code reserves money before it settles or writes several ledger movements in one batch: pending entries that hold funds without posting, post, void and expiry, resolving a reservation twice, order-dependent batch outcomes, historical balances read from the wrong ordering, event time versus recording time, previous and current balance stored on each entry, account types and entry reasons as codes, identifiers without a central counter."
+}

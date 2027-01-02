@@ -1,0 +1,38 @@
+{
+  "name": "dotnet-container-runtime",
+  "repo": "techmefr/mentis",
+  "path": "skills/dotnet-container-runtime/SKILL.md",
+  "github_branch": "main",
+  "category": "productivity",
+  "source": "github.com/techmefr/mentis",
+  "dir_name": "dotnet-container-runtime",
+  "downloaded_at": "2027-01-02T13:33:19.056449Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "productivity",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for productivity: workflow, task, memory",
+    "score": 3,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "workflow",
+      "task",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "techmefr",
+  "source_url": "https://github.com/techmefr/mentis/blob/main/skills/dotnet-container-runtime/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/techmefr/mentis/blob/main/skills/dotnet-container-runtime/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when a .NET service is packaged or tuned to run in a container: a Dockerfile for an ASP.NET Core or worker app (runtime versus SDK image, restore layer caching, non-root user and port, cross-architecture builds, runtime and SDK images), memory limits and garbage collector settings (heap limit default, Server versus Workstation GC, DATAS, hexadecimal environment values), and globalization, ICU and time zone data in slim images."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "jetson-optimize-memory",
+  "repo": "themusebook/skills",
+  "path": "skills/nvidia/jetson-optimize-memory/SKILL.md",
+  "github_branch": "main",
+  "category": "productivity",
+  "source": "github.com/themusebook/skills",
+  "dir_name": "jetson-optimize-memory-themusebook-skills",
+  "downloaded_at": "2027-01-02T13:48:02.487746Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "productivity",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for productivity: task, memory",
+    "score": 2,
+    "runner_up": "context-management",
+    "runner_up_score": 1,
+    "signals": [
+      "task",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "themusebook",
+  "source_url": "https://github.com/themusebook/skills/blob/main/skills/nvidia/jetson-optimize-memory/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/themusebook/skills/blob/main/skills/nvidia/jetson-optimize-memory/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Reclaim DRAM by disabling unused subsystems across MB1 BCT, MB2 BCT, kernel reserved-memory, and SWIOTLB. Use for headless or no-camera Jetson deployments; not for CPU/GPU frequency tuning."
+}

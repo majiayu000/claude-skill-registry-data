@@ -1,0 +1,39 @@
+{
+  "name": "agent-authorization",
+  "repo": "tinh2/skills-hub-registry",
+  "path": "security/agent-authorization/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/tinh2/skills-hub-registry",
+  "dir_name": "agent-authorization",
+  "downloaded_at": "2027-01-02T13:52:57.910217Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: security, auth, audit",
+    "score": 3,
+    "runner_up": "ai-llm",
+    "runner_up_score": 2,
+    "signals": [
+      "security",
+      "auth",
+      "audit"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tinh2",
+  "source_url": "https://github.com/tinh2/skills-hub-registry/blob/main/security/agent-authorization/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tinh2/skills-hub-registry/blob/main/security/agent-authorization/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Audits and implements authorization controls for production AI agent systems — policy definition, tool-call enforcement, immutable audit trails, least-privilege scoping, and MCP-layer governance. Use when shipping agents that touch production data or act on behalf of real users.",
+  "content_fingerprint": "80142c861c45f4c797feaefe840728fe52ec38736372bbf2f27d9112421aae3b"
+}

@@ -1,0 +1,38 @@
+{
+  "name": "lark-shared",
+  "repo": "tangchunwu/skill-hub",
+  "path": "skills/custom/business-ops/lark-shared/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/tangchunwu/skill-hub",
+  "dir_name": "lark-shared-tangchunwu-skill-hub",
+  "downloaded_at": "2027-01-02T13:13:18.384361Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, cli",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "bash",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tangchunwu",
+  "source_url": "https://github.com/tangchunwu/skill-hub/blob/main/skills/custom/business-ops/lark-shared/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tangchunwu/skill-hub/blob/main/skills/custom/business-ops/lark-shared/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "飞书/Lark CLI 共享基础：应用配置初始化、认证登录（auth login）、身份切换（--as user/bot）、权限与 scope 管理、Permission denied 错误处理、安全规则。当用户需要第一次配置(`lark-cli config init`)、使用登录授权(`lark-cli auth login`)、遇到权限不足、切换 user/bot 身份、配置 scope、或首次使用 lark-cli 时触发。",
+  "content_fingerprint": "c4b0e847184e5c4ba47765d9eb35e31d076c0ff180b96488ec9ccec316adcb39"
+}

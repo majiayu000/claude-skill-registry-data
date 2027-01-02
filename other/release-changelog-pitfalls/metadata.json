@@ -1,0 +1,37 @@
+{
+  "name": "release-changelog-pitfalls",
+  "repo": "techmefr/mentis",
+  "path": "skills/release-changelog-pitfalls/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/techmefr/mentis",
+  "dir_name": "release-changelog-pitfalls",
+  "downloaded_at": "2027-01-02T13:33:54.585742Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: documents=2, productivity=2",
+    "score": 2,
+    "runner_up": "productivity",
+    "runner_up_score": 2,
+    "signals": [
+      "word",
+      "documentation"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "techmefr",
+  "source_url": "https://github.com/techmefr/mentis/blob/main/skills/release-changelog-pitfalls/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/techmefr/mentis/blob/main/skills/release-changelog-pitfalls/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when releases are cut by a release-pull-request tool (release-please) or a changelog is generated or maintained from commits: squash-merge and a linear history, commit prefixes and what counts as a releasable unit, extra changes in one commit, forcing a version, a release pull request that never appears, a stale pending label, testing the configuration on a real branch, how the previous release is found; plus what the Keep a Changelog 2.0 text adds (urgency order of the six types, Fixed versus Changed, Security entries, the breaking marker, what CI may and may not do for a changelog), and build provenance attestations in GitHub Actions (plan limits, public versus private signing, the v4 wrapper)."
+}

@@ -1,0 +1,38 @@
+{
+  "name": "ax-repo",
+  "repo": "tdryhf/oo",
+  "path": "skills/karanb192_awesome-claude-skills-list/Necmttn_ax/skills/ax-repo/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/tdryhf/oo",
+  "dir_name": "ax-repo-tdryhf-oo",
+  "downloaded_at": "2027-01-02T13:27:30.837821Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-llm=3, bash=3",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 3,
+    "signals": [
+      "ai",
+      "prompt",
+      "prompting"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tdryhf",
+  "source_url": "https://github.com/tdryhf/oo/blob/main/skills/karanb192_awesome-claude-skills-list/Necmttn_ax/skills/ax-repo/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tdryhf/oo/blob/main/skills/karanb192_awesome-claude-skills-list/Necmttn_ax/skills/ax-repo/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Star the ax repo, file an issue / bug report, or fork-and-open-a-PR against github.com/Necmttn/ax on the user's behalf, by shelling out to the `gh` CLI. Triggers when the user says \"star ax\", \"star the repo\", \"I want to support ax\", \"report this as an ax bug\", \"file an ax issue\", \"open an issue on ax\", \"this looks like an ax bug\", \"I want to contribute to ax\", \"fix this in ax\", \"open a PR against ax\", or after an unhandled ax error when the user wants to report it. Acts only on an explicit user request - proactive star prompting is handled deterministically by the CLI (`ax star`), not this skill. Confirms before any account-mutating action (never stars without an explicit yes); falls back to a plain GitHub URL when `gh` is missing or unauthenticated. Do NOT auto-trigger on unrelated GitHub work or other repos."
+}

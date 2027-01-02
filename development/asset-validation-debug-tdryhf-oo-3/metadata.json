@@ -1,0 +1,37 @@
+{
+  "name": "asset-validation-debug",
+  "repo": "tdryhf/oo",
+  "path": "skills/karanb192_awesome-claude-skills-list/MohamedAbdallah-14_prompt-to-asset/.windsurf/skills/asset-validation-debug/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/tdryhf/oo",
+  "dir_name": "asset-validation-debug-tdryhf-oo-3",
+  "downloaded_at": "2027-01-02T13:27:21.820306Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, debug",
+    "score": 2,
+    "runner_up": "ai-llm",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "debug"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tdryhf",
+  "source_url": "https://github.com/tdryhf/oo/blob/main/skills/karanb192_awesome-claude-skills-list/MohamedAbdallah-14_prompt-to-asset/.windsurf/skills/asset-validation-debug/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tdryhf/oo/blob/main/skills/karanb192_awesome-claude-skills-list/MohamedAbdallah-14_prompt-to-asset/.windsurf/skills/asset-validation-debug/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Diagnose and repair asset-generation failures. Maps tier-0/1/2 validation codes (checkerboard, missing alpha, safe-zone violation, palette drift, garbled wordmark, low contrast) to concrete repair primitives (matte, inpaint, route change, seed sweep, composite). Applies a retry budget so Claude does not loop on hopeless regenerations."
+}

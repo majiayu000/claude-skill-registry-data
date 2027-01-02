@@ -1,0 +1,38 @@
+{
+  "name": "llm-pii-and-data-handling-pitfalls",
+  "repo": "techmefr/mentis",
+  "path": "skills/llm-pii-and-data-handling-pitfalls/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/techmefr/mentis",
+  "dir_name": "llm-pii-and-data-handling-pitfalls",
+  "downloaded_at": "2027-01-02T13:33:39.802420Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-llm=3, ai-ml=3",
+    "score": 3,
+    "runner_up": "ai-ml",
+    "runner_up_score": 3,
+    "signals": [
+      "ai",
+      "llm",
+      "prompt"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "techmefr",
+  "source_url": "https://github.com/techmefr/mentis/blob/main/skills/llm-pii-and-data-handling-pitfalls/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/techmefr/mentis/blob/main/skills/llm-pii-and-data-handling-pitfalls/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when personal or confidential data may reach a model provider or stay behind in an LLM application: deciding what is sent in a prompt (data minimisation, redaction with reversible placeholders and their limits), what is kept (prompt and completion logs, caches, embeddings, fine-tuning sets, vendor retention and training terms), who can read it (tenant isolation, permission-aware context), how deletion requests reach every copy, and the tests that prove it. Not legal advice."
+}

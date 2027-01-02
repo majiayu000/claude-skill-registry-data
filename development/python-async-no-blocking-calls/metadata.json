@@ -1,0 +1,38 @@
+{
+  "name": "python-async-no-blocking-calls",
+  "repo": "techmefr/mentis",
+  "path": "skills/python-async-no-blocking-calls/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/techmefr/mentis",
+  "dir_name": "python-async-no-blocking-calls",
+  "downloaded_at": "2027-01-02T13:33:50.488352Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, framework, debug",
+    "score": 3,
+    "runner_up": "api",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "framework",
+      "debug"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "techmefr",
+  "source_url": "https://github.com/techmefr/mentis/blob/main/skills/python-async-no-blocking-calls/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/techmefr/mentis/blob/main/skills/python-async-no-blocking-calls/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when writing or reviewing an async function: never mix synchronous I/O or heavy CPU work in without isolating it (run_in_executor, to_thread, a process pool) \u2014 it blocks the whole event loop."
+}

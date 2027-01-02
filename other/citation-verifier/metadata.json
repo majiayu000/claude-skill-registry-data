@@ -1,0 +1,37 @@
+{
+  "name": "citation-verifier",
+  "repo": "tdryhf/fantastic-enigm",
+  "path": "skills/karanb192_awesome-claude-skills-list/Nero1688_claude-academic-skills/skills/citation-verifier/SKILL.md",
+  "github_branch": "claude/clever-dijkstra-da4afb",
+  "category": "other",
+  "source": "github.com/tdryhf/fantastic-enigm",
+  "dir_name": "citation-verifier",
+  "downloaded_at": "2027-01-02T13:19:29.387755Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "top category ai-llm scored 1, below minimum score 2",
+    "score": 1,
+    "runner_up": "ai-ml",
+    "runner_up_score": 1,
+    "signals": [
+      "ai"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tdryhf",
+  "source_url": "https://github.com/tdryhf/fantastic-enigm/blob/claude%2Fclever-dijkstra-da4afb/skills/karanb192_awesome-claude-skills-list/Nero1688_claude-academic-skills/skills/citation-verifier/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tdryhf/fantastic-enigm/blob/claude%2Fclever-dijkstra-da4afb/skills/karanb192_awesome-claude-skills-list/Nero1688_claude-academic-skills/skills/citation-verifier/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "無網環境的引用『內部一致性稽核＋幻覺風險評估』。做三件事：(1) 內文↔參考文獻清單雙向對帳（孤兒引用、冗餘文獻）；(2) APA 7 格式診斷；(3) 幻覺風險訊號標記（頁碼範圍異常、DOI 格式錯、作者-年份-期刊組合可疑）——只標『疑似、需工具驗證』，不宣稱已查證文獻真實存在。適用中英文論文的引用稽核。觸發詞：引用檢查、參考文獻對帳、孤兒引用、幻覺文獻、假文獻、chimeric、拼接文獻、APA 7 檢查、DOI 檢查、文獻一致性、citation check。與 check-citations 劃界：本 skill 是無網、做內部一致性與風險評估，無法確認文獻真偽；要對接 CrossRef/Semantic Scholar/OpenAlex 做真實性查驗，改用 check-citations（Claude Code 環境須加 anthropic-skills: 前綴）。與 thesis-consistency-audit 劃界：那個做全論文六維度數字對帳，本 skill 專攻引用與參考文獻。",
+  "content_fingerprint": "8a2b9944f144e5099b3f57533d70e1d30ba75c1a1178cbc7afefbfb64a9c0f8d"
+}

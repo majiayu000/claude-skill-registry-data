@@ -1,0 +1,39 @@
+{
+  "name": "run-generated-tests",
+  "repo": "techmefr/mentis",
+  "path": "skills/run-generated-tests/SKILL.md",
+  "github_branch": "main",
+  "category": "testing",
+  "source": "github.com/techmefr/mentis",
+  "dir_name": "run-generated-tests",
+  "downloaded_at": "2027-01-02T13:33:55.875011Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "testing",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for testing: test, tdd, pytest, integration",
+    "score": 4,
+    "runner_up": "devops",
+    "runner_up_score": 3,
+    "signals": [
+      "test",
+      "tdd",
+      "pytest",
+      "integration"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "techmefr",
+  "source_url": "https://github.com/techmefr/mentis/blob/main/skills/run-generated-tests/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/techmefr/mentis/blob/main/skills/run-generated-tests/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use whenever a test is written or modified, in any stack \u2014 after generating or scaffolding it, execute it, read the output, and iterate until it passes for the right reason (or fails for the right reason, for a deliberately-failing test). Scope the run to what was generated \u2014 the new test, at widest the file or class it lives in. The project-wide suite is CI's job, not the session's, and never runs silently."
+}

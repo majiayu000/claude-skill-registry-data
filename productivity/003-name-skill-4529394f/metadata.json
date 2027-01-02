@@ -1,0 +1,38 @@
+{
+  "name": "lightweight-task-workflow",
+  "repo": "tools-only/X-Skills",
+  "path": "daily-assistant/003-name-skill_4529394f/skill.md",
+  "github_branch": "main",
+  "category": "productivity",
+  "source": "github.com/tools-only/X-Skills",
+  "dir_name": "003-name-skill-4529394f",
+  "downloaded_at": "2027-01-02T14:25:06.903617Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "productivity",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for productivity: workflow, task",
+    "score": 2,
+    "runner_up": "testing",
+    "runner_up_score": 1,
+    "signals": [
+      "workflow",
+      "task"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tools-only",
+  "source_url": "https://github.com/tools-only/X-Skills/blob/main/daily-assistant/003-name-skill_4529394f/skill.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tools-only/X-Skills/blob/main/daily-assistant/003-name-skill_4529394f/skill.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "FOLLOW THE STATE MACHINE IN SKILL.MD. When user says 'continue': (1) FIRST: Run pwd, (2) Announce STATE: CHECK_STATUS, (3) Read .claude/session.md to check Status field, (4) Route based on Status. NEVER auto-advance tasks. NEVER use TodoWrite. NEVER create git commits.",
+  "content_fingerprint": "aca5503c84813277d58045738a691b39c83b9a4d1901e30da43b8dfd427de980"
+}

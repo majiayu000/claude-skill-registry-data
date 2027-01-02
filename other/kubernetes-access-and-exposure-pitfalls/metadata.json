@@ -1,0 +1,37 @@
+{
+  "name": "kubernetes-access-and-exposure-pitfalls",
+  "repo": "techmefr/mentis",
+  "path": "skills/kubernetes-access-and-exposure-pitfalls/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/techmefr/mentis",
+  "dir_name": "kubernetes-access-and-exposure-pitfalls",
+  "downloaded_at": "2027-01-02T13:33:31.946894Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: devops=2, productivity=2",
+    "score": 2,
+    "runner_up": "productivity",
+    "runner_up_score": 2,
+    "signals": [
+      "docker",
+      "kubernetes"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "techmefr",
+  "source_url": "https://github.com/techmefr/mentis/blob/main/skills/kubernetes-access-and-exposure-pitfalls/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/techmefr/mentis/blob/main/skills/kubernetes-access-and-exposure-pitfalls/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when Kubernetes access control, secrets or exposure are designed or reviewed: RBAC bindings (namespace Role versus ClusterRoleBinding, wildcards, cluster-admin, system:masters, the verbs and resources that are privilege-escalation paths, list and watch on Secrets, service account token auto-mount, system:unauthenticated), who can read a Secret (access to Secrets, creating a pod that mounts one, per-container mounts, base64 manifests in git), the Pod Security Standards Baseline and Restricted field-level rules for a pod spec, NetworkPolicy starting from deny-all, and the manifest lint checks that map to them."
+}

@@ -1,0 +1,38 @@
+{
+  "name": "4-report-assembler",
+  "repo": "tools-only/X-Skills",
+  "path": "content-creation/2559-4-report-assembler_b99ad74e/skill.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/tools-only/X-Skills",
+  "dir_name": "2559-4-report-assembler-b99ad74e",
+  "downloaded_at": "2027-01-02T14:23:28.072842Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: auth, audit",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "auth",
+      "audit"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tools-only",
+  "source_url": "https://github.com/tools-only/X-Skills/blob/main/content-creation/2559-4-report-assembler_b99ad74e/skill.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tools-only/X-Skills/blob/main/content-creation/2559-4-report-assembler_b99ad74e/skill.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Collects all findings from source and compiler analysis, applies supersessions and confidence gates, normalizes IDs, and produces a comprehensive markdown report with structured JSON for downstream tools. Supports dual-mode invocation: interim (findings.json only) and final (merge PoC results, produce final-report.md).",
+  "content_fingerprint": "ff5d2708ff79878e5e7e83e8fa9d3137da5aa77c1216ebd5e27caec2553cf40d"
+}

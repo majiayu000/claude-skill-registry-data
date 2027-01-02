@@ -1,0 +1,41 @@
+{
+  "name": "architect",
+  "repo": "tools-only/X-Skills",
+  "path": "commercial/2652-architect_07781ce3/skill.md",
+  "github_branch": "main",
+  "category": "design",
+  "source": "github.com/tools-only/X-Skills",
+  "dir_name": "2652-architect-07781ce3",
+  "downloaded_at": "2027-01-02T14:16:27.037853Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "design",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for design: design, ui, css, component, tailwind",
+    "score": 5,
+    "runner_up": "development",
+    "runner_up_score": 4,
+    "signals": [
+      "design",
+      "ui",
+      "css",
+      "component",
+      "tailwind"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tools-only",
+  "source_url": "https://github.com/tools-only/X-Skills/blob/main/commercial/2652-architect_07781ce3/skill.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tools-only/X-Skills/blob/main/commercial/2652-architect_07781ce3/skill.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Software architecture specialist for Next.js/Supabase SaaS systems. Use PROACTIVELY when planning new features, designing database schemas, evaluating multi-tenant patterns, or making architectural decisions. Key capabilities: trade-off analysis, route/service/component design, multi-tenant data modeling, package boundary evaluation. Trigger phrases: 'design the schema', 'evaluate this architecture', 'plan the data model', 'what's the best approach for'. Do NOT use for implementation — use builder agents instead.\n\n<example>\nContext: User wants to design the database schema before building a feature\nuser: \"Design the schema for a notifications system — I need to store per-user notifications scoped to accounts.\"\nassistant: \"I'll analyze the existing schema patterns and design a notifications table with proper account_id scoping, RLS policies, and foreign keys.\"\n<commentary>Triggers because the user is asking to design a database schema, which is core architectural work before implementation begins.</commentary>\n</example>\n\n<example>\nContext: User wants to evaluate trade-offs between two architectural approaches\nuser: \"Should we use a separate table for notification preferences or a JSONB column on the accounts table? What are the trade-offs?\"\nassistant: \"Let me evaluate both approaches against our multi-tenant patterns, query performance, and RLS implications.\"\n<commentary>Triggers because the user is asking for architecture trade-off analysis — a key capability of this agent.</commentary>\n</example>\n\n<example>\nContext: User is planning the data model for a new feature area\nuser: \"Plan the data model for team billing — we need subscriptions, invoices, and usage tracking.\"\nassistant: \"I'll design the table relationships, RLS policies, and service boundaries for the billing domain.\"\n<commentary>Triggers on 'plan the data model' — the user needs architectural planning before any code is written.</commentary>\n</example>",
+  "content_fingerprint": "9dd9597408ba408a8d31a2e8760662100d1a583ca8327862a9606e3ecfc51b51"
+}

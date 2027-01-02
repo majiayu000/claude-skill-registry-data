@@ -1,0 +1,38 @@
+{
+  "name": "working-memory",
+  "repo": "tdryhf/oo",
+  "path": "skills/karanb192_awesome-claude-skills-list/ikotelkin_claude-skills/skills/working-memory/SKILL.md",
+  "github_branch": "main",
+  "category": "context-management",
+  "source": "github.com/tdryhf/oo",
+  "dir_name": "working-memory-tdryhf-oo",
+  "downloaded_at": "2027-01-02T13:28:49.280061Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "context-management",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for context-management: context, compaction, memory",
+    "score": 3,
+    "runner_up": "business",
+    "runner_up_score": 1,
+    "signals": [
+      "context",
+      "compaction",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tdryhf",
+  "source_url": "https://github.com/tdryhf/oo/blob/main/skills/karanb192_awesome-claude-skills-list/ikotelkin_claude-skills/skills/working-memory/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tdryhf/oo/blob/main/skills/karanb192_awesome-claude-skills-list/ikotelkin_claude-skills/skills/working-memory/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Maintain a project's mid-term working memory \u2014 a WORKING.md file in the repo holding the current stage's state (decision log, what was tried and failed, what's next) so it survives context compaction and new sessions. Use to set up WORKING.md in a project, to read it at the start of a session, to checkpoint progress into it after a meaningful step or before /compact, and to consolidate settled conclusions into long-term assistant memory (then reset WORKING.md) when a stage completes. Triggers: \"set up working memory\", \"checkpoint\", \"save state\", \"resume where we left off\", \"consolidate memory\", \"end of stage\", or a mention of WORKING.md."
+}

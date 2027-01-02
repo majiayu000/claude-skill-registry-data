@@ -1,0 +1,38 @@
+{
+  "name": "multi-agent-design-pitfalls",
+  "repo": "techmefr/mentis",
+  "path": "skills/multi-agent-design-pitfalls/SKILL.md",
+  "github_branch": "main",
+  "category": "orchestration",
+  "source": "github.com/techmefr/mentis",
+  "dir_name": "multi-agent-design-pitfalls",
+  "downloaded_at": "2027-01-02T13:33:43.550641Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "orchestration",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for orchestration: orchestration, coordination, multi-agent",
+    "score": 3,
+    "runner_up": "agent",
+    "runner_up_score": 2,
+    "signals": [
+      "orchestration",
+      "coordination",
+      "multi-agent"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "techmefr",
+  "source_url": "https://github.com/techmefr/mentis/blob/main/skills/multi-agent-design-pitfalls/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/techmefr/mentis/blob/main/skills/multi-agent-design-pitfalls/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when a design splits work across several model agents and the open questions are whether it should, in which shape and what crosses the boundary: beating a single-agent baseline first, orchestrating by model or by code, agent-as-tool against handoff, what a handoff forwards and what its filters do not redact, discarded state when an agent is run from code, context isolation and the paraphrase loss of a supervisor, consensus that rewards agreement, error propagation, and the four ways a delegated agent fails quietly (fabricated dispatch, silent stall, scope drift, an unverified completion claim)."
+}

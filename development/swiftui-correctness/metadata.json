@@ -1,0 +1,39 @@
+{
+  "name": "swiftui-correctness",
+  "repo": "techmefr/mentis",
+  "path": "skills/swiftui-correctness/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/techmefr/mentis",
+  "dir_name": "swiftui-correctness",
+  "downloaded_at": "2027-01-02T13:34:00.411409Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for development: code, framework, build, compile",
+    "score": 4,
+    "runner_up": "api",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "framework",
+      "build",
+      "compile"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "techmefr",
+  "source_url": "https://github.com/techmefr/mentis/blob/main/skills/swiftui-correctness/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/techmefr/mentis/blob/main/skills/swiftui-correctness/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when SwiftUI code is written or reviewed and the risk is wrong behaviour, lost state or needless redraws rather than a crash: soft-deprecated modifiers that compile without a warning, NavigationStack destination registration and mixing value links with destination-closure links, sheets and alerts driven by a Boolean plus a separate value, @State ownership and privacy, @Observable models and their main-actor isolation, Binding(get:set:) in a body, @AppStorage inside a model, environment values that hold closures or unstable defaults, ForEach identity from indices or offsets, a varying number of views per row, conditional-modifier helpers and AnyView, work in init or body, task versus onAppear, SwiftData with CloudKit constraints, icon-only buttons, tap gestures used as buttons, Dynamic Type, Reduce Motion, string concatenation that defeats localisation, size classes versus device idiom, and safe-area handling."
+}

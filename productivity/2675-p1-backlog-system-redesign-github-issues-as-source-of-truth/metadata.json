@@ -1,0 +1,39 @@
+{
+  "name": "Backlog system redesign: GitHub Issues as source of truth with local cache",
+  "repo": "tools-only/X-Skills",
+  "path": "content-creation/2675-p1-backlog-system-redesign-github-issues-as-source-of-truth-wit_74c10e4e/skill.md",
+  "github_branch": "main",
+  "category": "productivity",
+  "source": "github.com/tools-only/X-Skills",
+  "dir_name": "2675-p1-backlog-system-redesign-github-issues-as-source-of-truth",
+  "downloaded_at": "2027-01-02T14:23:57.068490Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "productivity",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for productivity: workflow, task, planning",
+    "score": 3,
+    "runner_up": "performance",
+    "runner_up_score": 2,
+    "signals": [
+      "workflow",
+      "task",
+      "planning"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tools-only",
+  "source_url": "https://github.com/tools-only/X-Skills/blob/main/content-creation/2675-p1-backlog-system-redesign-github-issues-as-source-of-truth-wit_74c10e4e/skill.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tools-only/X-Skills/blob/main/content-creation/2675-p1-backlog-system-redesign-github-issues-as-source-of-truth-wit_74c10e4e/skill.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Current architecture has BACKLOG.md as primary source of truth with GitHub Issues as a secondary mirror. This is inverted — only works for one agent in one repo clone. A second session, different machine, or teammate sees stale markdown files. Redesign so GitHub Issues + Projects are the backend (available from anywhere) and local .claude/backlog/ files are a derived read cache rebuilt on demand. Key changes: (1) add creates GitHub Issue first, writes local cache from response, (2) list queries gh issue list with label filters, caches locally for speed, (3) update does gh issue edit first then updates cache, (4) close happens via Fixes #N in PR — GitHub auto-closes on merge, no manual skill workflow needed, (5) status lives in GitHub labels not markdown fields, (6) priority lives in GitHub labels not markdown section headers, (7) plan artifacts attached as issue comments or linked in body, (8) groomed content written into issue body expandable sections. Add pull/push commands: backlog.py pull fetches all open issues and rebuilds local cache, backlog.py push syncs local edits back to GitHub. The Fixes #N convention in commits/PRs handles closing automatically.",
+  "content_fingerprint": "3607d9467d60d14d41bf782cf1f899b7e519b41a54a336e1bfdf06da5021f524"
+}

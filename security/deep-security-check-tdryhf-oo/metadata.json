@@ -1,0 +1,39 @@
+{
+  "name": "deep-security-check",
+  "repo": "tdryhf/oo",
+  "path": "skills/karanb192_awesome-claude-skills-list/give-jd_deep-security-check/skills/deep-security-check/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/tdryhf/oo",
+  "dir_name": "deep-security-check-tdryhf-oo",
+  "downloaded_at": "2027-01-02T13:28:45.159524Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for security: security, auth, vulnerability, audit",
+    "score": 4,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "security",
+      "auth",
+      "vulnerability",
+      "audit"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tdryhf",
+  "source_url": "https://github.com/tdryhf/oo/blob/main/skills/karanb192_awesome-claude-skills-list/give-jd_deep-security-check/skills/deep-security-check/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tdryhf/oo/blob/main/skills/karanb192_awesome-claude-skills-list/give-jd_deep-security-check/skills/deep-security-check/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when the user asks for a defensive security assessment, security audit, vulnerability scan, or \"how safe / how reliable is this code/project/repo\". Runs Semgrep (SAST), osv-scanner (dependency CVEs) and gitleaks (secrets) against a local project, then produces a report with a reproducible reliability grade (0-100, A-F). Defensive only \u2014 finds weaknesses in code you own; it does not exploit, attack, or test remote targets."
+}

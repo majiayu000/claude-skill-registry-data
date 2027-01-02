@@ -1,0 +1,38 @@
+{
+  "name": "prompt-versioning-and-change-gating-pitfalls",
+  "repo": "techmefr/mentis",
+  "path": "skills/prompt-versioning-and-change-gating-pitfalls/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/techmefr/mentis",
+  "dir_name": "prompt-versioning-and-change-gating-pitfalls",
+  "downloaded_at": "2027-01-02T13:33:50.161321Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build, compile",
+    "score": 3,
+    "runner_up": "ai-llm",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "build",
+      "compile"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "techmefr",
+  "source_url": "https://github.com/techmefr/mentis/blob/main/skills/prompt-versioning-and-change-gating-pitfalls/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/techmefr/mentis/blob/main/skills/prompt-versioning-and-change-gating-pitfalls/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when an application's prompts are edited, reviewed or shipped like code: where prompts live and how a running answer is traced to a prompt version, what must change together with a prompt (schema, parser, examples, model), few-shot examples and system-versus-user placement that drift or leak, and how a prompt change is gated by a rerun of the same cases instead of by a few good-looking outputs."
+}

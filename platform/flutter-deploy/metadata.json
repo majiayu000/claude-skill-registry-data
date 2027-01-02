@@ -1,0 +1,39 @@
+{
+  "name": "flutter-deploy",
+  "repo": "tinh2/skills-hub-registry",
+  "path": "deploy/flutter-deploy/SKILL.md",
+  "github_branch": "main",
+  "category": "platform",
+  "source": "github.com/tinh2/skills-hub-registry",
+  "dir_name": "flutter-deploy",
+  "downloaded_at": "2027-01-02T13:52:35.120890Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "platform",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for platform: platform, android, ios",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "platform",
+      "android",
+      "ios"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tinh2",
+  "source_url": "https://github.com/tinh2/skills-hub-registry/blob/main/deploy/flutter-deploy/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tinh2/skills-hub-registry/blob/main/deploy/flutter-deploy/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Build and deploy Flutter apps to App Store (TestFlight) and Google Play (internal/production). Auto-detects project structure, pulls signing secrets from AWS Secrets Manager, installs certificates, bumps build numbers, and runs Fastlane. Fully autonomous. Use when the user asks to ship a Flutter app to TestFlight or Google Play, says deploy the iOS or Android build, or mentions Fastlane for Flutter.",
+  "content_fingerprint": "4e2eca12c7e7e105c4fccdf468392393ad60401e348a64946b70ce146cc19659"
+}

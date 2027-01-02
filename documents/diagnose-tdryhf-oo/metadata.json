@@ -1,0 +1,39 @@
+{
+  "name": "diagnose",
+  "repo": "tdryhf/oo",
+  "path": "skills/karanb192_awesome-claude-skills-list/ggrigo_align/skills/diagnose/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/tdryhf/oo",
+  "dir_name": "diagnose-tdryhf-oo",
+  "downloaded_at": "2027-01-02T13:28:44.450379Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for documents: doc, docs, word, markdown",
+    "score": 4,
+    "runner_up": "context-management",
+    "runner_up_score": 2,
+    "signals": [
+      "doc",
+      "docs",
+      "word",
+      "markdown"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tdryhf",
+  "source_url": "https://github.com/tdryhf/oo/blob/main/skills/karanb192_awesome-claude-skills-list/ggrigo_align/skills/diagnose/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tdryhf/oo/blob/main/skills/karanb192_awesome-claude-skills-list/ggrigo_align/skills/diagnose/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Backward-looking root-cause analysis for /align corrections. Read an /align pass file + the project's instruction surfaces (CLAUDE.md, skills/*/SKILL.md, references/, TASKS.md, optionally smart-memory) and trace each \u274c / \ud83d\udd36 / \ud83d\udd37 claim back to the stale, contradictory, or missing instruction that caused it. Output: a per-claim trace report with quoted-evidence citations, 0\u2013100 confidence scoring, and threshold-80 filtering.\n\nSource-agnostic by design: any /align pass file (whatever producer emitted the original claims) can be /diagnose'd against any project's instruction surfaces.\n\nTrigger words: \"/diagnose\", \"diagnose\", \"what went wrong\", \"trace the misalignment\", \"find the stale instruction\", \"why did claude get this wrong\".\n\nIMPORTANT: This skill READS project files (instruction surfaces); it does not write or modify them. It produces a markdown report saved to the archive. Suggested fixes appear in the report but are not auto-applied \u2014 that's `/diagnose apply` (v0.9 candidate, not implemented)."
+}

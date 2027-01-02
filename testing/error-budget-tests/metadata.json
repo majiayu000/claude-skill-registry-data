@@ -1,0 +1,37 @@
+{
+  "name": "error-budget-tests",
+  "repo": "testland/qa",
+  "path": "plugins/qa-resilience/skills/error-budget-tests/SKILL.md",
+  "github_branch": "main",
+  "category": "testing",
+  "source": "github.com/testland/qa",
+  "dir_name": "error-budget-tests",
+  "downloaded_at": "2027-01-02T13:36:00.636103Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "testing",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for testing: test, qa",
+    "score": 2,
+    "runner_up": "forensics",
+    "runner_up_score": 1,
+    "signals": [
+      "test",
+      "qa"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "testland",
+  "source_url": "https://github.com/testland/qa/blob/main/plugins/qa-resilience/skills/error-budget-tests/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/testland/qa/blob/main/plugins/qa-resilience/skills/error-budget-tests/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when an SLO and error budget exist but nothing proves burn-rate alerts fire or the release freeze engages when the budget runs out, or MTTR and MTBF numbers can't be reproduced. Tests error-budget math, burn-rate alerts, exhaustion and freeze triggers, and incident metric calculations."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "system-migration-cutover-pitfalls",
+  "repo": "techmefr/mentis",
+  "path": "skills/system-migration-cutover-pitfalls/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/techmefr/mentis",
+  "dir_name": "system-migration-cutover-pitfalls",
+  "downloaded_at": "2027-01-02T13:34:00.751650Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: business=2, data=2",
+    "score": 2,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "business",
+      "strategy"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "techmefr",
+  "source_url": "https://github.com/techmefr/mentis/blob/main/skills/system-migration-cutover-pitfalls/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/techmefr/mentis/blob/main/skills/system-migration-cutover-pitfalls/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when data or traffic moves from one system to another and users depend on the result: replacing an application, a vendor, a database engine or a data model, merging two systems, or moving a tenant. Inventory and field mapping with an owner, profiling the source, a resumable loader that quarantines rejects, side effects switched off during the load, timed dry runs on a copy, reconciliation by counts, sums and sampled rows, a rollback designed before the cutover, and the cutover itself: big bang versus phased, why application dual writes diverge, log-based change data capture with snapshots and at-least-once delivery, an outbox, shadow reads, lag, replication-slot disk growth, and decommissioning. Method only."
+}

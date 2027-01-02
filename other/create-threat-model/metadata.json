@@ -1,0 +1,39 @@
+{
+  "name": "create-threat-model",
+  "repo": "tobihagemann/turbo",
+  "path": "claude/skills/create-threat-model/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/tobihagemann/turbo",
+  "dir_name": "create-threat-model",
+  "downloaded_at": "2027-01-02T13:54:32.405544Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=4, security=4",
+    "score": 4,
+    "runner_up": "security",
+    "runner_up_score": 4,
+    "signals": [
+      "code",
+      "framework",
+      "build",
+      "software"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tobihagemann",
+  "source_url": "https://github.com/tobihagemann/turbo/blob/main/claude/skills/create-threat-model/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tobihagemann/turbo/blob/main/claude/skills/create-threat-model/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Write .turbo/threat-model.md: assets, trust boundaries, attack surfaces, severity. Use when the user asks to \"create a threat model\", \"analyze the attack surface\", or \"identify security risks\"."
+}

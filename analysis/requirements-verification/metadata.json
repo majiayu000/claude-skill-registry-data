@@ -1,0 +1,38 @@
+{
+  "name": "requirements-verification",
+  "repo": "tinh2/skills-hub-registry",
+  "path": "analysis/requirements-verification/SKILL.md",
+  "github_branch": "main",
+  "category": "analysis",
+  "source": "github.com/tinh2/skills-hub-registry",
+  "dir_name": "requirements-verification",
+  "downloaded_at": "2027-01-02T13:52:10.903066Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "analysis",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for analysis: analysis, analyze",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "analysis",
+      "analyze"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tinh2",
+  "source_url": "https://github.com/tinh2/skills-hub-registry/blob/main/analysis/requirements-verification/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tinh2/skills-hub-registry/blob/main/analysis/requirements-verification/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Autonomous requirements analysis agent. Parses a spec file (SPEC.md, requirements doc, or any plain-text specification) and runs a structured pass to surface logical contradictions, ambiguous requirements, and underdefined gaps — before any implementation begins. Use when the user has a spec or requirements doc and asks to check it for contradictions, ambiguity, or gaps before implementation starts.",
+  "content_fingerprint": "a54d12774e8da142edd372d98bd6229c0a58509e4cb433b8eb6190fe07e1ad20"
+}

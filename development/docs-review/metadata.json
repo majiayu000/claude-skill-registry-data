@@ -1,0 +1,39 @@
+{
+  "name": "docs-review",
+  "repo": "tdryhf/fantastic-enigm",
+  "path": "skills/karanb192_awesome-claude-skills-list/priyank766_OpenSource-SKILL/skills/docs-review/SKILL.md",
+  "github_branch": "claude/clever-dijkstra-da4afb",
+  "category": "development",
+  "source": "github.com/tdryhf/fantastic-enigm",
+  "dir_name": "docs-review",
+  "downloaded_at": "2027-01-02T13:21:49.847760Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build, software, debug",
+    "score": 4,
+    "runner_up": "documents",
+    "runner_up_score": 3,
+    "signals": [
+      "code",
+      "build",
+      "software",
+      "debug"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tdryhf",
+  "source_url": "https://github.com/tdryhf/fantastic-enigm/blob/claude%2Fclever-dijkstra-da4afb/skills/karanb192_awesome-claude-skills-list/priyank766_OpenSource-SKILL/skills/docs-review/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tdryhf/fantastic-enigm/blob/claude%2Fclever-dijkstra-da4afb/skills/karanb192_awesome-claude-skills-list/priyank766_OpenSource-SKILL/skills/docs-review/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Review of documentation correctness in an open-source pull request \u2014 treating docs as unexecuted code and verifying them by running them. Use when a diff touches README files, docstrings, tutorials, quickstarts, API reference, migration guides, changelogs, or example projects, and equally when a code diff renames a symbol, changes a default, adds a required argument, or alters a config key in a way that silently invalidates documentation elsewhere in the repo. Verifies samples in a clean environment, walks quickstarts from an empty state, greps the docs tree for every symbol the diff touched, and checks links, anchors, and pinned versions. Language-agnostic. Do NOT use for prose-style bikeshedding, Oxford commas, heading case, tone preferences, or typo hunts that a spellchecker already covers."
+}

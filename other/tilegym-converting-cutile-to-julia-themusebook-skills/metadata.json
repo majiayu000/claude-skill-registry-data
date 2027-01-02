@@ -1,0 +1,39 @@
+{
+  "name": "tilegym-converting-cutile-to-julia",
+  "repo": "themusebook/skills",
+  "path": "skills/nvidia/tilegym-converting-cutile-to-julia/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/themusebook/skills",
+  "dir_name": "tilegym-converting-cutile-to-julia-themusebook-skills",
+  "downloaded_at": "2027-01-02T13:48:25.857643Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=3, testing=3",
+    "score": 3,
+    "runner_up": "testing",
+    "runner_up_score": 3,
+    "signals": [
+      "code",
+      "compile",
+      "debug"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "themusebook",
+  "source_url": "https://github.com/themusebook/skills/blob/main/skills/nvidia/tilegym-converting-cutile-to-julia/SKILL.md",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/themusebook/skills/blob/main/skills/nvidia/tilegym-converting-cutile-to-julia/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Converts cuTile Python GPU kernels (@ct.kernel) to cuTile.jl Julia equivalents. Handles kernel syntax translation, 0-indexed to 1-indexed conversion, broadcasting differences, memory layout (row-major to column-major), type system mapping, and launch API differences. Use when converting, porting, or translating cuTile Python kernels to Julia cuTile.jl, or debugging/optimizing existing Julia cuTile translations.",
+  "content_fingerprint": "3a2e3c8c753d75578b1065737ee05a028e89713fb1904b65195e453474689ce0"
+}

@@ -1,0 +1,38 @@
+{
+  "name": "rag-retrieval-quality-pitfalls",
+  "repo": "techmefr/mentis",
+  "path": "skills/rag-retrieval-quality-pitfalls/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/techmefr/mentis",
+  "dir_name": "rag-retrieval-quality-pitfalls",
+  "downloaded_at": "2027-01-02T13:33:52.922282Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-llm=3, product=3",
+    "score": 3,
+    "runner_up": "product",
+    "runner_up_score": 3,
+    "signals": [
+      "ai",
+      "llm",
+      "prompt"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "techmefr",
+  "source_url": "https://github.com/techmefr/mentis/blob/main/skills/rag-retrieval-quality-pitfalls/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/techmefr/mentis/blob/main/skills/rag-retrieval-quality-pitfalls/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when an application answers from retrieved documents (RAG) and the answers are wrong, vague or unsupported, or when one is built or reviewed: how documents are split and indexed (chunk boundaries, metadata, stale or foreign-permission content, exact identifiers), how to evaluate retrieval separately from generation (reference sets by query type, recall and rank metrics, noise sensitivity), how to check grounding and citations at claim level, and the order in which to diagnose a bad answer (corpus, retrieval, ranking, context, generation) before changing anything."
+}

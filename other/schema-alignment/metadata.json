@@ -1,0 +1,39 @@
+{
+  "name": "schema-alignment",
+  "repo": "superhealth/skills-hub",
+  "path": "skills/consiliency/schema-alignment/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/superhealth/skills-hub",
+  "dir_name": "schema-alignment",
+  "downloaded_at": "2027-01-02T12:58:32.877361Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: data=3, development=3",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 3,
+    "signals": [
+      "data",
+      "sql",
+      "database"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "superhealth",
+  "source_url": "https://github.com/superhealth/skills-hub/blob/master/skills/consiliency/schema-alignment/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/superhealth/skills-hub/blob/master/skills/consiliency/schema-alignment/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Detect and report drift between database schema and code data models. Works with SQLAlchemy, Django ORM, Prisma, TypeORM, and other ORMs. Generic across any project.",
+  "content_fingerprint": "78b9565260e198253c6769172c2ec90f035dbc5b539cfbf3f970ed23084c8b0f"
+}

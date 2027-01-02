@@ -1,0 +1,38 @@
+{
+  "name": "techdoc-search-and-orchestrate",
+  "repo": "superhealth/skills-hub",
+  "path": "skills/727474430/techdoc-search-and-orchestrate/SKILL.md",
+  "github_branch": "master",
+  "category": "api",
+  "source": "github.com/superhealth/skills-hub",
+  "dir_name": "techdoc-search-and-orchestrate",
+  "downloaded_at": "2027-01-02T12:55:18.776382Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "api",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for api: api, sdk",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "api",
+      "sdk"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "superhealth",
+  "source_url": "https://github.com/superhealth/skills-hub/blob/master/skills/727474430/techdoc-search-and-orchestrate/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/superhealth/skills-hub/blob/master/skills/727474430/techdoc-search-and-orchestrate/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "【强制】所有技术文档查询必须使用本技能，禁止在主对话中直接使用 mcp__context7-mcp 工具。触发关键词：查询/学习/了解某个库或框架的文档、API用法、配置参数、错误解释、版本差异、代码示例、最佳实践。本技能通过 context7-researcher agent 执行查询，避免大量文档内容污染主对话上下文，保持 token 效率。",
+  "content_fingerprint": "b5260bf9bb5adf1297cf15dcc197bf0f9c75129d294a0cd453d4eec5602eae8e"
+}

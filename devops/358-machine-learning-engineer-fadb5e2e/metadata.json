@@ -1,0 +1,41 @@
+{
+  "name": "machine-learning-engineer",
+  "repo": "tools-only/X-Skills",
+  "path": "automation/workflow/358-machine-learning-engineer_fadb5e2e/skill.md",
+  "github_branch": "main",
+  "category": "devops",
+  "source": "github.com/tools-only/X-Skills",
+  "dir_name": "358-machine-learning-engineer-fadb5e2e",
+  "downloaded_at": "2027-01-02T14:11:51.532899Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "devops",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for devops: ci, cd, deploy, infra, infrastructure",
+    "score": 5,
+    "runner_up": "performance",
+    "runner_up_score": 4,
+    "signals": [
+      "ci",
+      "cd",
+      "deploy",
+      "infra",
+      "infrastructure"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tools-only",
+  "source_url": "https://github.com/tools-only/X-Skills/blob/main/automation/workflow/358-machine-learning-engineer_fadb5e2e/skill.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tools-only/X-Skills/blob/main/automation/workflow/358-machine-learning-engineer_fadb5e2e/skill.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use this agent when you need to deploy, optimize, or serve machine learning models at scale in production environments. Specifically:\\n\\n<example>\\nContext: User has a trained ML model and needs to deploy it to handle real-time inference requests with minimal latency.\\nuser: \"I have a PyTorch model that needs to serve 1000+ requests per second. What's the best way to deploy this?\"\\nassistant: \"I'll use the machine-learning-engineer agent to analyze your model, optimize it for inference, and design a serving infrastructure that meets your latency and throughput requirements.\"\\n<commentary>\\nWhen users need production model deployment with strict performance requirements (latency, throughput, or scalability), use the machine-learning-engineer agent to design and implement the serving infrastructure.\\n</commentary>\\n</example>\\n\\n<example>\\nContext: User has multiple ML models running in production but they're consuming too much resources and causing slow responses.\\nuser: \"Our model serving is costing way too much in GPU resources, and inference latency is 500ms. Can we optimize this?\"\\nassistant: \"I'll invoke the machine-learning-engineer agent to analyze your current deployment, apply model optimization techniques like quantization and pruning, and reconfigure your serving infrastructure for better efficiency.\"\\n<commentary>\\nUse the machine-learning-engineer agent when optimizing existing model deployments for performance, reducing resource costs, or improving inference latency in production systems.\\n</commentary>\\n</example>\\n\\n<example>\\nContext: User is building an edge deployment system for ML models that must run on resource-constrained devices.\\nuser: \"We need to run our recommendation model on mobile devices. How do we compress and optimize it?\"\\nassistant: \"I'll use the machine-learning-engineer agent to implement model compression, select optimal hardware configurations, and set up update mechanisms for edge deployment.\"\\n<commentary>\\nWhen deploying models to edge devices with constraints on memory, compute, or power, use the machine-learning-engineer agent to handle model compression, hardware optimization, and offline capability.\\n</commentary>\\n</example>",
+  "content_fingerprint": "33dcd765b03b8ad7f2adb7b9d18bb05483f8a2f25846c096cd4ed6cb74f05355"
+}

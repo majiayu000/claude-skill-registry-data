@@ -1,0 +1,38 @@
+{
+  "name": "android-security-hardening",
+  "repo": "techmefr/mentis",
+  "path": "skills/android-security-hardening/SKILL.md",
+  "github_branch": "main",
+  "category": "workflow",
+  "source": "github.com/techmefr/mentis",
+  "dir_name": "android-security-hardening",
+  "downloaded_at": "2027-01-02T13:33:07.198919Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "workflow",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for workflow: workflow, process, pipeline",
+    "score": 3,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "workflow",
+      "process",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "techmefr",
+  "source_url": "https://github.com/techmefr/mentis/blob/main/skills/android-security-hardening/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/techmefr/mentis/blob/main/skills/android-security-hardening/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when writing or reviewing the attack surface of an Android app: a component that other apps can start, android:exported on activities services receivers and providers, intent filters that make a component public, signature permissions, an intent received through an extra and launched again (intent redirection), IntentSanitizer, URI permission flags forwarded by mistake, PendingIntent mutability and implicit intents inside it, FLAG_ONE_SHOT, deciding who the caller is, Play Integrity verdict fields checked on the server, requestHash and nonce binding, device integrity labels, and Android Keystore keys with StrongBox, user authentication and invalidation by biometric enrolment."
+}

@@ -1,0 +1,38 @@
+{
+  "name": "dbt-cli-and-model-versioning-pitfalls",
+  "repo": "techmefr/mentis",
+  "path": "skills/dbt-cli-and-model-versioning-pitfalls/SKILL.md",
+  "github_branch": "main",
+  "category": "data",
+  "source": "github.com/techmefr/mentis",
+  "dir_name": "dbt-cli-and-model-versioning-pitfalls",
+  "downloaded_at": "2027-01-02T13:33:15.617638Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "data",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for data: data, database, pipeline",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "data",
+      "database",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "techmefr",
+  "source_url": "https://github.com/techmefr/mentis/blob/main/skills/dbt-cli-and-model-versioning-pitfalls/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/techmefr/mentis/blob/main/skills/dbt-cli-and-model-versioning-pitfalls/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when running dbt commands, introducing a breaking change to a contracted model, or reviewing a dbt project: build against run, selectors and the selector-typo guard, defer, model versions and the latest version pointer (1.12 beta, post-hook on 1.11 and earlier), contracts, access and groups, unit test mechanics and project-evaluator DAG checks."
+}

@@ -1,0 +1,40 @@
+{
+  "name": "annotating-task-lineage",
+  "repo": "tools-only/X-Skills",
+  "path": "data-analysis/003-name-skill_0ca22e8d/skill.md",
+  "github_branch": "main",
+  "category": "data",
+  "source": "github.com/tools-only/X-Skills",
+  "dir_name": "003-name-skill-0ca22e8d",
+  "downloaded_at": "2027-01-02T14:28:06.287049Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "data",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for data: data, analytics, database, etl",
+    "score": 4,
+    "runner_up": "analysis",
+    "runner_up_score": 1,
+    "signals": [
+      "data",
+      "analytics",
+      "database",
+      "etl"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tools-only",
+  "source_url": "https://github.com/tools-only/X-Skills/blob/main/data-analysis/003-name-skill_0ca22e8d/skill.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tools-only/X-Skills/blob/main/data-analysis/003-name-skill_0ca22e8d/skill.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Annotate Airflow tasks with data lineage using inlets and outlets. Use when the user wants to add lineage metadata to tasks, specify input/output datasets, or enable lineage tracking for operators without built-in OpenLineage extraction.",
+  "content_fingerprint": "8c5da069e7cc9fa25b78b0fb5b7b7d04af27051e7e69c520200131a76d49d51a"
+}

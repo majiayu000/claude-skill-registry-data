@@ -1,0 +1,38 @@
+{
+  "name": "threat-modeling-lite",
+  "repo": "techmefr/mentis",
+  "path": "skills/threat-modeling-lite/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/techmefr/mentis",
+  "dir_name": "threat-modeling-lite",
+  "downloaded_at": "2027-01-02T13:34:03.037948Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: security, auth, audit",
+    "score": 3,
+    "runner_up": "product",
+    "runner_up_score": 2,
+    "signals": [
+      "security",
+      "auth",
+      "audit"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "techmefr",
+  "source_url": "https://github.com/techmefr/mentis/blob/main/skills/threat-modeling-lite/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/techmefr/mentis/blob/main/skills/threat-modeling-lite/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when a feature, integration or architecture change adds a trust boundary, a new data flow, a new store of sensitive data or a new way in, and the design is still open (not after the code review): a one-session threat model built on four questions, a data-flow sketch with trust boundaries, design-risk prompts, and a recorded decision for each threat."
+}

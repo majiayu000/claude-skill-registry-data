@@ -1,0 +1,39 @@
+{
+  "name": "tao-run-deft-aoi",
+  "repo": "themusebook/skills",
+  "path": "public/api/skills/nvidia/tao-run-deft-aoi/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/themusebook/skills",
+  "dir_name": "tao-run-deft-aoi-themusebook-skills",
+  "downloaded_at": "2027-01-02T13:46:35.421964Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-ml=2, api=2",
+    "score": 2,
+    "runner_up": "api",
+    "runner_up_score": 2,
+    "signals": [
+      "model",
+      "training"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:list"
+    }
+  },
+  "author": "themusebook",
+  "source_url": "https://github.com/themusebook/skills/blob/main/public/api/skills/nvidia/tao-run-deft-aoi/SKILL.md",
+  "license": "Apache-2.0 AND CC-BY-4.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/themusebook/skills/blob/main/public/api/skills/nvidia/tao-run-deft-aoi/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "unknown",
+  "description": "Run the full DEFT AOI improvement loop for NVIDIA TAO VisualChangeNet / ChangeNet PCB inspection models: baseline evaluate, RCA, Cosmos AnomalyGen / AMP synthetic defects, k-NN mining, retraining, and deployment gating until FAR / recall KPI targets are met. Use for prompts like \"run the DEFT loop\", \"fine-tune until FAR below 0.1% at recall=100%\", or \"improve my AOI ChangeNet model with RCA and synthetic defects\"; do not use for standalone TAO training, one-off inference, generic anomaly generation, or RCA-only analysis.",
+  "content_fingerprint": "41118aadab09216c9a98ee4c094d1fb7ef34051684689d7c3cc6ffa7cd469f18"
+}

@@ -1,0 +1,37 @@
+{
+  "name": "unattended-agent-run-pitfalls",
+  "repo": "techmefr/mentis",
+  "path": "skills/unattended-agent-run-pitfalls/SKILL.md",
+  "github_branch": "main",
+  "category": "productivity",
+  "source": "github.com/techmefr/mentis",
+  "dir_name": "unattended-agent-run-pitfalls",
+  "downloaded_at": "2027-01-02T13:34:03.891619Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "productivity",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for productivity: task, memory",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "task",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "techmefr",
+  "source_url": "https://github.com/techmefr/mentis/blob/main/skills/unattended-agent-run-pitfalls/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/techmefr/mentis/blob/main/skills/unattended-agent-run-pitfalls/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when an agent runs on a schedule or a trigger with nobody watching and nobody to approve: designing its run contract (decide and record instead of asking), its per-source bookmark and ledger of reported items, how a failed source is told apart from a quiet one, re-checking live state right before it posts, posting once, a dry run when its store is read-only, the run record written even on a silent day, and what a prompt may and may not carry."
+}

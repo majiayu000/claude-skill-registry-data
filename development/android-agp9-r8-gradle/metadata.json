@@ -1,0 +1,38 @@
+{
+  "name": "android-agp9-r8-gradle",
+  "repo": "techmefr/mentis",
+  "path": "skills/android-agp9-r8-gradle/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/techmefr/mentis",
+  "dir_name": "android-agp9-r8-gradle",
+  "downloaded_at": "2027-01-02T13:33:06.860993Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: build, compile, debug",
+    "score": 3,
+    "runner_up": "productivity",
+    "runner_up_score": 2,
+    "signals": [
+      "build",
+      "compile",
+      "debug"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "techmefr",
+  "source_url": "https://github.com/techmefr/mentis/blob/main/skills/android-agp9-r8-gradle/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/techmefr/mentis/blob/main/skills/android-agp9-r8-gradle/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when moving an Android build to Android Gradle Plugin 9 or fixing it after the move: removing the org.jetbrains.kotlin.android plugin for built-in Kotlin, replacing kapt with KSP or the legacy-kapt plugin, kotlinOptions to kotlin compilerOptions, kotlin source set directories, the new DSL and the removed variant API, the changed default gradle.properties flags, minimum Gradle JDK and Kotlin versions, enabling R8 and resource shrinking, proguard-android-optimize versus proguard-android, narrow keep rules, R8 full mode surprises, and Gradle build hygiene such as the plugins block, afterEvaluate and flags in gradle.properties."
+}

@@ -1,0 +1,38 @@
+{
+  "name": "spreadsheet-data-cleaning-pitfalls",
+  "repo": "techmefr/mentis",
+  "path": "business/spreadsheet-data-cleaning-pitfalls/SKILL.md",
+  "github_branch": "main",
+  "category": "data",
+  "source": "github.com/techmefr/mentis",
+  "dir_name": "spreadsheet-data-cleaning-pitfalls",
+  "downloaded_at": "2027-01-02T13:33:03.363577Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "data",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for data: data, analytics, pipeline",
+    "score": 3,
+    "runner_up": "quality",
+    "runner_up_score": 2,
+    "signals": [
+      "data",
+      "analytics",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "techmefr",
+  "source_url": "https://github.com/techmefr/mentis/blob/main/business/spreadsheet-data-cleaning-pitfalls/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/techmefr/mentis/blob/main/business/spreadsheet-data-cleaning-pitfalls/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when a spreadsheet or CSV is cleaned, merged, analysed or handed on: an identifier that lost its leading zeros, a long number shown in scientific notation, a date read in the wrong order or as a serial number, a decimal comma parsed as text, a duplicate removed on the wrong key, a lookup that matched the wrong row, a formula that stopped at the last row, a hard-coded figure inside a formula, a cleaned file with no trace of what changed. Type coercion, identifiers, dates and locale, deduplication and joins, formula drift, provenance and a change log."
+}

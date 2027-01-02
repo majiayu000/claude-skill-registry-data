@@ -1,0 +1,37 @@
+{
+  "name": "grafana-dashboard-pitfalls",
+  "repo": "techmefr/mentis",
+  "path": "skills/grafana-dashboard-pitfalls/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/techmefr/mentis",
+  "dir_name": "grafana-dashboard-pitfalls",
+  "downloaded_at": "2027-01-02T13:33:27.264472Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: data=2, productivity=2",
+    "score": 2,
+    "runner_up": "productivity",
+    "runner_up_score": 2,
+    "signals": [
+      "data",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "techmefr",
+  "source_url": "https://github.com/techmefr/mentis/blob/main/skills/grafana-dashboard-pitfalls/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/techmefr/mentis/blob/main/skills/grafana-dashboard-pitfalls/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when a Grafana dashboard defined as code (JSON) is written, generated or reviewed, especially for Prometheus or Loki data: $__rate_interval versus a fixed range, $__auto in Loki range queries, job and instance matchers, the datasource, job and instance template variables, reloading variables on time change, panels that hard-code a datasource, missing titles, descriptions and units, non-editable dashboards, and lint exclusions with a reason using dashboard-linter."
+}

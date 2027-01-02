@@ -1,0 +1,38 @@
+{
+  "name": "ci-workflow-hardening",
+  "repo": "techmefr/mentis",
+  "path": "skills/ci-workflow-hardening/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/techmefr/mentis",
+  "dir_name": "ci-workflow-hardening",
+  "downloaded_at": "2027-01-02T13:33:10.443508Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: security, vulnerability, audit",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "security",
+      "vulnerability",
+      "audit"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "techmefr",
+  "source_url": "https://github.com/techmefr/mentis/blob/main/skills/ci-workflow-hardening/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/techmefr/mentis/blob/main/skills/ci-workflow-hardening/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when a GitHub Actions workflow is written or changed, a required status check or branch rule is set up, or a dependency-update bot, lockfile audit or release-age delay is configured: pinning actions to a commit, token permissions, untrusted triggers and script injection, caches, an aggregator job as the only required check (skipped counts as success, merge queue trigger, matrix names), and dependency supply-chain hygiene (cooldown on new releases, bot pull requests, auditing the lockfile rather than the tool, code owners)."
+}

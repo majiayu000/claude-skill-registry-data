@@ -1,0 +1,38 @@
+{
+  "name": "compose-correctness",
+  "repo": "techmefr/mentis",
+  "path": "skills/compose-correctness/SKILL.md",
+  "github_branch": "main",
+  "category": "design",
+  "source": "github.com/techmefr/mentis",
+  "dir_name": "compose-correctness",
+  "downloaded_at": "2027-01-02T13:33:12.089489Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "design",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for design: design, ui, animation",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "design",
+      "ui",
+      "animation"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "techmefr",
+  "source_url": "https://github.com/techmefr/mentis/blob/main/skills/compose-correctness/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/techmefr/mentis/blob/main/skills/compose-correctness/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when Jetpack Compose UI code is written or reviewed and the risk is wrong behaviour or needless recomposition: where state lives and how it survives rotation (hoisting, remember versus rememberSaveable, mutable lists as state), choosing LaunchedEffect, DisposableEffect, SideEffect, rememberUpdatedState, derivedStateOf or snapshotFlow, collecting flows with collectAsStateWithLifecycle, reading fast-changing state late with lambda modifiers, backwards writes, composable skipping and stability (strong skipping, unstable collections, @Stable), and lazy list keys and content types."
+}

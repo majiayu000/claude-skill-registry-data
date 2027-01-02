@@ -1,0 +1,38 @@
+{
+  "name": "i18n-catalog-workflow-pitfalls",
+  "repo": "techmefr/mentis",
+  "path": "skills/i18n-catalog-workflow-pitfalls/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/techmefr/mentis",
+  "dir_name": "i18n-catalog-workflow-pitfalls",
+  "downloaded_at": "2027-01-02T13:33:28.600798Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=3, quality=3",
+    "score": 3,
+    "runner_up": "quality",
+    "runner_up_score": 3,
+    "signals": [
+      "code",
+      "framework",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "techmefr",
+  "source_url": "https://github.com/techmefr/mentis/blob/main/skills/i18n-catalog-workflow-pitfalls/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/techmefr/mentis/blob/main/skills/i18n-catalog-workflow-pitfalls/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when the translation catalog workflow is set up or reviewed in any framework: static extraction (why a message in a variable or a built key is missed, marking a dynamic key), a CI health check for missing and unused keys and inconsistent variables, normalisation churn, lint for descriptions and literal strings, generated versus explicit message IDs and what changes an ID, loading only the active locale, BCP 47 fallback chains, pseudo-localisation, and translator-side quality checks, length limits and glossaries."
+}

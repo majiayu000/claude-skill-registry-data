@@ -1,0 +1,39 @@
+{
+  "name": "agent-platform-inference",
+  "repo": "themusebook/skills",
+  "path": "public/api/skills/google/cloud/agent-platform-inference/SKILL.md",
+  "github_branch": "main",
+  "category": "api",
+  "source": "github.com/themusebook/skills",
+  "dir_name": "agent-platform-inference-themusebook-skills",
+  "downloaded_at": "2027-01-02T13:45:48.244607Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "api",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for api: api, sdk, endpoint",
+    "score": 3,
+    "runner_up": "ai-llm",
+    "runner_up_score": 2,
+    "signals": [
+      "api",
+      "sdk",
+      "endpoint"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "themusebook",
+  "source_url": "https://github.com/themusebook/skills/blob/main/public/api/skills/google/cloud/agent-platform-inference/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/themusebook/skills/blob/main/public/api/skills/google/cloud/agent-platform-inference/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Connects to and performs inference with Google Cloud Agent Platform GenAI models, including First-Party Gemini models and Third-Party OpenMaaS models (Llama, DeepSeek, Qwen, etc.). Use when you need to generate code for calling Gemini or OpenMaaS models, authenticate with GenAI SDK, OpenAI SDK, or legacy Agent Platform SDK, configure base URLs and global/regional endpoints, or troubleshoot 429 Resource Exhausted (DSQ), 400 User Validation, or 404 Not Found errors. Don't use for deploying models to endpoints or for running model evaluations.",
+  "content_fingerprint": "6c6a599d3160a17956279628a117b38309d0d7cfd4827ba4c43274cc6f855949"
+}

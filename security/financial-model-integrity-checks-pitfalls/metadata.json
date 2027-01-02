@@ -1,0 +1,37 @@
+{
+  "name": "financial-model-integrity-checks-pitfalls",
+  "repo": "techmefr/mentis",
+  "path": "skills/financial-model-integrity-checks-pitfalls/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/techmefr/mentis",
+  "dir_name": "financial-model-integrity-checks-pitfalls",
+  "downloaded_at": "2027-01-02T13:33:23.353427Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: auth, audit",
+    "score": 2,
+    "runner_up": "ai-ml",
+    "runner_up_score": 1,
+    "signals": [
+      "auth",
+      "audit"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "techmefr",
+  "source_url": "https://github.com/techmefr/mentis/blob/main/skills/financial-model-integrity-checks-pitfalls/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/techmefr/mentis/blob/main/skills/financial-model-integrity-checks-pitfalls/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when a spreadsheet financial model (three-statement, budget or forecast workbook) is about to be shared or relied on and its arithmetic must be checked: formula-level scan for errors, hardcodes inside formulas, pasted-over values, off-by-one ranges, broken links, unit mix-ups and hidden sheets; structure review; the checks that must hold every period (balance sheet balances, cash ties out, roll-forwards, sign of working-capital movements); circular references; a findings table by severity."
+}

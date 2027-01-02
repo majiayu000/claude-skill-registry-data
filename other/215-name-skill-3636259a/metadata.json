@@ -1,0 +1,38 @@
+{
+  "name": "find-CEntityIdentity_SetEntityName",
+  "repo": "tools-only/X-Skills",
+  "path": "automation/scripting/215-name-skill_3636259a/skill.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/tools-only/X-Skills",
+  "dir_name": "215-name-skill-3636259a",
+  "downloaded_at": "2027-01-02T14:07:19.899034Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: productivity=2, workflow=2",
+    "score": 2,
+    "runner_up": "workflow",
+    "runner_up_score": 2,
+    "signals": [
+      "automation",
+      "workflow"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tools-only",
+  "source_url": "https://github.com/tools-only/X-Skills/blob/main/automation/scripting/215-name-skill_3636259a/skill.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tools-only/X-Skills/blob/main/automation/scripting/215-name-skill_3636259a/skill.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Find and identify the CEntityIdentity_SetEntityName function in CS2 binary using IDA Pro MCP.\nUse this skill when reverse engineering CS2 server.dll or server.so to locate the SetEntityName function\non CEntityIdentity, which sets the targetname of an entity.\nTriggers: CEntityIdentity_SetEntityName, SetEntityName, entity name, set entity name",
+  "content_fingerprint": "5f076bda45f42ce3123a1bbb4f2a4092fec4766a6cc5dd6a86ad2542870c2812"
+}

@@ -1,0 +1,37 @@
+{
+  "name": "jetson-generate-kb",
+  "repo": "themusebook/skills",
+  "path": "public/api/skills/nvidia/jetson-generate-kb/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/themusebook/skills",
+  "dir_name": "jetson-generate-kb",
+  "downloaded_at": "2027-01-02T13:46:17.752602Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: context-management=2, documents=2",
+    "score": 2,
+    "runner_up": "documents",
+    "runner_up_score": 2,
+    "signals": [
+      "context",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "themusebook",
+  "source_url": "https://github.com/themusebook/skills/blob/main/public/api/skills/nvidia/jetson-generate-kb/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/themusebook/skills/blob/main/public/api/skills/nvidia/jetson-generate-kb/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Build a per-target knowledge-base markdown next to the active profile by walking the BSP root and source tree. Use after init-image / init-source; not for editing profile fields."
+}

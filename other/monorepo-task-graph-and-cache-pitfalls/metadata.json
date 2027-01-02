@@ -1,0 +1,37 @@
+{
+  "name": "monorepo-task-graph-and-cache-pitfalls",
+  "repo": "techmefr/mentis",
+  "path": "skills/monorepo-task-graph-and-cache-pitfalls/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/techmefr/mentis",
+  "dir_name": "monorepo-task-graph-and-cache-pitfalls",
+  "downloaded_at": "2027-01-02T13:33:43.179527Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, productivity=2",
+    "score": 2,
+    "runner_up": "productivity",
+    "runner_up_score": 2,
+    "signals": [
+      "build",
+      "debug"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "techmefr",
+  "source_url": "https://github.com/techmefr/mentis/blob/main/skills/monorepo-task-graph-and-cache-pitfalls/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/techmefr/mentis/blob/main/skills/monorepo-task-graph-and-cache-pitfalls/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when setting up or debugging a repository with several packages and a build orchestrator (pnpm workspaces with Turborepo or Nx, or a Makefile-style graph): task dependencies and outputs, cache keys and stale hits, undeclared environment variables, phantom dependencies, circular packages, affected-only runs in CI, shared configuration and remote caches."
+}

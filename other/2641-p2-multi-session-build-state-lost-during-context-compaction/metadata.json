@@ -1,0 +1,37 @@
+{
+  "name": "Multi-session build state lost during context compaction",
+  "repo": "tools-only/X-Skills",
+  "path": "daily-assistant/2641-p2-multi-session-build-state-lost-during-context-compaction_a3274dd9/skill.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/tools-only/X-Skills",
+  "dir_name": "2641-p2-multi-session-build-state-lost-during-context-compaction",
+  "downloaded_at": "2027-01-02T14:27:29.187510Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: context-management=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "context",
+      "compaction"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tools-only",
+  "source_url": "https://github.com/tools-only/X-Skills/blob/main/daily-assistant/2641-p2-multi-session-build-state-lost-during-context-compaction_a3274dd9/skill.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tools-only/X-Skills/blob/main/daily-assistant/2641-p2-multi-session-build-state-lost-during-context-compaction_a3274dd9/skill.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "During the agentskill-kaizen build (8-phase `/plugin-dev:create-plugin` workflow), context compaction mid-build converted structured task state into a narrative summary. The resuming session had to reconstruct \"what's done vs pending\" from prose rather than a checklist. Background agent results that were already consumed and applied reappeared as late notifications after compaction, requiring manual deduplication (\"did I already handle this?\"). No persistent artifact tracked phase completion, commit SHAs per phase, deferred items, or agent result consumption status.\n**Observed symptoms**:\n- Phase completion status existed only in ephemeral context \u2014 lost on compaction\n- Background agent notifications arrived after their findings were already applied (3 duplicate notifications)\n- Plan committed early (`87a0b93`) diverged from actual implementation but was never updated\n- No mechanism to mark agent results as \"consumed\" \u2014 each notification required re-evaluation"
+}

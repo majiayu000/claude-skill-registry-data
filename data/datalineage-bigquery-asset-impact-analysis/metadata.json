@@ -1,0 +1,40 @@
+{
+  "name": "datalineage-bigquery-asset-impact-analysis",
+  "repo": "themusebook/skills",
+  "path": "public/api/skills/google/cloud/datalineage-bigquery-asset-impact-analysis/SKILL.md",
+  "github_branch": "main",
+  "category": "data",
+  "source": "github.com/themusebook/skills",
+  "dir_name": "datalineage-bigquery-asset-impact-analysis",
+  "downloaded_at": "2027-01-02T13:45:50.793722Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "data",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for data: data, analytics, etl, pipeline",
+    "score": 4,
+    "runner_up": "workflow",
+    "runner_up_score": 3,
+    "signals": [
+      "data",
+      "analytics",
+      "etl",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "themusebook",
+  "source_url": "https://github.com/themusebook/skills/blob/main/public/api/skills/google/cloud/datalineage-bigquery-asset-impact-analysis/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/themusebook/skills/blob/main/public/api/skills/google/cloud/datalineage-bigquery-asset-impact-analysis/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Analyzes the downstream impact (blast radius) when a BigQuery table or view is broken, stale, or modified. Identifies all downstream tables, dashboards, and processes that will be affected. Use when: - Performing a blast radius or impact analysis for a BigQuery table or view. - Assessing the consequences of modifying, deleting, or pausing updates to a BigQuery asset. - Identifying downstream dependencies (tables, dashboards, processes) of a BigQuery asset. Don't use for: - General BigQuery querying or data analysis (use BigQuery-related tools instead). - Non-BigQuery assets (e.g., Cloud Storage files) unless they are part of the BigQuery lineage. - Creating or modifying lineage links directly.",
+  "content_fingerprint": "35649a00958a0f31f9f0e8104a2316db695fdf970c6bf989732d5089201960dd"
+}

@@ -1,0 +1,43 @@
+{
+  "name": "sca-trivy",
+  "repo": "superhealth/skills-hub",
+  "path": "skills/agentsecops/sca-trivy/SKILL.md",
+  "github_branch": "master",
+  "category": "devops",
+  "source": "github.com/superhealth/skills-hub",
+  "dir_name": "sca-trivy-superhealth-skills-hub",
+  "downloaded_at": "2027-01-02T12:56:04.033138Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "devops",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for devops: ci, cd, docker, kubernetes, infra, infrastructure",
+    "score": 6,
+    "runner_up": "security",
+    "runner_up_score": 4,
+    "signals": [
+      "ci",
+      "cd",
+      "docker",
+      "kubernetes",
+      "infra",
+      "infrastructure"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:list"
+    }
+  },
+  "author": "superhealth",
+  "source_url": "https://github.com/superhealth/skills-hub/blob/master/skills/agentsecops/sca-trivy/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/superhealth/skills-hub/blob/master/skills/agentsecops/sca-trivy/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Software Composition Analysis (SCA) and container vulnerability scanning using Aqua Trivy for identifying CVE vulnerabilities in dependencies, container images, IaC misconfigurations, and license compliance risks. Use when: (1) Scanning container images and filesystems for vulnerabilities and misconfigurations, (2) Analyzing dependencies for known CVEs across multiple languages (Go, Python, Node.js, Java, etc.), (3) Detecting IaC security issues in Terraform, Kubernetes, Dockerfile, (4) Integrating vulnerability scanning into CI/CD pipelines with SARIF output, (5) Generating Software Bill of Materials (SBOM) in CycloneDX or SPDX format, (6) Prioritizing remediation by CVSS score and exploitability.",
+  "content_fingerprint": "f6aced1ece137a915523356ffe4e5ff329627d89511e9b85ed34f8427be8d808"
+}

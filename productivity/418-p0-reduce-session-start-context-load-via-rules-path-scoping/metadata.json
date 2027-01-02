@@ -1,0 +1,39 @@
+{
+  "name": "Reduce session-start context load via rules path-scoping and disable-model-invocation",
+  "repo": "tools-only/X-Skills",
+  "path": "automation/scripting/418-p0-reduce-session-start-context-load-via-rules-path-scoping-and_02072592/skill.md",
+  "github_branch": "main",
+  "category": "productivity",
+  "source": "github.com/tools-only/X-Skills",
+  "dir_name": "418-p0-reduce-session-start-context-load-via-rules-path-scoping",
+  "downloaded_at": "2027-01-02T14:08:38.622575Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "productivity",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for productivity: automation, planning, memory",
+    "score": 3,
+    "runner_up": "context-management",
+    "runner_up_score": 2,
+    "signals": [
+      "automation",
+      "planning",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tools-only",
+  "source_url": "https://github.com/tools-only/X-Skills/blob/main/automation/scripting/418-p0-reduce-session-start-context-load-via-rules-path-scoping-and_02072592/skill.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tools-only/X-Skills/blob/main/automation/scripting/418-p0-reduce-session-start-context-load-via-rules-path-scoping-and_02072592/skill.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Session context is at 50% before any work begins. Root causes identified: (1) All custom agent descriptions load at session start (~5k tokens for 50+ agents) with no lazy loading mechanism. (2) CLAUDE.md files load unconditionally and in full (~18k tokens for memory files). (3) All plugin skills load descriptions at startup. Research confirmed these optimization primitives exist but are unused: 'paths' frontmatter in .claude/rules/*.md loads rule only when working with matching file patterns; 'd",
+  "content_fingerprint": "dee792de13296eb2de1c8857b41774294bfd00b550c740ca0b25834a8cdb0f13"
+}

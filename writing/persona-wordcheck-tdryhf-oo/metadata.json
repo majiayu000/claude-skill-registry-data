@@ -1,0 +1,37 @@
+{
+  "name": "persona-wordcheck",
+  "repo": "tdryhf/oo",
+  "path": "skills/karanb192_awesome-claude-skills-list/DurdeuVlad_persona-write/.claude/skills/persona-wordcheck/SKILL.md",
+  "github_branch": "main",
+  "category": "writing",
+  "source": "github.com/tdryhf/oo",
+  "dir_name": "persona-wordcheck-tdryhf-oo",
+  "downloaded_at": "2027-01-02T13:26:49.994561Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "writing",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for writing: writer, article",
+    "score": 2,
+    "runner_up": "context-management",
+    "runner_up_score": 1,
+    "signals": [
+      "writer",
+      "article"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tdryhf",
+  "source_url": "https://github.com/tdryhf/oo/blob/main/skills/karanb192_awesome-claude-skills-list/DurdeuVlad_persona-write/.claude/skills/persona-wordcheck/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tdryhf/oo/blob/main/skills/karanb192_awesome-claude-skills-list/DurdeuVlad_persona-write/.claude/skills/persona-wordcheck/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Go through a finished text word by word and sentence by sentence and ask two questions of each - is it appropriate for this context (genre, reader, register), and is it used correctly in the target language (meaning, collocation, grammar). Fixes what fails. Runs automatically in the persona-write pipeline after native-fluency, and can be run on any text."
+}

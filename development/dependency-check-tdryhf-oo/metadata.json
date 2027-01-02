@@ -1,0 +1,38 @@
+{
+  "name": "dependency-check",
+  "repo": "tdryhf/oo",
+  "path": "skills/karanb192_awesome-claude-skills-list/NovaCode37_claude-security-skills/skills/dependency-check/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/tdryhf/oo",
+  "dir_name": "dependency-check-tdryhf-oo",
+  "downloaded_at": "2027-01-02T13:27:38.733625Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: dev, code, build",
+    "score": 3,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "dev",
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tdryhf",
+  "source_url": "https://github.com/tdryhf/oo/blob/main/skills/karanb192_awesome-claude-skills-list/NovaCode37_claude-security-skills/skills/dependency-check/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tdryhf/oo/blob/main/skills/karanb192_awesome-claude-skills-list/NovaCode37_claude-security-skills/skills/dependency-check/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Audit project dependencies for known-vulnerable versions and risky pinning. Parses requirements.txt and package.json, matches a bundled offline advisory DB, optionally queries OSV.dev live, and warns about unpinned versions. Use when the user asks to \"check dependencies for vulnerabilities\", \"audit my requirements.txt / package.json\", \"scan for vulnerable packages\", or \"is my dependency tree secure\"."
+}

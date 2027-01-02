@@ -1,0 +1,38 @@
+{
+  "name": "pii-masking-pipeline-builder",
+  "repo": "testland/qa",
+  "path": "plugins/qa-test-data-privacy/skills/pii-masking-pipeline-builder/SKILL.md",
+  "github_branch": "main",
+  "category": "data",
+  "source": "github.com/testland/qa",
+  "dir_name": "pii-masking-pipeline-builder",
+  "downloaded_at": "2027-01-02T13:36:06.999406Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "data",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for data: data, analytics, pipeline",
+    "score": 3,
+    "runner_up": "security",
+    "runner_up_score": 2,
+    "signals": [
+      "data",
+      "analytics",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "testland",
+  "source_url": "https://github.com/testland/qa/blob/main/plugins/qa-test-data-privacy/skills/pii-masking-pipeline-builder/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/testland/qa/blob/main/plugins/qa-test-data-privacy/skills/pii-masking-pipeline-builder/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Use when non-production environments need masked production data. Classifies each field against GDPR, CCPA, NIST and HIPAA PII categories, picks a masking operator, decides pseudonymization vs anonymization, emits a Presidio, Faker and Synthea config and blocks promotion if a re-scan finds PII."
+}

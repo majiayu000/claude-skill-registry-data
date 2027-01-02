@@ -1,0 +1,36 @@
+{
+  "name": "daily-releases: delegate AI analysis step to Haiku subagent and fix duplicate draft releases",
+  "repo": "tools-only/X-Skills",
+  "path": "content-creation/2532-p1-daily-releases-delegate-ai-analysis-step-to-haiku-subagent-a_27b1e940/skill.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/tools-only/X-Skills",
+  "dir_name": "2532-p1-daily-releases-delegate-ai-analysis-step-to-haiku-subage",
+  "downloaded_at": "2027-01-02T14:23:17.222727Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "top category ai-llm scored 1, below minimum score 2",
+    "score": 1,
+    "runner_up": "ai-ml",
+    "runner_up_score": 1,
+    "signals": [
+      "ai"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tools-only",
+  "source_url": "https://github.com/tools-only/X-Skills/blob/main/content-creation/2532-p1-daily-releases-delegate-ai-analysis-step-to-haiku-subagent-a_27b1e940/skill.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tools-only/X-Skills/blob/main/content-creation/2532-p1-daily-releases-delegate-ai-analysis-step-to-haiku-subagent-a_27b1e940/skill.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Step 2b in the daily-releases skill reads commits_detailed.txt, changes.diff, etc. into the orchestrator context and runs AI analysis inline. When orchestrator context is low or the data is large, the analysis produces zero file stats and generic 'Feature added by Claude' messages. Fix: delegate Step 2b to a Haiku subagent that receives file paths, reads them fresh, and writes analysis.json directly. Separately: publish_daily_release.py creates duplicate draft releases when a run is interrupted"
+}

@@ -1,0 +1,38 @@
+{
+  "name": "spatial-data-architect",
+  "repo": "tdryhf/fantastic-enigm",
+  "path": "skills/karanb192_awesome-claude-skills-list/Nero1688_claude-academic-skills/skills/spatial-data-architect/SKILL.md",
+  "github_branch": "claude/clever-dijkstra-da4afb",
+  "category": "other",
+  "source": "github.com/tdryhf/fantastic-enigm",
+  "dir_name": "spatial-data-architect",
+  "downloaded_at": "2027-01-02T13:19:33.134144Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-llm=2, bash=2",
+    "score": 2,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "ai",
+      "llm"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tdryhf",
+  "source_url": "https://github.com/tdryhf/fantastic-enigm/blob/claude%2Fclever-dijkstra-da4afb/skills/karanb192_awesome-claude-skills-list/Nero1688_claude-academic-skills/skills/spatial-data-architect/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tdryhf/fantastic-enigm/blob/claude%2Fclever-dijkstra-da4afb/skills/karanb192_awesome-claude-skills-list/Nero1688_claude-academic-skills/skills/spatial-data-architect/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "空間與地理資料分析架構師(區域研究 / hedonic 房價 / 不動產實證)。把帶有地址或經緯度的資料變成可分析、可畫圖、可發表的空間研究資料集。核心能力:(1)LLM 輔助地理編碼＋驗證退路——地址轉座標後,用行政區界/中心點/白名單比對抓出離群與幻覺,絕不讓 AI 亂猜的座標進資料;(2)H3 六角網格空間聚合——面積相等、鄰居一致、解析度可調,比行政區更適合密度與比較,且天然去識別;(3)座標系統紀律——台灣官方 TWD97(EPSG:3826,公尺)與 WGS84(EPSG:4326,經緯度)不可混用,附轉換與誤用防線;(4)空間計量意識——空間自相關(Moran's I)、空間落後/誤差模型的診斷,估計交棒 r-spss;(5)出版級空間地圖——區域面量圖 choropleth、六角密度圖 hexbin 的出圖配方(靜態、可放論文與簡報),與 management-figure 的統計圖劃分。附已實測的 H3 聚合腳本。何時用:全台不動產/房價的區域分析、把成交點聚合成網格、地址轉座標要驗證、公司地理定位、要畫區域地圖、hedonic 定價模型的空間資料準備、鄰近效果/空間外溢。觸發詞:空間分析、地理資料、GIS、地理編碼、geocoding、經緯度、座標轉換、TWD97、WGS84、EPSG、H3、六角網格、hexbin、choropleth、面量圖、區域地圖、空間聚合、空間自相關、Moran、空間計量、spatial、hedonic、房價、實價登錄、不動產研究、區域研究、鄰近效果、空間外溢、地圖出圖。與 management-figure 劃界:那個畫『統計結果圖』(係數森林圖/交互作用/轉折點),本 skill 畫『地理空間圖』(區域面量圖/網格密度圖)並管空間資料準備。與 台灣官方統計來源 劃界:那個偵察並撈取實價登錄等原始資料,本 skill 把撈回來的帶座標資料做空間處理與分析。與 r-spss-syntax-architect 劃界:空間迴歸的實際估計語法找它,本 skill 產出空間權重與診斷、把資料整理到可估計。",
+  "content_fingerprint": "a27a99c2b27431eabd653ed73e482c06cdbbb4a837885b3f536f6dbfff274a57"
+}

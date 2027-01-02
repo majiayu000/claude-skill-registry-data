@@ -1,0 +1,39 @@
+{
+  "name": "when-detecting-fake-code-use-theater-detection",
+  "repo": "superhealth/skills-hub",
+  "path": "skills/dnyoussef/when-detecting-fake-code-use-theater-detection/SKILL.md",
+  "github_branch": "master",
+  "category": "quality",
+  "source": "github.com/superhealth/skills-hub",
+  "dir_name": "when-detecting-fake-code-use-theater-detection-superhealth-skills-hub",
+  "downloaded_at": "2027-01-02T13:00:34.349323Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "quality",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for quality: quality, review, validate",
+    "score": 3,
+    "runner_up": "analysis",
+    "runner_up_score": 2,
+    "signals": [
+      "quality",
+      "review",
+      "validate"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "superhealth",
+  "source_url": "https://github.com/superhealth/skills-hub/blob/master/skills/dnyoussef/when-detecting-fake-code-use-theater-detection/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/superhealth/skills-hub/blob/master/skills/dnyoussef/when-detecting-fake-code-use-theater-detection/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Detects non-functional \"theater\" code that appears complete but doesn't actually work.\nUse this skill to identify code that looks correct in static analysis but fails during execution,\npreventing fake implementations from reaching production. Scans for suspicious patterns,\nvalidates actual functionality, and reports findings with recommendations.",
+  "content_fingerprint": "ec01764ddcc677d9f7f87288c6fc3bb2fe1f45b3b829420ebb3e49b7a03799b1"
+}

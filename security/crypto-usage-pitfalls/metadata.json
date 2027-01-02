@@ -1,0 +1,37 @@
+{
+  "name": "crypto-usage-pitfalls",
+  "repo": "techmefr/mentis",
+  "path": "skills/crypto-usage-pitfalls/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/techmefr/mentis",
+  "dir_name": "crypto-usage-pitfalls",
+  "downloaded_at": "2027-01-02T13:33:13.444551Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: auth, crypto",
+    "score": 2,
+    "runner_up": "ai-llm",
+    "runner_up_score": 1,
+    "signals": [
+      "auth",
+      "crypto"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "techmefr",
+  "source_url": "https://github.com/techmefr/mentis/blob/main/skills/crypto-usage-pitfalls/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/techmefr/mentis/blob/main/skills/crypto-usage-pitfalls/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when code calls a cryptography library to encrypt, authenticate, derive keys or generate random values (libsodium or a binding of it, AEAD ciphers, file encryption with age): where a key comes from, return values that must be checked, nonce and message-count limits per construction, ciphertext size caps and chunking, rekeying, unbiased random integers, key-derivation contexts, length hiding and the tags age embeds for some recipients."
+}

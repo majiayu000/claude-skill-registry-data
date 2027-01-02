@@ -1,0 +1,38 @@
+{
+  "name": "node-async-performance",
+  "repo": "techmefr/mentis",
+  "path": "skills/node-async-performance/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/techmefr/mentis",
+  "dir_name": "node-async-performance",
+  "downloaded_at": "2027-01-02T13:33:45.117356Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: data=3, productivity=3",
+    "score": 3,
+    "runner_up": "productivity",
+    "runner_up_score": 3,
+    "signals": [
+      "data",
+      "database",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "techmefr",
+  "source_url": "https://github.com/techmefr/mentis/blob/main/skills/node-async-performance/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/techmefr/mentis/blob/main/skills/node-async-performance/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when writing or reviewing Node.js server code that waits on something (an outbound call, a timer, a batch of promises, a queue consumer) or burns CPU, or when a Node service is slow, stalls under load or grows in memory: cancellation and deadlines (AbortSignal, timer races, unconsumed response bodies), bounded concurrency (Promise.all, allSettled, floating promises, async constructors), and diagnosing performance before changing anything (event-loop delay, RSS versus heap, CPU profile versus heap snapshot, worker thread pools, synchronous APIs, ReDoS). Language-level and framework-neutral; Nest and Express blocks apply on top."
+}

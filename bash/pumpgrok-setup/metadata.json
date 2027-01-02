@@ -1,0 +1,37 @@
+{
+  "name": "pumpgrok-setup",
+  "repo": "swcstudiospace/PumpDesk",
+  "path": ".agents/skills/pumpgrok-setup/skill.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/swcstudiospace/PumpDesk",
+  "dir_name": "pumpgrok-setup",
+  "downloaded_at": "2027-01-02T13:07:01.164033Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: script, cli",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "swcstudiospace",
+  "source_url": "https://github.com/swcstudiospace/PumpDesk/blob/main/.agents/skills/pumpgrok-setup/skill.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/swcstudiospace/PumpDesk/blob/main/.agents/skills/pumpgrok-setup/skill.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Bootstrap the PumpDesk Solana memecoin trading desk from zero in paper mode. Clone the repository, sync dependencies, record the operator's seat tool decisions and RPC choice, then prove a paper start. This is the first skill a Bot must run when it receives the SETUP.md."
+}

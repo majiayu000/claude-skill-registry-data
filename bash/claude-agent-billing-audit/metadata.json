@@ -1,0 +1,40 @@
+{
+  "name": "claude-agent-billing-audit",
+  "repo": "tinh2/skills-hub-registry",
+  "path": "ops/claude-agent-billing-audit/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/tinh2/skills-hub-registry",
+  "dir_name": "claude-agent-billing-audit",
+  "downloaded_at": "2027-01-02T13:52:45.143765Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, shell, script, cli",
+    "score": 4,
+    "runner_up": "devops",
+    "runner_up_score": 3,
+    "signals": [
+      "bash",
+      "shell",
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tinh2",
+  "source_url": "https://github.com/tinh2/skills-hub-registry/blob/main/ops/claude-agent-billing-audit/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tinh2/skills-hub-registry/blob/main/ops/claude-agent-billing-audit/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Audits your codebase for Claude Agent SDK usage affected by Anthropic's June 15 2026 billing split. Use when the user asks 'will the June 2026 billing change affect us', 'find our Agent SDK usage', or 'audit our Claude billing exposure'.",
+  "content_fingerprint": "8e8bbfcf819d1be130bd3e43cfd2cb6dca46d119e18644e71c077de2aa4c9f8b"
+}

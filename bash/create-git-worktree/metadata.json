@@ -1,0 +1,38 @@
+{
+  "name": "create-git-worktree",
+  "repo": "superhealth/skills-hub",
+  "path": "skills/akabanakk/create-git-worktree/SKILL.md",
+  "github_branch": "master",
+  "category": "bash",
+  "source": "github.com/superhealth/skills-hub",
+  "dir_name": "create-git-worktree",
+  "downloaded_at": "2027-01-02T12:56:07.835409Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, script",
+    "score": 2,
+    "runner_up": "",
+    "runner_up_score": 0,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "superhealth",
+  "source_url": "https://github.com/superhealth/skills-hub/blob/master/skills/akabanakk/create-git-worktree/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/superhealth/skills-hub/blob/master/skills/akabanakk/create-git-worktree/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "git worktree を利用した分離作業環境を自動構築します。デフォルトブランチから最新コードを取得し、.git-worktrees/ ディレクトリに新規worktreeを作成、.env・npm依存関係を自動セットアップします。ブランチ名の '/' は自動的に '-' に変換されます。既存worktreeは再利用されます。",
+  "content_fingerprint": "23d113c426823672e984fa32d9365c2b10cc409abc97d0e3d2f51fe74a59fba8"
+}

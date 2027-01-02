@@ -1,0 +1,37 @@
+{
+  "name": "messaging-conventions",
+  "repo": "techmefr/mentis",
+  "path": "skills/messaging-conventions/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/techmefr/mentis",
+  "dir_name": "messaging-conventions",
+  "downloaded_at": "2027-01-02T13:33:41.864633Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: product=2, productivity=2",
+    "score": 2,
+    "runner_up": "productivity",
+    "runner_up_score": 2,
+    "signals": [
+      "product",
+      "feature"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "techmefr",
+  "source_url": "https://github.com/techmefr/mentis/blob/main/skills/messaging-conventions/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/techmefr/mentis/blob/main/skills/messaging-conventions/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when configuring or writing producers and consumers for a message broker (Kafka, RabbitMQ): delivery guarantees, acknowledgement and offset commit order, ordering, retries and dead-lettering, durability settings. Broker-independent job rules stay in background-jobs-conventions; this block is the per-broker half."
+}

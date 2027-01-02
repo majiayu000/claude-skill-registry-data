@@ -1,0 +1,37 @@
+{
+  "name": "api-change-classification-pitfalls",
+  "repo": "techmefr/mentis",
+  "path": "skills/api-change-classification-pitfalls/SKILL.md",
+  "github_branch": "main",
+  "category": "design",
+  "source": "github.com/techmefr/mentis",
+  "dir_name": "api-change-classification-pitfalls",
+  "downloaded_at": "2027-01-02T13:33:07.665626Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "design",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for design: design, component",
+    "score": 2,
+    "runner_up": "api",
+    "runner_up_score": 1,
+    "signals": [
+      "design",
+      "component"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "techmefr",
+  "source_url": "https://github.com/techmefr/mentis/blob/main/skills/api-change-classification-pitfalls/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/techmefr/mentis/blob/main/skills/api-change-classification-pitfalls/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when a change to an API that already has consumers must be classified as breaking or not, before it ships: source, wire and semantic compatibility, new required fields or headers, new client-populated fields keeping their old default behaviour, server-populated fields that must keep being populated, rename as remove plus add, type changes, changed defaults, value formats and string lengths, serialising a default, enum values in requests against responses, pagination and performance changes."
+}

@@ -1,0 +1,39 @@
+{
+  "name": "tilegym-cutile-autotuning",
+  "repo": "themusebook/skills",
+  "path": "public/api/skills/nvidia/tilegym-cutile-autotuning/SKILL.md",
+  "github_branch": "main",
+  "category": "performance",
+  "source": "github.com/themusebook/skills",
+  "dir_name": "tilegym-cutile-autotuning",
+  "downloaded_at": "2027-01-02T13:46:42.885790Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "performance",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for performance: performance, optimize, benchmark",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "performance",
+      "optimize",
+      "benchmark"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "themusebook",
+  "source_url": "https://github.com/themusebook/skills/blob/main/public/api/skills/nvidia/tilegym-cutile-autotuning/SKILL.md",
+  "license": "CC-BY-4.0 AND Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/themusebook/skills/blob/main/public/api/skills/nvidia/tilegym-cutile-autotuning/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when adding, modifying, optimizing, or debugging CuTile autotuning code. Trigger signals: `exhaustive_search` / `replace_hints` / `hints_fn` / `cuda.tile.tune` in code, `autotune` in filenames, or correctness/performance issues in autotuned CuTile kernels. Covers: tune-once/cache/launch pattern, per-architecture configs (sm80–sm120), parameter space design (tile sizes, occupancy, num_ctas), and 7 common pitfalls with solutions.",
+  "content_fingerprint": "fa9284839f8edb064889e5f6a14e9b1f87cb4e04015914035a6e5a9fe8da2ceb"
+}

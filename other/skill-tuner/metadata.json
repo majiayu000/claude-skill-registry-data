@@ -1,0 +1,37 @@
+{
+  "name": "skill-tuner",
+  "repo": "tdryhf/fantastic-enigm",
+  "path": "skills/karanb192_awesome-claude-skills-list/DENGYUFAN0_skill-forge/skill-tuner/SKILL.md",
+  "github_branch": "claude/clever-dijkstra-da4afb",
+  "category": "other",
+  "source": "github.com/tdryhf/fantastic-enigm",
+  "dir_name": "skill-tuner",
+  "downloaded_at": "2027-01-02T13:18:43.685111Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "top category api scored 1, below minimum score 2",
+    "score": 1,
+    "runner_up": "development",
+    "runner_up_score": 1,
+    "signals": [
+      "api"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tdryhf",
+  "source_url": "https://github.com/tdryhf/fantastic-enigm/blob/claude%2Fclever-dijkstra-da4afb/skills/karanb192_awesome-claude-skills-list/DENGYUFAN0_skill-forge/skill-tuner/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tdryhf/fantastic-enigm/blob/claude%2Fclever-dijkstra-da4afb/skills/karanb192_awesome-claude-skills-list/DENGYUFAN0_skill-forge/skill-tuner/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Skill 精修器（单链路）：借鉴 microsoft/SkillOpt 的思路（rollout→反思→增删改→验证门控→产出更优 SKILL.md），压缩成一次走完的轻量流程，用来优化某个已安装的 skill（如 elon-musk、qiushi 等）。\nMANUAL-INVOKE ONLY — 平时绝不自动触发。即使用户在普通聊天里说「优化一下」「这个 skill 不太好」「帮我调调」，也【绝不】激活本 skill。\n仅当用户【显式】输入 `/skill-tuner`，或中文「启用调优模式」「进入调优模式」「skill 调优」「调优 skill」，或以「优化 skill」「调优：」开头，或明确说「优化 <某>skill / 调优 <某>skill」时，才进入本模式。\n进入后按七步流程走完一次；直到用户【显式】说「退出调优」「退出」「结束调优」「切回正常」才结束。",
+  "content_fingerprint": "1aba5fab6dc77d96c6317d55ba39888b7e437ef5598d359e42f6e610225ab7ea"
+}

@@ -1,0 +1,41 @@
+{
+  "name": "cm-safe-deploy",
+  "repo": "tody-agent/codymaster",
+  "path": ".agents/skills/cm-safe-deploy/SKILL.md",
+  "github_branch": "main",
+  "category": "devops",
+  "source": "github.com/tody-agent/codymaster",
+  "dir_name": "cm-safe-deploy-tody-agent-codymaster",
+  "downloaded_at": "2027-01-02T13:54:53.422083Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "devops",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for devops: ci, cd, deploy, infra, infrastructure",
+    "score": 5,
+    "runner_up": "development",
+    "runner_up_score": 3,
+    "signals": [
+      "ci",
+      "cd",
+      "deploy",
+      "infra",
+      "infrastructure"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tody-agent",
+  "source_url": "https://github.com/tody-agent/codymaster/blob/main/.agents/skills/cm-safe-deploy/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tody-agent/codymaster/blob/main/.agents/skills/cm-safe-deploy/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when setting up deployment infrastructure for any project - establishes multi-gate deploy pipeline with test gates, build verification, frontend safety checks, and rollback strategy before code reaches production",
+  "content_fingerprint": "7fc6ae05a142b5bb8bfa6ef814fa5297ab14c627b419780552b03cb67fd77229"
+}

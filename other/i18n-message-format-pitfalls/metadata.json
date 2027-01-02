@@ -1,0 +1,37 @@
+{
+  "name": "i18n-message-format-pitfalls",
+  "repo": "techmefr/mentis",
+  "path": "skills/i18n-message-format-pitfalls/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/techmefr/mentis",
+  "dir_name": "i18n-message-format-pitfalls",
+  "downloaded_at": "2027-01-02T13:33:28.753006Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: language=2, productivity=2",
+    "score": 2,
+    "runner_up": "productivity",
+    "runner_up_score": 2,
+    "signals": [
+      "translation",
+      "i18n"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "techmefr",
+  "source_url": "https://github.com/techmefr/mentis/blob/main/skills/i18n-message-format-pitfalls/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/techmefr/mentis/blob/main/skills/i18n-message-format-pitfalls/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when translatable messages are written or reviewed in any framework: plural and select branches (CLDR categories, why `one {1 item}` is wrong, `other` required, plural on a formatted number, ordinals, offset and several plurals in one message), whole sentences with named placeholders and named tags, several strings of one widget kept together, translator comments and contexts for short ambiguous strings, and ICU syntax hygiene (escaping, invalid messages, vendor limits)."
+}

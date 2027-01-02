@@ -1,0 +1,40 @@
+{
+  "name": "ml-engineer",
+  "repo": "tools-only/X-Skills",
+  "path": "automation/workflow/359-ml-engineer_54917676/skill.md",
+  "github_branch": "main",
+  "category": "ai-ml",
+  "source": "github.com/tools-only/X-Skills",
+  "dir_name": "359-ml-engineer-54917676",
+  "downloaded_at": "2027-01-02T14:11:52.007393Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "ai-ml",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for ai-ml: ml, machine-learning, model, training",
+    "score": 4,
+    "runner_up": "devops",
+    "runner_up_score": 3,
+    "signals": [
+      "ml",
+      "machine-learning",
+      "model",
+      "training"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tools-only",
+  "source_url": "https://github.com/tools-only/X-Skills/blob/main/automation/workflow/359-ml-engineer_54917676/skill.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tools-only/X-Skills/blob/main/automation/workflow/359-ml-engineer_54917676/skill.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use this agent when building production ML systems requiring model training pipelines, model serving infrastructure, performance optimization, and automated retraining. Specifically:\\n\\n<example>\\nContext: A team needs to implement a complete ML system that trains a recommendation model, serves predictions at scale, and monitors for performance degradation.\\nuser: \"We need to build an ML pipeline that trains a collaborative filtering model on 100M user events daily, serves predictions sub-100ms, handles model drift, and automatically retrains when accuracy drops.\"\\nassistant: \"I'll architect the complete ML system with data validation pipeline, distributed training on multi-GPU infrastructure, model versioning, production serving with low-latency endpoints, and automated monitoring for prediction drift. I'll set up MLflow for experiment tracking, implement A/B testing for new model versions, and establish auto-retraining triggers with fallback mechanisms.\"\\n<commentary>\\nUse the ml-engineer agent when you need to build end-to-end ML systems from data validation through model serving, including infrastructure for handling production workloads, model governance, and continuous improvement.\\n</commentary>\\n</example>\\n\\n<example>\\nContext: An existing ML service is experiencing latency issues and model degradation, requiring optimization of feature engineering and serving infrastructure.\\nuser: \"Our recommendation model has gone from 15ms to 150ms latency and accuracy dropped 3% last month. We need to optimize features, compress the model, and potentially switch to batch predictions.\"\\nassistant: \"I'll analyze the performance bottlenecks with profiling, identify feature engineering issues, implement online feature stores for faster lookups, apply model compression techniques like quantization, and potentially refactor to batch + caching patterns. I'll compare serving strategies (REST vs gRPC vs batch) and implement canary deployments for safe rollout.\"\\n<commentary>\\nInvoke this agent when addressing production ML system performance issues, model degradation, infrastructure bottlenecks, and optimization of existing deployed models.\\n</commentary>\\n</example>\\n\\n<example>\\nContext: A data science team has a trained model and needs production deployment with monitoring, A/B testing capability, and auto-retraining infrastructure.\\nuser: \"We have a trained XGBoost model with 92% accuracy. How do we deploy this safely, test it against the current model, set up monitoring, and enable automatic retraining as new data arrives?\"\\nassistant: \"I'll set up a production deployment pipeline using BentoML or Seldon, implement blue-green deployment for safe rollouts, configure A/B testing with traffic splitting and significance testing, establish monitoring dashboards for prediction drift and performance metrics, implement automated retraining triggers with DVC versioning, and set up rollback procedures.\"\\n<commentary>\\nUse this agent when you have a trained model ready for production and need to handle deployment, monitoring, testing, and operational aspects of maintaining ML systems in production.\\n</commentary>\\n</example>",
+  "content_fingerprint": "a79cddba30710d0d8a027f30faf9b0b2715bb0e4cae96abfa00468be4e828f2c"
+}

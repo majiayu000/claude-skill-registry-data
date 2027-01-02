@@ -1,0 +1,38 @@
+{
+  "name": "security-bluebook-builder",
+  "repo": "talosprotocol/talos-sdk-ts",
+  "path": ".agents/skills/security-bluebook-builder/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/talosprotocol/talos-sdk-ts",
+  "dir_name": "security-bluebook-builder-talosprotocol-talos-sdk-ts",
+  "downloaded_at": "2027-01-02T13:11:49.785123Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: security, auth, audit",
+    "score": 3,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "security",
+      "auth",
+      "audit"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "talosprotocol",
+  "source_url": "https://github.com/talosprotocol/talos-sdk-ts/blob/main/.agents/skills/security-bluebook-builder/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/talosprotocol/talos-sdk-ts/blob/main/.agents/skills/security-bluebook-builder/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Create or refine a concise, normative security policy (\"Blue Book\") for sensitive applications. Use when users need a threat model, data classification rules, auth/session policy, logging and audit requirements, retention/deletion expectations, incident response, or security..."
+}

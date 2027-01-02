@@ -1,0 +1,38 @@
+{
+  "name": "argument-selfloop",
+  "repo": "tools-only/X-Skills",
+  "path": "content-creation/003-name-skill_1cb06153/skill.md",
+  "github_branch": "main",
+  "category": "writing",
+  "source": "github.com/tools-only/X-Skills",
+  "dir_name": "003-name-skill-1cb06153",
+  "downloaded_at": "2027-01-02T14:19:07.674105Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "writing",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for writing: writing, writer",
+    "score": 2,
+    "runner_up": "creative",
+    "runner_up_score": 1,
+    "signals": [
+      "writing",
+      "writer"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tools-only",
+  "source_url": "https://github.com/tools-only/X-Skills/blob/main/content-creation/003-name-skill_1cb06153/skill.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tools-only/X-Skills/blob/main/content-creation/003-name-skill_1cb06153/skill.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Argument self-loop: maintain an argument ledger + premise consistency report for drafted sections.\n**Trigger**: argument self-loop, argument chain, premise consistency, section self-check, paragraph contract, 论证自循环, 论证链路, 前提一致性, 段落论证动作.\n**Use when**: you are in C5 (PROSE allowed), `sections/*.md` exist, and you want to prevent “smooth but hollow” writing by enforcing argument moves + premise hygiene before merge.\n**Skip if**: you are pre-C2 (NO PROSE), or evidence packs are scaffolded/thin (route upstream to `evidence-selfloop` first).\n**Network**: none.\n**Guardrail**: do not invent facts; do not add/remove/move citation keys; do not move citations across subsections; the argument ledger is an intermediate artifact and must never be inserted into the paper.",
+  "content_fingerprint": "3c858096edf4ca13c3b5b18df7114a2efbe0bf60f3a83661f4c4e80cd65e9679"
+}

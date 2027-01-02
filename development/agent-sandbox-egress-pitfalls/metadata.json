@@ -1,0 +1,38 @@
+{
+  "name": "agent-sandbox-egress-pitfalls",
+  "repo": "techmefr/mentis",
+  "path": "skills/agent-sandbox-egress-pitfalls/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/techmefr/mentis",
+  "dir_name": "agent-sandbox-egress-pitfalls",
+  "downloaded_at": "2027-01-02T13:33:05.864992Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, framework, build",
+    "score": 3,
+    "runner_up": "devops",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "framework",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "techmefr",
+  "source_url": "https://github.com/techmefr/mentis/blob/main/skills/agent-sandbox-egress-pitfalls/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/techmefr/mentis/blob/main/skills/agent-sandbox-egress-pitfalls/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when an agent or the code it generates is run inside a sandbox, or a sandbox for agents is configured: why filesystem and network isolation must come as a pair, how to write the read, write and network rules (deny then allow, allow only), what an allowlisted domain still leaks (exfiltration, fronting, resolved addresses), the escalation paths left open (docker socket, PATH and shell rc files, weaker nested modes, proxy variables) and the limits of local code sandboxes."
+}

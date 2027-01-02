@@ -1,0 +1,38 @@
+{
+  "name": "terraform-state-and-secrets-pitfalls",
+  "repo": "techmefr/mentis",
+  "path": "skills/terraform-state-and-secrets-pitfalls/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/techmefr/mentis",
+  "dir_name": "terraform-state-and-secrets-pitfalls",
+  "downloaded_at": "2027-01-02T13:34:02.343916Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: productivity=3, workflow=3",
+    "score": 3,
+    "runner_up": "workflow",
+    "runner_up_score": 3,
+    "signals": [
+      "automation",
+      "workflow",
+      "task"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "techmefr",
+  "source_url": "https://github.com/techmefr/mentis/blob/main/skills/terraform-state-and-secrets-pitfalls/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/techmefr/mentis/blob/main/skills/terraform-state-and-secrets-pitfalls/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when Terraform or OpenTofu state, a backend or a secret handled by a configuration is written or reviewed: what state holds and who can read it, the remote backend baseline (S3 encryption and locking, a bootstrap root, no credentials in HCL), locks and force-unlock, migrating state between backends (migrate-state versus reconfigure), and secrets in state (sensitive only masks, ephemeral and write-only arguments, data sources and random_password, nonsensitive, rotation)."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "csv-xlsx-import-export-pitfalls",
+  "repo": "techmefr/mentis",
+  "path": "skills/csv-xlsx-import-export-pitfalls/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/techmefr/mentis",
+  "dir_name": "csv-xlsx-import-export-pitfalls",
+  "downloaded_at": "2027-01-02T13:33:13.786132Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: data=2, design=2",
+    "score": 2,
+    "runner_up": "design",
+    "runner_up_score": 2,
+    "signals": [
+      "data",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "techmefr",
+  "source_url": "https://github.com/techmefr/mentis/blob/main/skills/csv-xlsx-import-export-pitfalls/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/techmefr/mentis/blob/main/skills/csv-xlsx-import-export-pitfalls/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when a business application imports or exports tabular files (CSV, XLSX) or such a feature is reviewed: upload limits and parsing, encoding and delimiter detection, header mapping, a preview and dry run before anything is written, row-level errors the person can fix and re-upload, idempotent re-imports and partial failure, background processing with progress, large exports that stream instead of loading everything, spreadsheet formula injection on export, and what an export must say about itself. Framework-independent."
+}

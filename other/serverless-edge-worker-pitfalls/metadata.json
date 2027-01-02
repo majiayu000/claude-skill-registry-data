@@ -1,0 +1,38 @@
+{
+  "name": "serverless-edge-worker-pitfalls",
+  "repo": "techmefr/mentis",
+  "path": "skills/serverless-edge-worker-pitfalls/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/techmefr/mentis",
+  "dir_name": "serverless-edge-worker-pitfalls",
+  "downloaded_at": "2027-01-02T13:33:58.266068Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: data=3, devops=3",
+    "score": 3,
+    "runner_up": "devops",
+    "runner_up_score": 3,
+    "signals": [
+      "data",
+      "database",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "techmefr",
+  "source_url": "https://github.com/techmefr/mentis/blob/main/skills/serverless-edge-worker-pitfalls/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/techmefr/mentis/blob/main/skills/serverless-edge-worker-pitfalls/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when writing or reviewing code that runs as a serverless or edge function (Cloudflare Workers first, the same traps on Lambda-style platforms): runtime configuration and bindings, state shared between requests, promises that outlive the response, memory and CPU limits, queues and at-least-once delivery, service-to-service calls, database connections and durable state."
+}

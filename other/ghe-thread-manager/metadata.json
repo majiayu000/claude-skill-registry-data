@@ -1,0 +1,37 @@
+{
+  "name": "ghe-thread-manager",
+  "repo": "superhealth/skills-hub",
+  "path": "skills/emasoft/ghe-thread-manager/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/superhealth/skills-hub",
+  "dir_name": "ghe-thread-manager",
+  "downloaded_at": "2027-01-02T13:01:04.882948Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "top category agent scored 1, below minimum score 2",
+    "score": 1,
+    "runner_up": "communication",
+    "runner_up_score": 1,
+    "signals": [
+      "agent"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "superhealth",
+  "source_url": "https://github.com/superhealth/skills-hub/blob/master/skills/emasoft/ghe-thread-manager/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/superhealth/skills-hub/blob/master/skills/emasoft/ghe-thread-manager/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use this skill when the user expresses ANY intent related to issue/thread management:\n\n- Switching issues: \"let's work on X\", \"switch to #Y\", \"go to the auth issue\"\n- Checking status: \"what are we working on?\", \"current issue?\", \"status?\"\n- Background work: \"what's in background?\", \"any features ready?\", \"check progress\"\n- Starting development: \"implement X\", \"add feature\", \"fix bug Y\", \"build a...\"\n- Joining reviews: \"let me see the review\", \"check that feature\", \"join #X\"\n- Pausing/resuming: \"pause this\", \"come back later\", \"resume #X\"\n- Stopping transcription: \"stop tracking\", \"don't record this\", \"private mode\"\n- Resuming last session: \"what were we working on?\", \"resume last issue\", \"continue where we left off\"\n- Any natural expression of wanting to change focus or check work status\n\nThis skill interprets natural language - users should NOT memorize commands.\nFor the full GHE workflow protocol, see skill: github-elements-tracking",
+  "content_fingerprint": "a07c2e7540d52eea5af5d57eba76272b2269d943fa2f32ab645fe36e0fa91137"
+}

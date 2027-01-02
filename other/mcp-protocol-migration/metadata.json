@@ -1,0 +1,38 @@
+{
+  "name": "mcp-protocol-migration",
+  "repo": "tinh2/skills-hub-registry",
+  "path": "integration/mcp-protocol-migration/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/tinh2/skills-hub-registry",
+  "dir_name": "mcp-protocol-migration",
+  "downloaded_at": "2027-01-02T13:52:40.997906Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: integration=2, security=2",
+    "score": 2,
+    "runner_up": "security",
+    "runner_up_score": 2,
+    "signals": [
+      "integration",
+      "oauth"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tinh2",
+  "source_url": "https://github.com/tinh2/skills-hub-registry/blob/main/integration/mcp-protocol-migration/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tinh2/skills-hub-registry/blob/main/integration/mcp-protocol-migration/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Migrates an MCP server from the original session-oriented protocol to the 2026 stateless spec (finalising July 28, 2026). Upgrades tool schemas to JSON Schema 2020-12, adds cloud-native routing headers, hardens OAuth 2.0/OIDC wiring, and wires W3C Trace Context for observability. Works on TypeScript and Python MCP SDK projects. Use when the user asks to upgrade an MCP server to the 2026 stateless spec, or mentions MCP session removal, JSON Schema 2020-12 tool schemas or MCP OAuth and tracing changes.",
+  "content_fingerprint": "2acaf17af1c40a655cd35924e1fb32166ecbfc61457a6096a1060f696bd376ab"
+}

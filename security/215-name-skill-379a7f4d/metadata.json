@@ -1,0 +1,40 @@
+{
+  "name": "checking-owasp-compliance",
+  "repo": "tools-only/X-Skills",
+  "path": "automation/workflow/215-name-skill_379a7f4d/skill.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/tools-only/X-Skills",
+  "dir_name": "215-name-skill-379a7f4d",
+  "downloaded_at": "2027-01-02T14:09:41.359175Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: security, vulnerability, audit, owasp",
+    "score": 4,
+    "runner_up": "analysis",
+    "runner_up_score": 3,
+    "signals": [
+      "security",
+      "vulnerability",
+      "audit",
+      "owasp"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tools-only",
+  "source_url": "https://github.com/tools-only/X-Skills/blob/main/automation/workflow/215-name-skill_379a7f4d/skill.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tools-only/X-Skills/blob/main/automation/workflow/215-name-skill_379a7f4d/skill.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "This skill uses the owasp-compliance-checker plugin to automatically identify potential security vulnerabilities based on the OWASP Top 10 (2021) list. It helps ensure your application adheres to industry-standard security practices by providing a detailed analysis of compliance gaps and offering remediation guidance. Use this skill when you need to audit your code for OWASP compliance, identify and fix vulnerabilities, or generate a compliance report. Trigger this skill by asking to \"check OWASP compliance\", \"scan for OWASP vulnerabilities\", or using the `/owasp` shortcut.",
+  "content_fingerprint": "bb738b0f709e29c12afb093a7f8b8507a18bdfe0545973183383a2b59abe0364"
+}

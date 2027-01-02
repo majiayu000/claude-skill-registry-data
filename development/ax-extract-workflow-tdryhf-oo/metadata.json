@@ -1,0 +1,38 @@
+{
+  "name": "ax-extract-workflow",
+  "repo": "tdryhf/oo",
+  "path": "skills/karanb192_awesome-claude-skills-list/Necmttn_ax/skills/ax-extract-workflow/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/tdryhf/oo",
+  "dir_name": "ax-extract-workflow-tdryhf-oo",
+  "downloaded_at": "2027-01-02T13:27:30.673952Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: dev, code, build",
+    "score": 3,
+    "runner_up": "productivity",
+    "runner_up_score": 2,
+    "signals": [
+      "dev",
+      "code",
+      "build"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tdryhf",
+  "source_url": "https://github.com/tdryhf/oo/blob/main/skills/karanb192_awesome-claude-skills-list/Necmttn_ax/skills/ax-extract-workflow/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tdryhf/oo/blob/main/skills/karanb192_awesome-claude-skills-list/Necmttn_ax/skills/ax-extract-workflow/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Reconstruct the workflow behind a past artifact - \"what made X work\" / \"extract workflow from <date|sha>\" / \"how did we ship Y\". Uses ax to find the relevant sessions and narrate the ordered skill arcs that produced the result. Triggers on \"what made X work\", \"how did we build Y\", \"extract workflow from <date>\", \"extract workflow from <sha>\", \"what was the workflow around <topic>\", \"show me how I shipped <feature>\", \"reconstruct the recipe for <artifact>\". Do NOT fire on generic \"show recent activity\" - this skill is for reconstructing the workflow behind a specific artifact."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "docker-destructive-guardrails-pitfalls",
+  "repo": "techmefr/mentis",
+  "path": "skills/docker-destructive-guardrails-pitfalls/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/techmefr/mentis",
+  "dir_name": "docker-destructive-guardrails-pitfalls",
+  "downloaded_at": "2027-01-02T13:33:17.431382Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "techmefr",
+  "source_url": "https://github.com/techmefr/mentis/blob/main/skills/docker-destructive-guardrails-pitfalls/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/techmefr/mentis/blob/main/skills/docker-destructive-guardrails-pitfalls/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when a task could lead to running a Docker command that deletes or interrupts something, even if only a cleanup is asked for (clean up, start fresh, free disk space, wipe, reset, force remove, tear down): docker system prune and its -a and --volumes forms, container, image, network, builder and volume prune, rm and rm -f, kill and stop, rmi, network rm, buildx rm, context rm and standalone volume rm. States what each command removes, the one low-friction case (a stopped container or the tester's own test container), and the scoped alternative to reach for first."
+}

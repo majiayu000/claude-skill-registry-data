@@ -1,0 +1,41 @@
+{
+  "name": "flaky-test-triage-pitfalls",
+  "repo": "techmefr/mentis",
+  "path": "skills/flaky-test-triage-pitfalls/SKILL.md",
+  "github_branch": "main",
+  "category": "testing",
+  "source": "github.com/techmefr/mentis",
+  "dir_name": "flaky-test-triage-pitfalls",
+  "downloaded_at": "2027-01-02T13:33:23.703704Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "testing",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for testing: test, qa, jest, pytest, e2e, playwright",
+    "score": 6,
+    "runner_up": "devops",
+    "runner_up_score": 3,
+    "signals": [
+      "test",
+      "qa",
+      "jest",
+      "pytest",
+      "e2e",
+      "playwright"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "techmefr",
+  "source_url": "https://github.com/techmefr/mentis/blob/main/skills/flaky-test-triage-pitfalls/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/techmefr/mentis/blob/main/skills/flaky-test-triage-pitfalls/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when a test passes and fails without a code change, or a suite uses retries or a quarantine: classifying the flake before fixing it (timing, data, order, environment, time sensitivity, visual, external service), reproducing it (repeat runs, one worker, CI-like conditions, a replayable random seed in pytest), what a retry means and how to track retried tests (Playwright, pytest-retry exception filters), and the quarantine lifecycle with an owner and an expiry date instead of a ticket."
+}

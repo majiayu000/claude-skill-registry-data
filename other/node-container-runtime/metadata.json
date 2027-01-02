@@ -1,0 +1,38 @@
+{
+  "name": "node-container-runtime",
+  "repo": "techmefr/mentis",
+  "path": "skills/node-container-runtime/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/techmefr/mentis",
+  "dir_name": "node-container-runtime",
+  "downloaded_at": "2027-01-02T13:33:45.285744Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: productivity=3, quality=3",
+    "score": 3,
+    "runner_up": "quality",
+    "runner_up_score": 3,
+    "signals": [
+      "workflow",
+      "task",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "techmefr",
+  "source_url": "https://github.com/techmefr/mentis/blob/main/skills/node-container-runtime/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/techmefr/mentis/blob/main/skills/node-container-runtime/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when a Node or NestJS service is packaged or configured to run: a Dockerfile for a Node app (multi-stage, non-root user, signals reaching node, PID 1, build secrets, memory limits and heap size), NODE_ENV and environment configuration (validated at startup, env files, loadEnvFile), and the choice between running TypeScript directly with Node type stripping or building it, including what a Nest app can and cannot do under type stripping and which tsconfig flags to set."
+}

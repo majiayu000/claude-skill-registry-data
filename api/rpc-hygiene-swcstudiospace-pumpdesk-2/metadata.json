@@ -1,0 +1,37 @@
+{
+  "name": "rpc-hygiene",
+  "repo": "swcstudiospace/PumpDesk",
+  "path": ".agents/skills/rpc-hygiene/skill.md",
+  "github_branch": "main",
+  "category": "api",
+  "source": "github.com/swcstudiospace/PumpDesk",
+  "dir_name": "rpc-hygiene-swcstudiospace-pumpdesk-2",
+  "downloaded_at": "2027-01-02T13:06:59.354043Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "api",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for api: api, endpoint",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "api",
+      "endpoint"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "swcstudiospace",
+  "source_url": "https://github.com/swcstudiospace/PumpDesk/blob/main/.agents/skills/rpc-hygiene/skill.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/swcstudiospace/PumpDesk/blob/main/.agents/skills/rpc-hygiene/skill.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Reach Solana only through the ordered RPC failover list with rate limits, and never log keys or URLs that carry secrets."
+}

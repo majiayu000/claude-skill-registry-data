@@ -1,0 +1,39 @@
+{
+  "name": "create-readonly-db-role",
+  "repo": "themusebook/skills",
+  "path": "public/api/skills/ops-and-setup/create-readonly-db-role/SKILL.md",
+  "github_branch": "main",
+  "category": "data",
+  "source": "github.com/themusebook/skills",
+  "dir_name": "create-readonly-db-role",
+  "downloaded_at": "2027-01-02T13:46:48.302974Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "data",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for data: data, sql, database",
+    "score": 3,
+    "runner_up": "ai-ml",
+    "runner_up_score": 2,
+    "signals": [
+      "data",
+      "sql",
+      "database"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "themusebook",
+  "source_url": "https://github.com/themusebook/skills/blob/main/public/api/skills/ops-and-setup/create-readonly-db-role/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/themusebook/skills/blob/main/public/api/skills/ops-and-setup/create-readonly-db-role/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Provision a hardened SELECT-only Postgres role so AI agents can safely read a production database. Works on Supabase and any Postgres. Use when the user wants agents to query prod data, says \"read-only role\", \"safe prod DB access for agents\", or is tired of running SQL by hand for agents. Differentiator: this skill CREATES the role and wiring; day-to-day querying belongs in a project-local skill.",
+  "content_fingerprint": "0772a4085a6b811063910c951bcec5ca11cad47d4e94fce3c83af00172bbdc53"
+}

@@ -1,0 +1,39 @@
+{
+  "name": "law-to-markdown",
+  "repo": "tools-only/X-Skills",
+  "path": "automation/scripting/215-name-skill_989ae8eb/skill.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/tools-only/X-Skills",
+  "dir_name": "215-name-skill-989ae8eb",
+  "downloaded_at": "2027-01-02T14:07:46.072283Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: pdf, docx, markdown",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "pdf",
+      "docx",
+      "markdown"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tools-only",
+  "source_url": "https://github.com/tools-only/X-Skills/blob/main/automation/scripting/215-name-skill_989ae8eb/skill.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tools-only/X-Skills/blob/main/automation/scripting/215-name-skill_989ae8eb/skill.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "将法条/规范文件（.txt/.docx/.pdf）转为 Markdown。适用于用户要求“法条转 markdown”“pdf/docx 转 markdown”。处理 .pdf/.docx 时先检查是否已安装 mineru-ocr skill；未安装先引导安装，安装后优先用 mineru-ocr；仅在用户明确同意时再用本地回退方案。",
+  "content_fingerprint": "c5ca05a7746bf1e0353b33d5258dc75e5fd8e1b7a85dbdbea8c8abbf700524b7"
+}

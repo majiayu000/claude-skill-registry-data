@@ -1,0 +1,39 @@
+{
+  "name": "contract-test",
+  "repo": "tinh2/skills-hub-registry",
+  "path": "test/contract-test/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/tinh2/skills-hub-registry",
+  "dir_name": "contract-test",
+  "downloaded_at": "2027-01-02T13:53:00.794585Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: api=3, bash=3",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 3,
+    "signals": [
+      "api",
+      "endpoint",
+      "openapi"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tinh2",
+  "source_url": "https://github.com/tinh2/skills-hub-registry/blob/main/test/contract-test/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tinh2/skills-hub-registry/blob/main/test/contract-test/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Generate consumer-driven contract tests for APIs. Auto-detects framework (Express, Fastify, NestJS, Django, FastAPI, Go), selects Pact, OpenAPI validation, or schema snapshots, verifies backward compatibility, catches breaking changes before deploy, and configures CI verification. Use when the user asks to add Pact or contract tests, check an API change for breaking consumers, or set up provider verification in CI.",
+  "content_fingerprint": "4764112a0e705d9aa2bc08e580e59d1f0ff9156eccf801cf2872175f2e278bd2"
+}

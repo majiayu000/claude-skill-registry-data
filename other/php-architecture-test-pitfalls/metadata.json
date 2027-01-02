@@ -1,0 +1,38 @@
+{
+  "name": "php-architecture-test-pitfalls",
+  "repo": "techmefr/mentis",
+  "path": "skills/php-architecture-test-pitfalls/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/techmefr/mentis",
+  "dir_name": "php-architecture-test-pitfalls",
+  "downloaded_at": "2027-01-02T13:33:48.301262Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=3, devops=3",
+    "score": 3,
+    "runner_up": "devops",
+    "runner_up_score": 3,
+    "signals": [
+      "code",
+      "build",
+      "debug"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "techmefr",
+  "source_url": "https://github.com/techmefr/mentis/blob/main/skills/php-architecture-test-pitfalls/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/techmefr/mentis/blob/main/skills/php-architecture-test-pitfalls/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when a PHP project enforces its layering with a dependency checker or architecture tests (Deptrac, PHPat as a PHPStan extension): default-deny rulesets, layers that match more or less than intended, classes that belong to no layer, public versus private layer members, a baseline of known violations that must only shrink, and architecture rules written as tests (registration, selectors, allow-list versus deny-list assertions, built-in classes, ignorable errors, reusable rules per module)."
+}

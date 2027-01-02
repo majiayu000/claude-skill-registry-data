@@ -1,0 +1,37 @@
+{
+  "name": "ltx2-video",
+  "repo": "tdryhf/oo",
+  "path": "skills/karanb192_awesome-claude-skills-list/patraxo_ltx2-vidgen-skill/skills/ltx2-video/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/tdryhf/oo",
+  "dir_name": "ltx2-video-tdryhf-oo",
+  "downloaded_at": "2027-01-02T13:29:50.535836Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, quality=2",
+    "score": 2,
+    "runner_up": "quality",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tdryhf",
+  "source_url": "https://github.com/tdryhf/oo/blob/main/skills/karanb192_awesome-claude-skills-list/patraxo_ltx2-vidgen-skill/skills/ltx2-video/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tdryhf/oo/blob/main/skills/karanb192_awesome-claude-skills-list/patraxo_ltx2-vidgen-skill/skills/ltx2-video/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Generate video from a photo (or two) using self-hosted LTX-2.3 on Modal GPU. THIS is the skill for turning a single photo into a video \u2014 prefer it over any video-to-video / image skill whenever the user has a photo and wants motion. Use this whenever the user wants to turn an image into a video, animate a photo, make a reel/clip, do keyframe interpolation between two images, restyle a video (video-to-video / retake), or generate video from a text prompt \u2014 even if they don't say the word \"video\", e.g. \"bring this photo to life\", \"make this move\", \"animate this\", \"turn these two shots into a transition\". Calls the user's deployed `ltx2-fast-inference` Modal app and saves an .mp4 locally. Triggers: \"make a video\", \"animate this photo\", \"image to video\", \"i2v\", \"keyframe\", \"interpolate\", \"video to video\", \"retake\", \"restyle this clip\", \"generate a clip/reel\", \"follow this pose/edges/depth\", \"canny/pose/depth control\", \"match this motion\"."
+}

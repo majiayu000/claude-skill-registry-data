@@ -1,0 +1,39 @@
+{
+  "name": "laravel-verification",
+  "repo": "techmefr/mentis",
+  "path": "skills/laravel-verification/SKILL.md",
+  "github_branch": "main",
+  "category": "data",
+  "source": "github.com/techmefr/mentis",
+  "dir_name": "laravel-verification",
+  "downloaded_at": "2027-01-02T13:33:38.646096Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "data",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for data: data, sql, database, pipeline",
+    "score": 4,
+    "runner_up": "development",
+    "runner_up_score": 3,
+    "signals": [
+      "data",
+      "sql",
+      "database",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "techmefr",
+  "source_url": "https://github.com/techmefr/mentis/blob/main/skills/laravel-verification/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/techmefr/mentis/blob/main/skills/laravel-verification/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when a Laravel change is about to be declared done, merged or deployed: the ordered verification sequence for the stack (validate, format check, static analysis, tests, dependency audit, migration review, cache build, queue and scheduler checks), each phase read as an artefact and reported pass or fail."
+}

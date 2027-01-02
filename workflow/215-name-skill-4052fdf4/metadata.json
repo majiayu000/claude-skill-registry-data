@@ -1,0 +1,39 @@
+{
+  "name": "pipeline-router",
+  "repo": "tools-only/X-Skills",
+  "path": "automation/workflow/215-name-skill_4052fdf4/skill.md",
+  "github_branch": "main",
+  "category": "workflow",
+  "source": "github.com/tools-only/X-Skills",
+  "dir_name": "215-name-skill-4052fdf4",
+  "downloaded_at": "2027-01-02T14:09:45.336448Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "workflow",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for workflow: workflow, automation, pipeline",
+    "score": 3,
+    "runner_up": "context-management",
+    "runner_up_score": 2,
+    "signals": [
+      "workflow",
+      "automation",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tools-only",
+  "source_url": "https://github.com/tools-only/X-Skills/blob/main/automation/workflow/215-name-skill_4052fdf4/skill.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tools-only/X-Skills/blob/main/automation/workflow/215-name-skill_4052fdf4/skill.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Select the most appropriate pipeline for a user goal, lock it in `PIPELINE.lock.md`, and route checkpoint questions into `DECISIONS.md`.\n**Trigger**: pipeline router, choose pipeline, workflow selection, PIPELINE.lock.md, 选择流程.\n**Use when**: 用户目标/交付物不清晰，需要在 snapshot/survey/tutorial/systematic-review/peer-review/idea-finder 中选一个并设置最小 HITL 问题集。\n**Skip if**: pipeline 已锁定（`PIPELINE.lock.md` 存在）且所需问题已回答/签字完成。\n**Network**: none.\n**Guardrail**: 尽量一次性提问；信息不足就写 `DECISIONS.md` 并停下等待。",
+  "content_fingerprint": "30b2897c13f3b319653e79913468f526e1e22d520857fbe5f7d59a5db7451a63"
+}

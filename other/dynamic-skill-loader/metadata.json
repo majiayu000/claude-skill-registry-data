@@ -1,0 +1,39 @@
+{
+  "name": "dynamic-skill-loader",
+  "repo": "tinh2/skills-hub-registry",
+  "path": "productivity/dynamic-skill-loader/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/tinh2/skills-hub-registry",
+  "dir_name": "dynamic-skill-loader",
+  "downloaded_at": "2027-01-02T13:52:47.920868Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=3, development=3",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 3,
+    "signals": [
+      "bash",
+      "shell",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tinh2",
+  "source_url": "https://github.com/tinh2/skills-hub-registry/blob/main/productivity/dynamic-skill-loader/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tinh2/skills-hub-registry/blob/main/productivity/dynamic-skill-loader/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Auto-detects the current project's technology stack and hot-loads context-appropriate skills at session start using Claude Code's SessionStart hook with reloadSkills: true. Use when the user wants skills loaded automatically per project, e.g. 'load the right skills for this stack at session start' or 'set up a SessionStart hook for skills'.",
+  "content_fingerprint": "0db6fcec1d3fe9a86b38454a9020de3ed5371e8335716b46cfcdc26d18f0d404"
+}

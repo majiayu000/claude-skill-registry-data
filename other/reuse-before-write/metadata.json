@@ -1,0 +1,37 @@
+{
+  "name": "reuse-before-write",
+  "repo": "techmefr/mentis",
+  "path": "skills/reuse-before-write/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/techmefr/mentis",
+  "dir_name": "reuse-before-write",
+  "downloaded_at": "2027-01-02T13:33:55.419371Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: design=2, development=2",
+    "score": 2,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "design",
+      "component"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "techmefr",
+  "source_url": "https://github.com/techmefr/mentis/blob/main/skills/reuse-before-write/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/techmefr/mentis/blob/main/skills/reuse-before-write/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when about to write new code in an existing codebase (a feature, a component, a helper, a bug fix, a dependency choice), before the first line: read what the change touches, list everything it must reach, then climb a fixed ladder (does it need to exist, is it already here, does the language or platform do it, does an installed dependency do it, one readable line, the minimum) and keep the guards that stop the shortcut from cutting what must stay."
+}

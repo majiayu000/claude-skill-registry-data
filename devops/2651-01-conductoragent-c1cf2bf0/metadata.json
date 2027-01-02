@@ -1,0 +1,39 @@
+{
+  "name": "01-Conductor",
+  "repo": "tools-only/X-Skills",
+  "path": "content-creation/2651-01-conductoragent_c1cf2bf0/skill.md",
+  "github_branch": "main",
+  "category": "devops",
+  "source": "github.com/tools-only/X-Skills",
+  "dir_name": "2651-01-conductoragent-c1cf2bf0",
+  "downloaded_at": "2027-01-02T14:23:54.987169Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "devops",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for devops: deploy, infra, infrastructure",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "deploy",
+      "infra",
+      "infrastructure"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tools-only",
+  "source_url": "https://github.com/tools-only/X-Skills/blob/main/content-creation/2651-01-conductoragent_c1cf2bf0/skill.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tools-only/X-Skills/blob/main/content-creation/2651-01-conductoragent_c1cf2bf0/skill.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Master orchestrator for the 7-step Azure infrastructure workflow. Coordinates specialized agents (Requirements, Architect, Design, IaC Plan, IaC Code, Deploy) through the complete development cycle with mandatory human approval gates. Routes to Bicep or Terraform agents based on the iac_tool field in 01-requirements.md. Maintains context efficiency by delegating to subagents and preserves human-in-the-loop control at critical decision points.",
+  "content_fingerprint": "1828d825f27ab2df19cb0252e4792b3a0ccb89ed3ce1e3eeacf18c8403063d2a"
+}

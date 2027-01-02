@@ -1,0 +1,37 @@
+{
+  "name": "kill-switch",
+  "repo": "swcstudiospace/PumpDesk",
+  "path": ".agents/skills/kill-switch/skill.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/swcstudiospace/PumpDesk",
+  "dir_name": "kill-switch",
+  "downloaded_at": "2027-01-02T13:06:58.832100Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: script, cli",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "swcstudiospace",
+  "source_url": "https://github.com/swcstudiospace/PumpDesk/blob/main/.agents/skills/kill-switch/skill.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/swcstudiospace/PumpDesk/blob/main/.agents/skills/kill-switch/skill.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Halt the desk through risk.kill_switch set or flatten_request, read state through risk.halt_status, and clear only through the human CLI path."
+}

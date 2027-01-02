@@ -1,0 +1,37 @@
+{
+  "name": "adversarial-gate",
+  "repo": "tdryhf/fantastic-enigm",
+  "path": "skills/karanb192_awesome-claude-skills-list/MarchTalk_ai-content-skills/skills/adversarial-gate/SKILL.md",
+  "github_branch": "claude/clever-dijkstra-da4afb",
+  "category": "other",
+  "source": "github.com/tdryhf/fantastic-enigm",
+  "dir_name": "adversarial-gate",
+  "downloaded_at": "2027-01-02T13:19:09.739238Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "top category agent scored 1, below minimum score 2",
+    "score": 1,
+    "runner_up": "ai-llm",
+    "runner_up_score": 1,
+    "signals": [
+      "agent"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tdryhf",
+  "source_url": "https://github.com/tdryhf/fantastic-enigm/blob/claude%2Fclever-dijkstra-da4afb/skills/karanb192_awesome-claude-skills-list/MarchTalk_ai-content-skills/skills/adversarial-gate/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tdryhf/fantastic-enigm/blob/claude%2Fclever-dijkstra-da4afb/skills/karanb192_awesome-claude-skills-list/MarchTalk_ai-content-skills/skills/adversarial-gate/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "独立上下文的怀疑式审核，两种模式，串行调用（不要并行起两个 Agent，会撞速率限制）：\n· mode=judgment-stress（命题定稿后、写正文前）——起一个全新上下文的 agent，\n  对刚定稿的判断做压力对抗：逻辑链有没有断裂、有没有明显反例、是不是只停在表面没挖到机制/人性层、\n  是不是新瓶装旧酒。测的是论证站不站得住，不是立场讨不讨喜——反共识判断不因为\"反共识\"被扣分。\n· mode=post-draft-audit（终稿、quality-gate 通过后）——独立上下文核验终稿有没有真的把判断往深处\n  逼了还是只是包装了已有想法（内容层面的谄媚检测），并核对 judgment-stress 阶段提出的质疑有没有\n  被真正解决，同时可选做结构查重（比对你自己的历史稿件记录）。\n两种模式默认姿态：先假定平庸，除非稿子自己证明不是。禁止清单打勾式审查——每次质疑必须从这条内容本身\n现场生成，不能套固定题库。\n触发：/adversarial-gate、「压力对抗这个判断」「这条是不是谄媚我」「独立审核一下」、\n写稿流程里命题定稿后/终稿质检后自动调用",
+  "content_fingerprint": "5c050fec0c2101d9a23af5d6308c6f57579a87da69be674794aad9fb2d5bb4b2"
+}

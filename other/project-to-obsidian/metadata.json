@@ -1,0 +1,37 @@
+{
+  "name": "project-to-obsidian",
+  "repo": "superhealth/skills-hub",
+  "path": "skills/zhanlincui/project-to-obsidian/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/superhealth/skills-hub",
+  "dir_name": "project-to-obsidian",
+  "downloaded_at": "2027-01-02T13:06:23.862881Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "top category ai-llm scored 1, below minimum score 2",
+    "score": 1,
+    "runner_up": "ai-ml",
+    "runner_up_score": 1,
+    "signals": [
+      "ai"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "superhealth",
+  "source_url": "https://github.com/superhealth/skills-hub/blob/master/skills/zhanlincui/project-to-obsidian/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/superhealth/skills-hub/blob/master/skills/zhanlincui/project-to-obsidian/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "将代码项目转换为 Obsidian 知识库。当用户提到 obsidian、项目文档、知识库、分析项目、转换项目 时激活。\n\n【激活后必须执行】：\n1. 先完整阅读本 SKILL.md 文件\n2. 理解 AI 写入规则（默认到 00_Inbox/AI/、追加式、统一 Schema）\n3. 执行 STEP 0: 使用 AskUserQuestion 询问用户确认\n4. 用户确认后才开始 STEP 1 项目扫描\n5. 严格按 STEP 0 → 1 → 2 → 3 → 4 顺序执行\n\n【禁止行为】：\n- 禁止不读 SKILL.md 就开始分析项目\n- 禁止跳过 STEP 0 用户确认\n- 禁止直接在 30_Resources 创建（先到 00_Inbox/AI/）\n- 禁止自作主张决定输出位置",
+  "content_fingerprint": "b5183e03c254a1e14030f76085d06e49688e15e72c80cdc771f71ac059c71ff9"
+}

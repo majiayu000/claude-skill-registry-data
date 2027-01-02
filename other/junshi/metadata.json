@@ -1,0 +1,37 @@
+{
+  "name": "junshi",
+  "repo": "tdryhf/fantastic-enigm",
+  "path": "skills/karanb192_awesome-claude-skills-list/DENGYUFAN0_guashuai-junshi/adapters/claude-code/skills/junshi/SKILL.md",
+  "github_branch": "claude/clever-dijkstra-da4afb",
+  "category": "other",
+  "source": "github.com/tdryhf/fantastic-enigm",
+  "dir_name": "junshi",
+  "downloaded_at": "2027-01-02T13:18:43.532418Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "top category agent scored 1, below minimum score 2",
+    "score": 1,
+    "runner_up": "ai-ml",
+    "runner_up_score": 1,
+    "signals": [
+      "agent"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tdryhf",
+  "source_url": "https://github.com/tdryhf/fantastic-enigm/blob/claude%2Fclever-dijkstra-da4afb/skills/karanb192_awesome-claude-skills-list/DENGYUFAN0_guashuai-junshi/adapters/claude-code/skills/junshi/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tdryhf/fantastic-enigm/blob/claude%2Fclever-dijkstra-da4afb/skills/karanb192_awesome-claude-skills-list/DENGYUFAN0_guashuai-junshi/adapters/claude-code/skills/junshi/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "军师模式（advisor）：主会话模型（CHEAP）做主帅在前线干活，军师子代理（STRONG）只在架构取舍、疑难 bug 定位、方案评审等关键决策点被请出来问一次，日常执行不动用，最大限度省贵模型额度。适合日常开发的省钱默认姿势。MANUAL-INVOKE ONLY — 平时绝不自动触发；即使用户说\"帮我省点额度\"\"这个问题很难\"也不激活（就算 CLAUDE.md 里配置了开工前弹提示规则，那也只是建议弹窗，不算触发本模式）。仅当用户显式输入 /junshi，或消息以「军师」开头时才进入。持续生效直到用户说「散帐」「退出」。",
+  "content_fingerprint": "90665c35ca6afced29ab2cd3b377e9fffb987d4840608b74cf0799ed8e3423bb"
+}

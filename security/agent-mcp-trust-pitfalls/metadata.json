@@ -1,0 +1,38 @@
+{
+  "name": "agent-mcp-trust-pitfalls",
+  "repo": "techmefr/mentis",
+  "path": "skills/agent-mcp-trust-pitfalls/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/techmefr/mentis",
+  "dir_name": "agent-mcp-trust-pitfalls",
+  "downloaded_at": "2027-01-02T13:33:05.301740Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: security, auth, audit",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "security",
+      "auth",
+      "audit"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "techmefr",
+  "source_url": "https://github.com/techmefr/mentis/blob/main/skills/agent-mcp-trust-pitfalls/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/techmefr/mentis/blob/main/skills/agent-mcp-trust-pitfalls/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when an agent is connected to MCP servers or tools it did not write, or when an MCP server that proxies a third-party API is built or reviewed: which servers to trust and how to pin them (local server trust, tool poisoning, shadowing, rug pull, hidden characters), what a proxy server must not do (confused deputy and per-client consent, token passthrough, SSRF on discovered URLs, state handle hijack, scope minimisation) and the toxic flow (untrusted content, private data and an outbound channel in one session)."
+}

@@ -1,0 +1,38 @@
+{
+  "name": "architecture-fitness-functions-pitfalls",
+  "repo": "techmefr/mentis",
+  "path": "skills/architecture-fitness-functions-pitfalls/SKILL.md",
+  "github_branch": "main",
+  "category": "development",
+  "source": "github.com/techmefr/mentis",
+  "dir_name": "architecture-fitness-functions-pitfalls",
+  "downloaded_at": "2027-01-02T13:33:07.994148Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "development",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for development: code, build, refactor",
+    "score": 3,
+    "runner_up": "creative",
+    "runner_up_score": 1,
+    "signals": [
+      "code",
+      "build",
+      "refactor"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "techmefr",
+  "source_url": "https://github.com/techmefr/mentis/blob/main/skills/architecture-fitness-functions-pitfalls/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/techmefr/mentis/blob/main/skills/architecture-fitness-functions-pitfalls/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when an architecture decision (layers, module boundaries, allowed dependencies, naming, no cycles) has to be enforced by an automated check instead of a document or a review habit, or when an existing architecture check is trusted: what is worth turning into a rule, rules that select nothing and pass, a rule never seen failing, adopting a rule on a codebase with hundreds of violations, an ignore list that only grows, a rule scoped to the wrong classes or paths, and keeping the checks owned and current. Java's ArchUnit is the worked example; the method is language-independent."
+}

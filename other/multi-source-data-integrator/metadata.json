@@ -1,0 +1,37 @@
+{
+  "name": "multi-source-data-integrator",
+  "repo": "tdryhf/fantastic-enigm",
+  "path": "skills/karanb192_awesome-claude-skills-list/Nero1688_claude-academic-skills/skills/multi-source-data-integrator/SKILL.md",
+  "github_branch": "claude/clever-dijkstra-da4afb",
+  "category": "other",
+  "source": "github.com/tdryhf/fantastic-enigm",
+  "dir_name": "multi-source-data-integrator",
+  "downloaded_at": "2027-01-02T13:19:30.595629Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "top category data scored 1, below minimum score 2",
+    "score": 1,
+    "runner_up": "integration",
+    "runner_up_score": 1,
+    "signals": [
+      "data"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tdryhf",
+  "source_url": "https://github.com/tdryhf/fantastic-enigm/blob/claude%2Fclever-dijkstra-da4afb/skills/karanb192_awesome-claude-skills-list/Nero1688_claude-academic-skills/skills/multi-source-data-integrator/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tdryhf/fantastic-enigm/blob/claude%2Fclever-dijkstra-da4afb/skills/karanb192_awesome-claude-skills-list/Nero1688_claude-academic-skills/skills/multi-source-data-integrator/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "多源資料結合方法論架構師(頂刊資料嚴謹度標準):把多個獨立資料源(付費資料庫如 TEJ + 免費官方揭露如 MOPS + 政府開放資料 + 手蒐)嚴謹地整合成單一可分析、可重現、抵得住審查的研究資料集。五大工序:(1)實體解析/記錄連結——跨源把「同一家公司-同一期」對上(統編為主鍵、股票代號會隨轉板/更名/暫停交易變動、公司名模糊比對);(2)跨源值調解——同一格資料多源不一致時的來源優先序、容差區間、衝突標記規則;(3)來源譜系/lineage——每一格合併後的資料都追得回它的源與擷取時點(可重現性命脈);(4)三角驗證——用多源互證構念效度(收斂)、辨識互補 vs 冗餘;(5)涵蓋與選擇偏誤揭露——不同源的樣本涵蓋差異如何影響推論。輸出:整合設計書、實體解析方案、調解規則表、來源譜系欄位規格、資料附錄(投稿用)、三角驗證報告。何時用:要把 TEJ 跟免費資料庫結合、多個資料源怎麼合併、跨源公司代號對不上、兩個資料庫同一數字不一樣怎麼辦、多源研究的資料嚴謹度、審稿人質疑資料來源。觸發詞:多源結合、資料結合、資料整合、多資料庫、跨源、合併資料源、TEJ 加 MOPS、付費加免費、實體解析、記錄連結、record linkage、entity resolution、統編對接、代號對不上、跨源不一致、來源優先序、資料譜系、data lineage、來源可回溯、三角驗證、triangulation、多源效度、資料附錄、涵蓋偏誤。與 tej-data-scout/public-disclosure-scout 劃界:那兩個是『單源偵察兵』(某源有沒有這筆),本 skill 是『多源整合架構師』(把各源合成一個嚴謹資料集);偵察完交給我整合。與 tej-variable-mapper 劃界:那個做『單源變數定義對映』,本 skill 做『跨源記錄與值的對接調解』。與 tej-data-wrangler 劃界:那個洗『單一檔』,本 skill 管『多檔如何對齊合併』;各源先各自 wrangle 乾淨,再交我整合。",
+  "content_fingerprint": "32a8f4b0674efcc89c902587e50d39b5b4e74a2b2cb628e4f9c495a94e7b6cc5"
+}

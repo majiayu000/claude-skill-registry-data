@@ -1,0 +1,39 @@
+{
+  "name": "jpa-hibernate-pitfalls",
+  "repo": "techmefr/mentis",
+  "path": "skills/jpa-hibernate-pitfalls/SKILL.md",
+  "github_branch": "main",
+  "category": "data",
+  "source": "github.com/techmefr/mentis",
+  "dir_name": "jpa-hibernate-pitfalls",
+  "downloaded_at": "2027-01-02T13:33:30.620844Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "data",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for data: data, sql, database, pipeline",
+    "score": 4,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "data",
+      "sql",
+      "database",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "techmefr",
+  "source_url": "https://github.com/techmefr/mentis/blob/main/skills/jpa-hibernate-pitfalls/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/techmefr/mentis/blob/main/skills/jpa-hibernate-pitfalls/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when a JPA or Hibernate entity, repository or query is written or reviewed, or a Spring service touches the database: association fetch types and N+1 queries, LazyInitializationException, fetch joins and pagination, DTO projections, equals and hashCode on entities, Set versus List for associations, bidirectional association sync, IDENTITY versus sequence ids and JDBC batching, enum mapping, optimistic locking with a version column, bulk updates that bypass the persistence context, where @Transactional works and where it does not, open-in-view, and who creates the schema (Hibernate DDL versus Flyway or Liquibase)."
+}

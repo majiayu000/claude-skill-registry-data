@@ -1,0 +1,38 @@
+{
+  "name": "nestjs-integration-patterns",
+  "repo": "techmefr/mentis",
+  "path": "skills/nestjs-integration-patterns/SKILL.md",
+  "github_branch": "main",
+  "category": "api",
+  "source": "github.com/techmefr/mentis",
+  "dir_name": "nestjs-integration-patterns",
+  "downloaded_at": "2027-01-02T13:33:44.213977Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "api",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for api: api, endpoint, openapi",
+    "score": 3,
+    "runner_up": "integration",
+    "runner_up_score": 2,
+    "signals": [
+      "api",
+      "endpoint",
+      "openapi"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "techmefr",
+  "source_url": "https://github.com/techmefr/mentis/blob/main/skills/nestjs-integration-patterns/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/techmefr/mentis/blob/main/skills/nestjs-integration-patterns/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when a NestJS service wires itself to the outside: microservice transports (RpcException, request-response versus events, client timeouts, hybrid apps), WebSocket gateways and Server-Sent Events (exceptions, guards, scaling, teardown), URI/header versioning and the OpenAPI document (types, plugin limits, deprecation headers), dynamic modules, discovery and lazy loading, signed outgoing and incoming webhooks, queue job retention and stalled jobs, rate-limiter storage failure policy, search-index dual writes, and structured request logging with pino."
+}

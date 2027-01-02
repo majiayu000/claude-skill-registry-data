@@ -1,0 +1,40 @@
+{
+  "name": "experiment-tracking",
+  "repo": "tinh2/skills-hub-registry",
+  "path": "analysis/experiment-tracking/SKILL.md",
+  "github_branch": "main",
+  "category": "ai-ml",
+  "source": "github.com/tinh2/skills-hub-registry",
+  "dir_name": "experiment-tracking",
+  "downloaded_at": "2027-01-02T13:51:53.360971Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "ai-ml",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for ai-ml: ai, ml, model, training",
+    "score": 4,
+    "runner_up": "data",
+    "runner_up_score": 3,
+    "signals": [
+      "ai",
+      "ml",
+      "model",
+      "training"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tinh2",
+  "source_url": "https://github.com/tinh2/skills-hub-registry/blob/main/analysis/experiment-tracking/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tinh2/skills-hub-registry/blob/main/analysis/experiment-tracking/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Audit ML experiment tracking infrastructure for reproducibility gaps, parameter logging completeness, metric capture, artifact management, and pipeline orchestration. Covers MLflow, Weights and Biases, DVC, Sacred, Neptune, Hydra configs, model registries, and produces a reproducibility scorecard (0-30) with actionable fixes for data science teams. Use when the user asks why ML results cannot be reproduced, wants their MLflow, W&B, or DVC setup reviewed, or mentions experiment logging gaps.",
+  "content_fingerprint": "21b2177bfbf70c65b39da0caa7ef12c0566bbdcb57ca4daa878ebfb7ecff267f"
+}

@@ -1,0 +1,39 @@
+{
+  "name": "laravel-mysql-to-postgres-pitfalls",
+  "repo": "techmefr/mentis",
+  "path": "skills/laravel-mysql-to-postgres-pitfalls/SKILL.md",
+  "github_branch": "main",
+  "category": "data",
+  "source": "github.com/techmefr/mentis",
+  "dir_name": "laravel-mysql-to-postgres-pitfalls",
+  "downloaded_at": "2027-01-02T13:33:35.000563Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "data",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for data: data, sql, database, pipeline",
+    "score": 4,
+    "runner_up": "development",
+    "runner_up_score": 3,
+    "signals": [
+      "data",
+      "sql",
+      "database",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "techmefr",
+  "source_url": "https://github.com/techmefr/mentis/blob/main/skills/laravel-mysql-to-postgres-pitfalls/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/techmefr/mentis/blob/main/skills/laravel-mysql-to-postgres-pitfalls/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when a Laravel application's database is moved from MySQL or MariaDB to PostgreSQL, or code starts behaving differently after the driver changes: the empty-database migration test, choosing between a loader tool and the query builder for the data move, searches that stop matching because Postgres compares case-sensitively (LIKE versus ILIKE, citext, lower-case indexes), booleans compared as integers in raw SQL, id sequences left behind after a bulk import, MySQL-only functions and quoting in raw SQL, stricter GROUP BY and no silent truncation, and keeping MySQL available until the cutover is proven."
+}

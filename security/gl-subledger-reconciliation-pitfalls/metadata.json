@@ -1,0 +1,37 @@
+{
+  "name": "gl-subledger-reconciliation-pitfalls",
+  "repo": "techmefr/mentis",
+  "path": "skills/gl-subledger-reconciliation-pitfalls/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/techmefr/mentis",
+  "dir_name": "gl-subledger-reconciliation-pitfalls",
+  "downloaded_at": "2027-01-02T13:33:26.650280Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: auth, audit",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "auth",
+      "audit"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "techmefr",
+  "source_url": "https://github.com/techmefr/mentis/blob/main/skills/gl-subledger-reconciliation-pitfalls/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/techmefr/mentis/blob/main/skills/gl-subledger-reconciliation-pitfalls/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when a general-ledger balance is compared with a subledger, a bank statement or another entity's books, or when a reconciliation or its break report is built or reviewed: aligning key, period and cut-off first, bucketing breaks, tagging likely causes as hypotheses, tracing a break to its entries on both sides, typed and aged reconciling items, recurring breaks, sign-off records, separation between whoever reconciles and whoever posts, untrusted counterparty statements, and event date versus recording date."
+}

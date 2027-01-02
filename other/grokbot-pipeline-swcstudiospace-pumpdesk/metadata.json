@@ -1,0 +1,37 @@
+{
+  "name": "grokbot-pipeline",
+  "repo": "swcstudiospace/PumpDesk",
+  "path": ".agents/skills/grokbot-pipeline/skill.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/swcstudiospace/PumpDesk",
+  "dir_name": "grokbot-pipeline-swcstudiospace-pumpdesk",
+  "downloaded_at": "2027-01-02T13:07:02.902504Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, data=2",
+    "score": 2,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "swcstudiospace",
+  "source_url": "https://github.com/swcstudiospace/PumpDesk/blob/main/.agents/skills/grokbot-pipeline/skill.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/swcstudiospace/PumpDesk/blob/main/.agents/skills/grokbot-pipeline/skill.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Operator-run pump.fun screening pipeline ported to src/pumpgrok/engine (retired oracle pin in docs/VENDOR_PIN.md). Produces dry-run trade evidence (nine-stage pipeline, four Grok agents, JSONL log, replay tooling) that feeds all eight desk roles via pumpgrok scout pipeline (JSON plus PIPELINE-EVIDENCE). Never enables live trading."
+}

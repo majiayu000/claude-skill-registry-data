@@ -1,0 +1,40 @@
+{
+  "name": "issue-to-qa",
+  "repo": "tinh2/skills-hub-registry",
+  "path": "combo/issue-to-qa/SKILL.md",
+  "github_branch": "main",
+  "category": "testing",
+  "source": "github.com/tinh2/skills-hub-registry",
+  "dir_name": "issue-to-qa",
+  "downloaded_at": "2027-01-02T13:52:32.524153Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "testing",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for testing: test, qa, e2e, playwright",
+    "score": 4,
+    "runner_up": "bash",
+    "runner_up_score": 3,
+    "signals": [
+      "test",
+      "qa",
+      "e2e",
+      "playwright"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tinh2",
+  "source_url": "https://github.com/tinh2/skills-hub-registry/blob/main/combo/issue-to-qa/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tinh2/skills-hub-registry/blob/main/combo/issue-to-qa/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Takes one issue all the way to ready for QA: reads the source (Slack thread, Jira/Linear/GitHub issue, alert, meeting notes or text), researches the code, writes lean BE/FE stories, stops once for your approval, files the stories, builds each in its own git worktree, opens PRs, works the review bot rounds until clean, deploys the backend to a dev instance, runs Playwright end to end with screenshots, writes a local HTML report, moves the stories to QA and pings your notification channel. Triggers on: issue to QA, take this to QA, run the full flow, ship this story end to end, turn this Slack thread into stories and PRs, build this ticket, implement and hand off to QA. Use it even when the user only pastes an issue link and says 'do this'.",
+  "content_fingerprint": "dbadc4b5093b6ad4617c71482ed561f07336d19b0ef35e03b315230dcb4bf4d9"
+}

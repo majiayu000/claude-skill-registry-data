@@ -1,0 +1,38 @@
+{
+  "name": "cwv-diagnosis-pitfalls",
+  "repo": "techmefr/mentis",
+  "path": "skills/cwv-diagnosis-pitfalls/SKILL.md",
+  "github_branch": "main",
+  "category": "workflow",
+  "source": "github.com/techmefr/mentis",
+  "dir_name": "cwv-diagnosis-pitfalls",
+  "downloaded_at": "2027-01-02T13:33:14.341179Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "workflow",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for workflow: workflow, process, pipeline",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "workflow",
+      "process",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "techmefr",
+  "source_url": "https://github.com/techmefr/mentis/blob/main/skills/cwv-diagnosis-pitfalls/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/techmefr/mentis/blob/main/skills/cwv-diagnosis-pitfalls/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when a Core Web Vital is poor or a performance trace is being read: splitting INP into input delay, processing and presentation delay before touching a handler, yielding long work so the visible update can paint, attributing long tasks to scripts, reading a layout shift score and its shifted nodes, reserving slots for banners, consent and validation messages, font fallback metrics, animating without layout, and finding which LCP subpart dominates before preloading anything. Which instrument supports a number and CI budgets are webperf-measurement-and-budget-pitfalls; a slow page with no vital named starts at webperf."
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Background agent result deduplication after compaction",
+  "repo": "tools-only/X-Skills",
+  "path": "communication/2514-p2-background-agent-result-deduplication-after-compaction_02cb6c71/skill.md",
+  "github_branch": "main",
+  "category": "context-management",
+  "source": "github.com/tools-only/X-Skills",
+  "dir_name": "2514-p2-background-agent-result-deduplication-after-compaction-0",
+  "downloaded_at": "2027-01-02T14:18:16.771989Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "context-management",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for context-management: context, compaction",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "context",
+      "compaction"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tools-only",
+  "source_url": "https://github.com/tools-only/X-Skills/blob/main/communication/2514-p2-background-agent-result-deduplication-after-compaction_02cb6c71/skill.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tools-only/X-Skills/blob/main/communication/2514-p2-background-agent-result-deduplication-after-compaction_02cb6c71/skill.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Background agents launched in session N may complete after context compaction or session restart. The system delivers their results as `<task-notification>` messages, but there is no mechanism to mark results as already consumed. During the kaizen build, 3 review agents (plugin-validator, 2x skill-reviewer) completed during Phase 6 and their findings were applied in commit `0d61480`. After compaction, all 3 re-delivered their notifications in session 3, requiring manual evaluation each time ('wa"
+}

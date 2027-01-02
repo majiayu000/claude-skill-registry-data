@@ -1,0 +1,37 @@
+{
+  "name": "release-provenance-and-sbom-pitfalls",
+  "repo": "techmefr/mentis",
+  "path": "skills/release-provenance-and-sbom-pitfalls/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/techmefr/mentis",
+  "dir_name": "release-provenance-and-sbom-pitfalls",
+  "downloaded_at": "2027-01-02T13:33:54.923208Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, devops=2",
+    "score": 2,
+    "runner_up": "devops",
+    "runner_up_score": 2,
+    "signals": [
+      "build",
+      "software"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "techmefr",
+  "source_url": "https://github.com/techmefr/mentis/blob/main/skills/release-provenance-and-sbom-pitfalls/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/techmefr/mentis/blob/main/skills/release-provenance-and-sbom-pitfalls/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when you ship software and must say what is inside it and how it was built: generating a software bill of materials (SBOM) for a release, reading one a supplier sent, or adding build provenance and signatures to artefacts: an SBOM produced from the wrong stage, components with no stable identifier, a dependency graph that reads as complete when it is not, a document that is regenerated with the same serial, provenance nobody verifies, and a published file that does not match the shipped bytes. CycloneDX is the worked example; provenance terms are own guidance and unverified."
+}

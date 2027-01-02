@@ -1,0 +1,37 @@
+{
+  "name": "auth-gateway-proxy-pitfalls",
+  "repo": "techmefr/mentis",
+  "path": "skills/auth-gateway-proxy-pitfalls/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/techmefr/mentis",
+  "dir_name": "auth-gateway-proxy-pitfalls",
+  "downloaded_at": "2027-01-02T13:33:08.509506Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: security=2, workflow=2",
+    "score": 2,
+    "runner_up": "workflow",
+    "runner_up_score": 2,
+    "signals": [
+      "security",
+      "auth"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "techmefr",
+  "source_url": "https://github.com/techmefr/mentis/blob/main/skills/auth-gateway-proxy-pitfalls/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/techmefr/mentis/blob/main/skills/auth-gateway-proxy-pitfalls/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when an authenticating reverse proxy or gateway (oauth2-proxy and its equivalents) sits in front of an application: which peers may supply forwarded headers, trusted-IP bypasses, path-based auth exemptions, redirect allow-lists, the flags that weaken verification, and cookie and refresh settings."
+}

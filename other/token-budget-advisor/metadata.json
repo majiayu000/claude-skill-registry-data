@@ -1,0 +1,38 @@
+{
+  "name": "token-budget-advisor",
+  "repo": "tangchunwu/skill-hub",
+  "path": "skills/custom/ai-agent/token-budget-advisor/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/tangchunwu/skill-hub",
+  "dir_name": "token-budget-advisor",
+  "downloaded_at": "2027-01-02T13:13:15.345051Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-llm=2, ai-ml=2",
+    "score": 2,
+    "runner_up": "ai-ml",
+    "runner_up_score": 2,
+    "signals": [
+      "ai",
+      "prompt"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tangchunwu",
+  "source_url": "https://github.com/tangchunwu/skill-hub/blob/main/skills/custom/ai-agent/token-budget-advisor/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tangchunwu/skill-hub/blob/main/skills/custom/ai-agent/token-budget-advisor/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Offers the user an informed choice about how much response depth to consume before answering. Use this skill when the user explicitly wants to control response length, depth, or token budget. TRIGGER when: \"token budget\", \"token count\", \"token usage\", \"token limit\", \"response length\", \"answer depth\", \"short version\", \"brief answer\", \"detailed answer\", \"exhaustive answer\", \"respuesta corta vs larga\", \"cuántos tokens\", \"ahorrar tokens\", \"responde al 50%\", \"dame la versión corta\", \"quiero controlar cuánto usas\", or clear variants where the user is explicitly asking to control answer size or depth. DO NOT TRIGGER when: user has already specified a level in the current session (maintain it), the request is clearly a one-word answer, or \"token\" refers to auth/session/payment tokens rather than response size.",
+  "content_fingerprint": "77f31f8a7cf4ff01aa2a084083ba1946fb1d130c0359b143f46c7f1dee727018"
+}

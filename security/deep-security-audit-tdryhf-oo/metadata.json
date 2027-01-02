@@ -1,0 +1,39 @@
+{
+  "name": "deep-security-audit",
+  "repo": "tdryhf/oo",
+  "path": "skills/karanb192_awesome-claude-skills-list/ravindrakele_claude-skills/plugins/deep-security-audit/skills/deep-security-audit/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/tdryhf/oo",
+  "dir_name": "deep-security-audit-tdryhf-oo",
+  "downloaded_at": "2027-01-02T13:29:53.292314Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: security, auth, audit, pentest",
+    "score": 4,
+    "runner_up": "data",
+    "runner_up_score": 3,
+    "signals": [
+      "security",
+      "auth",
+      "audit",
+      "pentest"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tdryhf",
+  "source_url": "https://github.com/tdryhf/oo/blob/main/skills/karanb192_awesome-claude-skills-list/ravindrakele_claude-skills/plugins/deep-security-audit/skills/deep-security-audit/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tdryhf/oo/blob/main/skills/karanb192_awesome-claude-skills-list/ravindrakele_claude-skills/plugins/deep-security-audit/skills/deep-security-audit/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Deep, multi-agent security audit of a codebase \u2014 WordPress plugin, Laravel, Next.js, Node/Express, Django/Rails, or any app. Detects the framework, maps the REAL attack surface (routes, handlers, auth, sinks), then fans out scoped finder agents that READ and understand the code (not just grep), adversarially verifies every finding (proves the guard is genuinely absent + traces reachability), scores honest CVSS 3.1, dedupes, and produces a ranked report. Use whenever the user asks to find security issues / vulnerabilities, run a security audit or pentest, \"is this secure\", \"scan this plugin/app/repo\", or review auth / SSRF / IDOR / injection / secrets. READ-ONLY by default \u2014 never edits, commits, or exploits live systems."
+}

@@ -1,0 +1,38 @@
+{
+  "name": "sharepoint-audit",
+  "repo": "superhealth/skills-hub",
+  "path": "skills/aqualia/sharepoint-audit/SKILL.md",
+  "github_branch": "master",
+  "category": "security",
+  "source": "github.com/superhealth/skills-hub",
+  "dir_name": "sharepoint-audit",
+  "downloaded_at": "2027-01-02T12:56:28.970243Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: auth, audit",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "auth",
+      "audit"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "superhealth",
+  "source_url": "https://github.com/superhealth/skills-hub/blob/master/skills/aqualia/sharepoint-audit/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/superhealth/skills-hub/blob/master/skills/aqualia/sharepoint-audit/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Guide and run a SharePoint audit locally. Collect inputs, confirm PowerShell 7.4+ and Python 3.10+ are available, call PowerShell with certificate auth via wrapper, parse audit.json, and render Markdown/HTML. Use only local shell commands.",
+  "content_fingerprint": "e215a429b092c5dd9a7ed0bd554d1089f64433f56781a15dd10be161bdf069ed"
+}

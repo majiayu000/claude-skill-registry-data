@@ -1,0 +1,38 @@
+{
+  "name": "humanize-chinese",
+  "repo": "tdryhf/oo",
+  "path": "skills/karanb192_awesome-claude-skills-list/swaylq_humanize-chinese/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/tdryhf/oo",
+  "dir_name": "swaylq-humanize-chinese-tdryhf-oo",
+  "downloaded_at": "2027-01-02T13:30:12.362267Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, script, cli",
+    "score": 3,
+    "runner_up": "ai-llm",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tdryhf",
+  "source_url": "https://github.com/tdryhf/oo/blob/main/skills/karanb192_awesome-claude-skills-list/swaylq_humanize-chinese/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tdryhf/oo/blob/main/skills/karanb192_awesome-claude-skills-list/swaylq_humanize-chinese/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "\u4e2d\u6587\u53bb AI \u8154\u4e00\u6574\u5957\uff08\u88c5\u5b8c\u5373\u7528\uff0c\u96f6 API Key \u2014\u2014 \u88c5\u4e86\u672c skill \u7684 agent \u81ea\u5df1\u5c31\u662f\u90a3\u4e2a LLM\uff09\u3002 \u516d\u4e2a\u6d41\u7a0b\uff1a\u2460 \u751f\u6210\u5373\u53bb AI \u2014\u2014 \u5199\u4e2d\u6587\u65f6\u6309\u672c skill \u7684\u5199\u4f5c\u6307\u5357\u843d\u7b14\uff0c\u521d\u7a3f\u5c31\u4e0d\u5e26 AI \u8154\uff1b \u2461 \u590d\u67e5\u6539\u5199 \u2014\u2014 \u4ea7\u51fa\u540e\u5bf9\u7167\u672c skill \u7684\u6e05\u5355\u518d\u8fc7\u4e00\u904d\uff0c\u5b9a\u70b9\u62c6\u6a21\u677f\u53e5\u5f0f\uff1b \u2462 Python \u8bcd\u8bed\u66ff\u6362 \u2014\u2014 ./humanize replace \u6309\u6587\u4f53\u81ea\u52a8\u8def\u7531\u8bcd\u8868\uff08\u5b66\u672f 120+ \u6761 / \u901a\u7528 220+ \u6761\uff09\uff0c\u53ea\u505a\u77ed\u8bed\u7ea7\u3001\u53ea\u5728\u5b50\u53e5\u8fb9\u754c\u66ff\u6362\uff0c\u6539\u5b8c\u81ea\u52a8\u6838\u5bf9\u6570\u5b57/\u4e13\u540d/\u6bb5\u843d\uff1b \u2463 Claude \u8154\u8f6c\u4e2d\u6587 \u2014\u2014 \u628a Claude \u52a9\u624b\u8154\u7684\u4e2d\u6587\u6539\u5199\u6210\u5e73\u5b9e\u4e2d\u6587\uff0c \u89c4\u5219\u63d0\u70bc\u81ea gvzdv/claudish-to-english \u5e76\u672c\u5730\u5316\uff1b \u2464 \u53bb\u6c34\u5370 \u2014\u2014 ./humanize watermark \u626b\u6e05\u96f6\u5bbd\u5b57\u7b26/\u53cc\u5411\u63a7\u5236\u7b26/\u540c\u5f62\u66ff\u8eab\uff0c \u5e76\u5bf9\u7167 guillaumemeyer/watermarks-remover \u8bf4\u660e\u7edf\u8ba1\u6c34\u5370\u7684\u8fb9\u754c\uff1b \u2465 \u7ea0\u9519\u987a\u53e5 \u2014\u2014 \u4fee\u9519\u8bcd\u3001\u75c5\u53e5\u3001\u6807\u70b9\uff0c\u62d7\u53e3\u548c\u7528\u8bcd\u4e0d\u51c6\u5904\u8f7b\u624b\u987a\u4e00\u987a\uff1b\u6539\u52a8\u8303\u56f4\u6709\u786c\u6821\u9a8c\u3002 \u53e6\u6709\u68c0\u6d4b\uff080-100 \u5206\uff09\u3001\u98ce\u683c\u8f6c\u6362\u3001\u5b66\u672f\u964d\u91cd\u7b49 CLI\u3002 Use when user says: \"\u53bbAI\u5473\", \"\u964dAIGC\", \"\u4eba\u6027\u5316\u6587\u672c\", \"humanize chinese\", \"AI\u68c0\u6d4b\", \"AIGC\u964d\u91cd\", \"\u53bb\u9664AI\u75d5\u8ff9\", \"\u6587\u672c\u6539\u5199\", \"\u8bba\u6587\u964d\u91cd\", \"\u77e5\u7f51\u68c0\u6d4b\", \"\u7ef4\u666e\u68c0\u6d4b\", \"AI\u5199\u4f5c\u68c0\u6d4b\", \"\u8ba9\u6587\u5b57\u66f4\u81ea\u7136\", \"detect AI text\", \"humanize text\", \"make text human-like\", \"\u53bbai\u5316\", \"\u6539\u6210\u4eba\u8bdd\", \"\u53bb\u673a\u5668\u5473\", \"\u957f\u6587\u672c\u6539\u5199\", \"\u5c0f\u8bf4\u6539\u5199\", \"\u5199\u4e00\u7bc7\", \"claudish\", \"\u53bbclaude\u8154\", \"\u52a9\u624b\u8154\", \"\u53bb\u6c34\u5370\", \"watermark remover\", \"remove watermark\""
+}

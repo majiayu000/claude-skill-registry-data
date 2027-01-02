@@ -1,0 +1,38 @@
+{
+  "name": "nestjs-reliability",
+  "repo": "techmefr/mentis",
+  "path": "skills/nestjs-reliability/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/techmefr/mentis",
+  "dir_name": "nestjs-reliability",
+  "downloaded_at": "2027-01-02T13:33:44.585826Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: data=3, productivity=3",
+    "score": 3,
+    "runner_up": "productivity",
+    "runner_up_score": 3,
+    "signals": [
+      "data",
+      "database",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "techmefr",
+  "source_url": "https://github.com/techmefr/mentis/blob/main/skills/nestjs-reliability/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/techmefr/mentis/blob/main/skills/nestjs-reliability/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when a Node or NestJS service has to survive retries, several replicas and slow dependencies: idempotency keys on a request or a message handler, scheduled jobs or locks across replicas (leases, fencing tokens), a transactional outbox with a consumer inbox, and outbound call policy (timeouts, retries, circuit breaker, bulkhead, unknown outcome after a timeout). What a job must do once it runs (guards, payload, failure reporting) is background-jobs-conventions."
+}

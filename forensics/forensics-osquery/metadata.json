@@ -1,0 +1,42 @@
+{
+  "name": "forensics-osquery",
+  "repo": "superhealth/skills-hub",
+  "path": "skills/agentsecops/forensics-osquery/SKILL.md",
+  "github_branch": "master",
+  "category": "forensics",
+  "source": "github.com/superhealth/skills-hub",
+  "dir_name": "forensics-osquery",
+  "downloaded_at": "2027-01-02T12:56:01.511446Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "forensics",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for forensics: forensic, forensics, incident, evidence, triage",
+    "score": 5,
+    "runner_up": "bash",
+    "runner_up_score": 4,
+    "signals": [
+      "forensic",
+      "forensics",
+      "incident",
+      "evidence",
+      "triage"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:list"
+    }
+  },
+  "author": "superhealth",
+  "source_url": "https://github.com/superhealth/skills-hub/blob/master/skills/agentsecops/forensics-osquery/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/superhealth/skills-hub/blob/master/skills/agentsecops/forensics-osquery/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "SQL-powered forensic investigation and system interrogation using osquery to query operating systems as relational databases. Enables rapid evidence collection, threat hunting, and incident response across Linux, macOS, and Windows endpoints. Use when: (1) Investigating security incidents and collecting forensic artifacts, (2) Threat hunting across endpoints for suspicious activity, (3) Analyzing running processes, network connections, and persistence mechanisms, (4) Collecting system state during incident response, (5) Querying file hashes, user activity, and system configuration for compromise indicators, (6) Building detection queries for continuous monitoring with osqueryd.",
+  "content_fingerprint": "8d5b51356d91b92defc2fc57b429be964db4b538dfbee583a2a66a00a6694fc4"
+}

@@ -1,0 +1,37 @@
+{
+  "name": "risk-audit",
+  "repo": "swcstudiospace/PumpDesk",
+  "path": ".agents/skills/risk-audit/skill.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/swcstudiospace/PumpDesk",
+  "dir_name": "risk-audit",
+  "downloaded_at": "2027-01-02T13:06:58.146712Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, security=2",
+    "score": 2,
+    "runner_up": "security",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "swcstudiospace",
+  "source_url": "https://github.com/swcstudiospace/PumpDesk/blob/main/.agents/skills/risk-audit/skill.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/swcstudiospace/PumpDesk/blob/main/.agents/skills/risk-audit/skill.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Absolute safety gate for every Solana token. Runs a fail-closed checklist and returns only CLEAR, CONDITIONAL, or KILL. Used exclusively by the RISK Bot. A KILL cannot be overridden."
+}

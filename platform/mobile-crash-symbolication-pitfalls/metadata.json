@@ -1,0 +1,39 @@
+{
+  "name": "mobile-crash-symbolication-pitfalls",
+  "repo": "techmefr/mentis",
+  "path": "skills/mobile-crash-symbolication-pitfalls/SKILL.md",
+  "github_branch": "main",
+  "category": "platform",
+  "source": "github.com/techmefr/mentis",
+  "dir_name": "mobile-crash-symbolication-pitfalls",
+  "downloaded_at": "2027-01-02T13:33:42.392056Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "platform",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for platform: platform, device, android, ios",
+    "score": 4,
+    "runner_up": "development",
+    "runner_up_score": 3,
+    "signals": [
+      "platform",
+      "device",
+      "android",
+      "ios"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "techmefr",
+  "source_url": "https://github.com/techmefr/mentis/blob/main/skills/mobile-crash-symbolication-pitfalls/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/techmefr/mentis/blob/main/skills/mobile-crash-symbolication-pitfalls/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when a native crash from an iOS or Android app has to be turned into function names and source lines: Apple .ips crash logs (two JSON parts, image base addresses and offsets, the faulting thread, the application-specific information field), Android tombstones (frame lines, library-relative offsets, build ids that logcat output often drops), matching the debug symbols to the exact binary by UUID or build id, the atos and llvm-symbolizer invocations and what each address means, NativeAOT and app-owned binaries, and when to stop instead of guessing."
+}

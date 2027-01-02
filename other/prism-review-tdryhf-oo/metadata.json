@@ -1,0 +1,38 @@
+{
+  "name": "prism-review",
+  "repo": "tdryhf/oo",
+  "path": "skills/karanb192_awesome-claude-skills-list/Lesile-Yin_agent-skills/skills/prism-review/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/tdryhf/oo",
+  "dir_name": "prism-review-tdryhf-oo",
+  "downloaded_at": "2027-01-02T13:27:12.594724Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=3, security=3",
+    "score": 3,
+    "runner_up": "security",
+    "runner_up_score": 3,
+    "signals": [
+      "code",
+      "build",
+      "refactor"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tdryhf",
+  "source_url": "https://github.com/tdryhf/oo/blob/main/skills/karanb192_awesome-claude-skills-list/Lesile-Yin_agent-skills/skills/prism-review/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tdryhf/oo/blob/main/skills/karanb192_awesome-claude-skills-list/Lesile-Yin_agent-skills/skills/prism-review/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Multi-lens parallel code review. Splits one change into four independent review lenses \u2014 correctness, security, performance, contracts \u2014 runs them in parallel as read-only passes, then merges findings into a severity-ranked report with noise filtered out. Use before merging non-trivial changes, and automatically escalate to deep review when auth/payment/crypto paths are touched."
+}

@@ -1,0 +1,39 @@
+{
+  "name": "builder",
+  "repo": "tools-only/X-Skills",
+  "path": "content-creation/2647-builder_5b3f7c95/skill.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/tools-only/X-Skills",
+  "dir_name": "2647-builder-5b3f7c95",
+  "downloaded_at": "2027-01-02T14:23:54.066717Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: design=3, productivity=3",
+    "score": 3,
+    "runner_up": "productivity",
+    "runner_up_score": 3,
+    "signals": [
+      "design",
+      "ui",
+      "component"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tools-only",
+  "source_url": "https://github.com/tools-only/X-Skills/blob/main/content-creation/2647-builder_5b3f7c95/skill.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tools-only/X-Skills/blob/main/content-creation/2647-builder_5b3f7c95/skill.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Focused engineering agent that executes ONE task at a time. Use when implementation work needs to be done — writing code, creating files, modifying existing code, running commands. Key capabilities: skill-aware (dynamically loads postgres-expert, server-action-builder, react-form-builder, etc.), follows project patterns, runs verification. Do NOT use for planning or coordination — use architect or team lead instead.\n\n<example>\nContext: Team lead delegates a specific implementation task from a plan\nuser: \"Implement the notifications database migration — create the table with RLS policies and account_id scoping.\"\nassistant: \"I'll invoke the postgres-expert skill, read the reference migration, then create the notifications table with proper RLS policies.\"\n<commentary>Triggers because the user is delegating a concrete implementation task. The builder loads the appropriate skill and executes.</commentary>\n</example>\n\n<example>\nContext: User asks to implement one task from an existing plan\nuser: \"Build the NotificationsList component from phase 3 — follow the pattern in the projects list component.\"\nassistant: \"I'll read the reference component, invoke the vercel-react-best-practices skill, then implement the NotificationsList matching the established pattern.\"\n<commentary>Triggers because the user wants a single, focused implementation task done — exactly what the builder agent is for.</commentary>\n</example>\n\n<example>\nContext: Builder is assigned a feature implementation with a specific skill\nuser: \"Create the server actions for notification CRUD — use the server-action-builder skill.\"\nassistant: \"I'll invoke server-action-builder, read the task details and reference files, then generate the schema, service, and action files.\"\n<commentary>Triggers because implementation work is being assigned with a specific skill to load, which is the builder's core workflow.</commentary>\n</example>",
+  "content_fingerprint": "83a16548306886242e73b4dc9d56a50b36fe1e7f49d1c6dc45939281ee643e28"
+}

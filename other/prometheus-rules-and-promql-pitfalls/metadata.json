@@ -1,0 +1,37 @@
+{
+  "name": "prometheus-rules-and-promql-pitfalls",
+  "repo": "techmefr/mentis",
+  "path": "skills/prometheus-rules-and-promql-pitfalls/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/techmefr/mentis",
+  "dir_name": "prometheus-rules-and-promql-pitfalls",
+  "downloaded_at": "2027-01-02T13:33:49.969049Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, product=2",
+    "score": 2,
+    "runner_up": "product",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "debug"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "techmefr",
+  "source_url": "https://github.com/techmefr/mentis/blob/main/skills/prometheus-rules-and-promql-pitfalls/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/techmefr/mentis/blob/main/skills/prometheus-rules-and-promql-pitfalls/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when PromQL, a Prometheus recording rule or an alerting rule is written, reviewed or debugged, especially when an alert never fires, fires after a restart or a query returns nothing: rate on counters and gauges, the range versus the scrape interval, rate before sum, ratios and averages across series, histogram versus summary quantiles, vector matching and labels removed by an aggregation, anchored regexp matchers, recording-rule and metric naming, absent and for, batch-job and metamonitoring alerts, and linting rules with pint."
+}

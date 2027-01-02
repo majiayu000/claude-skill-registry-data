@@ -1,0 +1,38 @@
+{
+  "name": "release-strategy-and-progressive-delivery-pitfalls",
+  "repo": "techmefr/mentis",
+  "path": "skills/release-strategy-and-progressive-delivery-pitfalls/SKILL.md",
+  "github_branch": "main",
+  "category": "data",
+  "source": "github.com/techmefr/mentis",
+  "dir_name": "release-strategy-and-progressive-delivery-pitfalls",
+  "downloaded_at": "2027-01-02T13:33:55.077948Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "data",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for data: data, database, pipeline",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "data",
+      "database",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "techmefr",
+  "source_url": "https://github.com/techmefr/mentis/blob/main/skills/release-strategy-and-progressive-delivery-pitfalls/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/techmefr/mentis/blob/main/skills/release-strategy-and-progressive-delivery-pitfalls/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when choosing or reviewing how a web service, application or static site reaches production: branching model, merge-to-release path, progressive rollout (rings, canary, blue-green, stamps), rollback, and schema changes that must survive a rollback: long-lived branches that hide integration pain, a rollout whose abort rule is a feeling, a rollback that the database makes impossible, and a new version validated by nothing but its own health check. Mobile store releases are mobile-release; flag life cycle is feature-flag-lifecycle."
+}

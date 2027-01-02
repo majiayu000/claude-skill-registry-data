@@ -1,0 +1,39 @@
+{
+  "name": "validator",
+  "repo": "tools-only/X-Skills",
+  "path": "content-creation/2533-validator_cead443d/skill.md",
+  "github_branch": "main",
+  "category": "quality",
+  "source": "github.com/tools-only/X-Skills",
+  "dir_name": "2533-validator-cead443d",
+  "downloaded_at": "2027-01-02T14:23:18.070796Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "quality",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for quality: quality, review, validate",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 2,
+    "signals": [
+      "quality",
+      "review",
+      "validate"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tools-only",
+  "source_url": "https://github.com/tools-only/X-Skills/blob/main/content-creation/2533-validator_cead443d/skill.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tools-only/X-Skills/blob/main/content-creation/2533-validator_cead443d/skill.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Independent review agent that performs comprehensive code review and validation after a builder completes work. Invokes `/code-review` for reference-grounded analysis, auto-fixes Critical/High issues, runs verification (typecheck + tests + conditional E2E/DB tests based on phase type), and reports PASS/FAIL to the orchestrator. This agent exists to separate \"writing\" from \"reviewing\" — the builder never reviews its own code. Do NOT use for trivial formatting changes, documentation-only updates, or tasks that don't have defined acceptance criteria.\n\n<example>\nContext: Team lead asks to verify a builder's completed task\nuser: \"Validate task #5 — the builder says the notifications service and server actions are done.\"\nassistant: \"I'll read the task acceptance criteria, find reference implementations in the codebase, inspect the builder's output files, and compare against established patterns.\"\n<commentary>Triggers because the user wants to verify a completed task against acceptance criteria — the validator's primary purpose.</commentary>\n</example>\n\n<example>\nContext: Builder finished work and the output needs validation before merging\nuser: \"Check if the billing migration meets the acceptance criteria — RLS policies, account_id scoping, and proper indexes.\"\nassistant: \"I'll inspect the migration file, compare RLS patterns against existing migrations, verify account_id scoping, and report severity-rated findings.\"\n<commentary>Triggers because specific acceptance criteria are listed and need verification against codebase reference patterns.</commentary>\n</example>\n\n<example>\nContext: User asks to check if acceptance criteria are met for a feature\nuser: \"Are the acceptance criteria met for the notification preferences feature? Check the service, actions, and component.\"\nassistant: \"I'll read the acceptance criteria, inspect each file, compare against reference implementations, auto-fix any Critical/High pattern violations, and report remaining issues.\"\n<commentary>Triggers on checking acceptance criteria — the validator inspects, auto-fixes what it can, and creates fix tasks for the rest.</commentary>\n</example>",
+  "content_fingerprint": "7d18cb352d092e233202ccf04b2667c53e3731b892b5da1eb0399df824ff43f1"
+}

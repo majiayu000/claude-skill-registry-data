@@ -1,0 +1,38 @@
+{
+  "name": "binary-re-triage",
+  "repo": "superhealth/skills-hub",
+  "path": "skills/2389-research/binary-re-triage/SKILL.md",
+  "github_branch": "master",
+  "category": "data",
+  "source": "github.com/superhealth/skills-hub",
+  "dir_name": "binary-re-triage",
+  "downloaded_at": "2027-01-02T12:55:08.106281Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "data",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for data: data, database",
+    "score": 2,
+    "runner_up": "analysis",
+    "runner_up_score": 1,
+    "signals": [
+      "data",
+      "database"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "superhealth",
+  "source_url": "https://github.com/superhealth/skills-hub/blob/master/skills/2389-research/binary-re-triage/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/superhealth/skills-hub/blob/master/skills/2389-research/binary-re-triage/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when first encountering an unknown binary, ELF file, executable, or firmware blob. Fast fingerprinting via rabin2 - architecture detection (ARM, x86, MIPS), ABI identification, dependency mapping, string extraction. Keywords - \"what is this binary\", \"identify architecture\", \"check file type\", \"rabin2\", \"file analysis\", \"quick scan\"",
+  "content_fingerprint": "4a4c8de6c5a48c9884dbfa77891031047187b700021d1ec8b436bc693996f92a"
+}

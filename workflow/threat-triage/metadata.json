@@ -1,0 +1,39 @@
+{
+  "name": "threat-triage",
+  "repo": "tinh2/skills-hub-registry",
+  "path": "analysis/threat-triage/SKILL.md",
+  "github_branch": "main",
+  "category": "workflow",
+  "source": "github.com/tinh2/skills-hub-registry",
+  "dir_name": "threat-triage",
+  "downloaded_at": "2027-01-02T13:52:18.658771Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "workflow",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for workflow: workflow, process, pipeline",
+    "score": 3,
+    "runner_up": "analysis",
+    "runner_up_score": 2,
+    "signals": [
+      "workflow",
+      "process",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tinh2",
+  "source_url": "https://github.com/tinh2/skills-hub-registry/blob/main/analysis/threat-triage/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tinh2/skills-hub-registry/blob/main/analysis/threat-triage/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Analyze cybersecurity threat intelligence, triage security alerts, classify IOCs, map attacks to MITRE ATT&CK kill chain, reduce false positives, and attribute threat actors. Covers SIEM tuning, threat feed quality, detection coverage gaps, Diamond Model analysis, and strategic threat assessments for SOC and incident response teams. Use when the user asks to triage security alerts, enrich or classify IOCs, map an incident to MITRE ATT&CK, or assess threat feed quality and detection gaps.",
+  "content_fingerprint": "bfebe532c2f4a07f608ca5e436789c95a70667f238643497d6755636e2f0e846"
+}

@@ -1,0 +1,37 @@
+{
+  "name": "cleanup-after-commit",
+  "repo": "tonydzi/second-brain-starter-kit",
+  "path": "skills/cleanup-after-commit/SKILL.md",
+  "github_branch": "master",
+  "category": "other",
+  "source": "github.com/tonydzi/second-brain-starter-kit",
+  "dir_name": "cleanup-after-commit",
+  "downloaded_at": "2027-01-02T14:04:47.501600Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: ai-ml=2, productivity=2",
+    "score": 2,
+    "runner_up": "productivity",
+    "runner_up_score": 2,
+    "signals": [
+      "ai",
+      "model"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tonydzi",
+  "source_url": "https://github.com/tonydzi/second-brain-starter-kit/blob/master/skills/cleanup-after-commit/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tonydzi/second-brain-starter-kit/blob/master/skills/cleanup-after-commit/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Remove the git traces an agent leaves behind: merged temporary branches on the remote and locally, stray worktree copies, leftover scratch files. Deletes only what is provably merged and never touches unmerged work. Use after a PR merge or a burst of commits, or when asked to \"clean up branches\", \"audit branches\", \"tidy the repo\". Not for disk space or chat threads."
+}

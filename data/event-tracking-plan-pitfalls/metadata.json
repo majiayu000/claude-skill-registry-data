@@ -1,0 +1,38 @@
+{
+  "name": "event-tracking-plan-pitfalls",
+  "repo": "techmefr/mentis",
+  "path": "skills/event-tracking-plan-pitfalls/SKILL.md",
+  "github_branch": "main",
+  "category": "data",
+  "source": "github.com/techmefr/mentis",
+  "dir_name": "event-tracking-plan-pitfalls",
+  "downloaded_at": "2027-01-02T13:33:22.001835Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "data",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for data: data, analytics, pipeline",
+    "score": 3,
+    "runner_up": "product",
+    "runner_up_score": 2,
+    "signals": [
+      "data",
+      "analytics",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "techmefr",
+  "source_url": "https://github.com/techmefr/mentis/blob/main/skills/event-tracking-plan-pitfalls/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/techmefr/mentis/blob/main/skills/event-tracking-plan-pitfalls/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when an analytics event plan or tracking spec is designed, reviewed or verified before it ships: the questions the data must answer, unique event names, not redefining auto-collected events such as page view and scroll, naming and length limits, locale-aware and subdomain-aware page scopes, text selectors that are discovery hints and not final triggers, precise trigger definitions (a click is not a successful submit), typed properties, never auto-picking the account, container or workspace, preview no-hit versus a broken configuration, a verification gate before publish, personal data handling, the QA checklist, and traces of model inputs and outputs."
+}

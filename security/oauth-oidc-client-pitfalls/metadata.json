@@ -1,0 +1,38 @@
+{
+  "name": "oauth-oidc-client-pitfalls",
+  "repo": "techmefr/mentis",
+  "path": "skills/oauth-oidc-client-pitfalls/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/techmefr/mentis",
+  "dir_name": "oauth-oidc-client-pitfalls",
+  "downloaded_at": "2027-01-02T13:33:46.470291Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: security, auth, crypto",
+    "score": 3,
+    "runner_up": "integration",
+    "runner_up_score": 2,
+    "signals": [
+      "security",
+      "auth",
+      "crypto"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "techmefr",
+  "source_url": "https://github.com/techmefr/mentis/blob/main/skills/oauth-oidc-client-pitfalls/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/techmefr/mentis/blob/main/skills/oauth-oidc-client-pitfalls/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when code signs users in through an external identity provider (Sign in with Google or GitHub, an OIDC client, an OAuth callback route): state and PKCE per attempt, the exact callback checks, never treating an access token as a session, unverified provider emails, and the session and CSRF rules that follow a login."
+}

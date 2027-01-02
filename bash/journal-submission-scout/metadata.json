@@ -1,0 +1,38 @@
+{
+  "name": "journal-submission-scout",
+  "repo": "tdryhf/fantastic-enigm",
+  "path": "skills/karanb192_awesome-claude-skills-list/Nero1688_claude-academic-skills/skills/journal-submission-scout/SKILL.md",
+  "github_branch": "claude/clever-dijkstra-da4afb",
+  "category": "bash",
+  "source": "github.com/tdryhf/fantastic-enigm",
+  "dir_name": "journal-submission-scout",
+  "downloaded_at": "2027-01-02T13:19:30.121375Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, script",
+    "score": 2,
+    "runner_up": "ai-llm",
+    "runner_up_score": 1,
+    "signals": [
+      "bash",
+      "script"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tdryhf",
+  "source_url": "https://github.com/tdryhf/fantastic-enigm/blob/claude%2Fclever-dijkstra-da4afb/skills/karanb192_awesome-claude-skills-list/Nero1688_claude-academic-skills/skills/journal-submission-scout/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tdryhf/fantastic-enigm/blob/claude%2Fclever-dijkstra-da4afb/skills/karanb192_awesome-claude-skills-list/Nero1688_claude-academic-skills/skills/journal-submission-scout/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "投稿期刊選擇顧問。稿子寫好了要投哪裡？本 skill 從你的題目與摘要找出真正會刊登這類研究的候選期刊，比對客觀指標（h-index、2年平均被引、APC、DOAJ 收錄、審查制度），並以 Think.Check.Submit 架構做**掠奪性期刊篩查**——這是本 skill 最重要的價值：投錯一本掠奪性期刊，那篇論文再也不能投別處。附免金鑰腳本（OpenAlex／DOAJ／Crossref 實測可用），自動濾除預印本平台與機構典藏、標記 mega-journal。核心紀律：絕不提供 JIF、接受率、ABS／FT50／SCImago 分級——那些是專有資料，公開 API 取不到，工具寧可說查無也不憑印象生成；OpenAlex 的『2年平均被引』與 JIF 演算法不同，絕不混稱。何時用：稿子快完成要選投稿標的、收到陌生期刊邀稿想確認是不是掠奪性、想知道同類研究都發在哪。觸發詞：投稿、投哪裡、期刊選擇、選期刊、候選期刊、期刊比較、掠奪性期刊、predatory、假期刊、野雞期刊、邀稿信、期刊評估、APC、開放取用、OA、DOAJ、影響係數、h-index、期刊排名、投稿策略、target journal、journal selection。與 q1-journal-reviewer 劃界：那支評「稿子夠不夠格」，本 skill 挑「該投哪一本」；先用那個確認品質，再用我選標的。與 phd-researcher 劃界：那支評估你**讀到的**論文所在期刊等級（讀者視角），本 skill 是**投稿者視角**，方向相反。",
+  "content_fingerprint": "e33a76ae6de1d41265f2dc2397d309159a36ada1ed380a08186d6cb73e849e05"
+}

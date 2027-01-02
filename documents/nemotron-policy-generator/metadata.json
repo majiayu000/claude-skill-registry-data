@@ -1,0 +1,40 @@
+{
+  "name": "nemotron-policy-generator",
+  "repo": "themusebook/skills",
+  "path": "public/api/skills/nvidia/nemotron-policy-generator/SKILL.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/themusebook/skills",
+  "dir_name": "nemotron-policy-generator",
+  "downloaded_at": "2027-01-02T13:46:27.809467Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: doc, word, docx, markdown",
+    "score": 4,
+    "runner_up": "development",
+    "runner_up_score": 3,
+    "signals": [
+      "doc",
+      "word",
+      "docx",
+      "markdown"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "themusebook",
+  "source_url": "https://github.com/themusebook/skills/blob/main/public/api/skills/nvidia/nemotron-policy-generator/SKILL.md",
+  "license": "Apache-2.0 AND CC-BY-4.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/themusebook/skills/blob/main/public/api/skills/nvidia/nemotron-policy-generator/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "unknown",
+  "description": "Generates BYO custom safety policies for NVIDIA Nemotron content-safety guardrails — Nemotron-Content-Safety-Reasoning-4B (text) and multimodal Nemotron-3-Content-Safety. Produces a Markdown policy, JSON taxonomy, and drop-in inference prompts. Maps rough words or an existing policy to V2 categories, adding custom categories or topic-following rules.",
+  "content_fingerprint": "d002d05bc108d781811656d1c8102149bbfd027577c5abb7484bdaeb7d3cf624"
+}

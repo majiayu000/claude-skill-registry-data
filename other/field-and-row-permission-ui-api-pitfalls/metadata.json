@@ -1,0 +1,38 @@
+{
+  "name": "field-and-row-permission-ui-api-pitfalls",
+  "repo": "techmefr/mentis",
+  "path": "skills/field-and-row-permission-ui-api-pitfalls/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/techmefr/mentis",
+  "dir_name": "field-and-row-permission-ui-api-pitfalls",
+  "downloaded_at": "2027-01-02T13:33:22.859625Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: data=3, security=3",
+    "score": 3,
+    "runner_up": "security",
+    "runner_up_score": 3,
+    "signals": [
+      "data",
+      "database",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "techmefr",
+  "source_url": "https://github.com/techmefr/mentis/blob/main/skills/field-and-row-permission-ui-api-pitfalls/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/techmefr/mentis/blob/main/skills/field-and-row-permission-ui-api-pitfalls/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when a business application restricts what a person can see or change per record (row-level) or per attribute (field-level), or such rules are reviewed: deciding hide versus disable versus mask in the interface, enforcing the same rule in the API and the query layer (never in the client alone), mass assignment and write-side field filtering, lists, search, counts and exports that leak restricted rows or columns, permission-aware errors, caching and tenant scoping, and an audit trail of reads and changes. Framework-independent."
+}

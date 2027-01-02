@@ -1,0 +1,39 @@
+{
+  "name": "game-performance",
+  "repo": "tinh2/skills-hub-registry",
+  "path": "analysis/game-performance/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/tinh2/skills-hub-registry",
+  "dir_name": "game-performance-tinh2-skills-hub-registry",
+  "downloaded_at": "2027-01-02T13:51:56.442738Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=3, gaming=3",
+    "score": 3,
+    "runner_up": "gaming",
+    "runner_up_score": 3,
+    "signals": [
+      "code",
+      "framework",
+      "compile"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tinh2",
+  "source_url": "https://github.com/tinh2/skills-hub-registry/blob/main/analysis/game-performance/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tinh2/skills-hub-registry/blob/main/analysis/game-performance/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Analyze game code for performance bottlenecks including draw call batching and overdraw, shader complexity and LOD strategy, per-frame GC allocation pressure, object pooling gaps, physics timestep and collision matrix tuning, spatial partitioning for entity queries. Use when a game has frame drops, stutter, GC spikes, or high draw calls, or when the user asks to profile or optimize Unity, Unreal, or Godot code.",
+  "content_fingerprint": "6813e3ba6f5197c2be685b0076fc38ec02d053cc355a7e738ff97f2114c72ca1"
+}

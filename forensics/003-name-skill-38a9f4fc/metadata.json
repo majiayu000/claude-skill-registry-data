@@ -1,0 +1,38 @@
+{
+  "name": "supabase-incident-runbook",
+  "repo": "tools-only/X-Skills",
+  "path": "commercial/003-name-skill_38a9f4fc/skill.md",
+  "github_branch": "main",
+  "category": "forensics",
+  "source": "github.com/tools-only/X-Skills",
+  "dir_name": "003-name-skill-38a9f4fc",
+  "downloaded_at": "2027-01-02T14:13:13.842465Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "forensics",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for forensics: incident, evidence, triage",
+    "score": 3,
+    "runner_up": "bash",
+    "runner_up_score": 1,
+    "signals": [
+      "incident",
+      "evidence",
+      "triage"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tools-only",
+  "source_url": "https://github.com/tools-only/X-Skills/blob/main/commercial/003-name-skill_38a9f4fc/skill.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tools-only/X-Skills/blob/main/commercial/003-name-skill_38a9f4fc/skill.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Execute Supabase incident response procedures with triage, mitigation, and postmortem.\nUse when responding to Supabase-related outages, investigating errors,\nor running post-incident reviews for Supabase integration failures.\nTrigger with phrases like \"supabase incident\", \"supabase outage\",\n\"supabase down\", \"supabase on-call\", \"supabase emergency\", \"supabase broken\"."
+}

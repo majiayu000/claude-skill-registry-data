@@ -1,0 +1,39 @@
+{
+  "name": "multi-tenancy-isolation-models-pitfalls",
+  "repo": "techmefr/mentis",
+  "path": "skills/multi-tenancy-isolation-models-pitfalls/SKILL.md",
+  "github_branch": "main",
+  "category": "data",
+  "source": "github.com/techmefr/mentis",
+  "dir_name": "multi-tenancy-isolation-models-pitfalls",
+  "downloaded_at": "2027-01-02T13:33:43.875416Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "data",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for data: data, sql, database, pipeline",
+    "score": 4,
+    "runner_up": "business",
+    "runner_up_score": 2,
+    "signals": [
+      "data",
+      "sql",
+      "database",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "techmefr",
+  "source_url": "https://github.com/techmefr/mentis/blob/main/skills/multi-tenancy-isolation-models-pitfalls/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/techmefr/mentis/blob/main/skills/multi-tenancy-isolation-models-pitfalls/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when one deployment serves several customers (tenants) and the question is how their data and load are kept apart, in any stack: choosing row, schema, database or deployment isolation per customer tier, carrying the tenant through requests, jobs, caches, search indexes, files and logs, using database row-level security as a safety net, composite keys and unique constraints, noisy neighbours and per-tenant limits, per-tenant migrations, backup and restore, data residency, and tenant offboarding and deletion."
+}

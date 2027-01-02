@@ -1,0 +1,39 @@
+{
+  "name": "mongodb-conventions",
+  "repo": "techmefr/mentis",
+  "path": "skills/mongodb-conventions/SKILL.md",
+  "github_branch": "main",
+  "category": "data",
+  "source": "github.com/techmefr/mentis",
+  "dir_name": "mongodb-conventions",
+  "downloaded_at": "2027-01-02T13:33:43.024378Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "data",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for data: data, sql, database, pipeline",
+    "score": 4,
+    "runner_up": "productivity",
+    "runner_up_score": 3,
+    "signals": [
+      "data",
+      "sql",
+      "database",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "techmefr",
+  "source_url": "https://github.com/techmefr/mentis/blob/main/skills/mongodb-conventions/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/techmefr/mentis/blob/main/skills/mongodb-conventions/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when designing or reviewing a MongoDB schema, query or aggregation pipeline: choosing between embedding and referencing, unbounded arrays and the 16 MiB document limit, $jsonSchema validation levels and actions, a schemaVersion field for gradual migrations, compound index key order (equality, sort, range), index collation, covered queries and the _id projection, $lookup performance, $project placement, and memory limits that spill pipeline stages to disk."
+}

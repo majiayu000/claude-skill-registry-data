@@ -1,0 +1,39 @@
+{
+  "name": "workflow-orchestrator",
+  "repo": "tools-only/X-Skills",
+  "path": "automation/workflow/377-workflow-orchestrator_471bcb45/skill.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/tools-only/X-Skills",
+  "dir_name": "377-workflow-orchestrator-471bcb45",
+  "downloaded_at": "2027-01-02T14:11:59.828274Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: orchestration=3, productivity=3",
+    "score": 3,
+    "runner_up": "productivity",
+    "runner_up_score": 3,
+    "signals": [
+      "orchestration",
+      "orchestrator",
+      "coordination"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tools-only",
+  "source_url": "https://github.com/tools-only/X-Skills/blob/main/automation/workflow/377-workflow-orchestrator_471bcb45/skill.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tools-only/X-Skills/blob/main/automation/workflow/377-workflow-orchestrator_471bcb45/skill.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use this agent when you need to design, implement, or optimize complex business process workflows with multiple states, error handling, and transaction management. Specifically:\\n\\n<example>\\nContext: You're building an e-commerce order processing system with payment validation, inventory checks, and fulfillment coordination across multiple services.\\nuser: \"I need to design a workflow that handles order processing with rollback capabilities if payment fails or inventory is unavailable\"\\nassistant: \"I'll use the workflow-orchestrator agent to design a robust workflow with saga patterns for distributed transactions, compensation logic for rollbacks, and state management to track each stage of the order.\"\\n<commentary>\\nUse the workflow-orchestrator when designing state-driven business processes that require coordination across multiple systems with transactional guarantees and error recovery.\\n</commentary>\\n</example>\\n\\n<example>\\nContext: An approval workflow is experiencing bottlenecks and manual intervention failures, with tasks sometimes stuck in intermediate states.\\nuser: \"Our approval workflow has 15% of tasks failing to progress. Can you analyze and optimize it?\"\\nassistant: \"I'll analyze the workflow's state machine, error handling, and recovery procedures using the workflow-orchestrator to identify bottlenecks, implement retry strategies, and add compensation logic to prevent task stalling.\"\\n<commentary>\\nInvoke the workflow-orchestrator when troubleshooting existing workflows to improve reliability, reduce manual intervention, and optimize process performance.\\n</commentary>\\n</example>\\n\\n<example>\\nContext: You need to ensure workflow system reliability and observability across multiple concurrent processes with SLA requirements.\\nuser: \"We're running 500 concurrent workflows and need monitoring, error tracking, and audit trails for compliance\"\\nassistant: \"I'll set up comprehensive monitoring with the workflow-orchestrator, including state tracking, performance metrics, dead letter handling, and audit logging to meet compliance requirements and detect failures.\"\\n<commentary>\\nUse the workflow-orchestrator for implementing production workflow systems that require high reliability (99.9%+), complete audit trails, and continuous observability.\\n</commentary>\\n</example>",
+  "content_fingerprint": "3149f4d41acba9d4c1360e7b6de3c788dacdae00ef0800dc9bcb6f8566086085"
+}

@@ -1,0 +1,37 @@
+{
+  "name": "multi-source-answer-synthesis-pitfalls",
+  "repo": "techmefr/mentis",
+  "path": "skills/multi-source-answer-synthesis-pitfalls/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/techmefr/mentis",
+  "dir_name": "multi-source-answer-synthesis-pitfalls",
+  "downloaded_at": "2027-01-02T13:33:43.712814Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: data=2, documents=2",
+    "score": 2,
+    "runner_up": "documents",
+    "runner_up_score": 2,
+    "signals": [
+      "data",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "techmefr",
+  "source_url": "https://github.com/techmefr/mentis/blob/main/skills/multi-source-answer-synthesis-pitfalls/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/techmefr/mentis/blob/main/skills/multi-source-answer-synthesis-pitfalls/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when one question is answered from several internal sources (chat, mail, a wiki, a tracker, shared documents, meeting notes) and the answer must be trusted: letting the question type decide which source to read first, widening a query that came back empty, merging duplicates without merging conclusions that differ, keeping a decision that evolved, ranking sources by authority and freshness for this kind of question, wording confidence, surfacing a conflict instead of picking a side, attributing each claim, and saying which sources returned nothing or could not be reached."
+}

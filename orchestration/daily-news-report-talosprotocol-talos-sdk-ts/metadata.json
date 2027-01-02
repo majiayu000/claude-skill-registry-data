@@ -1,0 +1,37 @@
+{
+  "name": "daily-news-report",
+  "repo": "talosprotocol/talos-sdk-ts",
+  "path": ".agents/skills/daily-news-report/SKILL.md",
+  "github_branch": "main",
+  "category": "orchestration",
+  "source": "github.com/talosprotocol/talos-sdk-ts",
+  "dir_name": "daily-news-report-talosprotocol-talos-sdk-ts",
+  "downloaded_at": "2027-01-02T13:10:08.388029Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "orchestration",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for orchestration: orchestration, orchestrator",
+    "score": 2,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "orchestration",
+      "orchestrator"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "talosprotocol",
+  "source_url": "https://github.com/talosprotocol/talos-sdk-ts/blob/main/.agents/skills/daily-news-report/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/talosprotocol/talos-sdk-ts/blob/main/.agents/skills/daily-news-report/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Scrapes content based on a preset URL list, filters high-quality technical information, and generates daily Markdown reports."
+}

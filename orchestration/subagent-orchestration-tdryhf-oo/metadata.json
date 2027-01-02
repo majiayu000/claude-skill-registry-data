@@ -1,0 +1,38 @@
+{
+  "name": "subagent-orchestration",
+  "repo": "tdryhf/oo",
+  "path": "skills/karanb192_awesome-claude-skills-list/kpab_claude-fable-5-skills/skills/subagent-orchestration/SKILL.md",
+  "github_branch": "main",
+  "category": "orchestration",
+  "source": "github.com/tdryhf/oo",
+  "dir_name": "subagent-orchestration-tdryhf-oo",
+  "downloaded_at": "2027-01-02T13:29:08.675013Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "orchestration",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for orchestration: orchestration, coordination, multi-agent",
+    "score": 3,
+    "runner_up": "design",
+    "runner_up_score": 2,
+    "signals": [
+      "orchestration",
+      "coordination",
+      "multi-agent"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tdryhf",
+  "source_url": "https://github.com/tdryhf/oo/blob/main/skills/karanb192_awesome-claude-skills-list/kpab_claude-fable-5-skills/skills/subagent-orchestration/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tdryhf/oo/blob/main/skills/karanb192_awesome-claude-skills-list/kpab_claude-fable-5-skills/skills/subagent-orchestration/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Patterns for delegating work to parallel subagents with Claude Fable 5 / 5.1 \u2014 when to split tasks, async coordination, long-lived workers, fresh-context verifiers, and keeping tool calls batched in agent loops. Use when designing multi-agent harnesses, when a large task has independent parts, when runs bottleneck on sequential steps or on one-call-per-turn loops, or when self-review keeps missing its own mistakes."
+}

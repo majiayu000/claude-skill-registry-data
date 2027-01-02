@@ -1,0 +1,38 @@
+{
+  "name": "otel-collector-config-pitfalls",
+  "repo": "techmefr/mentis",
+  "path": "skills/otel-collector-config-pitfalls/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/techmefr/mentis",
+  "dir_name": "otel-collector-config-pitfalls",
+  "downloaded_at": "2027-01-02T13:33:47.770554Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: productivity=3, workflow=3",
+    "score": 3,
+    "runner_up": "workflow",
+    "runner_up_score": 3,
+    "signals": [
+      "workflow",
+      "task",
+      "memory"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "techmefr",
+  "source_url": "https://github.com/techmefr/mentis/blob/main/skills/otel-collector-config-pitfalls/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/techmefr/mentis/blob/main/skills/otel-collector-config-pitfalls/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when an OpenTelemetry Collector configuration is written, debugged or reviewed, especially when it starts but no data arrives: wiring components into per-signal pipelines, core versus contrib distributions, connectors, validating, memory_limiter and its limit, the batch processor question, OTTL path forms and typing, otlp versus otlphttp, prometheus pull versus remote write and their queue keys, removed components, persistent queue storage, and where receivers and debug extensions are bound."
+}

@@ -1,0 +1,39 @@
+{
+  "name": "go-tooling-testing-security",
+  "repo": "techmefr/mentis",
+  "path": "skills/go-tooling-testing-security/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/techmefr/mentis",
+  "dir_name": "go-tooling-testing-security",
+  "downloaded_at": "2027-01-02T13:33:27.116628Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for security: security, crypto, vulnerability, fuzzing",
+    "score": 4,
+    "runner_up": "data",
+    "runner_up_score": 2,
+    "signals": [
+      "security",
+      "crypto",
+      "vulnerability",
+      "fuzzing"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "techmefr",
+  "source_url": "https://github.com/techmefr/mentis/blob/main/skills/go-tooling-testing-security/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/techmefr/mentis/blob/main/skills/go-tooling-testing-security/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when setting up or reviewing the Go checks that run in CI and in tests: formatter, go vet, race detector, pinned tools via the go.mod tool directive, vulnerability and security scanners; goroutine-leak checks, table tests, testing/synctest for time-dependent code, fuzzing; and the standard-library security pieces (os.Root, crypto/rand, constant-time comparison, html/template)."
+}

@@ -1,0 +1,39 @@
+{
+  "name": "tao-analyze-gaps-visual-changenet",
+  "repo": "themusebook/skills",
+  "path": "public/api/skills/nvidia/tao-analyze-gaps-visual-changenet/SKILL.md",
+  "github_branch": "main",
+  "category": "bash",
+  "source": "github.com/themusebook/skills",
+  "dir_name": "tao-analyze-gaps-visual-changenet",
+  "downloaded_at": "2027-01-02T13:46:32.370185Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "bash",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for bash: bash, script, cli",
+    "score": 3,
+    "runner_up": "analysis",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "script",
+      "cli"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter",
+      "tags": "frontmatter:list"
+    }
+  },
+  "author": "themusebook",
+  "source_url": "https://github.com/themusebook/skills/blob/main/public/api/skills/nvidia/tao-analyze-gaps-visual-changenet/SKILL.md",
+  "license": "Apache-2.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/themusebook/skills/blob/main/public/api/skills/nvidia/tao-analyze-gaps-visual-changenet/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "Performs gap analysis on NVIDIA TAO VCN Classify (Visual Component Net) experiments by invoking the data-services container (`tao_toolkit.data_services` from `versions.yaml`) directly via `docker run \u2026 gap_analysis vcn_aoi \u2026` \u2014 picks the optimal decision threshold, ranks per-sample weakness, and emits a top-K weakest parquet expanded per-lighting for downstream augmentation. Use when analyzing VCN classification failures, picking SDA augmentation targets, or auditing PASS/NO_PASS boundary cases."
+}

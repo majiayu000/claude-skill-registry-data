@@ -1,0 +1,40 @@
+{
+  "name": "css-token-sweep",
+  "repo": "tinh2/skills-hub-registry",
+  "path": "review/css-token-sweep/SKILL.md",
+  "github_branch": "main",
+  "category": "design",
+  "source": "github.com/tinh2/skills-hub-registry",
+  "dir_name": "css-token-sweep",
+  "downloaded_at": "2027-01-02T13:52:53.228048Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "design",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "high",
+    "reason": "matched taxonomy keywords for design: design, css, frontend, animation",
+    "score": 4,
+    "runner_up": "bash",
+    "runner_up_score": 2,
+    "signals": [
+      "design",
+      "css",
+      "frontend",
+      "animation"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tinh2",
+  "source_url": "https://github.com/tinh2/skills-hub-registry/blob/main/review/css-token-sweep/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tinh2/skills-hub-registry/blob/main/review/css-token-sweep/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Statically scan a CSS / single-file HTML / multi-file frontend project for references to undefined CSS custom properties — the silent class of bug where `color: var(--ink-2)` is written but `--ink-2` is never declared in any `:root { . Use when text or backgrounds render invisible or wrong after a theme change, or the user asks to 'find undefined CSS variables', 'check design tokens', or 'sweep for missing custom properties'.",
+  "content_fingerprint": "fd0ccddf3b8ce48716423f33cefd088dd827705eedbcb4af197c7163ee6a0a58"
+}

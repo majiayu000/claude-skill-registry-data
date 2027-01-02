@@ -1,0 +1,38 @@
+{
+  "name": "search-engine-index-settings-pitfalls",
+  "repo": "techmefr/mentis",
+  "path": "skills/search-engine-index-settings-pitfalls/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/techmefr/mentis",
+  "dir_name": "search-engine-index-settings-pitfalls",
+  "downloaded_at": "2027-01-02T13:33:57.155164Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: data=3, development=3",
+    "score": 3,
+    "runner_up": "development",
+    "runner_up_score": 3,
+    "signals": [
+      "data",
+      "database",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "techmefr",
+  "source_url": "https://github.com/techmefr/mentis/blob/main/skills/search-engine-index-settings-pitfalls/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/techmefr/mentis/blob/main/skills/search-engine-index-settings-pitfalls/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when a Meilisearch index or a Redis Search index (FT.CREATE) is designed, changed, secured or debugged: which Meilisearch settings force a full reindex and why settings come before documents, searchable versus filterable attributes, payload size and memory, one index per language, joins instead of embedded objects, binary quantization, master key and API key roles, running as a non-root user; and for Redis Search the changes FT.ALTER cannot make and the alias swap, PREFIX and DIALECT 2, TAG versus TEXT, unescaped hyphens in tag values, sortable fields, vector settings matching the embedding model, and reading FT.INFO, FT.EXPLAIN and FT.PROFILE before changing a schema."
+}

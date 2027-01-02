@@ -1,0 +1,37 @@
+{
+  "name": "frugal-subagents",
+  "repo": "tdryhf/oo",
+  "path": "skills/karanb192_awesome-claude-skills-list/ikotelkin_claude-skills/skills/frugal-subagents/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/tdryhf/oo",
+  "dir_name": "frugal-subagents-tdryhf-oo",
+  "downloaded_at": "2027-01-02T13:28:49.100180Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: bash=2, context-management=2",
+    "score": 2,
+    "runner_up": "context-management",
+    "runner_up_score": 2,
+    "signals": [
+      "bash",
+      "shell"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tdryhf",
+  "source_url": "https://github.com/tdryhf/oo/blob/main/skills/karanb192_awesome-claude-skills-list/ikotelkin_claude-skills/skills/frugal-subagents/SKILL.md",
+  "license": "MIT",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tdryhf/oo/blob/main/skills/karanb192_awesome-claude-skills-list/ikotelkin_claude-skills/skills/frugal-subagents/SKILL.md",
+  "permission_note": "Use according to upstream license terms and attribution requirements.",
+  "distribution": "compatible",
+  "license_class": "compatible",
+  "description": "On Claude Fable 5.1 or Opus, subagents inherit the session's expensive model and can spawn more of themselves, so one research fan-out can burn the usage limit in minutes; this plugin's PreToolUse hook runs every subagent on a cheap model unless one is named explicitly, blocks nested spawns and caps spawns per session, and this skill says how to delegate well under those rules. Use whenever the session is about to delegate \u2014 spawning agents, running web scans or research passes in parallel, \"fan out\", \"run a fleet of agents\", \"search across many sites\", comparing listings/prices/flights/apartments/suppliers across the web \u2014 and whenever the user says subagents burn through the limit, agents spawned more agents, asks to \"limit subagents\", \"run agents on a cheaper model\", \"set up frugal subagents\", \"which model did the helpers use\", or when Claude Code reports that the frugal-subagents hook failed to run (Node.js missing)."
+}

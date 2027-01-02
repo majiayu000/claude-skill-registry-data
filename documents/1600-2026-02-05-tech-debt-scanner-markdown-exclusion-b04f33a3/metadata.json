@@ -1,0 +1,40 @@
+{
+  "name": "1600-2026-02-05-tech-debt-scanner-markdown-exclusion-b04f33a3",
+  "repo": "tools-only/X-Skills",
+  "path": "daily-assistant/1600-2026-02-05-tech-debt-scanner-markdown-exclusion_b04f33a3/skill.md",
+  "github_branch": "main",
+  "category": "documents",
+  "source": "github.com/tools-only/X-Skills",
+  "dir_name": "1600-2026-02-05-tech-debt-scanner-markdown-exclusion-b04f33a3",
+  "downloaded_at": "2027-01-02T14:26:20.467985Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "documents",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for documents: docs, markdown, documentation",
+    "score": 3,
+    "runner_up": "agent",
+    "runner_up_score": 1,
+    "signals": [
+      "docs",
+      "markdown",
+      "documentation"
+    ],
+    "semantic_sources": {
+      "name": "metadata",
+      "description": "body",
+      "tags": "frontmatter:list"
+    }
+  },
+  "author": "tools-only",
+  "source_url": "https://github.com/tools-only/X-Skills/blob/main/daily-assistant/1600-2026-02-05-tech-debt-scanner-markdown-exclusion_b04f33a3/skill.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tools-only/X-Skills/blob/main/daily-assistant/1600-2026-02-05-tech-debt-scanner-markdown-exclusion_b04f33a3/skill.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Markdown documentation contained example TODO/FIXME/HACK markers, which the scanner counted as new debt and caused baseline checks to fail. We now exclude .md files from scanning and update the schedu",
+  "content_fingerprint": "3b1d97df7dca9b41ba4d3fe316090895bc815862711245cc8794e55383fff636"
+}

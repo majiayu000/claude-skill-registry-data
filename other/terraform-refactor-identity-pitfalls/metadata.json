@@ -1,0 +1,37 @@
+{
+  "name": "terraform-refactor-identity-pitfalls",
+  "repo": "techmefr/mentis",
+  "path": "skills/terraform-refactor-identity-pitfalls/SKILL.md",
+  "github_branch": "main",
+  "category": "other",
+  "source": "github.com/techmefr/mentis",
+  "dir_name": "terraform-refactor-identity-pitfalls",
+  "downloaded_at": "2027-01-02T13:34:02.198027Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "other",
+    "status": "unclassified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "low",
+    "reason": "ambiguous taxonomy keyword scores: development=2, productivity=2",
+    "score": 2,
+    "runner_up": "productivity",
+    "runner_up_score": 2,
+    "signals": [
+      "code",
+      "refactor"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "techmefr",
+  "source_url": "https://github.com/techmefr/mentis/blob/main/skills/terraform-refactor-identity-pitfalls/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/techmefr/mentis/blob/main/skills/terraform-refactor-identity-pitfalls/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when Terraform or OpenTofu resources are renamed, re-keyed, moved, adopted or dropped, or when a module is refactored: count versus for_each identity, for_each keys that must be known at plan time, moved blocks before the first apply, declarative import and removed blocks, targeted destroy, provider and runtime pinning with the lock file, a version floor table for newer features, and what terraform test with mocks does and does not prove."
+}

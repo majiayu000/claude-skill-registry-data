@@ -1,0 +1,39 @@
+{
+  "name": "fable-safe-prompt",
+  "repo": "themusebook/skills",
+  "path": "public/api/skills/agent-orchestration/fable-safe-prompt/SKILL.md",
+  "github_branch": "main",
+  "category": "security",
+  "source": "github.com/themusebook/skills",
+  "dir_name": "fable-safe-prompt",
+  "downloaded_at": "2027-01-02T13:45:22.095375Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "security",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for security: auth, vulnerability, pentest",
+    "score": 3,
+    "runner_up": "ai-llm",
+    "runner_up_score": 2,
+    "signals": [
+      "auth",
+      "vulnerability",
+      "pentest"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "themusebook",
+  "source_url": "https://github.com/themusebook/skills/blob/main/public/api/skills/agent-orchestration/fable-safe-prompt/SKILL.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/themusebook/skills/blob/main/public/api/skills/agent-orchestration/fable-safe-prompt/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Rewrite a user's prompt to reduce the chance it trips Claude Fable 5's server-side safety classifiers (cyber/bio guardrails that force-route to Opus 4.8 or return stop_reason \"refusal\"). Use when the user hands you a prompt that touches cybersecurity, auth, exploits, malware, pentesting, or other dual-use topics and asks to make it \"Fable-safe\", \"guardrail-safe\", \"won't get flagged/refused/downgraded\", or to rewrite it so Fable 5 won't block it.",
+  "content_fingerprint": "d45b93b66a58647e018469f7f171de14e547f4b32c422410e7f1d5b2b99e63b5"
+}

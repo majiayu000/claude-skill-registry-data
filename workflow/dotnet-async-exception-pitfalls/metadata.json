@@ -1,0 +1,38 @@
+{
+  "name": "dotnet-async-exception-pitfalls",
+  "repo": "techmefr/mentis",
+  "path": "skills/dotnet-async-exception-pitfalls/SKILL.md",
+  "github_branch": "main",
+  "category": "workflow",
+  "source": "github.com/techmefr/mentis",
+  "dir_name": "dotnet-async-exception-pitfalls",
+  "downloaded_at": "2027-01-02T13:33:18.762901Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "workflow",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for workflow: workflow, process, pipeline",
+    "score": 3,
+    "runner_up": "productivity",
+    "runner_up_score": 2,
+    "signals": [
+      "workflow",
+      "process",
+      "pipeline"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "techmefr",
+  "source_url": "https://github.com/techmefr/mentis/blob/main/skills/dotnet-async-exception-pitfalls/SKILL.md",
+  "license": "AGPL-3.0",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/techmefr/mentis/blob/main/skills/dotnet-async-exception-pitfalls/SKILL.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use when writing or reviewing C# that rethrows, wraps or logs exceptions, registers cancellation callbacks, uses ContinueWith, Lazy of Task, TaskCompletionSource, async lambdas or timers, ConcurrentDictionary.GetOrAdd factories, returns tasks from inside a using block, validates arguments in async or iterator methods, locks, event subscriptions, struct dictionary keys, Math.Round, DateTime to DateTimeOffset, Regex on untrusted input or Process.Start."
+}

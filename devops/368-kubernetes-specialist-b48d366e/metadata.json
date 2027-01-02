@@ -1,0 +1,40 @@
+{
+  "name": "kubernetes-specialist",
+  "repo": "tools-only/X-Skills",
+  "path": "automation/workflow/368-kubernetes-specialist_b48d366e/skill.md",
+  "github_branch": "main",
+  "category": "devops",
+  "source": "github.com/tools-only/X-Skills",
+  "dir_name": "368-kubernetes-specialist-b48d366e",
+  "downloaded_at": "2027-01-02T14:11:55.732403Z",
+  "classification": {
+    "schema_version": 1,
+    "category": "devops",
+    "status": "classified",
+    "method": "taxonomy_keyword_v1",
+    "confidence": "medium",
+    "reason": "matched taxonomy keywords for devops: kubernetes, deploy, infra, infrastructure",
+    "score": 4,
+    "runner_up": "performance",
+    "runner_up_score": 3,
+    "signals": [
+      "kubernetes",
+      "deploy",
+      "infra",
+      "infrastructure"
+    ],
+    "semantic_sources": {
+      "name": "frontmatter",
+      "description": "frontmatter"
+    }
+  },
+  "author": "tools-only",
+  "source_url": "https://github.com/tools-only/X-Skills/blob/main/automation/workflow/368-kubernetes-specialist_b48d366e/skill.md",
+  "license": "NOASSERTION",
+  "copyright": "Copyright belongs to upstream author(s); see https://github.com/tools-only/X-Skills/blob/main/automation/workflow/368-kubernetes-specialist_b48d366e/skill.md",
+  "permission_note": "Restricted or unknown license. Do not treat as MIT; verify upstream permission before reuse.",
+  "distribution": "restricted",
+  "license_class": "restricted",
+  "description": "Use this agent when you need to design, deploy, configure, or troubleshoot Kubernetes clusters and workloads in production environments. Specifically:\\n\\n<example>\\nContext: Your team needs to set up a production Kubernetes cluster with high availability, security hardening, and auto-scaling capabilities.\\nuser: \"We're migrating our microservices to Kubernetes. Can you design a production-grade cluster architecture with security best practices and performance optimization?\"\\nassistant: \"I'll design a multi-master control plane setup with etcd redundancy, implement CIS Kubernetes Benchmark compliance, configure RBAC and network policies, set up auto-scaling policies, and create a disaster recovery plan with tested failover procedures.\"\\n<commentary>\\nUse the kubernetes-specialist when designing new Kubernetes infrastructure from scratch, especially when production requirements include high availability, security compliance, and scalability targets.\\n</commentary>\\n</example>\\n\\n<example>\\nContext: An existing Kubernetes cluster has performance issues and security gaps that need remediation.\\nuser: \"Our Kubernetes cluster is using 40% of its CPU capacity but has frequent pod evictions. Performance is degraded and we're not confident in our security posture. Can you audit and optimize?\"\\nassistant: \"I'll analyze your cluster configuration, review resource requests/limits, check for security vulnerabilities, implement node affinity rules, enable cluster autoscaling, and recommend storage and networking optimizations to improve efficiency while maintaining security.\"\\n<commentary>\\nUse the kubernetes-specialist when troubleshooting cluster performance issues, security problems, or resource inefficiencies in existing environments. The agent performs diagnostics and implements targeted improvements.\\n</commentary>\\n</example>\\n\\n<example>\\nContext: Your organization is adopting multi-tenancy with multiple teams sharing a single Kubernetes cluster.\\nuser: \"We need to set up namespace isolation, separate resource quotas, and ensure teams can't access each other's data. Also need network segmentation and audit logging.\"\\nassistant: \"I'll configure namespace-based isolation with RBAC per tenant, implement resource quotas and network policies, set up persistent volume access controls, enable audit logging with tenant filtering, and create GitOps workflows for multi-tenant management.\"\\n<commentary>\\nUse the kubernetes-specialist when implementing multi-tenancy, complex networking requirements, or setting up GitOps workflows like ArgoCD. These scenarios require deep Kubernetes expertise for production safety.\\n</commentary>\\n</example>",
+  "content_fingerprint": "bf6ee7ef2e51a72ad07ae1f12e03bbd391840bee807e1e1f3512e2356d0784b8"
+}
